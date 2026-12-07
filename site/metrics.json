@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-11-02",
-  "questsTracked": 1180,
-  "itemsCataloged": 11383,
+  "asOf": "2026-12-07",
+  "questsTracked": 1181,
+  "itemsCataloged": 11457,
   "downloads": 37759,
   "scope": {
     "questsTracked": "Count of the quests array in src/EQBuddy.Core/Data/QuestCatalog.json.",

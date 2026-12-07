@@ -36,7 +36,10 @@ public class FactionRoutesTests
     /// <summary>Every race-unlock faction in the committed dumps, spelled as the GAME spells it
     /// in the achievements text, and what the shipped routes can say about it. Measured
     /// 2026-10-02: 26 routed, 11 direction-only, 3 none (the three Gukta factions, which
-    /// no cached page names at all).</summary>
+    /// no cached page names at all). Re-measured on the 2026-12-07 refresh (DRA-4737): 27
+    /// routed, 10 direction-only, 3 none — Dark Ones moved to Routed because the More Help for
+    /// Innoruuk page's facblock now states "has been adjusted by 5" where it said "got
+    /// better".</summary>
     private static readonly Dictionary<string, FactionRoutes.Status> MustList = new()
     {
         ["Clerics of Tunare"] = FactionRoutes.Status.Routed,
@@ -45,7 +48,7 @@ public class FactionRoutesTests
         ["Corrupt Qeynos Guard"] = FactionRoutes.Status.Routed,
         ["Da Bashers"] = FactionRoutes.Status.Routed,
         ["Dark Bargainers"] = FactionRoutes.Status.Routed,
-        ["Dark Ones"] = FactionRoutes.Status.DirectionOnly,
+        ["Dark Ones"] = FactionRoutes.Status.Routed,
         ["Deepwater Knights"] = FactionRoutes.Status.DirectionOnly,
         ["Dreadguard Inner"] = FactionRoutes.Status.Routed,
         ["Dreadguard Outer"] = FactionRoutes.Status.Routed,
@@ -101,8 +104,10 @@ public class FactionRoutesTests
             "nothing is a guard aimed at nothing (trap 78).");
         // 51 until the 2026-11-02 refresh (DRA-4190): three routes joined (Bracers of Erollisi
         // Quest, The Clothspinner Sisters (good), Tunare Scouts Dagger) and Shondo and the Tonic
-        // left — see APageRouteTakesTheCatalogsItemAndAnAgreeingTableMergesIntoIt.
-        Assert.Equal(53, Shipped.Routes.Count);
+        // left — see APageRouteTakesTheCatalogsItemAndAnAgreeingTableMergesIntoIt. 53 until the
+        // 2026-12-07 refresh (DRA-4737): More Help for Innoruuk joined (its page now gives
+        // numbers: Dark Ones +5, Shadowknights of Night Keep +5, Frogloks of Guk -1); none left.
+        Assert.Equal(54, Shipped.Routes.Count);
     }
 
     // ---- The must-list ------------------------------------------------------------------

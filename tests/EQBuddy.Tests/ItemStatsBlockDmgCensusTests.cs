@@ -29,10 +29,13 @@ public class ItemStatsBlockDmgCensusTests
     /// records) and re-taken on the 2026-09-28 refresh (11,230; DMG +1, Flameweaver, a new
     /// page — DRA-650) and on the 2026-11-02 refresh (11,383; DMG +20, every one a page new in
     /// that refresh; Bane +1 Handmaiden's Handwrap, Fire +1 Burning Fighters Blade, Magic new —
-    /// DRA-4190): the key, how many records carry it, and whether it is read as damage.</summary>
+    /// DRA-4190) and on the 2026-12-07 refresh (11,457; DMG +5, every one a page new in that
+    /// refresh: Bronze Claymore, CLASS 1 Steel Hooked Arrow, Deterioriated Ancient Faydark
+    /// Longbow, Donlix's Short Sword, Tiny Brass Tonto — DRA-4737): the key, how many records
+    /// carry it, and whether it is read as damage.</summary>
     private static readonly (string Key, int Records, bool Admitted)[] Census =
     [
-        ("DMG", 1_669, true),
+        ("DMG", 1_674, true),
         ("Base Dmg", 1, true),
         ("Bane Dmg", 5, false),
         ("Cold Dmg", 3, false),
@@ -163,14 +166,14 @@ public class ItemStatsBlockDmgCensusTests
             .ToList();
         Assert.Empty(drift);
 
-        // 1,669 plain DMG + Keg Mallet.
-        Assert.Equal(1_670, Committed.Count(r => r.Dmg is not null));
+        // 1,674 plain DMG + Keg Mallet.
+        Assert.Equal(1_675, Committed.Count(r => r.Dmg is not null));
     }
 
     // ------------------------------------------------------------------ helpers
 
-    /// <summary>Every record in the COMMITTED file, all 11,383 of them. Not
-    /// <see cref="ItemCatalog.All"/>: that folds 12 case-variant names into one key each (11,371
+    /// <summary>Every record in the COMMITTED file, all 11,457 of them. Not
+    /// <see cref="ItemCatalog.All"/>: that folds 12 case-variant names into one key each (11,445
     /// records), one of them a DMG weapon, and the census is a count of the file.</summary>
     private static readonly List<ItemCatalog.Record> Committed = LoadCommitted();
 
