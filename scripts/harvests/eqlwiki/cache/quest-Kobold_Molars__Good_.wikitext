@@ -11,7 +11,7 @@
 | 6
 |-
 ! ''' Classes: '''
-| Paladin, others?
+| All
 |-
 ! ''' Related Zones: '''
 | [[The Warrens]]

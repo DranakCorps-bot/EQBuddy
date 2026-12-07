@@ -141,7 +141,7 @@ You say, 'I will deliver grub locker.'
 
 You receive "Grub Locker".
 
-'''Find [[Nerbilik]] in the Ocean of Tears at location +125, +9300.'''
+'''Find [[Nerbilik]] in the Ocean of Tears in the far northwest islands at location +125, +9300.'''
 
 You say, 'Hail, Nerbilik' 
 
@@ -156,24 +156,25 @@ You say, 'What grub locker?'
 : Nerbilik says 'Oooh!! Grub locker!' There is a loud click. He opens the locker and unwraps dwarf pickles. 'What this dumb wrapper? R, E, C, I, P, E.. Ahh!! It say pickles!! Me read good. Here your plat. Me give you little more. Me was very hungry for pickles." 
 
 <div class="facblock">
-* Your faction standing with [[DaBashers]] got better.
-* Your faction standing with [[Grobb Merchants]] got better.
-* Your faction standing with [[Broken Skull Clan]] got worse.
+* Your faction standing with [[DaBashers]] has been adjusted by 10.
+* Your faction standing with [[Broken Skull Clan]] has been adjusted by -1.
+* Your faction standing with [[Grobb Merchants]] has been adjusted by 5.
 </div> 
 {{YouGainExperience}}
-You receive 2 platinum from Nerbilik. 
+You receive 2-3 platinum from Nerbilik. 
 
 You say, 'Give me the wrapper.' 
 
-Nerbilik says 'You no get my wrapper!! Me use it later when me needs to make more room in stomach!! You never get it!!' 
+: Nerbilik says 'You no get my wrapper!! Me use it later when me needs to make more room in stomach!! You never get it!!' 
 
 Attack and slay Nerbilik.
 
-Nerbilik says 'I shall pluck you limb from limb!!' 
+: Nerbilik says 'I shall pluck you limb from limb!!' 
 
 <div class="facblock">
-* Your faction standing with [[DaBashers]] got worse.
-* Your faction standing with [[Broken Skull Clan]] got better.
+* Your faction standing with [[DaBashers]] has been adjusted by -50.
+* Your faction standing with [[Broken Skull Clan]] has been adjusted by 7.
+* Your faction standing with [[Grobb Merchants]] has been adjusted by -25.
 </div> 
 
 : Nerbilik's corpse says 'Curse you!! Da bashers will have yer head.' 
@@ -192,12 +193,13 @@ Nerbilik drops a [[Tattered Recipe]]. The text is as follows:
 : Carver Cagrek says 'Finally! What takes yous so long? Now carver Cagrek try and makes meat and feeds to trolls. Yous getting to be deputy carver. Mes give you a Grobb cleaver! Make strong and smarts on you it will. Just like carver Cagrek.' 
 
 <div class="facblock">
-* Your faction standing with DaBashers has gotten better.
-* Your faction standing with Broken Skull Clan has gotten worse.
-{{exp}}
+* Your faction standing with [[DaBashers]] has been adjusted by 30.
+* Your faction standing with [[Broken Skull Clan]] has been adjusted by -4.
+* Your faction standing with [[Grobb Merchants]] has been adjusted by 15.
+{{YouGainExperience}}
 </div>
 
-You receive 3 platinum from Carver Cagrek.
+You receive 3 platinum and the [[Grobb Cleaver]] from Carver Cagrek.
 
 [[Category:Quests]]
 [[Category:Grobb]]

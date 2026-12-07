@@ -26,6 +26,8 @@
 <ul><li>  {{:Karana's Tear}}
 </li></ul>
 
+Note:  Unlike in EQ Retail, Karana's Tear is seemingly given out randomly when turning in the scrolls.  Anywhere from 0-4 per 4 turn ins, with turning in Scrolls 1+2+3+4, 4 copies of 1, or any combination therein seems to have no bearing.  Turning in ~3 bags got ~2 bags of tears, suggesting a 66-75% rate on return.  (More testing is needed.)
+
 == Walkthrough ==
 
 Edvard is located in [[Qeynos|South Qeynos]] in the yellow house next to the bank, across from the Office for the People.
