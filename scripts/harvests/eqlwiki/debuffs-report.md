@@ -1,10 +1,10 @@
 # Debuff-landing catalog report
 
-- 621 debuffs across 401 landing lines (88 shared)
+- 622 debuffs across 401 landing lines (88 shared)
 
 ## Shared landing lines (the loss entry names the line, not one spell)
 
-- 'You feel your life force drain away.': Bond of Death, Curse of the Garou, Deflux, Drain Soul, Drain Spirit, Life Leech, Lifebite, Lifespike, Lifetap, Siphon, Siphon Life, Soul Bond, Soul Consumption, Specter Lifetap, Spirit Tap, Strike of the Chosen, feast of blood, soul well
+- 'You feel your life force drain away.': Bond of Death, Curse of the Garou, Deflux, Drain Soul, Drain Spirit, Life Leech, Lifebite, Lifespike, Lifetap, Siphon, Siphon Life, Soul Bond, Soul Consumption, Specter Lifetap, Spirit Tap, Strike of the Chosen, Terror Lifetap, feast of blood, soul well
 - 'You have been poisoned.': Dark Poison, Deadly Poison, Envenomed Bolt, Feeble Poison, Froglok Poison, Goop Poison, Ikatiar's Revenge, Injected Poison I, Injected Poison II, Injected Poison III, Injected Poison IV, Injected Poison V, Manticore Poison, Poison, Poison Bolt, Venom of the Snake, Weak Poison
 - 'You are struck by a sudden force.': Cease, Desist, Force, Holy Might, Markar's Clash, Markar's Discord, Monkey Stun, Sacred Word, Stun Command, Tishan's Clash, Tishan's Discord, Verlekarnorm's Disaster
 - 'You feel your skin ignite.': Blaze, Burning Arrow, Call of Flame, Firestrike, Flaming Arrow, Ignite, Inferno Shock, Lightning Shock, Scorching Arrow, Searing Arrow, Shock of Flame

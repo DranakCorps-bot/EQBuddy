@@ -507,6 +507,10 @@
    ],
    "Factions": [
     {
+     "Faction": "Coalition of Tradefolk Underground",
+     "Delta": 5
+    },
+    {
      "Faction": "Freeport Militia",
      "Delta": 10
     },
@@ -845,22 +849,22 @@
      "Delta": 20
     },
     {
+     "Faction": "Guards of Qeynos",
+     "Delta": 5
+    },
+    {
      "Faction": "Corrupt Qeynos Guards",
+     "Delta": -3
+    },
+    {
+     "Faction": "The Freeport Militia",
      "Delta": -3
     }
    ],
    "Unquantified": [
     {
-     "Faction": "Guards of Qeynos",
-     "Verbatim": "got better"
-    },
-    {
      "Faction": "Knights of Truth",
      "Verbatim": "got better"
-    },
-    {
-     "Faction": "The Freeport Militia",
-     "Verbatim": "got worse"
     }
    ],
    "Requirement": "",
@@ -1049,6 +1053,35 @@
    "Obtain": "",
    "Sources": [
     "McMannus Revenge"
+   ]
+  },
+  {
+   "Quest": "More Help for Innoruuk",
+   "Items": [
+    {
+     "Item": "Deathfist Slashed Belt",
+     "Count": 1
+    }
+   ],
+   "Factions": [
+    {
+     "Faction": "Dark Ones",
+     "Delta": 5
+    },
+    {
+     "Faction": "Shadowknights of Night Keep",
+     "Delta": 5
+    },
+    {
+     "Faction": "Frogloks of Guk",
+     "Delta": -1
+    }
+   ],
+   "Unquantified": [],
+   "Requirement": "",
+   "Obtain": "",
+   "Sources": [
+    "More Help for Innoruuk"
    ]
   },
   {
@@ -1714,7 +1747,7 @@
   "Broken Skull Clan": [
    {
     "Quest": "HEHE Meat Quest",
-    "Why": "amount not stated"
+    "Why": "several different faction blocks on one page"
    },
    {
     "Quest": "Lynuga's Gem Collection",
@@ -1823,10 +1856,6 @@
    {
     "Quest": "Blackburrow Stout Quest",
     "Why": "amount not stated"
-   },
-   {
-    "Quest": "Eye of Stormhammer",
-    "Why": "amount not stated"
    }
   ],
   "Chetari": [
@@ -1838,10 +1867,6 @@
   "CircleofUnseenHands": [
    {
     "Quest": "Blackburrow Stout Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Eye of Stormhammer",
     "Why": "amount not stated"
    },
    {
@@ -1988,14 +2013,6 @@
   "CoalitionofTradeFolkIll": [
    {
     "Quest": "Blackburrow Stout Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Eye of Stormhammer",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Message Intercept",
     "Why": "amount not stated"
    }
   ],
@@ -2333,24 +2350,6 @@
     "Why": "amount not stated"
    }
   ],
-  "Dark Ones": [
-   {
-    "Quest": "Guild Summons - Dark Ones",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Majik Power",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "More Help for Innoruuk",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Urako's Big Mistake",
-    "Why": "amount not stated"
-   }
-  ],
   "Dark Reflection": [
    {
     "Quest": "Bertoxxulous Symbol Quests",
@@ -2503,17 +2502,15 @@
     "Why": "amount not stated"
    },
    {
+    "Quest": "Message Intercept",
+    "Why": "amount not stated"
+   },
+   {
     "Quest": "The Torrid Corruptor",
     "Why": "several different faction blocks on one page"
    },
    {
     "Quest": "Xelha's Cyclops Eye",
-    "Why": "amount not stated"
-   }
-  ],
-  "DismalRage": [
-   {
-    "Quest": "Message Intercept",
     "Why": "amount not stated"
    }
   ],
@@ -2660,12 +2657,6 @@
    },
    {
     "Quest": "Rare Coins",
-    "Why": "amount not stated"
-   }
-  ],
-  "FreeportMilitia": [
-   {
-    "Quest": "Message Intercept",
     "Why": "amount not stated"
    }
   ],
@@ -3010,7 +3001,7 @@
    },
    {
     "Quest": "Vengeance for Frenway",
-    "Why": "no turn-in item in the catalog"
+    "Why": "several turn-in items, one faction block"
    }
   ],
   "KaneBayle": [
@@ -3840,7 +3831,7 @@
    },
    {
     "Quest": "Eye of Stormhammer",
-    "Why": "amount not stated"
+    "Why": "several different faction blocks on one page"
    },
    {
     "Quest": "Fresh Baked Muffins (Kaladim)",
@@ -4175,12 +4166,6 @@
     "Why": "several different faction blocks on one page"
    }
   ],
-  "OpalDarkBriar": [
-   {
-    "Quest": "Message Intercept",
-    "Why": "amount not stated"
-   }
-  ],
   "Oracle of K`Arnon": [
    {
     "Quest": "The Fiery Avenger",
@@ -4452,7 +4437,7 @@
    },
    {
     "Quest": "Vengeance for Frenway",
-    "Why": "no turn-in item in the catalog"
+    "Why": "several turn-in items, one faction block"
    }
   ],
   "QeynosCitizen": [
@@ -4676,7 +4661,7 @@
    },
    {
     "Quest": "Eye of Stormhammer",
-    "Why": "amount not stated"
+    "Why": "several different faction blocks on one page"
    },
    {
     "Quest": "Fresh Baked Muffins (Kaladim)",

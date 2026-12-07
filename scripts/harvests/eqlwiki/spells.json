@@ -53735,7 +53735,7 @@
   "slot_effects": [
    {
     "slot": 1,
-    "effect": "Summon Pet: Level 42 [[Monster Summoning II Summon"
+    "effect": "Summon Pet: Level 41 [[Monster Summoning II Summon"
    }
   ],
   "msg_cast_on_you": null,
@@ -73204,7 +73204,7 @@
   "page_title": "Specter Lifetap",
   "template": "Spellpagesmart",
   "classes": [],
-  "classes_raw": "* Item Effect",
+  "classes_raw": "* Item Effect\n* Pet Proc",
   "school": null,
   "school_raw": null,
   "target_type": "Lifetap",
@@ -83455,6 +83455,43 @@
   "msg_cast_on_you": "You slow down.",
   "msg_cast_on_other": "Someone  slows down.",
   "msg_wears_off": "Your speed returns.",
+  "cc_families": []
+ },
+ {
+  "name": "Terror Lifetap",
+  "page_title": "Terror Lifetap",
+  "template": "Spellpagesmart",
+  "classes": [],
+  "classes_raw": "* Item Effect\n* Pet Proc",
+  "school": null,
+  "school_raw": null,
+  "target_type": "Lifetap",
+  "spell_type_raw": "Detrimental",
+  "beneficial": false,
+  "mana": 0.0,
+  "mana_raw": "0",
+  "cast_time_seconds": 0.0,
+  "casting_time_raw": "0.00",
+  "recast_seconds": 18.0,
+  "recast_time_raw": "18",
+  "duration_raw": "Instant",
+  "duration_seconds": 0.0,
+  "resist_raw": "Magic (-200)",
+  "resist": {
+   "type": "Magic",
+   "modifier": -200
+  },
+  "range_raw": "240",
+  "description": "Tears the life from your target, siphoning 20 damage.",
+  "slot_effects": [
+   {
+    "slot": 1,
+    "effect": "Decrease Hit Points by 20"
+   }
+  ],
+  "msg_cast_on_you": "You feel your life force drain away.",
+  "msg_cast_on_other": "Someone staggers.",
+  "msg_wears_off": null,
   "cc_families": []
  },
  {

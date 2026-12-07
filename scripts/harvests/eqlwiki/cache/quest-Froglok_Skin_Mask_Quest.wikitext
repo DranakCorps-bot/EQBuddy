@@ -1,5 +1,5 @@
 {{Classic Era}}
-[[File:npc_treskar.png|frame|Treskar]]
+[[File:npc_treskar.png|thumb|Treskar]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Grobb]]
