@@ -490,9 +490,18 @@ public sealed class WholeFilePublishTests : IDisposable
     ///
     /// <para><b>Prove-fail:</b> the pre-DRA-4216 loop gave every absent name 50 ms, so it
     /// answered "" while the stall below still had 100 ms to run, and this reddens on any box.
-    /// The stall is a dedicated thread, not a pooled one (a starved pool is DRA-255's
-    /// lesson), and 150 ms sits three times past the old budget and well inside the new
-    /// one.</para>
+    /// 150 ms sits three times past the old budget and well inside the new one.</para>
+    ///
+    /// <para><b>The stall is played INSIDE the reader's open, on the reader's own clock — no
+    /// second thread</b> (DRA-4739). The first version ran the publisher on its own thread
+    /// and asserted a <c>finished</c> flag it set AFTER <c>File.WriteAllText</c> returned, so
+    /// the test raced itself: a polling reader that saw the new name in the gap between the
+    /// write and <c>Set()</c> — or saw the zero-byte file <c>WriteAllText</c> creates before it
+    /// fills — answered while the flag was still false. Hosted run 47866961612 reddened that
+    /// way in <b>212 ms</b>, nowhere near the 1 s budget the assert claimed was spent. Now the
+    /// name stays absent until 150 ms have passed, and the attempt that first starts past that
+    /// mark publishes the complete dump before its real open: nothing can be seen half-done,
+    /// and there is no flag to read early.</para>
     /// </summary>
     [Fact]
     public void AStalledRenameOverAPublishedNameIsWaitedOutRatherThanAnsweredAsAbsent()
@@ -501,27 +510,25 @@ public sealed class WholeFilePublishTests : IDisposable
         Assert.Equal(FullDump, WholeFilePublish.Read(Target));   // this reader has seen it resolve
 
         File.Delete(Target);                                       // the rename, stalled mid-step
-        var finished = new ManualResetEventSlim(false);
-        var publisher = new Thread(() =>
+        var stall = System.Diagnostics.Stopwatch.StartNew();
+        var published = false;
+
+        string StalledFor150Ms(string path, out WholeFilePublish.ReadOutcome outcome)
         {
-            Thread.Sleep(150);
-            File.WriteAllText(Target, NextDump);
-            finished.Set();
-        }) { IsBackground = true };
-        publisher.Start();
+            if (!published && stall.ElapsedMilliseconds >= 150)
+            {
+                File.WriteAllText(Target, NextDump);               // the rename completes
+                published = true;
+            }
+            return WholeFilePublish.OpenAndRead(path, out outcome);
+        }
 
-        var text = WholeFilePublish.Read(Target, out var outcome);
-        var answeredAfterThePublish = finished.IsSet;
+        var text = WholeFilePublish.Read(Target, out var outcome, StalledFor150Ms);
 
-        // Joined BEFORE any assertion: a failing assertion returns into Dispose, which deletes
-        // the directory, and the publisher's write then throws on its own thread - which takes
-        // down the test HOST and aborts the whole run instead of failing this one test.
-        publisher.Join();
-
-        Assert.True(answeredAfterThePublish,
-            "Read answered while the stalled rename still had the name unlinked: a name it had "
-            + "already seen published got the never-written budget - the hosted-runner "
-            + "absentName=1 red (DRA-4216)");
+        Assert.True(published,
+            $"Read answered after {stall.ElapsedMilliseconds} ms while the stalled rename still had "
+            + "the name unlinked: a name it had already seen published got the never-written "
+            + "budget - the hosted-runner absentName=1 red (DRA-4216)");
         Assert.Equal(WholeFilePublish.ReadOutcome.Read, outcome);
         Assert.Equal(NextDump, text);
     }
