@@ -5,8 +5,8 @@ using Xunit;
 namespace EQBuddy.Tests;
 
 /// <summary>
-/// **THE FOUNDER'S OWN DUMP, AGAINST THE SHIPPED CATALOG — before and after DRA-149 D2**
-/// (plan P2; the FAIL's item 1, *"worn bow missing"*).
+/// **THE FOUNDER'S OWN DUMP, AGAINST THE SHIPPED CATALOG** (DRA-149 D2, plan P2; the FAIL's
+/// item 1, *"worn bow missing"* — re-pinned DRA-4737 when eqlwiki gained the game's spelling).
 ///
 /// <para>Everything here runs over <c>tests/fixtures/inventory/dranak.txt</c> and
 /// <see cref="ItemCatalog.Default"/>: his real twenty-one worn rows and the ~11k records that
@@ -14,16 +14,17 @@ namespace EQBuddy.Tests;
 /// two-row fixtures, and none of them could have caught a spelling that only exists in the real
 /// pair. A reduction of the situation is not the situation (trap 23).</para>
 ///
-/// <para><b>The BEFORE is not narrated, it is RUN.</b> <see cref="PreAliasStats"/> is the
-/// resolver with the alias table taken away, so the first test reproduces exactly what the
-/// Founder saw — twenty anchors, no Range row, nothing said — and the second shows the same
-/// dump with the slice in. A claim about what used to happen that cannot be executed is a
-/// comment.</para>
+/// <para><b>History.</b> In DRA-149 the game's spelling of his bow (<c>Deterioriated</c>)
+/// matched no catalog record, the Range row was dropped silently, and a curated alias joined it
+/// to the wiki's <c>Deteriorated</c> page. The 2026-12-07 refresh added a page under the
+/// game's own spelling, the alias was deleted (DRA-4737), and the bow now resolves with no
+/// alias at all. What D2 added that still matters is the NAMING of a dropped row, and that is
+/// still run here against his real dump, with a page taken away on purpose.</para>
 /// </summary>
 public class FounderWornSheetTests
 {
     private const string BowInDump = "Deterioriated Ancient Faydark Longbow +2";
-    private const string BowOnTheWiki = "Deteriorated Ancient Faydark Longbow";
+    private const string BowBaseName = "Deterioriated Ancient Faydark Longbow";
 
     private static List<InventoryFile.Entry> Dump() =>
         InventoryFile.ParseEntries(File.ReadAllLines(Path.Combine(
@@ -40,45 +41,43 @@ public class FounderWornSheetTests
             : null;
 
     /// <summary>
-    /// The same resolver with the curated table taken away — a name that resolves ONLY because
-    /// an alias pointed at it answers null, exactly as it did before this slice.
-    ///
-    /// <para>It is written as a refusal of the alias TARGETS rather than as a second copy of
-    /// the old lookup, because <c>WornFrom</c> now normalises before it asks: re-implementing
-    /// the pre-slice fold here would be a second producer of "what is this item called" living
-    /// in a test (trap 4), and it would go stale the first time the real one changed.</para>
+    /// The shipped catalog with the bow's page taken away ON PURPOSE — a stand-in for "the
+    /// catalog has no page for this worn row", which is what the Founder hit in DRA-149. It is
+    /// a simulation, said as one: the shipped catalog DOES read the bow today.
     /// </summary>
-    private static ItemStatsBlock? PreAliasStats(string baseName) =>
-        ItemNameAliases.Rows.Any(r => r.Wiki.Equals(baseName, StringComparison.OrdinalIgnoreCase))
+    private static ItemStatsBlock? StatsWithoutTheBowsPage(string baseName) =>
+        baseName.Equals(BowBaseName, StringComparison.OrdinalIgnoreCase)
             ? null
             : CatalogStats(baseName);
 
     /// <summary>
-    /// **WHAT THE FOUNDER SAW.** Twenty-one worn rows go in, twenty anchors come out, the Range
-    /// row is not among them — and before this slice nothing on any surface could say so.
+    /// **A WORN ROW THE CATALOG CANNOT READ IS DROPPED AND NAMED** — D2's half that survives
+    /// the alias. Twenty-one worn rows go in, twenty anchors come out, and the missing one is
+    /// counted and named under the spelling the game printed, which is the string the player
+    /// is looking at.
     /// </summary>
     [Fact]
-    public void BeforeTheAliasTheBowIsDroppedAndTheSheetSaysSo()
+    public void AWornRowWithNoPageIsDroppedAndTheSheetSaysSo()
     {
-        var sheet = GearUpgrades.WornFrom(Dump(), PreAliasStats);
+        var sheet = GearUpgrades.WornFrom(Dump(), StatsWithoutTheBowsPage);
 
         Assert.Equal(20, sheet.Worn.Count);
         Assert.DoesNotContain("RANGE", sheet.Worn.Select(w => w.Slot));
-
-        // The drop is the same drop. What is new is that it is COUNTED and NAMED, under the
-        // spelling the game printed, which is the string the Founder was looking at.
         Assert.Equal([BowInDump], sheet.Unread);
         Assert.Contains(BowInDump, HelperPresentation.UnreadWorn(sheet.Unread));
     }
 
     /// <summary>
-    /// **AND WHAT HE SEES NOW.** The same dump, the same shipped catalog, the alias in: the
-    /// Range anchor EXISTS, it is the bow, its stats are the wiki's record, and there is
-    /// nothing left to report as unread.
+    /// **WHAT HE SEES NOW, WITH NO ALIAS.** The same dump against the shipped catalog: the
+    /// Range anchor EXISTS, it is the bow, its stats are the record eqlwiki files under the
+    /// game's own spelling, and there is nothing left to report as unread.
     /// </summary>
     [Fact]
-    public void AfterTheAliasTheRangeAnchorIsTheBowAndNothingIsUnread()
+    public void TheRangeAnchorIsTheBowWithNoAliasAndNothingIsUnread()
     {
+        Assert.DoesNotContain(ItemNameAliases.Rows,
+            r => r.Game.Equals(BowBaseName, StringComparison.OrdinalIgnoreCase));
+
         var sheet = GearUpgrades.WornFrom(Dump(), CatalogStats);
 
         Assert.Equal(21, sheet.Worn.Count);
@@ -89,9 +88,10 @@ public class FounderWornSheetTests
         // The LABEL stays the dump's, "+2" and all (DRA-81 KEEP) — the picker's rows and the
         // stored worn picks are keyed on it.
         Assert.Equal(BowInDump, bow.Name);
-        // …and the KEY is the wiki's, which is what `WornItem.BaseName` has always claimed to
-        // be and could not be while a second "+N" stripper built it.
-        Assert.Equal(BowOnTheWiki, bow.BaseName);
+        // …and the KEY is the catalog's — since the 2026-12-07 refresh, the game's own
+        // spelling, because that is the title eqlwiki files the page under.
+        Assert.Equal(BowBaseName, bow.BaseName);
+        Assert.Equal(BowBaseName, ItemCatalog.Default.Find(BowInDump)!.Name);
         Assert.Equal(14, bow.Stats.Dmg);
         Assert.Equal(55, bow.Stats.Delay);
     }
@@ -128,19 +128,19 @@ public class FounderWornSheetTests
     /// The fixture's own survey, pinned as numbers (trap 23: a shot whose figures you did not
     /// predict has not been reviewed, and the same goes for a fixture).
     ///
-    /// <para>Twenty-one worn rows and exactly ONE of them unreadable before the slice. If a
-    /// later refresh adds the game's spelling as a page, the alias row is deleted and
-    /// <c>ItemNameAliasesTests</c> is what fails first; if a refresh drops the wiki's record,
-    /// this count moves and says so here.</para>
+    /// <para>Twenty-one worn rows, and the shipped catalog reads every one of them with an
+    /// EMPTY alias table. If a refresh drops a page any of them resolves to, this count moves
+    /// and says so here — and the fix is a page or a measured alias row, never a fuzzy
+    /// match.</para>
     /// </summary>
     [Fact]
-    public void TheFixtureHasTwentyOneWornRowsAndTheBowIsTheOnlyOneThatEverMissed()
+    public void TheFixtureHasTwentyOneWornRowsAndTheCatalogReadsEveryOne()
     {
         var wornRows = Dump().Where(e => e.Worn && e.WornSlot.Length > 0).ToList();
         Assert.Equal(21, wornRows.Count);
         Assert.Single(wornRows, e => e.Name == BowInDump);
 
-        // Not "some row missed" — the bow, and only the bow.
-        Assert.Single(GearUpgrades.WornFrom(Dump(), PreAliasStats).Unread);
+        Assert.All(wornRows, e => Assert.NotNull(CatalogStats(e.Name)));
+        Assert.Empty(GearUpgrades.WornFrom(Dump(), CatalogStats).Unread);
     }
 }
