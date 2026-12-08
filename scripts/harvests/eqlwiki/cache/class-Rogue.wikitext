@@ -196,6 +196,12 @@ If you plan to use illusion masks, you should go Agnostic for the same reason En
 | No
 | 200
 | 225
+|-
+| [[Skill_Triple_Attack|Triple Attack]]
+| 46
+| No
+| 100
+| 100
 |}
 : * Dual Wield does '''not''' cap at (5 x level) + 5 like other combat skills and instead caps at (6 x level) + 5 - Thus, a level 20 rogue can hit 125 in the skill (as opposed to 105 in other combat skills) and will hit the cap of 210 pre 50, and begin to raise again starting at 51.
 : ** Rogues can score a critical hit with throwing weapons starting at level 12.

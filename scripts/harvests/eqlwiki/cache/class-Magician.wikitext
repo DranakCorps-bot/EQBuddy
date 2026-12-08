@@ -102,7 +102,7 @@ The magician's bread and butter.  Each tier of pet summoning spells has 4 types;
 Pretty self-explanatory.  While magicians don't get the efficiency or elemental array of direct damage attacks that wizards do, what they do get is comparable until the wizard lure line of spells.  Magicians have two types of direct damage spells: fire-based and magic-based.  Interestingly, the magic-based damage spells use Conjuration, while the fire-based ones use Evocation.
 
 === Projectile Direct Damage ===
-Projectile, or 'Bolt' spells cast a ball (of fire, in the magicians case) that travels fairly quickly from the caster to the target.  These tend to do more damage, have longer range (the base range of a bolt is 300' whereas the standard range for DDs is 200'), and have better efficiency than similar level non-projectile DD spells, but the bolt type of spell has its drawbacks as well.  First, bolts can be "lost" if the region has a lot of elevation changes.  It is best to make sure you are at the same elevation as the mob with no intervening terrain features.  If the surrounding area does not allow for that, having a decent distance and higher elevation helps the spell land (and it also looks great to have your lava bolt drop like a bomb).  The second drawback is that the bolt can and will hit mobs that are directly in between you and the mob you are aiming at (this is not true anymore on EQ live and therefore probably on EQL).  
+Projectile, or 'Bolt' spells cast a ball (of fire, in the magicians case) that travels fairly quickly from the caster to the target.  These tend to do more damage, have longer range (the base range of a bolt is 300' whereas the standard range for DDs is 200'), and have better efficiency than similar level non-projectile DD spells, but the bolt type of spell dies have a drawback as well.  Bolts can be "lost" if the region has a lot of elevation changes, walls, pillars, or other physical obstructions.  It is best to make sure you are at the same elevation as the mob with no intervening terrain features.  If the surrounding area does not allow for that, having a decent distance and higher elevation helps the spell land (and it also looks great to have your lava bolt drop like a bomb).  There was originally an issue with these spells that the bolt could hit any target between you and the spell's target - this is not the case in EQ Legends. Your bolt will always hit its target as long as it doesn't run into a wall, hillside, or other obstruction. It will pass through unintended targets.
 
 === Target-Based Area of Effect ===
 Mages have two types of target-based AoE fire spells: "columns" and "rains". PBAoE spells will hit up to 8 targets. Targeted AoE will hit up to 4 targets.
@@ -3137,6 +3137,31 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | 200</td>
 | 200</td>
 |}
+
+==SPECIAL AA==
+{| class="wikitable"
+! Level
+! Trained
+! Skill
+! Lvl
+|-
+| 1
+| No
+| [[CLASS REINCARNATION I]]
+| Pet 3% Increace damage
+|-
+| 2
+| No
+| [[CLASS REINCARNATION II]]
+| Pet 6% Increace damage
+|-
+| 3
+| No
+| [[CLASS REINCARNATION III]]
+| COMPLETE RESTORE PET'S -  hp, mana, end & REMOVE ALL DETRIMENTAL EFFECTS -Hotkey
+
+|}
+
 
 = Magician-Specific Quests =
 

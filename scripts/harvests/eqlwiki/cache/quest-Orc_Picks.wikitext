@@ -1,6 +1,6 @@
 {{Classic Era}}
 {{Disambig3|[[Orc Pawn Picks]] (Indigo Brotherhood)}}
-[[File:npc_guard_valon.png|frame|Guard Valon]]
+[[File:npc_guard_valon.png|thumb|Guard Valon]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[West Commonlands]]

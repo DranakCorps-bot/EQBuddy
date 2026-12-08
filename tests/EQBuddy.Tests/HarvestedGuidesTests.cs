@@ -73,6 +73,10 @@ public class HarvestedGuidesTests
     /// <c>{{CheckboxList}}</c> marker, and the transform read only a <c>Checklist</c> heading;
     /// both walkthroughs use none of the three line shapes, and the infobox spells the start
     /// zone "Starts In", so the skeleton had no zone to open with either. 17 → 15. Row below.</para>
+    ///
+    /// <para><b>Moved by the 2026-12-07 refresh (DRA-4737)</b>: 1,180 → 1,181 quests and
+    /// 1,165 → 1,166 guides — one new quest page, <c>What Happened Here?</c>, and it draws a
+    /// guide, so this list did not move.</para>
     /// </summary>
     [Fact]
     public void EveryCatalogQuestGetsAGuideExceptTheFifteenWithNothingToSay()
@@ -90,7 +94,7 @@ public class HarvestedGuidesTests
         // The RAW catalog: the transformer reads the file, so its universe is every row in
         // it, not the smaller set QuestCatalog.LoadEmbedded hands the app.
         var raw = ReadRawQuestNames();
-        Assert.Equal(1180, raw.Count);
+        Assert.Equal(1181, raw.Count);
 
         var guided = new HashSet<string>(
             Harvested.Guides.Select(g => g.QuestName), StringComparer.OrdinalIgnoreCase);
@@ -98,7 +102,7 @@ public class HarvestedGuidesTests
             .OrderBy(n => n, StringComparer.Ordinal).ToList();
 
         Assert.Equal(nothingToSay.OrderBy(n => n, StringComparer.Ordinal), without);
-        Assert.Equal(1165, Harvested.Guides.Count);
+        Assert.Equal(1166, Harvested.Guides.Count);
     }
 
     [Fact]

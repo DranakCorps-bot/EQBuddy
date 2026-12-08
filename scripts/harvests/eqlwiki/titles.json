@@ -2058,7 +2058,8 @@
   "Soul Orb (Spell)",
   "Funeral Pyre of Kelador",
   "Night Fire",
-  "Greater Immobilize"
+  "Greater Immobilize",
+  "Terror Lifetap"
  ],
  "Template:Spellpagesmart": [
   "Anthem de Arms",
@@ -3123,6 +3124,7 @@
   "Reanimation Efficiency III",
   "Mana Preservation III",
   "Tears of Arlyxir",
-  "Greater Immobilize"
+  "Greater Immobilize",
+  "Terror Lifetap"
  ]
 }

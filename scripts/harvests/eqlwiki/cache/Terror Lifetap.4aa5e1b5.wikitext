@@ -1,0 +1,37 @@
+{{Classic Era}}
+{{Spellpagesmart|
+
+| spellname = Terror Lifetap
+| spellicon = 161
+| description = Tears the life from your target, siphoning 20 damage.
+
+| classes =     
+
+* Item Effect
+* Pet Proc
+
+| items_with_effect = 
+
+| slots = 
+
+{{SpellSlotRow | 1 | Decrease Hit Points by 20  }}
+
+| skill = 
+
+| mana = 0
+| range = 240
+| casting_time = 0.00
+| fizzle_time = 0
+| recast_time = 18
+| duration = Instant
+| target_type = Lifetap
+| spell_type = Detrimental
+| resist = Magic (-200)
+
+| msg_cast_on_you = You feel your life force drain away.
+| msg_cast_on_other = Someone staggers.
+| msg_wears_off =  
+
+| where_to_obtain = 
+
+}}

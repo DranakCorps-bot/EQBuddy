@@ -41,18 +41,13 @@ Give Bregna [[Deathfist Slashed Belt]].
 : Bregna says 'Good job. Dat help lerns um. Takes dis ta help ya lerns how ta do more hateful tings. Ya gots a good starts fer Him ta be prouds a ya.'
 
 <div class="facblock">
-* Your faction standing with [[Dark Ones]] got better.
-* Your faction standing with [[Shadowknights of Night Keep]] got better.
-* Your faction standing with [[Frogloks of Guk]] got worse.
+* Your faction standing with [[Dark Ones]] has been adjusted by 5.
+* Your faction standing with [[Shadowknights of Night Keep]] has been adjusted by 5.
+* Your faction standing with [[Frogloks of Guk]] has been adjusted by -1.
 </div>
 {{YouGainExperience}}
 
-This quest can be used to farm [[Dark Ones]] faction, but like other orc belt quests the hits are very small.
-
-Experimentation shows Frogloks of Guk faction is lowered by -10.
-
-== Experience received ==
-*Lvl 20 Troll Warrior, 4 turn ins for 1 %
+You also receive a scroll of [[Spirit Pouch]].
 
 [[Category:Quests]]
 [[Category:Grobb]]

@@ -5,7 +5,10 @@
 | spellicon = 47
 | description = Tears the life from your target, siphoning between 2 and 40 damage.
 
-| classes =     * Item Effect
+| classes =
+
+* Item Effect
+* Pet Proc
 
 | items_with_effect = 
 

@@ -81,26 +81,34 @@ __NOTOC__
 ==== Element of Wind ====
 * Kill mobs on the 7th island on the [[Plane of Sky]]. Loot the [[Crown of Elemental Mastery]].
 * Kill mobs in [[the Hole]]. Loot the [[Elemental Binder]].
-* Kill [[Quillmane]] in [[South Karana]]. Loot the [[Pegasus Feather Cloak]].
+* Collect a [[Pegasus Feather Cloak]] from either [[Quillmane]] in [[South Karana]] or [[Keeper of Souls]] in [[Plane of Sky]].
 * Give these items to [[Kihun Solstin]] in the [[Plane of Sky]] and receive the [[Element of Wind]].
 
 ==== Spell Summon Orb ====
-* Go to the [[Master of Elements]] and give him the four Elements. Receive Spell: [[Summon Orb]].
+* Go to the [[Master of Elements]] and give him the four Elements. Receive [[Orb of Mastery]] and a scroll of [[Manifest Elements]].
 ::(If Master of Elements isn't spawned, Hail [[Kihun Solstin]] and say "I want to see the master.")
-* Scribe your spell and summon the [[Orb of Mastery]]!
 {{End}}
 
-== Short Walkthrough ==
+== Full Walkthrough ==
 
-====The Beginning====
+===Magi`Kot's Folly===
 
-The quest starts out in Lake Rathetear. Go to Rykas {{Loc|Lake Rathe|(+967.70, -665.27)}}.
+==== Magi`Kot's Tale ====
+The quest starts out in [[Lake Rathetear]]. Go to [[Rykas]] {{Loc|Lake Rathe|(+967.70, -665.27)}}.
 
-Say, 'I wish to learn of the tale of Magi'kot'
+'Hail, Rykas'
+:Rykas says, 'Greetings, Sarion, I am Rykas, chronicler of knowledge.  I have journeyed all throughout the lands of Norrath, and I have learned many tales of adventure from people I have encountered during my travels.  I have learned of legends known and unknown to most mortals. Are you in search of knowledge?'
 
-: Rykas says, 'If you seek to learn the tale of Trilith Magi'kot, your journey shall begin in the Commonlands. Search for Jahsohn Ak'sot and give him this token. He will share some of the knowledge I have bestowed upon him, and point you further down your path to Mastery. Bring me the Words of Mastery, Power of the Elements, and the Words of Magi'kot....Then you shall learn more about the power of the orb.'
+'I am in search of knowledge'
+:Rykas says, 'A small task is needed if you wish to learn more.  Do you wish to learn the tale of Magi'kot?'
 
-You will then receive a Token of Mastery from Rykas. Take the Token to Jahsohn Aksot in West Commonlands. His location is (+62.78, +3639.68) He will wander a little so just get close to this and then use the sense summoned spell to be directed to his pet. When you cast it make sure you don't have a pet though or else you will be directed at your own pet.
+'I wish to learn the tale of Magi'kot'
+:Rykas says, 'If you seek to learn the tale of Trilith Magi'kot, your journey shall begin in the Commonlands.  Search for [[Jahsohn Aksot]] and give him this [[Token of Mastery|token]].  He will share some of the knowledge I have bestowed upon him, and point you further down your path to Mastery.  Bring me the [[Words of Mastery]],  [[Power of the Elements]], and the [[Words of Magi'kot]]...Then you shall learn more about the power of the orb.'
+
+You will then receive a [[Token of Mastery]] from Rykas. Take the Token to [[Jahsohn Aksot]] in West Commonlands. His location is (+62.78, +3639.68) He will wander a little so just get close to this and then use the sense summoned spell to be directed to his pet. When you cast it make sure you don't have a pet though or else you will be directed at your own pet.
+
+==== The Words of Magi`Kot ====
+<Not Possible in EQ Legends, yet>
 
 Give the Token of Mastery to Jahsohn.
 
@@ -118,7 +126,10 @@ Ask, 'What task.'
 
 He will say: 'Rykas may have been right about you. Now, go find Walnan. Walnan was apprenticed to a very powerful Mage. After her apprenticeship was complete, she wished to begin teaching other beings of Norrath. Even those who knew nothing of the art! I do not believe she was successful, though. Seek her out to further your tale. Good luck in your journeys!'
 
-He will then give you the Words of Magi'Kot.
+He will then give you the [[Words of Magi'Kot]].
+
+==== Power of the Elements ====
+<Not Possible in EQ Legends, yet>
 
 After killing the gnome mage at the docks in Butcherblock (+1848, +624), you can use the spell Sense Summoned to lead you to Walnan's pet. Walnan is a rare spawn so be patient if she isn't around at the time. The gnome mage does not have to be killed to get Walnan to spawn. Walnan also doesn't always have a pet, so the most reliable way is to get a tracker. She typically roams just outside of Kaladim.
 
@@ -138,57 +149,67 @@ You say, 'No'
 
 : Walnan says 'Only a few elementalists and followers outside our circle know what truly happened to Magi'kot. Even now, many are fearful to speak of his name. If you truly wish to continue, here is what you must do. Gather the Power of the Earth, warded by a fae creature. Then seek the Power of Fire, held by an elemental. Next you will need the Power of Wind, held by a twirling and prancing wanderer who has been corrupted. Finally, the Power of Water, held by a ravenous beast who is the minion of a fallen Sarnak. Bring them all to me, and I shall give you the Power of the Elements.
 
-* The Power of Wind
-- dropped by Gypsy Dancers in Mistmoore. They are level 25 and spawn inside the castle close to the piano. Be careful when fighting them because they can backstab up to 150 damage.
+* [[Power of Wind]]
+** Dropped by [[Gypsy Dancer]]s in Mistmoore. They are level 25 and spawn inside the castle close to the piano.
 
-* The Power of Fire
-- dropped by Blazing Elementals inside Solusek's Eye (Sol A). They are only level 25 but do have an annoying damage shield which can be dispelled. They spawn near the Reckless Efreeti.
+* [[Power of Fire]]
+** Dropped by [[Lava Elemental]] inside [[Solusek's Eye]] (Sol A).
 
-- also drops from Lava Elementals in Sol A, more commonly than the Blazing Elementals. They are deeper inside the dungeon and are around level 35.
+* [[Power of Water]]
+** Dropped by the [[Famished Ravener]] or [[Hungered Ravener]] or [[Gorged Ravener]] within [[Kaesora]]. Often found in the hut near the library.
 
-* The Power of Water
-- dropped by the Famished Ravener within Kaesora. He is level 35 warrior. This guy spawns in place of the strathbone healer before the drop off to the bottom floor occasionally. Very annoying as all the mobs in the frenzy room will run straight for that drop off when they are about to die. He also spawns reliably in the hut in the cave by the library where he is the common spawn. Dropped off a Gorged Ravener in the hut by #6 on the Kaesora map.
+* [[Power of Earth]]
+** Dropped by [[A Fairy Guard]] or [[a faerie guard]] in [[Lesser Faydark]]. They spawn in the northwest corner of the zone in the Faerie Village.
 
-- also drops from Hungered ravener in Kaesora in the hut in the cave by the library.
+Once you have obtained all four Powers, return to Walnan and give them to her:
 
-* The Power of Earth
-- dropped by A Fairy Guard or a faerie guard in Lesser Faydark. They spawn in the northwest corner of the zone in the Faerie Village.  A Fairy Guard is the placeholder for the princess, and spawns every 15 minutes. The faerie versions are common spawns throughout the camp.  Once you have obtained all four Powers, return to Walnan and give them to her:
+: Walnan says 'The arcane art of Summoning is derived from the power of the elements which surround us. Continue your journey across the Ocean of Tears. In a dark fortress, you should find [[Akksstaff]] lurking about. Be wary, but tell him that you seek Magi'kot. Hurry now, you do not wish to miss the ship!
 
-: Walnan says 'The arcane art of Summoning is derived from the power of the elements which surround us. Continue your journey across the Ocean of Tears. In a dark fortress, you should find Akksstaf lurking about. Be wary, but tell him that you seek Magi'kot. Hurry now, you do not wish to miss the ship!
+Walnan will give you [[Power of the Elements]].
 
-Walnan will give you Power of the Elements.
+==== The Words of Mastery ====
 
-Head to Najena and find Akksstaff. If he is not there you might have to wait a long time because his spawn time is rumored to be 4-5 days long.
+Head to Najena and find [[Akksstaff]]. He is in the back caves near the widows and goblin magicians. He is always up.
 
-Hail Akkstaff.  Akksstaff says 'What do you want?! I am in no mood to treat with beggars. I have half a mind to turn Jobober here loose on you! Well, don't keep me waiting, state your business or be off with you!
+'Hail, Akksstaff'
 
-You say, 'Tell me about Magi'kot.' If that doesn't work then say: 'Tell me about Magi'
+: Akksstaff says, 'What do you want?! Foolish Half Dark Elf, I am in no mood to treat with beggars.  I have half a mind to summon the great Jobober here and turn him loose on you!  Well, don't keep me waiting, state your business or be off with you!'
 
-: Akksstaff says 'Ah, that I can help you with. Magi'kot was a powerful elementalist, able to control the power of the elements which surrounded him. He was not able to fully master the elements when I was learning from him, but soon after my departure I heard rumors that he was going after the Orb of Mastery. At the time, I did not feel he was ready to harness all the elements, but Magi'kot listened to no one. He was in search of power beyond any held by a mortal. Do you wish to hear more?
+'What do you know about Magi'Kot?'
 
-Say, 'I wish to hear more'.
+: Akksstaff says, 'Ah, that I can help you with.  Magi'kot was a powerful elementalist, able to control the power of the elements which surrounded him.  He was not able to fully master the elements when I was learning from him, but soon after my departure I heard rumours that he was going after the Orb of Mastery.  At the time, I did not feel he was ready to harness all the elements, but Magi'kot listened to no one.  He was in search of power beyond any held by a mortal.  Do you wish to hear more?'
 
-: Akksstaff says 'Then bring me the torn pages of Mastery, there are four pages that can be found upon the women In this keep, though have a care, Najena's followers guard her treasures carefully, and delight in punishing trespassers.'
+'I wish to hear more'
 
-The four torn pages are all dropped off of Female Dark Elf Magicians and Goblin Magicians in Najena: a single "clearing" (of killing all the Magicians in Najena) will yield an average of one torn page ... but since you'll get duplicates, and since unlucky clears give no pages, you can expect to have to do 10+ clearings.  Additionally the pages drop from alligators in Cazic Thule. Once you have all four pages:
+: Akksstaff says, 'Then bring me the torn pages of Mastery, there are four pages that can be found upon the women In this keep, though have a care, Najena's followers guard her treasures carefully, and delight in punishing trespassers.'
 
-: Akksstaff says 'Very well. Take these words back to that shriveled old gnome, Rykas, if you wish to complete this quest. Now leave me,  it sickens me to be this cordial for so long. And Jobober needs exercise. Go!'
+* Find [[Torn Page of Mastery Earth]], [[Torn Page of Mastery Fire]], [[Torn Page of Mastery Water]], [[Torn Page of Mastery Wind]] on mobs in [[Najena]] - particularly focus on the magicians in the zone. Alternatively they can be found on gators in the Temple of Cazic-Thule for some reason. But the quest is entirely contained in Najena, so you might as well do Najena dungeon crawls until you get all four torn pages. You will also need the [[A Broom|broom]] and [[A Shovel|shovel]] that drop in Najena later, so keep those if you don't already have them.
+* Hand in [[Torn Page of Mastery Earth]], [[Torn Page of Mastery Fire]], [[Torn Page of Mastery Water]], [[Torn Page of Mastery Wind]]
 
-He will give you Words of Mastery:
+: Akksstaff says, 'Very well.  Take these [[Words of Mastery|words]] back to that shriveled old gnome, Rykas, if you wish to complete this quest.  Now leave me, Sarion, it sickens me to be this cordial for so long.  And Jobober needs exercise. Go!'
 
-Now go back to Rykas in Lake Rathetear and give him the three items you received from the previous quests: the Words of Magi'kot, the Power of the Elements, and the Words of Mastery. He will then give you the Power of the Orb.
+He will give you [[Words of Mastery]].
+
+==== Magi`Kot's Fate ====
+Now go back to [[Rykas]] in Lake Rathetear and give him the three items you received from the previous quests: the [[Words of Magi'kot]], the [[Power of the Elements]], and the [[Words of Mastery]]. He will then give you the Power of the Orb.
 
 : Rykas says 'I see that you have completed the quest I laid before you. That speaks well of your dedication, yet you do not realize your journey has just begun. Study this tome.
 
- An Elementalist's power comes from the Orb of Mastery. The Elements of Earth, Fire, Wind, and Water are contained within the Orb. The Master of Elements hold the Orb. He can be found in the Plane of Air.
- No  mortal has been able to contain the true power of the Orb. Trilith Magi'kot presented himself to the Master of Elements and the Orb of Mastery. The power of elements brought agony to his mind and body.
- Magi'kot was not of Balance. Fire burned his eyes unto blindness, Wind put his mind into a spin, Earth entered his body and aged him like the mountains, and finally, Water washed his memories of mortal life
- away. Failing his test, the Orb exacted its terrible price, and now Magi'kot is part of the Orb. The bearer of this tome should seek out the Master of Fire and present it to him, for there is much left to be
- revealed.
+Rykas gives you the tome - [[Power of the Orb]].
 
+===== The Tome's Text =====
+:An Elementalist's power comes from the Orb of Mastery. The Elements of Earth, Fire, Wind, and Water are contained within the Orb.
+:The [[Master of Elements]] hold the Orb. He can be found in the Plane of Air. No  mortal has been able to contain the true power of the Orb. 
+:Trilith Magi'kot presented himself to the Master of Elements and the Orb of Mastery. The power of elements brought agony to his mind and body. Magi'kot was not of Balance. 
+:Fire burned his eyes unto blindness, Wind put his mind into a spin, Earth entered his body and aged him like the mountains, and finally, Water washed his memories of mortal life away. 
+:Failing his test, the Orb exacted its terrible price, and now Magi'kot is part of the Orb.
+:The bearer of this tome should seek out the Master of Fire and present it to him, for there is much left to be revealed.
+
+===Mastering the Elements===
 ====Element of Fire====
+<Not Possible in EQ Legends, yet>
 
-Now, go to Skyfire Mountains and find Jennus Lyklobar. This can be done by using the Sense Summoned spell. (No, no it can't. He's standing at 958, -652 with no pet)
+Now, go to Skyfire Mountains and find [[Jennus Lyklobar]]. This can be done by using the Sense Summoned spell. (No, no it can't. He's standing at 958, -652 with no pet)
 
 You say, 'hail Jennus Lyklobar'
 
@@ -205,6 +226,7 @@ You say, 'I wish to obtain the element of fire'
 Take these three items and the Power of the Orb from Rykas, and give them to Jennus Lyklobar. He will give you the Element of Fire.
 
 ====Element of Earth====
+<Not Possible in EQ Legends, yet>
 
 Use the spell Sense Summoned to lead you to Tiblner Milnik's pet within Firiona Vie. He has been seen wandering the cliff. Look for a High Elf Male wearing a brown robe. (Tiblner has no pet. Just walking alone near cliffs)
 
@@ -222,6 +244,7 @@ You say, 'I am interested in obtaining the Element of earth'
 Hand the four items in to Tiblner Milnik and you will be rewarded with the Element of Earth.
 
 ====Element of Water====
+<Not Possible in EQ Legends, yet>
 
 Go to [[Jinalis Andir]] in Dagnor's Cauldron ({{Loc|Dagnor's Cauldron|-447.00, -2044.00}}).
 
@@ -239,7 +262,7 @@ Once you have the three items give them to Jinalis Andir and you will receive th
 
 ====Element of Wind====
 
-Go to Plane of Sky and seek Kihun Solstin.
+Go to Plane of Sky and seek [[Kihun Solstin]].
 
 You say, 'hail Kihun Solstin'
 
@@ -249,17 +272,9 @@ You say, 'I seek the element of wind'
 
 : Kihun Solstin says 'I will test you then. In this wondrous plane of Air, find the Crown of Elemental Mastery, and search the world below for an Elemental Binder, and a cloak fashioned from the feathers of a Pegasus. Return them to me and I shall give you the Element of Wind.
 
-* The Crown of Elemental Mastery is dropped from anything on the 7th Island in Plane of Air. Basically, clearing the island can result in anywhere from 0-3 crowns.  The crowns are not no drop, so they can be bought, but for extremely high prices. 
-* The Elemental Binder is loot from Elemental Warriors in The Hole which is connected to Paineel. They spawn near the entrance and are level 38-42. The Binder is a semi-common drop.
-* Finally, the Pegasus Feather Cloak is a very rare cloak from the Pegasus, Quillmane in South Karanas. Its too bad that once you get the cloak you almost immediately have to give it away because this cloak gives the effect of Levitation when worn. Very useful.
-
-Quillmane is a rare spawn level 30 warrior, but he can spawn anywhere in the zone. Most commonly he is found in the interior of the zone, away from the zone walls, but he can be out there, too. He wanders almost constantly, and is killed almost instantly by any who see him (because the cloak you need for the quest is All/All and has unlimited charges of Levitate...).
-
-This sucks, but it means it takes some real effort to get the cloak. Because Quillmane spawns randomly and wanders, the best way to get the cloak is to go to South Karanas with as many high level rangers and druids as you can gather. More than 5 would be overkill, since you want to be grouped with them all. Basically, what you should do is summon your pet of choice, get a SoW, and then run around the zone killing anything that wanders.
-
-Static spawns like the Aviaks at their tower or the Tesch Mas Gnolls outside splitpaw, need not be killed (Quillmane doesn't spawn there, and there will always be people camping the Aviaks and Gnolls anyway). Anything else that wanders -- centaurs, wolves, lions, elephants, aviaks, gnolls, treants (although there is a faction issue there) -- is fair game. You want five trackers with you because they can always home in on a mob and kill it, and they can do this constantly -- the instant something shows up on tracking, they will go after it and kill it.
-
-And the reason you want to be grouped is, if someone in your group does see Quillmane and kills him, then you will be able to get to the corpse and loot it before it opens up and some ninjalooter steals your cloak! Even one high-level tracker with you can make this an easy enough camp. (To put it another way, one tracker tracking and killing mobs, and Quillmane when he pops, is better than wandering about hoping to encounter Quillmane by yourself!) If you have even one or two ranger or druid friends who can help, then your life will become immeasurably easier. Nevertheless, even with your entire guild scouring the zone for Quillmane, expect to spend at least several hours on getting the cloak.
+* The [[Crown of Elemental Mastery]] is dropped from anything on the 7th Island in the Plane of Sky.
+* The [[Elemental Binder]] is from Elementals in [[The Hole]]. They spawn near the entrance and are level 38-42.
+* The [[Pegasus Feather Cloak]] is a rare cloak from the Pegasus, [[Quillmane]] in [[South Karana]]s.  Additionally, you can get this from the [[Keeper of Souls]] in [[Plane of Sky]]. You may want to remove the Exaltation from it before turning it in, as the levitation click effect is very useful.
 
 Give the three items to Kihun Solstin in the Plane of Sky.
 

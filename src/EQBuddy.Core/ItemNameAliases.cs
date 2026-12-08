@@ -43,26 +43,30 @@ public static class ItemNameAliases
     public sealed record Alias(string Game, string Wiki, string Evidence);
 
     /// <summary>
-    /// The table. ONE row today, and it stays one row until something is MEASURED.
+    /// The table. EMPTY today, and it stays empty until something is MEASURED.
     ///
-    /// <para>The count is not a gap to fill. A second row arrives when a dump and a wiki page
-    /// are seen to disagree, with the file and line that showed it — never from a sweep looking
-    /// for names that nearly match, which is the fuzzy rule arriving by the back door.</para>
+    /// <para>The count is not a gap to fill. A row arrives when a dump and a wiki page are seen
+    /// to disagree, with the file and line that showed it — never from a sweep looking for
+    /// names that nearly match, which is the fuzzy rule arriving by the back door.</para>
+    ///
+    /// <para><b>History — the one row this table has held</b> (DRA-149 D2 → deleted DRA-4737).
+    /// <c>Deterioriated Ancient Faydark Longbow</c> → <c>Deteriorated Ancient Faydark
+    /// Longbow</c>: the Founder's dump (<c>tests/fixtures/inventory/dranak.txt</c> line 52)
+    /// prints the game's spelling, and in DRA-149 that matched 0 of 11,196 catalog records. The
+    /// 2026-12-07 eqlwiki refresh added a page under the GAME's spelling, so the name resolves
+    /// to a record on its own and the row became a rewrite of a working name — the case
+    /// <c>ItemNameAliasesTests</c> says to delete. Eqlwiki wins: the bow now reads the page
+    /// titled the way the game prints it.</para>
     /// </summary>
-    public static readonly IReadOnlyList<Alias> Rows =
-    [
-        new("Deterioriated Ancient Faydark Longbow",
-            "Deteriorated Ancient Faydark Longbow",
-            "The Founder's committed inventory dump, tests/fixtures/inventory/dranak.txt line "
-            + "52, prints \"Deterioriated Ancient Faydark Longbow +2\" in the Range slot; the "
-            + "shipped catalog and eqlwiki title the page \"Deteriorated Ancient Faydark "
-            + "Longbow\" (RANGE, DMG 14 / Delay 55, Crushbone: orc warlord, orc scoutsman). "
-            + "Measured DRA-149: the game spelling matches 0 of 11,196 catalog records and the "
-            + "wiki spelling matches exactly 1."),
-    ];
+    public static readonly IReadOnlyList<Alias> Rows = [];
 
-    private static readonly Dictionary<string, string> ByGame =
-        Rows.ToDictionary(r => r.Game, r => r.Wiki, StringComparer.OrdinalIgnoreCase);
+    private static readonly Dictionary<string, string> ByGame = Index(Rows);
+
+    /// <summary>The lookup a table of rows becomes. Internal so a test can prove the lookup
+    /// FIRES on a row it supplies (trap 78) while the shipped table is empty — a fake row in
+    /// <see cref="Rows"/> would be a curated claim nobody measured.</summary>
+    internal static Dictionary<string, string> Index(IEnumerable<Alias> rows) =>
+        rows.ToDictionary(r => r.Game, r => r.Wiki, StringComparer.OrdinalIgnoreCase);
 
     /// <summary>
     /// The wiki's spelling of <paramref name="title"/>, or <paramref name="title"/> unchanged.
@@ -77,6 +81,10 @@ public static class ItemNameAliases
     /// <c>CachedInfo</c>, the item window's heading and <c>WikiLinks.Search</c>. Putting it
     /// anywhere else would be a second answer to "what is this item called" (trap 4).</para>
     /// </summary>
-    public static string Resolve(string title) =>
-        title is { Length: > 0 } && ByGame.TryGetValue(title, out var wiki) ? wiki : title;
+    public static string Resolve(string title) => Resolve(title, ByGame);
+
+    /// <summary><see cref="Resolve(string)"/> over a given index — the same code path, so a
+    /// test-supplied row exercises exactly the rule the shipped table runs.</summary>
+    internal static string Resolve(string title, IReadOnlyDictionary<string, string> byGame) =>
+        title is { Length: > 0 } && byGame.TryGetValue(title, out var wiki) ? wiki : title;
 }

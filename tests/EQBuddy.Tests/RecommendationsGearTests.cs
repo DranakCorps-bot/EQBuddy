@@ -846,15 +846,18 @@ public class RecommendationsGearTests
     /// A Split Paw and Giant Scarab Egg Sack), 410 → 439 distinct, and the conditioned count
     /// FELL again 197 → 170 — 27 pages (Cloth Cape, Gold Ring, Rusty Axe, Spider Silk, …) still
     /// price the item but no longer carry a CHA/faction heading on eqlwiki; none gained one.
+    /// <b>Re-pinned on the 2026-12-07 refresh (DRA-4737)</b>: 1,085 → 1,131 priced (46 newly
+    /// priced, 42 of them pages new in this refresh; none left), 439 → 453 distinct, and the
+    /// conditioned count 170 → 169 — Rusty Dagger still prices but lost its CHA heading.
     ///
-    /// <para><b>The distinct count is the load-bearing one</b> (trap 73): 1,085 prices drawn from
-    /// 439 distinct values is a parser reading a per-item field, not one template quoted 1,085
+    /// <para><b>The distinct count is the load-bearing one</b> (trap 73): 1,131 prices drawn from
+    /// 453 distinct values is a parser reading a per-item field, not one template quoted 1,131
     /// times. A future refresh that collapses that ratio is a parser regression wearing a
     /// coverage gain's clothes.</para>
     ///
     /// <para><b>The open question this refresh raises, referred to Helm rather than decided
-    /// here:</b> only 170 of the 1,085 priced pages state the Charisma/faction their quote was
-    /// taken at, so <b>915 of them draw the flat sentence with no "yours will differ" clause</b>
+    /// here:</b> only 169 of the 1,131 priced pages state the Charisma/faction their quote was
+    /// taken at, so <b>962 of them draw the flat sentence with no "yours will differ" clause</b>
     /// — carried only by the Catalog estimate label, because there is no condition on the page
     /// to quote. The arm above proves the conditioned shape; this names the size of the
     /// unconditioned one so it is not a silent hole.</para>
@@ -866,10 +869,10 @@ public class RecommendationsGearTests
         var conditioned = priced.Count(r => !string.IsNullOrEmpty(r.MerchantCondition));
 
         // The counts the promoter's own survey printed into items-catalog-report.md.
-        Assert.Equal(1085, priced.Count);
-        Assert.Equal(170, conditioned);
-        Assert.Equal(915, priced.Count - conditioned);
-        Assert.Equal(439, priced.Select(r => r.MerchantCopper!.Value).Distinct().Count());
+        Assert.Equal(1131, priced.Count);
+        Assert.Equal(169, conditioned);
+        Assert.Equal(962, priced.Count - conditioned);
+        Assert.Equal(453, priced.Select(r => r.MerchantCopper!.Value).Distinct().Count());
 
         // A condition without a price is an orphan caveat: a sentence qualifying a number
         // that is not there. The promoter only sets one beside a parsed value — asserted,
