@@ -67,7 +67,7 @@
 * ''' Fist of Water'''
 :* '''OPTIONAL''' Find dark elf named [[Deep]] in underwater caverns of [[Lake Rathetear]] and turn in the Head. She will give it back then despawn. 
 :* Go to [[Overthere]] and locate a monk named [[Astral Projection (Overthere)]]. Hand him [[Trunt's Head]] and receive [[Eye of Kaiaren]].
-:* In [[Lake of Ill Omen]] (It's not on the platform, but on the shore, loc neg 1900 neg 950), give an [[Astral Projection (LOIO)]] the [[Eye of Kaiaren]] to spawn [[Vorash]] and [[Deep]]. Once [[Vorash]] dies, [[Xenevorash]] will spawn. Kill [[Xenevorash]] and loot '''[[Demon Fangs]]'''.
+:* In [[Lake of Ill Omen]] (It's on the platform), give an [[Astral Projection (LOIO)]] the [[Eye of Kaiaren]] to spawn [[Vorash]] and [[Deep]]. Once [[Vorash]] dies, [[Xenevorash]] will spawn. Kill [[Xenevorash]] and loot '''[[Demon Fangs]]'''.
 
 * ''' Book Conversion (Dealing with Kaiaren): '''
 :* SUPER DUPER IMPORTANT: If you are doing/receiving an MQ or you do not have your Demon Fangs in hand and ready, do NOT turn in [[Celestial Fists (book)]] to Sane Kaiaran and receive [[Book of Celestial Fists]] because Sane Kaiaren will despawn within 30 minutes. If you lose [[Celestial Fists (book)]] you can no longer spawn Sane Kaiaren for the final epic turn in and will have to either 1) wait for another monk to spawn Sane Kaiaren or 2) petition for reimbursement and wait a month or more for Sirken's response.

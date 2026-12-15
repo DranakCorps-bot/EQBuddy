@@ -43,7 +43,7 @@ The [[Lake of Ill Omen]] (aka "LOIO") is the ancient site of the city of Varnek,
 == Map ==
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_lakeofillomen.jpg|frame|Map of the Lake of Ill Omen]]
 '''Lake of Ill Omen'''
 * 1. Cabilis Outpost Ruins - Merchants selling Patch Hide Armor, Newbie Weapons, Survival Gear, and Food Items
@@ -66,7 +66,7 @@ The [[Lake of Ill Omen]] (aka "LOIO") is the ancient site of the city of Varnek,
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_loio_sarnakfortress.jpg|frame|Map of the Lake of Ill Omen - Sarnak Fortress]]
 [[File:map_loio_gobtunnels.jpg|frame|Map of the Lake of Ill Omen - Goblin Tunnels]]
 ''' Sarnak Fortress/Goblin Fortress '''

@@ -45,7 +45,7 @@ The Overthere is a vast area of plains that gradually evolves to reach the north
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_overthere.jpg|right|border]]
 '''The Overthere
 * 1. Dock with boat to [[Timorous Deep]] and [[Oasis of Marr]] connection
@@ -70,7 +70,7 @@ The Overthere is a vast area of plains that gradually evolves to reach the north
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:Overthere fruito.jpeg|right|thumb|upright=3]]
 '''Regions by level
 |}

@@ -422,7 +422,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Slow
 |targ=Single
 |mana=20
-|effects=1: Decrease Attack Speed by 11% (L5) to 22% (L50)<br>2: Increase Disease Counter by 3
+|effects=1: Decrease Attack Speed by 11% (L5) to 23% (L55)<br>2: Increase Disease Counter by 3
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Autogranted<br>Vendor
@@ -822,7 +822,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Slow
 |targ=Single
 |mana=60
-|effects=1: Decrease Attack Speed by 23% (L13) to 32% (L50)<br>2: Increase Disease Counter by 6
+|effects=1: Decrease Attack Speed by 23% (L13) to 33% (L55)<br>2: Increase Disease Counter by 6
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Autogranted<br>Vendor
@@ -900,7 +900,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Disease DoT
 |targ=Targeted AE
 |mana=78
-|effects=1: Increase Disease Counter by 1<br>2: Decrease Hitpoints by 5 per tick<br>3: Decrease Hitpoints by 20
+|effects=1: Increase Disease Counter by 1<br>2: Decrease Hitpoints by 5 per tick<br>3: Decrease Hitpoints by 20<br>4: Hits up to 4 targets
 |duration=2 Min 6 Sec
 |school=Conjuration
 |location=Vendor
@@ -939,7 +939,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Strength
 |targ=Self
 |mana=35
-|effects=1: Increase AC by 5 (L16) to 8 (L40)<br>2: Increase AGI by 18 (L16) to 25 (L30)<br>3: Increase Strength by 19 (L16) to 27 (L50)<br>4: Increase DEX by 25
+|effects=1: Increase AC by 5 (L16) to 8 (L40)<br>2: Increase AGI by 18 (L16) to 25 (L30)<br>3: Increase Strength by 19 (L16) to 28 (L52)<br>4: Increase DEX by 25
 |duration=Permanent
 |school=Abjuration
 |location=Autogranted
@@ -1289,7 +1289,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Conversions
 |targ=Self
 |mana=0
-|effects=1: Decrease Hitpoints by 50<br>2: Increase Mana by 19 (L23) to 24 (L50)
+|effects=1: Decrease Hitpoints by 50<br>2: Increase Mana by 19 (L23) to 25 (L55)
 |duration=Instant
 |school=Alteration
 |location=Vendor
@@ -1511,7 +1511,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Slow
 |targ=Single
 |mana=125
-|effects=1: Decrease Attack Speed by 33% (L27) to 45% (L50)<br>2: Increase Disease Counter by 9
+|effects=1: Decrease Attack Speed by 33% (L27) to 47% (L55)<br>2: Increase Disease Counter by 9
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -2050,7 +2050,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |targ=Friendly
 |mana=50
 |effects=1: Bind Sight<br>2: Increase Magnify by 130<br>3: Ultravision
-|duration=150 Min
+|duration=165 Min
 |school=Divination
 |location=Vendor
 |era={{Classic Short}}
@@ -2171,7 +2171,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Slow
 |targ=Single
 |mana=175
-|effects=1: Decrease Attack Speed by 48% (L38) to 60% (L50)<br>2: Increase Disease Counter by 12
+|effects=1: Decrease Attack Speed by 48% (L38) to 65% (L55)<br>2: Increase Disease Counter by 12
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -2210,7 +2210,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Health
 |targ=Friendly
 |mana=200
-|effects=1: Increase Hitpoints by 10 (L39) to 16 (L50) per tick<br>2: Increase Endurance by 7 (L39) to 10 (L44)
+|effects=1: Increase Hitpoints by 10 (L39) to 18 (L55) per tick<br>2: Increase Endurance by 7 (L39) to 10 (L44)
 |duration=20 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -2421,7 +2421,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Magic DoT
 |targ=Single
 |mana=409
-|effects=1: Increase Curse Counter by 8<br>2: Decrease Hitpoints by 303 (L43) to 317 (L50) per tick
+|effects=1: Increase Curse Counter by 8<br>2: Decrease Hitpoints by 303 (L43) to 325 (L54) per tick
 |duration=30 Sec
 |school=Conjuration
 |location=Vendor
@@ -2532,7 +2532,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Strength
 |targ=Self
 |mana=100
-|effects=1: Increase AC by 14 (L45) to 15 (L50)<br>2: Increase AGI by 47 (L45) to 52 (L50)<br>3: Increase Strength by 47 (L45) to 51 (L49)<br>4: Increase DEX by 47 (L45) to 52 (L50)
+|effects=1: Increase AC by 14 (L45) to 15 (L50)<br>2: Increase AGI by 47 (L45) to 55 (L53)<br>3: Increase Strength by 47 (L45) to 51 (L49)<br>4: Increase DEX by 47 (L45) to 57 (L55)
 |duration=Permanent
 |school=Abjuration
 |location=Vendor
@@ -2621,7 +2621,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Poison DD
 |targ=Single
 |mana=227
-|effects=1: Decrease Hitpoints by 494 (L47) to 500 (L50)
+|effects=1: Decrease Hitpoints by 494 (L47) to 510 (L55)
 |duration=Instant
 |school=Conjuration
 |location=Vendor
@@ -2699,7 +2699,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Poison DoT
 |targ=Single
 |mana=409
-|effects=1: Increase Poison Counter by 10<br>2: Decrease Hitpoints by 41<br>3: Decrease Hitpoints by 344 (L49) to 345 (L50) per tick
+|effects=1: Increase Poison Counter by 10<br>2: Decrease Hitpoints by 41<br>3: Decrease Hitpoints by 344 (L49) to 350 (L55) per tick
 |duration=36 Sec
 |school=Conjuration
 |location=Vendor
@@ -2721,7 +2721,7 @@ The spell list below was last updated for EQL on 5/19/26.
 |kind=Disease DoT
 |targ=Single
 |mana=308
-|effects=1: Increase Disease Counter by 9<br>2: Decrease Hitpoints by 146 (L49) to 147 (L50) per tick<br>3: Decrease Hitpoints by 144
+|effects=1: Increase Disease Counter by 9<br>2: Decrease Hitpoints by 146 (L49) to 152 (L55) per tick<br>3: Decrease Hitpoints by 144
 |duration=1 Min 18 Sec
 |school=Conjuration
 |location=Vendor
@@ -2787,6 +2787,572 @@ The spell list below was last updated for EQL on 5/19/26.
 |school=Abjuration
 |location=Vendor
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Immobilize
+|kind=Root
+|targ=Single
+|mana=80
+|effects=1: Root
+|duration=1 Min
+|school=Alteration
+|location=Vendor
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Turgur's Insects
+|kind=Slow
+|targ=Single
+|mana=250
+|effects=1: Decrease Attack Speed by 66% (L51) to 70% (L55)<br>2: Increase Disease Counter by 16
+|duration=6 Min 30 Sec
+|school=Alteration
+|location=Vendor
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Insidious Decay
+|kind=Resist Debuffs
+|targ=Single
+|mana=100
+|effects=1: Increase Disease Counter by 9<br>2: Decrease Disease Resist by 36 (L52) to 37 (L55)
+|duration=14 Min
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Regrowth
+|kind=Health
+|targ=Friendly
+|mana=300
+|effects=1: Increase Hitpoints by 20 (L52) to 26 (L55) per tick<br>2: Increase Endurance by 12 (L52) to 18 (L55)
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Scale
+|kind=Movement
+|targ=Group
+|mana=150
+|effects=1: Fragile (Fades on Hit)<br>2: Increase Movement Speed by 70%
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Cripple
+|kind=Disempowering
+|targ=Single
+|mana=225
+|effects=1: Decrease DEX by 58 (L53) to 60 (L55)<br>2: Decrease AGI by 68 (L53) to 70 (L55)<br>3: Decrease Strength by 68 (L53) to 70 (L55)<br>4: Decrease AC by 25 (L53) to 26 (L55)
+|duration=7 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Deliriously Nimble
+|kind=Agility
+|targ=Friendly
+|mana=150
+|effects=1: Increase AGI by 52
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of Shadoo
+|kind=Resist Buff
+|targ=Group
+|mana=150
+|effects=1: Increase Poison Resist by 45
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Cannibalize III
+|kind=Conversions
+|targ=Self
+|mana=0
+|effects=1: Decrease Hitpoints by 74<br>2: Increase Mana by 39
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ice Strike
+|kind=Cold DD
+|targ=Single
+|mana=198
+|effects=1: Decrease Hitpoints by 511
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Riotous Health
+|kind=Stamina
+|targ=Friendly
+|mana=150
+|effects=1: Increase STA by 50
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shroud of the Spirits
+|kind=Armor Class
+|targ=Friendly
+|mana=200
+|effects=1: Increase AC by 22
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Annul Magic
+|kind=Dispel
+|targ=Single
+|mana=75
+|effects=1: Dispel (9)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of the Howler
+|kind=Sum: Warder
+|targ=Self
+|mana=650
+|effects=1: Summons a Spirit Wolf Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of Kragg
+|kind=Shielding
+|targ=Friendly
+|mana=375
+|effects=1: Increase Max Hitpoints by 365<br>2: Increase Hitpoints by 365
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Torrent of Poison
+|kind=Poison DD
+|targ=Rain
+|mana=380
+|effects=1: Decrease Hitpoints by 540<br>2: Rain: strikes in waves for 7.5s — up to 4 total hits, repeats on the same target
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Acumen
+|kind=Vision
+|targ=Friendly
+|mana=75
+|effects=1: See Invisible<br>2: Ultravision
+|duration=63 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Bane of Nife
+|kind=Poison DoT
+|targ=Single
+|mana=860
+|effects=1: Increase Poison Counter by 10<br>2: Decrease Hitpoints by 61<br>3: Decrease Hitpoints by 480 per tick
+|duration=42 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Celerity
+|kind=Haste
+|targ=Friendly
+|mana=185
+|effects=1: Increase Attack Speed by 47% (L39) to 50% (L44)
+|duration=16 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Paralyzing Earth
+|kind=Root
+|targ=Single
+|mana=100
+|effects=1: Root
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Malosini
+|kind=Resist Debuffs
+|targ=Single
+|mana=200
+|effects=1: Increase Fire Resist by 0<br>2: Decrease Cold Resist by 60<br>3: Decrease Magic Resist by 60<br>4: Decrease Poison Resist by 60<br>5: Decrease Fire Resist by 60
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Maniacal Strength
+|kind=Strength
+|targ=Friendly
+|mana=150
+|effects=1: Increase Strength by 68
+|duration=144 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of the Brute
+|kind=Stamina
+|targ=Group
+|mana=350
+|effects=1: Increase STA by 50
+|duration=63 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of the Cat
+|kind=Agility
+|targ=Group
+|mana=350
+|effects=1: Increase AGI by 52
+|duration=63 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Mortal Deftness
+|kind=Dexterity
+|targ=Friendly
+|mana=150
+|effects=1: Increase DEX by 60
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sloths Healing
+|kind=Duration Heals
+|targ=Group Member
+|mana=200
+|effects=1: Increase Hitpoints by 300 per tick<br>2: Stops movement
+|duration=24 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of the Rhino
+|kind=Strength
+|targ=Group
+|mana=350
+|effects=1: Increase Strength by 68
+|duration=63 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of the Serpent
+|kind=Charisma
+|targ=Group
+|mana=350
+|effects=1: Increase CHA by 40
+|duration=63 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tigir's Insects
+|kind=Slow
+|targ=Targeted AE
+|mana=350
+|effects=1: Decrease Attack Speed by 47%<br>2: Increase Disease Counter by 16<br>3: Decrease Hate by 200<br>4: Hits up to 30 targets
+|duration=3 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Pox of Bertoxxulous
+|kind=Disease DoT
+|targ=Single
+|mana=579
+|effects=1: Increase Disease Counter by 9<br>2: Decrease Hitpoints by 267 per tick<br>3: Decrease Hitpoints by 254
+|duration=1 Min 24 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of the Raptor
+|kind=Dexterity
+|targ=Group
+|mana=350
+|effects=1: Increase DEX by 60
+|duration=63 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Unfailing Reverence
+|kind=Charisma
+|targ=Friendly
+|mana=150
+|effects=1: Increase CHA by 55
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Voice of the Berserker
+|kind=Strength
+|targ=Self
+|mana=1
+|effects=1: Increase AC by 20<br>2: Increase AGI by 70<br>3: Increase Strength by 80<br>4: Increase DEX by 70
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Avatar
+|kind=Attack
+|targ=Friendly
+|mana=325
+|effects=1: Increase ATK by 100<br>2: Increase AGI by 100<br>3: Increase Strength by 100<br>4: Increase DEX by 100
+|duration=6 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Malo
+|kind=Resist Debuffs
+|targ=Single
+|mana=350
+|effects=1: Decrease Cold Resist by 45<br>2: Decrease Magic Resist by 45<br>3: Decrease Poison Resist by 45<br>4: Decrease Fire Resist by 45
+|duration=14 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Torpor
+|kind=Duration Heals
+|targ=Group Member
+|mana=200
+|effects=1: Increase Hitpoints by 300 per tick<br>2: Decrease Attack Speed by 30%
+|duration=24 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

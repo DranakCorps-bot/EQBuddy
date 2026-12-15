@@ -13,7 +13,7 @@ The City of Mist was the pinnacle of iksar construction in its time, known as To
 |Fog Golem, Vapor Golem, Haze Golem, Mist Golem, Apparition, Shadow, Phantom, Wraith, Ghosts, Spectral Courier, Army Behemoth, Spurbone Skeleton, Plaguebone Skeleton, Greater Plaguebone Skeleton, Greater Warboned Skeleton, Gyrating Goo
 |-
 ! ''' Notable NPCs: '''
-|[[a black reaver]], [[an army behemoth]], [[Captain of the Guard]], [[a human skeleton]], [[Lhranc]], [[Lord Ghiosk]], [[Lord Rak`Ashiir]], [[Neh`Ashiir]], [[spectral courier]], [[Wraith of Jaxion]]
+|[[a black reaver]], [[an army behemoth]], [[Captain of the Guard]], [[a human skeleton]], [[Lhranc]], [[Lord Ghiosk]], [[Lord Rak`Ashiir]], [[Neh`Ashiir]], [[spectral courier]], [[Wraith of Jaxion]], [[Gyrating Green Slime]], [[Dread Wraith]], [[Ravenous War Bone Skeleton]], [[Tzirathk]]
 |-
 ! ''' Unique Items: '''
 | [[:Atramentous Shield]], {{:Axe of Lost Souls}}, {{:Fine Steel Ulak}}, {{:Green Jade Broadsword}}, {{:Jade Reaver}}, {{:Kunzar Ku'juch}}, {{:Lost Staff of the Scorned}}, {{:Mace of the Shadowed Soul}}, {{:Master Wu's Trance Stick}}, {{:Obsidian Ring of Quintessence}}, {{:Ornate Rune Blade}}, {{:Ornate Rune Shield}}, {{:Runewood Great Staff}}, {{:Sainy's Claw}}, {{:Shimmering Partisan}}, {{:Throneblade of the Ykesha}}, {{:Torch of the Elements}}, {{:Viik's Dark Defender}}, {{:Wintry Club}}, {{:Woodsman's Staff}}, {{:Wu's Quivering Staff}}, [[Ruined Scaled Armor]]
@@ -168,3 +168,4 @@ The City of Mist can be reached by entering it from the [[Emerald Jungle]], with
 
 [[Category: Zones]]
 [[Category: Loc Mapped]]
+<noinclude>[[Category:EoZ]]</noinclude>

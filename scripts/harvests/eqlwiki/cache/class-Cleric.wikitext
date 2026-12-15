@@ -596,7 +596,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=HP Buff (Line 1)
 |targ=Friendly
 |mana=40
-|effects=1: Increase AC by 4 (L7) to 5 (L14)<br>2: Increase Max Hitpoints by 42 (L7) to 85 (L50)<br>3: Increase Hitpoints by 42 (L7) to 85 (L50)
+|effects=1: Increase AC by 4 (L7) to 5 (L14)<br>2: Increase Max Hitpoints by 42 (L7) to 90 (L55)<br>3: Increase Hitpoints by 42 (L7) to 90 (L55)
 |duration=27 Min
 |school=Abjuration
 |location=Autogranted<br>Vendor
@@ -729,7 +729,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=47
-|effects=1: Decrease Hitpoints by 24 (L9) to 29 (L14)
+|effects=1: Decrease Hitpoints by 24 (L9) to 29 (L14)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor.
@@ -1096,7 +1096,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=HP Buff (Line 1)
 |targ=Friendly
 |mana=60
-|effects=1: Increase AC by 6 (L17) to 7 (L26)<br>2: Increase Max Hitpoints by 82 (L17) to 115 (L50)<br>3: Increase Hitpoints by 82 (L17) to 115 (L50)
+|effects=1: Increase AC by 6 (L17) to 7 (L26)<br>2: Increase Max Hitpoints by 82 (L17) to 120 (L55)<br>3: Increase Hitpoints by 82 (L17) to 120 (L55)
 |duration=36 Min
 |school=Abjuration
 |location=Autogranted<br>Vendor
@@ -1174,7 +1174,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=85
-|effects=1: Decrease Hitpoints by 52 (L19) to 58 (L25)
+|effects=1: Decrease Hitpoints by 52 (L19) to 58 (L25)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted<br>Vendor
@@ -1274,7 +1274,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fear
 |targ=PB AE
 |mana=90
-|effects=1: Fear (up to L52)
+|effects=1: Fear (up to L52)<br>2: Hits up to 8 targets
 |duration=18 Sec
 |school=Alteration
 |location=Vendor.
@@ -1391,7 +1391,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Echoes
 |targ=Friendly
 |mana=150
-|effects=1: Increase Hitpoints by 187 (L24) to 265 (L50)<br>2: Increase Hitpoints by 93 (L24) to 110 (L33) per tick
+|effects=1: Increase Hitpoints by 187 (L24) to 280 (L55)<br>2: Increase Hitpoints by 93 (L24) to 110 (L33) per tick
 |duration=6 Sec
 |school=Alteration
 |location=
@@ -1469,7 +1469,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=133
-|effects=1: Decrease Hitpoints by 91 (L26) to 104 (L33)
+|effects=1: Decrease Hitpoints by 91 (L26) to 104 (L33)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor.
@@ -2133,7 +2133,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Echoes
 |targ=Friendly
 |mana=245
-|effects=1: Increase Hitpoints by 262 (L34) to 310 (L50)<br>2: Increase Hitpoints by 133 (L34) to 165 (L50) per tick
+|effects=1: Increase Hitpoints by 262 (L34) to 325 (L55)<br>2: Increase Hitpoints by 133 (L34) to 175 (L55) per tick
 |duration=6 Sec
 |school=Alteration
 |location=
@@ -2144,7 +2144,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=200
-|effects=1: Decrease Hitpoints by 106 (L21) to 122 (L29)
+|effects=1: Decrease Hitpoints by 106 (L21) to 122 (L29)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor.
@@ -2372,7 +2372,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Stun DD
 |targ=Targeted AE
 |mana=120
-|effects=1: Stun: 6s (up to L55)<br>2: Decrease Hitpoints by 79 (L39) to 90 (L50)
+|effects=1: Stun: 6s (up to L55)<br>2: Decrease Hitpoints by 79 (L39) to 90 (L50)<br>3: Hits up to 5 targets
 |duration=Instant
 |school=Evocation
 |location=
@@ -2383,7 +2383,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=171
-|effects=1: Decrease Hitpoints by 138 (L36) to 155 (L42)
+|effects=1: Decrease Hitpoints by 138 (L36) to 155 (L42)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor.
@@ -2589,7 +2589,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=375
-|effects=1: Decrease Hitpoints by 214 (L31) to 246 (L39)
+|effects=1: Decrease Hitpoints by 214 (L31) to 246 (L39)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor.
@@ -2650,7 +2650,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Heals
 |targ=Group
 |mana=425
-|effects=1: Increase Hitpoints by 658 (L45) to 708 (L50)
+|effects=1: Increase Hitpoints by 658 (L45) to 758 (L55)
 |duration=Instant
 |school=Alteration
 |location=Vendor.
@@ -2717,7 +2717,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Summoned DD
 |targ=Construct
 |mana=108
-|effects=1: Decrease Hitpoints by 243 (L28) to 309 (L50)
+|effects=1: Decrease Hitpoints by 243 (L28) to 324 (L55)
 |duration=Instant
 |school=Evocation
 |location=Vendor.
@@ -2806,7 +2806,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Shielding
 |targ=Self
 |mana=200
-|effects=1: Increase Max Hitpoints by 252 (L49) to 255 (L50)<br>2: Increase AC by 18<br>3: Increase Hitpoints by 252 (L49) to 255 (L50)
+|effects=1: Increase Max Hitpoints by 252 (L49) to 270 (L55)<br>2: Increase AC by 18<br>3: Increase Hitpoints by 252 (L49) to 270 (L55)
 |duration=Permanent
 |school=Abjuration
 |location=
@@ -2817,7 +2817,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=304
-|effects=1: Decrease Hitpoints by 339
+|effects=1: Decrease Hitpoints by 339<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor.
@@ -2850,6 +2850,715 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Alteration
 |location=
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Death Pact
+|kind=Utility Beneficial
+|targ=Friendly
+|mana=100
+|effects=1: DivineIntervention
+|duration=60 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Dread of Night
+|kind=Fear
+|targ=Undead
+|mana=100
+|effects=1: Fear (up to L52)
+|duration=48 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Remedy
+|kind=Heals
+|targ=Friendly
+|mana=167
+|effects=1: Increase Hitpoints by 463 (L51) to 483 (L55)
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sunskin
+|kind=Invisibility
+|targ=Group
+|mana=120
+|effects=1: Invisibility vs Undead
+|duration=27 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Epitaph of Life
+|kind=Undead DoT
+|targ=Undead
+|mana=202
+|effects=1: Decrease Hitpoints by 232 (L52) to 238 (L55) per tick
+|duration=30 Sec
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Heroic Bond
+|kind=HP Buff (Line 1)
+|targ=Group
+|mana=420
+|effects=1: Increase AC by 15<br>2: Increase Max Hitpoints by 360 (L52) to 375 (L55)<br>3: Increase Hitpoints by 360 (L52) to 375 (L55)
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Heroic Bond
+|kind=HP Buff (Line 1)
+|targ=Group
+|mana=420
+|effects=1: Increase AC by 15<br>2: Increase Max Hitpoints by 360 (L52) to 375 (L55)<br>3: Increase Hitpoints by 360 (L52) to 375 (L55)
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Heroism
+|kind=HP Buff (Line 1)
+|targ=Friendly
+|mana=140
+|effects=1: Increase AC by 15<br>2: Increase Max Hitpoints by 360 (L52) to 375 (L55)<br>3: Increase Hitpoints by 360 (L52) to 375 (L55)
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Upheaval
+|kind=Magic DD
+|targ=PB AE
+|mana=625
+|effects=1: Decrease Hitpoints by 618 (L48) to 688 (L55)<br>2: Hits up to 8 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Word of Vigor
+|kind=Heals
+|targ=Group
+|mana=651
+|effects=1: Increase Hitpoints by 1,233 (L52) to 1,257 (L55)
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Annul Magic
+|kind=Dispel
+|targ=Single
+|mana=75
+|effects=1: Dispel (9)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Divine Light
+|kind=Heals
+|targ=Friendly
+|mana=355
+|effects=1: Increase Hitpoints by 1,360 (L53) to 1,380 (L55)
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Yaulp IV
+|kind=Attack
+|targ=Self
+|mana=1
+|effects=1: Increase ATK by 17<br>2: Increase Strength by 40<br>3: Increase AC by 12
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Mark of Retribution
+|kind=Damage Shield
+|targ=Single
+|mana=115
+|effects=1: Decrease Reflect by 15
+|duration=15 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Protection of Vie
+|kind=Melee Guard
+|targ=Friendly
+|mana=250
+|effects=1: Increase Melee Damage Rune by 10
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Reckoning
+|kind=Magic DD
+|targ=Single
+|mana=206
+|effects=1: Decrease Hitpoints by 571
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Symbol of Marzin
+|kind=Symbol
+|targ=Friendly
+|mana=350
+|effects=1: Increase Max Hitpoints by 640 (L54) to 650 (L55)<br>2: Increase Hitpoints by 640 (L54) to 650 (L55)
+|duration=63 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Unswerving Hammer of Faith
+|kind=Sum: Animation
+|targ=Self
+|mana=175
+|effects=1: Summons a Hammer Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Exile Undead
+|kind=Undead DD
+|targ=Undead
+|mana=210
+|effects=1: Decrease Hitpoints by 946
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Fortitude
+|kind=HP Buff (Line 1)
+|targ=Friendly
+|mana=175
+|effects=1: Increase AC by 14<br>2: Increase Max Hitpoints by 320<br>3: Increase Hitpoints by 320
+|duration=144 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Wake of Tranquility
+|kind=Calm
+|targ=Targeted AE
+|mana=300
+|effects=1: Reduce Aggro Radius (up to L60)<br>2: Assist Radius (up to L60)<br>3: Add Hate (Aggro)
+|duration=42 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Banish Summoned
+|kind=Summoned DD
+|targ=Construct
+|mana=136
+|effects=1: Decrease Hitpoints by 529 (L43) to 540 (L47)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Hammer of Judgment
+|kind=Summon Weapon
+|targ=Self
+|mana=250
+|effects=1: {{:Summoned: Hammer of Judgment}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Judgment
+|kind=Magic DD
+|targ=Single
+|mana=274
+|effects=1: Decrease Hitpoints by 842
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Mark of Karn
+|kind=Utility Beneficial
+|targ=Single
+|mana=125
+|effects=1: Increase DS Mitigation by 20
+|duration=3 Min 30 Sec
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Paralyzing Earth
+|kind=Root
+|targ=Single
+|mana=100
+|effects=1: Root
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Reviviscence
+|kind=Resurrection
+|targ=Corpse
+|mana=775
+|effects=1: Resurrect 96%
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Yaulp V
+|kind=Attack
+|targ=Self
+|mana=10
+|effects=1: Increase ATK by 50<br>2: Increase Mana by 10 per tick<br>3: Increase DEX by 75<br>4: Increase Attack Speed by 25%
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Aegis
+|kind=Armor Class
+|targ=Friendly
+|mana=450
+|effects=1: Increase AC by 28
+|duration=144 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Bulwark of Faith
+|kind=Armor Class
+|targ=Friendly
+|mana=350
+|effects=1: Increase AC by 31
+|duration=81 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Trepidation
+|kind=Fear
+|targ=Single
+|mana=200
+|effects=1: Fear (up to L52)
+|duration=36 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Word of Restoration
+|kind=Heals
+|targ=Group
+|mana=898
+|effects=1: Increase Hitpoints by 1,768<br>2: Cure Poison: 9 counters<br>3: Cure Disease: 9 counters
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Antidote
+|kind=Cure
+|targ=Friendly
+|mana=100
+|effects=1: Cure Poison: 16 counters
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Blessed Armor of the Risen
+|kind=Shielding
+|targ=Self
+|mana=275
+|effects=1: Increase Max Hitpoints by 285<br>2: Increase AC by 25<br>3: Increase Hitpoints by 285<br>4: Increase Mana by 6 per tick
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Enforced Reverence
+|kind=Stun DD
+|targ=Single
+|mana=200
+|effects=1: Stun: 8s (up to L55)<br>2: Decrease Hitpoints by 300
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ethereal Light
+|kind=Heals
+|targ=Friendly
+|mana=490
+|effects=1: Increase Hitpoints by 1,950
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Hammer of Divinity
+|kind=Summon Weapon
+|targ=Self
+|mana=250
+|effects=1: {{:Summoned: Hammer of Divinity}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Naltron's Mark
+|kind=Symbol
+|targ=Group
+|mana=500
+|effects=1: Increase Max Hitpoints by 525<br>2: Increase Hitpoints by 525
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Celestial Elixir
+|kind=Duration Heals
+|targ=Friendly
+|mana=300
+|effects=1: Increase Hitpoints by 285 per tick
+|duration=24 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ethereal Remedy
+|kind=Quick Heal
+|targ=Friendly
+|mana=400
+|effects=1: Increase Hitpoints by 975
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=The Unspoken Word
+|kind=Magic DD
+|targ=PB AE
+|mana=427
+|effects=1: Blind<br>2: Decrease Hitpoints by 605<br>3: Hits up to 8 targets
+|duration=6 Sec
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Aegolism
+|kind=Aegolism
+|targ=Friendly
+|mana=750
+|effects=1: Increase Max Hitpoints by 1,100<br>2: Increase Hitpoints by 1,100<br>3: Increase AC by 45
+|duration=150 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Banishment of Shadows
+|kind=Destroy DD
+|targ=Undead
+|mana=750
+|effects=1: Banish
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Blessing of Aegolism
+|kind=Aegolism
+|targ=Group
+|mana=2000
+|effects=1: Increase Max Hitpoints by 1,150<br>2: Increase Hitpoints by 1,150<br>3: Increase AC by 50
+|duration=150 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Divine Intervention
+|kind=Utility Beneficial
+|targ=Friendly
+|mana=500
+|effects=1: DivineIntervention<br>2: Increase Final Heal by 1
+|duration=10 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ethereal Elixir
+|kind=Duration Heals
+|targ=Group
+|mana=975
+|effects=1: Increase Hitpoints by 285 per tick
+|duration=24 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Hammer of Souls
+|kind=Summon Weapon
+|targ=Self
+|mana=250
+|effects=1: {{:Summoned: Hammer of Souls}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Marzin's Mark
+|kind=Symbol
+|targ=Group
+|mana=575
+|effects=1: Increase Max Hitpoints by 725<br>2: Increase Hitpoints by 725
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Word of Redemption
+|kind=Heals
+|targ=Group
+|mana=1100
+|effects=1: Increase Hitpoints by 2,500
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

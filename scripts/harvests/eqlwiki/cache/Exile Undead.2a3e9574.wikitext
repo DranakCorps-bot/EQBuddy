@@ -15,9 +15,9 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 250
+| mana = 210
 | range = 200
-| casting_time = 5.00
+| casting_time = 4.50
 | fizzle_time = 2.50
 | recast_time = 2.25
 | duration = Instant

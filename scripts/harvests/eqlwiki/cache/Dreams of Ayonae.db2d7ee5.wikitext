@@ -1,0 +1,40 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Dreams of Ayonae
+| spellicon = 35
+| description = A quiet lullaby that causes your target to fall into an enchanted sleep.  Affects creatures up to level 57.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Bard]] - Level 58
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Mesmerize (up to L57) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Memory Blur · 30% chance | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Wind | Wind]]
+
+| mana = 0
+| range = 100
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 0.00
+| duration = 18 Sec
+| target_type = Single
+| spell_type = Detrimental
+| resist = Magic (-10)
+
+| msg_cast_on_you = Your thoughts drift into the dreamscape.
+| msg_cast_on_other = 's head nods.
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

@@ -13,6 +13,7 @@
 {{SpellSlotRow | 1 | Blindness(-1) }}
 {{SpellSlotRow | 2 | Stun for 0.0 seconds }}
 {{SpellSlotRow | 3 | Decrease HP when cast by 605 }}
+{{SpellSlotRow | 4 | Hits up to 8 targets }}
 
 | skill = [[Skill Evocation | Evocation]]
 

@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Shock of Fiery Blades
+| spellicon = 51
+| description = Conjures a shock of fiery blades that assaults your target, causing 1294 damage.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Magician]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 1,294 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Conjuration | Conjuration]]
+
+| mana = 335
+| range = 200
+| casting_time = 6.35
+| fizzle_time =
+| recast_time = 1.50
+| duration = Instant
+| target_type = Single
+| spell_type = Detrimental
+| resist = Fire
+
+| msg_cast_on_you = You are seared by a thousand fiery blades.
+| msg_cast_on_other =  is seared by a thousand fiery blades.
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

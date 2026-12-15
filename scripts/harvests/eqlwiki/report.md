@@ -12,9 +12,9 @@ Harvested: 2026-08-06 from https://eqlwiki.com/wiki/Alternate_Advancement (Media
 
 ## Totals
 
-- **Total abilities: 145**
-  - General: 32
-  - Archetype: 35
+- **Total abilities: 150**
+  - General: 34
+  - Archetype: 38
   - Class: 78
   - Per class: Bard 7, Beastlord 5, Berserker 4, Cleric 6, Druid 3, Enchanter 2, Magician 5, Monk 5, Necromancer 5, Paladin 7, Ranger 4, Rogue 6, Shadow Knight 6, Shaman 2, Warrior 6, Wizard 5
 
@@ -32,11 +32,11 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
   > This passive ability grants you an additional 20/40/60/80% chance to resist charm, and 15/30/45/60% chance to resist mesmerization spells.
   - Per-rank numbers: 20/40/60/80%; 15/30/45/60%
 
-### Circular Breathing (General; 4 rank(s), cost 2/3/4/5)
+### Circular Breathing (General; 8 rank(s), cost 2/3/4/5/6<br><small>Ranks 1–5</small>)
 *Requirements: Level 1.*
 
 - Keywords `regen`:
-  > This passive ability increases your endurance regeneration by 1/2/3/4 point(s).
+  > Ranks 1–4<br>This passive ability increases your endurance regeneration by 1/2/3/4 point(s).
   - Per-rank numbers: 1/2/3/4
 
 ### Innate Regeneration (General; 7 rank(s), cost 1/1/1/2/3/5/5)
@@ -52,18 +52,18 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - Keywords `duration, extend`:
   > This passive ability extends the duration of your beneficial illusion spells to 16.6 hours and allows them to persist when zoning.
 
-### Healing Adept (Archetype; 3 rank(s), cost 2/4/6)
+### Healing Adept (Archetype; 6 rank(s), cost 2/4/6/8<br><small>Ranks 1–4</small>)
 *Requirements: Level 1.*
 
 - Keywords `duration`:
-  > This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%.
+  > Ranks 1–3<br>This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%.
   - Per-rank numbers: 2/5/10%
 
-### Healing Gift (Archetype; 3 rank(s), cost 2/4/6)
+### Healing Gift (Archetype; 6 rank(s), cost 2/4/6/8<br><small>Ranks 1–4</small>)
 *Requirements: Level 1.*
 
 - Keywords `duration`:
-  > This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal.
+  > Ranks 1–3<br>This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal.
   - Per-rank numbers: 3%/6%/10%
 
 ### Mass Group Buff (Archetype; 1 rank(s), cost 9)
@@ -72,11 +72,11 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - Keywords `buff`:
   > This ability, when activated, doubles the mana cost of your next spell or ability that can be affected by the Mass Group Buff and causes it to land on all allies within the spell's radius.
 
-### Mental Clarity (Archetype; 4 rank(s), cost 2/3/4/5)
+### Mental Clarity (Archetype; 8 rank(s), cost 2/3/4/5<br><small>Ranks 1–4</small>)
 *Requirements: Level 1.*
 
 - Keywords `regen`:
-  > This passive ability increases your mana regeneration by 1 points per rank.
+  > Ranks 1–4<br>This passive ability increases your mana regeneration by 1 points per rank.
 
 ### Pet Affinity (Archetype; 1 rank(s), cost 2)
 *Requirements: level 1.<br>NOTE: This AA is not required for Quick Buff to affect your pet for single-target spells. This AA is required for "group" spells to affect your pet. Requirements: Level 1.*
@@ -177,11 +177,11 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - Keywords `mesmeri`:
   > Dead Mesmerization I, when activated, mesmerizes up to 12 level 59 or lower undead creatures within a 35 foot radius of your target for 0:00:36.
 
-### Unbound Lethality (Rogue; 3 rank(s), cost 0)
+### Unbound Lethality (Rogue; 4 rank(s), cost 0<br><small>Ranks 1–3</small>)
 *Requirements: Level 12/30/50.*
 
 - Keywords `duration`:
-  > Gives a passive 10/15/20% bonus to the duration of all poisons.
+  > Ranks 1–3<br>Gives a passive 10/15/20% bonus to the duration of all poisons.
   - Per-rank numbers: 10/15/20%
 
 ### Warrior's Endurance (Warrior; 1 rank(s), cost 6)

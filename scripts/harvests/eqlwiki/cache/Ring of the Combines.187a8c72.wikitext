@@ -1,4 +1,4 @@
-<noinclude>{{Velious Era}}</noinclude>
+{{Kunark Era}}
 {{Spellpagesmart|
 
 | spellname = Ring of the Combines
@@ -34,8 +34,9 @@
 | where_to_obtain = 
 
 {{SpellWhereTable|
-{{SpellWhereRowB | [[Greater Faydark|Greater Faydark]] | [[Srendon Gladetender]] | Kelethin Druid Guild | (-629, 210) }}
+{{SpellWhereRowB | [[Greater Faydark|Greater Faydark]] | [[Srendon Gladetender]] (unconfirmed for Kunark) | Kelethin Druid Guild | (-629, 210) }}
+{{SpellWhereRowB | [[Cabilis|Cabilis]] | [[Scribe Traxiss]]| South West region |(-105, 490) }}
 }}
 | TableLocations = Kelethin
-| TableEra = Velious
+| TableEra = Kunark
 }}

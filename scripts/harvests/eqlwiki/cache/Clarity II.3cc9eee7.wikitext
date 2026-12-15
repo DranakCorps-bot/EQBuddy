@@ -8,7 +8,7 @@ You must have a minimum level of 41 to receive this.
 
 | classes = 
 
-* [[Enchanter]] - Level 54
+* [[Enchanter]] - Level 52
 
 | slots = 
 

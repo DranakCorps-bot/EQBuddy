@@ -17,7 +17,7 @@ This spell formerly had a -10MR resist modifier, but it was removed in 2014. [ht
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 275
+| mana = 110
 | range = 200
 | casting_time = 2.50
 | fizzle_time = 2.25

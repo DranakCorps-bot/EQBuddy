@@ -50,6 +50,8 @@ Hand in your note to [[Drill Master Vygan]].
 * Your faction standing with [[Swift Tails]] got better.
 </div>
 
+If you did not start as an Iksar Warrior, you will need to do the [[Iksar Penance]] quest.  For warriors, speak to Crusader Zixo and he will ask if you lost your pike.  /say 'Yes' to get the Ragged Book to turn in to the Toilmaster.  Once you've filled and combined your bag from  the Toilmaster, turn in the book that the ToilMaster gave you and the combined bag back into Crusader Zixo to get your Partisan's Pack.
+
 === Militia's Pike (#1) ===
 
 You say, 'Hail, Drill Master Vygan'

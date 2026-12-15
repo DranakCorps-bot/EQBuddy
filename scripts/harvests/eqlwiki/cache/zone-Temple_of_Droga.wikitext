@@ -15,7 +15,7 @@ The Temple of Droga is a religious center for the goblins that have lived in the
 |[[Chief Rokgus]], [[Soothsayer Dregzak]], [[a goblin bodyguard]], [[a maddened Burynai]], [[a goblin fanatic]], [[a goblin soothsayer (Temple of Droga)]], [[a goblin canyoneer]], [[a goblin warder]], [[a goblin penkeeper]], [[a goblin penmaster]], [[a goblin traitor]], [[an angry goblin]], [[Warlord Skargus]]
 |-
 ! ''' Unique Items: '''
-|{{:Blade of the Earthcaller}}, {{:Book of the Rings}}, {{:Bracer of Vajeen}}, {{:Burynai Legion Gi}}, {{:Canyoneer Pike}}, {{:Choker of Majdd}}, {{:Circlet of Shadows}} (formerly {{:Circlet of Shadow}}), {{:Drogan Obsidian Dagger}}, {{:Earring of Essence}}, {{:Essence of Dol}}, {{:Eye of Melnor}}, {{:Gauntlets of Potence}}, {{:Goblin Bone Dagger}}, {{:Goblin Forged Chainmail Coat}}, {{:Goblin Forged Chainmail Neckguard}}, {{:Goblin Forged Iron Boots}}, {{:Goblin Forged Iron Mask}}, {{:Goblin Parrying Spear}}, {{:Goblin Slaver's Whip}}, {{:Hollow Bone Shank}}, {{:Idol of the Thorned}}, {{:Mantle of Mirth}}, {{:Mountain Death Belt}}, {{:RukGus' Sticker}}, {{:Sainy's Singing Dagger}}, {{:Shroud of Nature}}, {{:Smokey Quartz Dagger}}, {{:Spiked Goblin Ring}}, {{:Stone of Morid}}, {{:Whip of Strangulation}}
+|{{:Blade of the Earthcaller}}, {{:Book of the Rings}}, {{:Bracer of Vajeen}}, {{:Burynai Legion Gi}}, {{:Canyoneer Pike}}, {{:Choker of Majdd}}, {{:Circlet of Shadow}}, {{:Drogan Obsidian Dagger}}, {{:Earring of Essence}}, {{:Essence of Dol}}, {{:Eye of Melnor}}, {{:Gauntlets of Potence}}, {{:Goblin Bone Dagger}}, {{:Goblin Forged Chainmail Coat}}, {{:Goblin Forged Chainmail Neckguard}}, {{:Goblin Forged Iron Boots}}, {{:Goblin Forged Iron Mask}}, {{:Goblin Parrying Spear}}, {{:Goblin Slaver's Whip}}, {{:Hollow Bone Shank}}, {{:Idol of the Thorned}}, {{:Mantle of Mirth}}, {{:Mountain Death Belt}}, {{:RukGus' Sticker}}, {{:Sainy's Singing Dagger}}, {{:Shroud of Nature}}, {{:Smokey Quartz Dagger}}, {{:Spiked Goblin Ring}}, {{:Stone of Morid}}, {{:Whip of Strangulation}}
 |-
 ! '''Related Quests: '''
 |[[Crusader's Tests|Lord of Pain's Khukri]], [[Necromancer Skullcap Quests|Necromancer Skullcap]], [[Di'Zok Signet of Service Quest]]
@@ -40,7 +40,7 @@ The Temple of Droga is a religious center for the goblins that have lived in the
 == Map ==
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_droga.jpg|right|border]]
 '''Droga Main'''
 <ul><li>  1. Entry Room with false floor to the southwest and drop from Area 2
@@ -54,7 +54,7 @@ The Temple of Droga is a religious center for the goblins that have lived in the
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_templedrogainner.jpg|right|border]]
 '''Inner Sanctum'''
 <ul><li>  1. Temple (lower room) with an Oven and [[Soothsayer Dregzak]] who drops {{:Mantle of Mirth}}, {{:Earring of Essence}}, or {{:Bracer of Vajeen}} .
@@ -66,7 +66,7 @@ The Temple of Droga is a religious center for the goblins that have lived in the
 </li><li> 7. Pit Trap, leads down behind multiple locked doors in prison at Area 6 below
 </li><li> 8. Ledge Room with:
 <ul><li>  [[Chief RokGus]] who drops {{:RukGus' Sticker}}, {{:Idol of the Thorned}}, or {{:Essence of Dol}}.
-</li><li> [[a goblin bodyguard]] who drops {{:Whip of Strangulation}}, {{:Circlet of Shadows}}, or {{:Gauntlets of Potence}}.
+</li><li> [[a goblin bodyguard]] who drops {{:Whip of Strangulation}}, {{:Circlet of Shadow}}, or {{:Gauntlets of Potence}}.
 </li><li> [[a maddened Burynai]] who drops {{:Mountain Death Belt}}, or {{:Burynai Legion Gi}}.
 </li></ul>
 </li></ul>

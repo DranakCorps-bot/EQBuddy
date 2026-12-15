@@ -8,6 +8,7 @@
 | classes = 
 
 * [[Shaman]] - Level 30
+* [[Beastlord]] - Level 52
 
 | items_with_effect = 
 

@@ -16,9 +16,9 @@
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 425
+| mana = 860
 | range = 200
-| casting_time = 5.00
+| casting_time = 3.00
 | fizzle_time = 2.50
 | recast_time = 2.25
 | duration = 7 ticks

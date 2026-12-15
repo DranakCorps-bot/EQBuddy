@@ -17,6 +17,8 @@ No eligible class
 <ul>
 <li>{{:Signet Ring of Lord Everling}}</li>
 <li>{{:The Unbreakable Word}}</li>
+<li>{{:Obulus Death Shroud}}</li>
+<li>{{:Thurible of Efficacy}}</li>
 </ul>
 
 | slots =

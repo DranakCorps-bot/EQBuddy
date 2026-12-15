@@ -1,4 +1,4 @@
-{{Epics Era}}
+{{Kunark Era}}
 
 [[File:Epic.jpg|200px|thumb|Roran]]
 __NOTOC__
@@ -127,11 +127,11 @@ You guessed it, he wants a Shining Metallic Robe (SMR). These are obtained off t
 To obtain the Ink of the Dark, head on over to Qeynos. Reania Jukle is in the Temple under Qeynos (Loc: 2030, -580). 
 Make sure to be in DE illusion or you'll probably get murdered by the mobs in this area. 
 
-Ask Reania 'What ink of the dark?'
+Ask Reania 'What is the ink of the dark?'
 
-Reania Jukle says, 'Ink of the Dark, you say? That isn't an everyday item, you know. In fact i can't remember the last time someone requested it. I have given up keeping any here with me. You are going to need to find your own supply now. Sorry.'
+Reania Jukle says, 'Ink of the Dark, you say? That isn't an everyday item, you know. In fact i can't remember the last time someone requested it. I have given up keeping any here with me. You are going to need to [find your own supply] now. Sorry.'
 
-Ask Reania 'Where can I find the Ink of the Dark?'
+Ask Reania 'find your own supply'
 
 : 'The ink is the blood of a dark scribe. Tempt him and give him this vial. He should cooperate'. 
 

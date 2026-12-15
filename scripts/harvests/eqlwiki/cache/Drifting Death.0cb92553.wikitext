@@ -10,7 +10,7 @@
 | classes = * [[Druid]] - Level 40
 | slots = 
 
-{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 185 (L40) to 195 (L50) per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 185 (L40) to 198 (L53) per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 

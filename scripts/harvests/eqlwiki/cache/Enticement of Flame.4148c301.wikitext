@@ -20,7 +20,7 @@
 
 | slots = 
 
-{{SpellSlotRowSmart| 2 | Decrease Hitpoints by 482 (L44) to 500 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Decrease Hitpoints by 482 (L44) to 506 (L52) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Evocation | Evocation]]
 

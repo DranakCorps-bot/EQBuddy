@@ -53,11 +53,12 @@ You say, 'What job?'
 
 Note: Royal Guard Lilkus refers to Guard Sheltiun as Sheltian but the name in game is Guard Sheltiun.
 <div class="facblock">
-* Your faction standing with [[Heretics]] got better. (+10)
-* Your faction standing with [[Deepwater Knights]] got worse. - It effects the paladins MUCH heavier negatively than the rest. Be warned.
-* Your faction standing with [[Gate Callers]] got worse.
-* Your faction standing with [[Craftkeepers]] got worse.
-* Your faction standing with [[Crimson Hands]] got worse.
+* Your faction standing with [[Heretics]] got better. (+7)
+* Your faction standing with [[Deepwater Knights]] got worse. (-7) Warning: Deepwater Knights faction matters for the Fiery Avenger turn-ins, a step toward the Paladin epic, Fiery Defender.
+* Your faction standing with [[Gate Callers]] got worse. (-7)
+* Your faction standing with [[Craftkeepers]] got worse. (-7)
+* Your faction standing with [[Crimson Hands]] got worse. (-7)
+* Your faction standing with Kerra Isle got worse. (-1)
 </div>
 
 1 gold and a few silver and copper per turn in.

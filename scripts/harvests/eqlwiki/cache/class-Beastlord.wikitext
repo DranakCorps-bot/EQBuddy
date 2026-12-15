@@ -362,6 +362,11 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 !Area
 !Loc
 |-
+|'''[[Cabilis]]'''
+|[[Zreezas]]
+|Beastlord Guild
+|(??, ??) - above Shaman guild
+|-
 |'''[[Grobb]]'''
 |[[Tracab]]
 |Beastlord Guild
@@ -383,6 +388,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |(269, -1068)
 |}
 <div id="spells_level_1">
+
 ==Level 1==
 <table class="eoTable2 " style="width:100%;">
     <tr>
@@ -1015,7 +1021,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=Single
 |mana=20
-|effects=1: Decrease Attack Speed by 11% (L5) to 22% (L50)<br>2: Increase Disease Counter by 3
+|effects=1: Decrease Attack Speed by 11% (L5) to 23% (L55)<br>2: Increase Disease Counter by 3
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=
@@ -1523,7 +1529,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=Single
 |mana=50
-|effects=1: Decrease Attack Speed by 17% (L9) to 27% (L50)<br>2: Increase Disease Counter by 6
+|effects=1: Decrease Attack Speed by 17% (L9) to 28% (L55)<br>2: Increase Disease Counter by 6
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=
@@ -1551,7 +1557,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Heals
 |targ=Pet
 |mana=159
-|effects=1: Increase Hitpoints by 345 (L36) to 401 (L50)<br>2: Cure Disease: 10 counters<br>3: Cure Poison: 10 counters<br>4: Cure Curse: 10 counters
+|effects=1: Increase Hitpoints by 345 (L36) to 421 (L55)<br>2: Cure Disease: 10 counters<br>3: Cure Poison: 10 counters<br>4: Cure Curse: 10 counters
 |duration=Instant
 |school=Alteration
 |location=
@@ -1696,7 +1702,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Disease DoT
 |targ=Single
 |mana=173
-|effects=1: Increase Disease Counter by 3<br>2: Decrease Hitpoints by 63 (L40) to 73 (L50) per tick
+|effects=1: Increase Disease Counter by 3<br>2: Decrease Hitpoints by 63 (L40) to 78 (L55) per tick
 |duration=1 Min 12 Sec
 |school=Conjuration
 |location=
@@ -1925,7 +1931,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Strength
 |targ=Self
 |mana=35
-|effects=1: Increase AC by 5 (L16) to 8 (L40)<br>2: Increase AGI by 18 (L16) to 25 (L30)<br>3: Increase Strength by 19 (L16) to 27 (L50)<br>4: Increase DEX by 25
+|effects=1: Increase AC by 5 (L16) to 8 (L40)<br>2: Increase AGI by 18 (L16) to 25 (L30)<br>3: Increase Strength by 19 (L16) to 28 (L52)<br>4: Increase DEX by 25
 |duration=Permanent
 |school=Abjuration
 |location=
@@ -2047,6 +2053,572 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Alteration
 |location=
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Resist Disease
+|kind=Resist Buff
+|targ=Friendly
+|mana=50
+|effects=1: Increase Disease Resist by 40
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Wind
+|kind=Pet Misc Buffs
+|targ=Pet
+|mana=100
+|effects=1: Procs Spirit of Wind Strike (2.5× rate)<br>2: Increase DEX by 75
+|duration=48 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ultravision
+|kind=Vision
+|targ=Friendly
+|mana=55
+|effects=1: Ultravision
+|duration=36 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Aid of Khurenz
+|kind=Heals
+|targ=Pet
+|mana=293
+|effects=1: Increase Hitpoints by 1,044<br>2: Cure Disease: 16 counters<br>3: Cure Poison: 16 counters<br>4: Cure Curse: 16 counters
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Bond of the Wild
+|kind=Pet Haste
+|targ=Pet
+|mana=450
+|effects=1: Increase Strength by 51 (L52) to 52 (L55)<br>2: Increase Attack Speed by 60%<br>3: Increase ATK by 25<br>4: Increase AC by 11
+|duration=60 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Health
+|kind=Stamina
+|targ=Friendly
+|mana=80
+|effects=1: Increase STA by 27 (L30) to 31 (L38)
+|duration=54 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spiritual Radiance
+|kind=Health/Mana
+|targ=Group
+|mana=550
+|effects=1: Increase Mana by 5 per tick<br>2: Increase Hitpoints by 5 per tick
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Venom of the Snake
+|kind=Poison DoT
+|targ=Single
+|mana=203
+|effects=1: Increase Poison Counter by 7<br>2: Decrease Hitpoints by 33<br>3: Decrease Hitpoints by 205 (L34) to 220 (L49) per tick
+|duration=36 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Deftness
+|kind=Dexterity
+|targ=Friendly
+|mana=80
+|effects=1: Increase DEX by 40
+|duration=54 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of the Storm
+|kind=Pet Misc Buffs
+|targ=Pet
+|mana=110
+|effects=1: Procs Spirit of Storm Strike (2.5× rate)<br>2: Increase DEX by 75
+|duration=48 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of Tnarg
+|kind=Shielding
+|targ=Friendly
+|mana=125
+|effects=1: Increase Max Hitpoints by 132 (L32) to 150 (L50)<br>2: Increase Hitpoints by 132 (L32) to 150 (L50)
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Furious Strength
+|kind=Strength
+|targ=Friendly
+|mana=80
+|effects=1: Increase Strength by 31 (L39) to 34 (L44)
+|duration=54 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ice Shard
+|kind=Cold DD
+|targ=Single
+|mana=156
+|effects=1: Decrease Hitpoints by 404
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Resist Poison
+|kind=Resist Buff
+|targ=Friendly
+|mana=50
+|effects=1: Increase Poison Resist by 40
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Omakin
+|kind=Sum: Warder
+|targ=Self
+|mana=300
+|effects=1: Summons a Warder Pet
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Snow
+|kind=Pet Misc Buffs
+|targ=Pet
+|mana=120
+|effects=1: Procs Spirit of Snow Strike (2.5× rate)<br>2: Increase DEX by 75
+|duration=48 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Chloroplast
+|kind=Health
+|targ=Friendly
+|mana=200
+|effects=1: Increase Hitpoints by 10 (L39) to 18 (L55) per tick<br>2: Increase Endurance by 7 (L39) to 10 (L44)
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Omakin's Alacrity
+|kind=Pet Haste
+|targ=Pet
+|mana=250
+|effects=1: Increase Strength by 60<br>2: Increase Attack Speed by 65%<br>3: Increase ATK by 40<br>4: Increase AC by 25
+|duration=60 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sha's Restoration
+|kind=Heals
+|targ=Pet
+|mana=404
+|effects=1: Increase Hitpoints by 1,426<br>2: Cure Disease: 20 counters<br>3: Cure Poison: 20 counters<br>4: Cure Curse: 20 counters
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Incapacitate
+|kind=Disempowering
+|targ=Single
+|mana=150
+|effects=1: Decrease AGI by 45 (L40) to 55 (L50)<br>2: Decrease Strength by 45 (L40) to 55 (L50)<br>3: Decrease AC by 17 (L40) to 20 (L50)
+|duration=6 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shifting Shield
+|kind=Armor Class
+|targ=Friendly
+|mana=80
+|effects=1: Increase AC by 14 (L31) to 15 (L35)
+|duration=45 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Flame
+|kind=Pet Misc Buffs
+|targ=Pet
+|mana=130
+|effects=1: Procs Spirit of Flame Strike (2.5× rate)<br>2: Increase DEX by 75
+|duration=48 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Zehkes
+|kind=Sum: Warder
+|targ=Self
+|mana=350
+|effects=1: Summons a Warder Pet
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Dexterity
+|kind=Dexterity
+|targ=Friendly
+|mana=100
+|effects=1: Increase DEX by 49 (L48) to 50 (L49)
+|duration=63 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Stamina
+|kind=Stamina
+|targ=Friendly
+|mana=100
+|effects=1: Increase STA by 36 (L43) to 40 (L50)
+|duration=63 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Nullify Magic
+|kind=Dispel
+|targ=Single
+|mana=50
+|effects=1: Dispel (4)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Khurenz
+|kind=Sum: Warder
+|targ=Self
+|mana=400
+|effects=1: Summons a Warder Pet
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Talisman of Altuna
+|kind=Shielding
+|targ=Friendly
+|mana=250
+|effects=1: Increase Max Hitpoints by 230 (L40) to 250 (L50)<br>2: Increase Hitpoints by 230 (L40) to 250 (L50)
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Blizzard Blast
+|kind=Cold DD
+|targ=Single
+|mana=147
+|effects=1: Decrease Hitpoints by 332 (L44) to 346 (L49)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sha's Ferocity
+|kind=Pet Haste
+|targ=Pet
+|mana=350
+|effects=1: Increase Strength by 95<br>2: Increase Attack Speed by 80%<br>3: Increase ATK by 60<br>4: Increase AC by 50
+|duration=60 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spiritual Purity
+|kind=Health/Mana
+|targ=Group
+|mana=700
+|effects=1: Increase Mana by 7 per tick<br>2: Increase Hitpoints by 7 per tick
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Alacrity
+|kind=Haste
+|targ=Friendly
+|mana=115
+|effects=1: Increase Attack Speed by 32% (L21) to 40% (L36)
+|duration=11 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Savagery
+|kind=Attack
+|targ=Friendly
+|mana=450
+|effects=1: Increase STA by 25<br>2: Increase ATK by 100<br>3: Increase All Resists by 50
+|duration=6 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sha's Advantage
+|kind=Slow
+|targ=Single
+|mana=125
+|effects=1: Decrease Attack Speed by 50%<br>2: Increase Disease Counter by 16
+|duration=3 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Khati Sha
+|kind=Sum: Warder
+|targ=Self
+|mana=450
+|effects=1: Summons a Warder Pet
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spiritual Strength
+|kind=HP Buff (Line 2)
+|targ=Friendly
+|mana=150
+|effects=1: Increase ATK by 25<br>2: Increase Max Hitpoints by 150
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

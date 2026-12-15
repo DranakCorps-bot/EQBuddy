@@ -5,9 +5,9 @@ It fetches nothing. **Read the numbers here before trusting a band anywhere.**
 
 ## Coverage
 
-- Zone pages enumerated (`zone-titles.json`): **122**
-- Bands shipped in `ZoneLevelBands.json`: **88** (72% of pages)
-  - of those, CLOSED (`N-M` / `N`): **47**
+- Zone pages enumerated (`zone-titles.json`): **123**
+- Bands shipped in `ZoneLevelBands.json`: **89** (72% of pages)
+  - of those, CLOSED (`N-M` / `N`): **48**
   - of those, OPEN TOP (`N+` / `N-M+`, `Max` is null): **41**
 - ABSENT — row present and in none of the four admitted shapes: **17**
 - ABSENT — page has no `Level of Monsters` row: **17**
@@ -28,9 +28,9 @@ A per-zone fact should be nearly as varied as the zones carrying it. A handful o
 distinct values across dozens of zones would mean a template got parsed, not the
 wiki's own per-zone numbers, and nothing downstream should believe it.
 
-- Distinct `Min-Max` pairs across all 88 shipped bands: **53**
-- Distinct verbatim rows across all 88: **64**
-- Distinct `Min-Max` pairs across the 47 CLOSED bands: **36**
+- Distinct `Min-Max` pairs across all 89 shipped bands: **54**
+- Distinct verbatim rows across all 89: **65**
+- Distinct `Min-Max` pairs across the 48 CLOSED bands: **37**
 - Distinct `Min` across the 41 OPEN TOPS: **17**
 
 **Read the last two rows, not the first.** D2's open top DISCARDS the maximum by
@@ -88,8 +88,8 @@ is NOT the `Max` and is not shipped as one.
 |---|---:|---|---|
 | Befallen | 7 | *null* | `7-25+` |
 | Blackburrow | 4 | *null* | `4-15+` |
+| Chardok | 50 | *null* | `50+` |
 | Chardok (Post-Revamp) | 50 | *null* | `50+` |
-| Chardok (Pre-Revamp) | 50 | *null* | `50+` |
 | Cobalt Scar | 35 | *null* | `35-60+` |
 | Dalnir | 25 | *null* | `25-35+` |
 | Dragon Necropolis | 45 | *null* | `45-60+` |
@@ -150,13 +150,13 @@ is NOT the `Max` and is not shipped as one.
 
 ## The join — can a band actually be found for a drop zone?
 
-Measured against the committed `ItemCatalog.json.gz` as it stands: **11457** records, **5796** of them carrying at least one `DropZones` entry. Lookup is exact title then the
+Measured against the committed `ItemCatalog.json.gz` as it stands: **11588** records, **5864** of them carrying at least one `DropZones` entry. Lookup is exact title then the
 zone-identity fold, never containment — see the script's docstring for what
 containment bought and why it was refused.
 
-| Where a `DropZones` spelling lands | Spellings | of 345 | Mentions | of 10890 |
+| Where a `DropZones` spelling lands | Spellings | of 345 | Mentions | of 10960 |
 |---|---:|---:|---:|---:|
-| On a zone we have a band for | **92** | 26% | **8113** | 74% |
+| On a zone we have a band for | **92** | 26% | **8183** | 74% |
 | On a zone page whose row we REFUSED | 31 | 8% | 1444 | 13% |
 | On no zone page we have read | 222 | 64% | 1333 | 12% |
 
@@ -185,9 +185,9 @@ not cover the report, so a refresh PR is not reddened by a file it did not touch
 | 84 | Kithicor Forest | Kithicor Forest | `1-13+, 35-50` |
 | 80 | Lavastorm Mountains | Lavastorm Mountains | `10-19, 25-30` |
 | 77 | Innothule Swamp | Innothule Swamp | `1-10, 25-30` |
-| 75 | The Overthere | The Overthere | `20-40+ (50+ inside pit)` |
+| 74 | The Overthere | The Overthere | `20-40+ (50+ inside pit)` |
 | 67 | Misty Thicket | Misty Thicket | `` |
-| 60 | Temple of Droga | Temple of Droga | `29-34 Droga Main, 33-38 Inner Sanctum` |
+| 61 | Temple of Droga | Temple of Droga | `29-34 Droga Main, 33-38 Inner Sanctum` |
 | 47 | Qeynos Aqueducts | Qeynos Aqueducts | `1-15, 33-38` |
 | 28 | Thurgadin | Thurgadin | `30-35 (in caves), 30-45 (dwarves)` |
 | 26 | Ak'Anon | Ak'Anon | `` |
@@ -215,20 +215,20 @@ coverage survey, recorded here because this is where it was measured.
 | 120 | Various Zones |
 | 114 | Commonlands |
 | 102 | Burning Woods |
-| 73 | Northern Karana |
+| 74 | Northern Karana |
 | 73 | Clan Runnyeye |
-| 68 | Crypt of Dalnir |
 | 68 | Beholder's Maze |
+| 67 | Crypt of Dalnir |
 | 49 | West Freeport |
 | 49 | North Qeynos |
 | 29 | East Freeport |
 | 21 | (ToV East mobs) |
-| 17 | East Cabilis |
 | 16 | South Qeynos |
 | 16 | North Kaladim |
 | 15 | South Kaladim |
 | 13 | South Karana |
 | 13 | Neriak Third Gate |
+| 13 | East Cabilis |
 | 11 | RunnyEye Citadel |
 | 10 | {{VeliousGray| The Warrens }} |
 | 7 | North Freeport |

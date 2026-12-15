@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Hammer of Divinity
+| spellicon = 37
+| description = Summons a magical hammer that is particularly adept at smiting undead.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Cleric]] - Level 58
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Hammer of Divinity | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Conjuration | Conjuration]]
+
+| mana = 250
+| range = 0
+| casting_time = 4.50
+| fizzle_time =
+| recast_time = 12.00
+| duration = Instant
+| target_type = Self
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = A magical hammer appears in your hand.
+| msg_cast_on_other = 
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

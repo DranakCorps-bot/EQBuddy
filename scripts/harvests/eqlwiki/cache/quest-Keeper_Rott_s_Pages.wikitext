@@ -1,6 +1,5 @@
 {{Kunark Era}}
-__NOTOC__
-[[File:npc_keeper_rott.png|frame|Keeper Rott]]
+[[File:npc_keeper_rott.png|thumb|Keeper Rott]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Cabilis|West Cabilis]]

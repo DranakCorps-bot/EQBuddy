@@ -19,9 +19,9 @@ This is a group version of [[Symbol of Naltron]], with slightly lower total HP. 
 
 | mana = 500
 | range = 100
-| casting_time = 6.00
+| casting_time = 5.00
 | fizzle_time = 4.00
-| recast_time = 12.00
+| recast_time = 1.50
 | duration = 54 minutes
 | target_type = Group v2
 | spell_type = Beneficial

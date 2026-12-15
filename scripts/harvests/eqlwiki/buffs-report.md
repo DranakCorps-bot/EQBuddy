@@ -1,12 +1,12 @@
 # Buff-duration catalog report
 
-- 374 buffs across 207 landing lines (58 shared)
+- 395 buffs across 222 landing lines (60 shared)
 
 ## Shared landing lines (cast correlation resolves; unresolved = est)
 
-- 'You feel different.': 25 spells
+- 'You feel different.': 28 spells
+- 'You begin to regenerate.': 11 spells
 - 'You drink the potion.': 11 spells
-- 'You begin to regenerate.': 10 spells
 - 'You feel stronger.': 10 spells
 - 'An aura of spiritualism envelops you.': 6 spells
 - 'You are surrounded by a thorny barrier.': 6 spells
@@ -32,6 +32,7 @@
 - Cassindra's Elegy: 'Your mind sharpens.'
 - Chant of Battle: 'You feel your pulse quicken.'
 - Glimpse: 'Your eyes feel stronger.'
+- McVaxius' Berserker Crescendo: 'You go berserk.'
 - Pacify: 'You feel your aggression subside.'
 - Psalm of Cooling: 'You feel protected from fire.'
 - Psalm of Mystic Shielding: 'You feel protected from magic.'
@@ -51,9 +52,12 @@
 - Augment Death: no cast-on-you message on the wiki page
 - Augmentation of Death: no cast-on-you message on the wiki page
 - Aura of Marr: landing line 'Your wounds begin to heal.' already claimed by another catalog
+- Battlecry of the Vah Shir: duration 18s < 60s
+- Beguiling Visage: duration 24s < 60s
 - Blinding Step: no cast-on-you message on the wiki page
 - Blooming Heal: duration 24s < 60s
 - Blossoming Heal: duration 24s < 60s
+- Bond of the Wild: no cast-on-you message on the wiki page
 - Bounce: duration 12s < 60s
 - Budding Heal: duration 24s < 60s
 - Burnout IV: no cast-on-you message on the wiki page
@@ -69,9 +73,12 @@
 - Celestial Health: duration 24s < 60s
 - Celestial Remedy: duration 24s < 60s
 - Chant of Battle: duration 18s < 60s
+- Chorus of Replenishment: duration 12s < 60s
 - Cinda's Charismatic Carillon: duration 12s < 60s
 - Divine Barrier: duration 18s < 60s
 - Efflorescing Heal: duration 24s < 60s
+- Elemental Chorus: duration 12s < 60s
+- Elemental Empathy: no cast-on-you message on the wiki page
 - Elemental Rhythms: duration 18s < 60s
 - Elixir of Healing I: duration 30s < 60s
 - Elixir of Healing II: duration 30s < 60s
@@ -80,18 +87,21 @@
 - Elixir of Healing IX: duration 30s < 60s
 - Elixir of Healing VI: duration 30s < 60s
 - Ethereal Cleansing: duration 24s < 60s
+- Ethereal Elixir: duration 24s < 60s
 - Expedience: no cast-on-you message on the wiki page
 - Eye of Tallon: no cast-on-you message on the wiki page
 - Feral Spirit: no cast-on-you message on the wiki page
 - Fleeting Fury: duration 18s < 60s
 - Flowering Heal: duration 24s < 60s
 - Focus Death: no cast-on-you message on the wiki page
+- Glamorous Visage: duration 36s < 60s
 - Glimpse: duration 13s < 60s
 - Guard of Alendar: no cast-on-you message on the wiki page
 - Guardian Rhythms: duration 18s < 60s
 - Harmony: no cast-on-you message on the wiki page
 - Harmshield: duration 18s < 60s
 - Haunting Visage: duration 36s < 60s
+- Horrifying Visage: duration 36s < 60s
 - Hymn of Restoration: duration 18s < 60s
 - Intensify Death: no cast-on-you message on the wiki page
 - Invigor: duration 18s < 60s
@@ -115,6 +125,7 @@
 - Niv's Harmonic: duration 18s < 60s
 - Niv's Melody of Preservation: duration 18s < 60s
 - Numb the Dead: no cast-on-you message on the wiki page
+- Omakin's Alacrity: no cast-on-you message on the wiki page
 - Pacify: duration 42s < 60s
 - Pact of Shadow: duration 24s < 60s
 - Psalm of Cooling: duration 18s < 60s
@@ -122,16 +133,19 @@
 - Psalm of Purity: duration 18s < 60s
 - Psalm of Vitality: duration 18s < 60s
 - Psalm of Warmth: duration 18s < 60s
+- Purifying Chorus: duration 12s < 60s
 - Purifying Rhythms: duration 18s < 60s
 - Quivering Veil of Xarn: duration 18s < 60s
 - Rejuvenation: landing line 'You slow down.' already claimed by another catalog
 - Reoccurring Amnesia: duration 24s < 60s
 - Rest the Dead: no cast-on-you message on the wiki page
 - Rizlona's Embers: duration 12s < 60s
+- Rizlona's Fire: duration 12s < 60s
 - Savage Spirit: no cast-on-you message on the wiki page
 - Screaming Mace: duration 18s < 60s
 - Selo's Accelerando: duration 18s < 60s
 - Selo's Song of Travel: duration 18s < 60s
+- Sha's Ferocity: no cast-on-you message on the wiki page
 - Shadow Compact: duration 24s < 60s
 - Shadowbond: duration 24s < 60s
 - Shauri's Sonorous Clouding: duration 18s < 60s
@@ -145,6 +159,10 @@
 - Song: Melody of Ervaj: duration 18s < 60s
 - Spirit Quickening: no cast-on-you message on the wiki page
 - Spirit of Cheetah: duration 48s < 60s
+- Spirit of Flame: no cast-on-you message on the wiki page
+- Spirit of Snow: no cast-on-you message on the wiki page
+- Spirit of Wind: no cast-on-you message on the wiki page
+- Spirit of the Storm: no cast-on-you message on the wiki page
 - Sprouting Heal: duration 24s < 60s
 - Strengthen Death: no cast-on-you message on the wiki page
 - Swift Spirit: duration 18s < 60s
@@ -152,11 +170,13 @@
 - Telescope: duration 18s < 60s
 - Tortoises Healing: duration 24s < 60s
 - Track Corpse: no cast-on-you message on the wiki page
+- Trickster's Augmentation: no cast-on-you message on the wiki page
 - Valiant Companion: no cast-on-you message on the wiki page
 - Velocity: no cast-on-you message on the wiki page
 - Verses of Victory: duration 18s < 60s
 - Vilia's Chorus of Celerity: duration 18s < 60s
 - Vilia's Verses of Celerity: duration 18s < 60s
 - Voice Graft: no cast-on-you message on the wiki page
+- Warsong of the Vah Shir: duration 18s < 60s
 - Yaulp IV: duration 24s < 60s
 - blessing of the grove: duration 18s < 60s

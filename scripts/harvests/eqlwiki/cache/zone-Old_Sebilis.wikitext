@@ -17,7 +17,7 @@
 ! ''' Unique Items: '''
 |{{:Bone Mask of the Jarsath}}, {{:Book of Obulus}}, {{:Box of Nil Space}}, {{:Cap of the Insubstantial}}, {{:Clarifying Spores}}, {{:Cone of the Mystics}}, {{:Dark Scale Greaves}}, {{:Froglok Bonecaster's Robe}}, {{:Froglok Scale Chestplate}}, {{:Gangrenous Beetle Mask}}, {{:Hardened Clay Bracelet}}, {{:Hierophant's Cloak}}, {{:Iksar Hide Boots}}, {{:Larrikan's Mask}}, {{:Obulus Death Shroud}}, {{:Obulus Mantle}}, {{:Peacebringer}}, {{:Penicillin Spores}}, {{:Robe of Living Fungus}}, {{:Runebranded Girdle}}, [[Sebilite Scale Armor]], {{:Siblisian Berserker Cloak}}, {{:Sludged Girdle}}, {{:Tolapumj's Robe}}, {{:Worn Cloth Mantle}}
 
-<ul><li>Weapons: {{:Adamantite Bo Stick}}, {{:Arbitor's Combine Greatsword}}, {{:Beetle Stinger}}, {{:Blade of the Black Dragon Eye}}, {{:Breath of Harmony}}, {{:Brell's Keg Popper}}, {{:Cane of Harmony}}, {{:Cane of the Tranquil}}, {{:Crystalline Short Sword}}, {{:Dragon Horn Ykesha}}, {{:Ebon Mace}}, {{:Fayguard Bladecatcher}}, {{:Felhammer}}, {{:Granite Face Grinder}}, {{:Green Jade Axe}}, {{:Green Jade Halberd}}, {{:Jarsath Battle Sword}}, {{:Journeyman's Walking Stick}}, {{:Knuckle Dusters}}, {{:Lamentation}}, {{:Luminescent Staff}}, {{:Nathsar Greatsword}}, {{:Poison Wind Censer}}, {{:Rod of Lamentation}}, {{:Rod of Mourning}}, {{:Runed Fighters Staff}}, {{:Sarnak Warhammer}}, {{:Sebilite Croaking Dirk}}, {{:Shieldstorm}}, {{:Silken Whip of Ensnaring}}, {{:Silver Etched Warhammer}}, {{:Slime Coated Harpoon}}, {{:Staff of Battle}}, {{:Staff of the Waterwalker}}, {{:Stormwood Battle Staff}}, {{:Sword of the Morning}}, {{:Sword of Skyfire}}, {{:Truncheon of Doom}}, {{:Wind Saber}}, {{:Ykeshan War Club}}, {{:Zealot's Incarnadine Sword}}</li></ul>
+<ul><li>Weapons: {{:Adamantite Bo Stick}}, {{:Arbitor's Combine Greatsword}}, {{:Beetle Stinger}}, {{:Blade of the Black Dragon Eye}}, {{:Breath of Harmony}}, {{:Brell's Keg Popper}}, {{:Cane of Harmony}}, {{:Cane of the Tranquil}}, {{:Crystalline Short Sword}}, {{:Dragon Horn Ykesha}}, {{:Ebon Mace}}, {{:Fayguard Bladecatcher}}, {{:Felhammer}}, {{:Granite Face Grinder}}, {{:Green Jade Axe}}, {{:Green Jade Halberd}}, {{:Jarsath Battle Sword}}, {{:Journeyman's Walking Stick}}, {{:Knuckle Dusters}}, {{:Lamentation}}, {{:Luminescent Staff}}, {{:Nathsar Greatsword}}, {{:Poison Wind Censer}}, {{:Rod of Annihilation}}, {{:Rod of Lamentation}}, {{:Rod of Mourning}}, {{:Runed Fighters Staff}}, {{:Sarnak Warhammer}}, {{:Sebilite Croaking Dirk}}, {{:Shieldstorm}}, {{:Silken Whip of Ensnaring}}, {{:Silver Etched Warhammer}}, {{:Slime Coated Harpoon}}, {{:Staff of Battle}}, {{:Staff of the Waterwalker}}, {{:Stormwood Battle Staff}}, {{:Sword of the Morning}}, {{:Sword of Skyfire}}, {{:Truncheon of Doom}}, {{:Wind Saber}}, {{:Ykeshan War Club}}, {{:Zealot's Incarnadine Sword}}</li></ul>
 
 <ul><li>Class Armor: {{:Blood Ember Bracer}}, {{:Blood Ember Helm}}, {{:Blood Ember Vambraces}}, {{:Cobalt Bracer}}, {{:Cobalt Helm}}, {{:Cobalt Vambraces}}, {{:Deepwater Bracer}}, {{:Deepwater Helm}}, {{:Deepwater Vambraces}}, {{:Donal's Bracer of Mourning}}, {{:Donal's Helm of Mourning}}, {{:Donal's Vambraces of Mourning}}, {{:Elder Spiritist's Bracer}}, {{:Elder Spiritist's Helm}}, {{:Jaundiced Bone Bracer}}, {{:Jaundiced Bone Helm}}, {{:Jaundiced Bone Vambraces}}, {{:Mrylokar's Bracer}}, {{:Mrylokar's Helm}}, {{:Mrylokar's Vambraces}}, {{:Singing Steel Bracer}}, {{:Singing Steel Helm}}, {{:Singing Steel Vambraces}}, {{:Tolan's Darkwood Bracer}}, {{:Tolan's Darkwood Helm}}, {{:Tolan's Darkwood Vambraces}}</li></ul>
 |-
@@ -36,8 +36,6 @@
 ! [[Recommended Levels and ZEM List | ZEM]] ''' Value:'''
 |<s>85</s> '''94''' (125%)
 |-
-! ''' [[Player-Defined Camps]]: '''
-|Crypt/Emp (CE; can be one, two, or four camps: Disco, King, NG, Juggs)
 |}
 |}
 
@@ -70,7 +68,7 @@
 </li><li> 14. Laboratory with [[Brogg]] who drops {{:Clay Guardian Shield}}, {{:Ebon Mace}}, {{:Tolan's Darkwood Bracer}}
 </li><li> 15. "Disco Two" with [[froglok commander]] who drops {{:Donal's Helm of Mourning}}, {{:Granite Face Grinder}} (?), {{:Green Jade Halberd}}, {{:Sebilite Scale Boots}}, {{:Sebilite Scale Mask}}
 </li><li> 16. [[froglok pickler]] who drops {{:Donal's Bracer of Mourning}}, {{:Sebilite Scale Belt}}, {{:Sebilite Scale Coat}}, {{:Zealot's Incarnadine Sword}}
-</li><li> 17. "The Crypt" with [[crypt caretaker]] who drops {{:Deepwater Helm}}, {{:Obulus Mantle}}, and Imperial Crypt Guards
+</li><li> 17. "The Crypt" with Imperial Crypt Guards and [[crypt caretaker]], who drops {{:Deepwater Helm}}, {{:Obulus Mantle}}, and {{:Rod of Annihilation}}
 </li>
  <ul><li> 17a. [[Arch Duke Iatol]] who drops {{:Jaundiced Bone Bracer}}, {{:Silken Whip of Ensnaring}}, {{:Ykeshan War Club}}
  </li><li> 17b. [[Harbinger Freglor]] who drops {{:Box of Nil Space}}, {{:Cane of Harmony}}, {{:Knuckle Dusters}}

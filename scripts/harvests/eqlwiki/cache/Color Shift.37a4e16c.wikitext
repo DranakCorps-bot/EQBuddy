@@ -18,6 +18,7 @@
 | slots = 
 
 {{SpellSlotRow | 1 | Stun for 6.0 seconds }}
+{{SpellSlotRow | 2 | Hits up to 8 targets }}
 
 | skill = [[Skill Divination | Divination]]
 

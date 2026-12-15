@@ -1,0 +1,41 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Thunderbolt
+| spellicon = 25
+| description = Calls down a bolt of thunderous energy, causing 600 damage, and briefly stunning 5 creatures up to level 55 in the vicinity of your target for 3 seconds.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Wizard]] - Level 54
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Stun: 3s (up to L55) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Decrease Hitpoints by 600 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Hits up to 5 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Evocation | Evocation]]
+
+| mana = 300
+| range = 200
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 18.00
+| duration = Instant
+| target_type = Targeted AE
+| spell_type = Detrimental
+| resist = Magic
+
+| msg_cast_on_you = You have been stunned by thunder.
+| msg_cast_on_other =  has been thunder-stunned.
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

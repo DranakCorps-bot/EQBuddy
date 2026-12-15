@@ -10,6 +10,7 @@
 
 {{SpellSlotRow | 1 | Illusion: 75 }}
 {{SpellSlotRow | 2 | Water Breathing(1) }}
+{{SpellSlotRow | 3 | 100% chance · Illusion Benefit Water Breathing }}
 
 | skill = [[Skill Divination | Divination]]
 

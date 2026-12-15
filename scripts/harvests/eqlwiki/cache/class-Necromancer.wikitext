@@ -748,7 +748,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Disempowering
 |targ=PB AE
 |mana=40
-|effects=1: Decrease Strength by 9 (L9) to 15 (L20)
+|effects=1: Decrease Strength by 9 (L9) to 15 (L20)<br>2: Hits up to 8 targets
 |duration=4 Min
 |school=Alteration
 |location=Vendor
@@ -1015,7 +1015,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Disease DoT
 |targ=Targeted AE
 |mana=78
-|effects=1: Increase Disease Counter by 1<br>2: Decrease Hitpoints by 5 per tick<br>3: Decrease Hitpoints by 20
+|effects=1: Increase Disease Counter by 1<br>2: Decrease Hitpoints by 5 per tick<br>3: Decrease Hitpoints by 20<br>4: Hits up to 4 targets
 |duration=2 Min 6 Sec
 |school=Conjuration
 |location=Vendor
@@ -1076,7 +1076,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Root
 |targ=Undead
 |mana=30
-|effects=1: Decrease Hitpoints by 26 (L16) to 60 (L50)<br>2: Root
+|effects=1: Decrease Hitpoints by 26 (L16) to 65 (L55)<br>2: Root
 |duration=48 Sec
 |school=Alteration
 |location=Vendor
@@ -1138,7 +1138,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Undead
 |targ=Undead
 |mana=80
-|effects=1: Decrease Attack Speed by 24% (L17) to 32% (L50)
+|effects=1: Decrease Attack Speed by 24% (L17) to 33% (L55)
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -1310,7 +1310,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Magic DD
 |targ=PB AE
 |mana=85
-|effects=1: Decrease Hitpoints by 52 (L19) to 58 (L25)
+|effects=1: Decrease Hitpoints by 52 (L19) to 58 (L25)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1371,7 +1371,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Poison DD
 |targ=Single
 |mana=99
-|effects=1: Decrease Hitpoints by 171 (L21) to 200 (L50)
+|effects=1: Decrease Hitpoints by 171 (L21) to 205 (L55)
 |duration=Instant
 |school=Conjuration
 |location=Vendor
@@ -1449,7 +1449,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Pet Haste
 |targ=Pet
 |mana=50
-|effects=1: Increase Strength by 25 (L23) to 32 (L50)<br>2: Increase Attack Speed by 21% (L23) to 30% (L40)<br>3: Increase AC by 5 (L23) to 6 (L48)
+|effects=1: Increase Strength by 25 (L23) to 33 (L52)<br>2: Increase Attack Speed by 21% (L23) to 30% (L40)<br>3: Increase AC by 5 (L23) to 6 (L48)
 |duration=60 Min
 |school=Alteration
 |location=Vendor
@@ -1627,7 +1627,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Magic DD
 |targ=PB AE
 |mana=133
-|effects=1: Decrease Hitpoints by 91 (L26) to 104 (L33)
+|effects=1: Decrease Hitpoints by 91 (L26) to 104 (L33)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1822,7 +1822,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Disempowering
 |targ=PB AE
 |mana=100
-|effects=1: Decrease Strength by 21 (L32) to 30 (L50)
+|effects=1: Decrease Strength by 21 (L32) to 30 (L50)<br>2: Hits up to 8 targets
 |duration=6 Min
 |school=Alteration
 |location=Vendor
@@ -2000,7 +2000,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Magic DD
 |targ=PB AE
 |mana=171
-|effects=1: Decrease Hitpoints by 138 (L36) to 155 (L42)
+|effects=1: Decrease Hitpoints by 138 (L36) to 155 (L42)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2089,7 +2089,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Undead
 |targ=Undead
 |mana=175
-|effects=1: Decrease Attack Speed by 48% (L38) to 60% (L50)
+|effects=1: Decrease Attack Speed by 48% (L38) to 65% (L55)
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -2445,7 +2445,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Snare
 |targ=Single
 |mana=210
-|effects=1: Decrease Hitpoints by 546 (L46) to 550 (L50)<br>2: Decrease Movement Speed by 56% (L46) to 60% (L50)<br>3: Decrease Strength by 25<br>4: Decrease ATK by 25
+|effects=1: Decrease Hitpoints by 546 (L46) to 555 (L55)<br>2: Decrease Movement Speed by 56% (L46) to 60% (L50)<br>3: Decrease Strength by 25<br>4: Decrease ATK by 25
 |duration=1 Min 36 Sec
 |school=Conjuration
 |location=Vendor
@@ -2534,7 +2534,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Lifetap
 |targ=Lifetap
 |mana=248
-|effects=1: Decrease Hitpoints by 394 (L48) to 400 (L50)
+|effects=1: Decrease Hitpoints by 394 (L48) to 406 (L52)
 |duration=Instant
 |school=Alteration
 |location=Vendor
@@ -2634,7 +2634,7 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |kind=Poison DoT
 |targ=Single
 |mana=409
-|effects=1: Increase Poison Counter by 10<br>2: Decrease Hitpoints by 41<br>3: Decrease Hitpoints by 344 (L49) to 345 (L50) per tick
+|effects=1: Increase Poison Counter by 10<br>2: Decrease Hitpoints by 41<br>3: Decrease Hitpoints by 344 (L49) to 350 (L55) per tick
 |duration=36 Sec
 |school=Conjuration
 |location=Vendor
@@ -2650,6 +2650,572 @@ For a comparison of the efficiency of spells by level see: [[Necromancer Spell L
 |school=Divination
 |location=Vendor
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Dread of Night
+|kind=Fear
+|targ=Undead
+|mana=100
+|effects=1: Fear (up to L52)
+|duration=48 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sacrifice
+|kind=Imbue Gem
+|targ=Group Member
+|mana=100
+|effects=1: Sacrifice
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Splurt
+|kind=Magic DoT
+|targ=Single
+|mana=237
+|effects=1: Increase Hitpoints by 1 per tick
+|duration=1 Min 36 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Defoliation
+|kind=Plant DD
+|targ=Plant
+|mana=250
+|effects=1: Decrease Hitpoints by 645 (L52) to 675 (L55)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Manaskin
+|kind=Rune
+|targ=Self
+|mana=330
+|effects=1: Increase Stoneskin by 521 (L52) to 551 (L55)<br>2: Increase Mana by 1 per tick
+|duration=120 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Plague
+|kind=Disease DoT
+|targ=Single
+|mana=308
+|effects=1: Increase Disease Counter by 9<br>2: Decrease Hitpoints by 146 (L49) to 152 (L55) per tick<br>3: Decrease Hitpoints by 144
+|duration=1 Min 18 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Scent of Terris
+|kind=Resist Debuffs
+|targ=Single
+|mana=200
+|effects=1: Increase Poison Counter by 9<br>2: Decrease Fire Resist by 33 (L52) to 34 (L55)<br>3: Decrease Poison Resist by 33 (L52) to 34 (L55)<br>4: Decrease Disease Resist by 33 (L52) to 34 (L55)
+|duration=14 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Annul Magic
+|kind=Dispel
+|targ=Single
+|mana=75
+|effects=1: Dispel (9)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Convergence
+|kind=Resurrection
+|targ=Corpse
+|mana=700
+|effects=1: Resurrect 93%
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Instill
+|kind=Root
+|targ=Single
+|mana=60
+|effects=1: Root
+|duration=1 Min 36 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Minion of Shadows
+|kind=Sum: Undead
+|targ=Self
+|mana=525
+|effects=1: Summons a Skeleton Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Deflux
+|kind=Lifetap
+|targ=Lifetap
+|mana=299
+|effects=1: Decrease Hitpoints by 535
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shadowbond
+|kind=Life Flow
+|targ=Single
+|mana=10
+|effects=1: Increase Hitpoints by 125 per tick
+|duration=24 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shield of the Magi
+|kind=Shielding
+|targ=Self
+|mana=300
+|effects=1: Increase Max Hitpoints by 232 (L54) to 235 (L55)<br>2: Increase AC by 24 (L54) to 25 (L55)<br>3: Increase Magic Resist by 22
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Thrall of Bones
+|kind=Charm
+|targ=Undead
+|mana=300
+|effects=1: Charm (up to L53)
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Chill Bones
+|kind=Cold DD
+|targ=Single
+|mana=210
+|effects=1: Decrease Hitpoints by 505<br>2: Ancient Skeleton<br>3: Stun: 0.5s (up to L55)
+|duration=12 Sec
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Infusion
+|kind=Mana Flow
+|targ=Self
+|mana=1
+|effects=1: Increase Mana by 1,000
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Levant
+|kind=Transport
+|targ=Self
+|mana=500
+|effects=1: Teleport target: same
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Skin of the Shadow
+|kind=Invisibility
+|targ=Self
+|mana=85
+|effects=1: Improved Invisibility<br>2: Ultravision
+|duration=36 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Cessation of Cor
+|kind=Disease DoT
+|targ=Single
+|mana=203
+|effects=1: Increase Disease Counter by 5<br>2: Decrease Strength by 55<br>3: Decrease AC by 17<br>4: Decrease Hitpoints by 117 per tick
+|duration=54 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Demi Lich
+|kind=Conversions
+|targ=Self
+|mana=1
+|effects=1: 100% chance · Skeletal Form<br>2: Increase Mana by 31 per tick<br>3: Ultravision<br>4: Decrease Hitpoints by 32 per tick
+|duration=Permanent
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sedulous Subversion
+|kind=Mana Flow
+|targ=Single
+|mana=400
+|effects=1: Increase Mana by 150
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Servant of Bones
+|kind=Sum: Undead
+|targ=Self
+|mana=525
+|effects=1: Summons a Skeleton Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Trepidation
+|kind=Fear
+|targ=Single
+|mana=200
+|effects=1: Fear (up to L52)
+|duration=36 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Exile Undead
+|kind=Undead DD
+|targ=Undead
+|mana=210
+|effects=1: Decrease Hitpoints by 946
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vexing Mordinia
+|kind=Duration Tap
+|targ=Single
+|mana=495
+|effects=1: Decrease Hitpoints by 122 per tick<br>2: Reference model: returns 100% of spell damage as HP, capped at 427 per damage event
+|duration=54 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Immobilize
+|kind=Root
+|targ=Single
+|mana=80
+|effects=1: Root
+|duration=1 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Pyrocruor
+|kind=Fire DoT
+|targ=Single
+|mana=295
+|effects=1: Decrease Hitpoints by 150 per tick
+|duration=48 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Quivering Veil of Xarn
+|kind=Invulnerability
+|targ=Self
+|mana=135
+|effects=1: Invulnerability<br>2: Increase Hitpoints by 150
+|duration=18 Sec
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Devouring Darkness
+|kind=Snare DoT
+|targ=Single
+|mana=400
+|effects=1: Decrease Hitpoints by 123 per tick<br>2: Decrease Movement Speed by 65%
+|duration=1 Min 18 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Emissary of Thule
+|kind=Sum: Undead
+|targ=Self
+|mana=650
+|effects=1: Summons a Spectre Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Touch of Night
+|kind=Lifetap
+|targ=Lifetap
+|mana=382
+|effects=1: Decrease Hitpoints by 708
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Banishment of Shadows
+|kind=Destroy DD
+|targ=Undead
+|mana=750
+|effects=1: Banish
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Enslave Death
+|kind=Charm
+|targ=Undead
+|mana=500
+|effects=1: Charm (up to L55)
+|duration=30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Gangrenous Touch of Zum`uul
+|kind=Lifetap
+|targ=Lifetap
+|mana=360
+|effects=1: Decrease Hitpoints by 720
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Trucidation
+|kind=Lifetap
+|targ=Lifetap
+|mana=375
+|effects=1: Decrease Hitpoints by 1,500
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

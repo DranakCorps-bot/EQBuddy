@@ -23,14 +23,14 @@
 | [[Field of Bone]], [[Swamp of No Hope]], [[Lake of Ill Omen]], [[Warsliks Woods]]
 |-
 ! ''' Name in /who: '''
-|cabwest (West), cabeast (East)
+| cabeast
 |-
 ! ''' [[Zone Spawn Timer]]: '''
 |6:40
 |-
 ! '''Succor/Evacuate:'''
-| ''Cabilis East'' 1362, -417 (Zone line to Field of Bone)<br>
-''Cabilis West'' -783, 767 (Zone line to Lake of Ill Omen)
+| 1362, -417 (Zone line to Field of Bone)
+
 |-
 ! [[Recommended Levels and ZEM List | ZEM]] ''' Value:'''
 |100 (133%)
@@ -41,7 +41,7 @@
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_ecabilis.jpg|right|border]]
 '''East Cabilis
 * 1. Temple of Terror - [[Shaman]] and [[Shadow Knight]] Guild Hall
@@ -81,7 +81,7 @@
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_wcabilis.jpg|right|border]]
 '''West Cabilis
 * 1. Tower of Death - [[Necromancer]] Guild Hall, Merchant selling Necromancer Equipment, Books, and some Gems
@@ -98,7 +98,7 @@
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 
 [[Image:Map_cabilis_catacombs.gif|bottow|border]]
 

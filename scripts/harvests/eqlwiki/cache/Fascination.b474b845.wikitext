@@ -14,10 +14,11 @@ This is the only mesmerization spell Enchanter has access to with a -MR modifier
 
 {{SpellSlotRow | 1 | Mesmerize (2/55) }}
 {{SpellSlotRow | 2 | Memblur(1%) }}
+{{SpellSlotRow | 3 | Hits up to 30 targets }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 200
+| mana = 175
 | range = 200 (AE Range: 35)
 | casting_time = 3.00
 | fizzle_time = 2.25

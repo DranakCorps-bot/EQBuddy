@@ -18,6 +18,7 @@
 | slots = 
 
 {{SpellSlotRow | 1 | Decrease Hitpoints by 24 (L9) to 29 (L14) }}
+{{SpellSlotRow | 2 | Hits up to 8 targets }}
 
 | skill = [[Skill Evocation | Evocation]]
 

@@ -25,6 +25,7 @@
       "Swift Like The Wind",
       "Swift Spirit",
       "Wonderous Rapidity",
+      "Wondrous Rapidity",
       "blessing of the grove"
     ],
     "label": "Haste",
@@ -60,6 +61,7 @@
       "Symbol of Ratallamar",
       "Symbol of Pinzarn",
       "Symbol of Naltron",
+      "Marzin's Mark",
       "Naltron's Mark",
       "Symbol of Marzin",
       "Symbol of Ryltan"
@@ -168,11 +170,14 @@
       "Illusion: Erudite",
       "Illusion: Fire Elemental",
       "Illusion: Froglok",
+      "Illusion: Frost Bone",
       "Illusion: Gnome",
       "Illusion: Half Elf",
       "Illusion: Halfling",
       "Illusion: Iksar",
+      "Illusion: Kerran",
       "Illusion: Ogre",
+      "Illusion: Orc",
       "Illusion: Spirit Wolf",
       "Illusion: Troll",
       "Illusion: Water Elemental",
@@ -190,7 +195,8 @@
       "Protect",
       "Armor of the Faithful",
       "Niv's Melody of Preservation",
-      "Group Resist Magic"
+      "Group Resist Magic",
+      "Blessed Armor of the Risen"
     ],
     "label": "Protection",
     "category": "Protection",
@@ -283,6 +289,7 @@
       "Elixir of Replenishment IV",
       "Elixir of Replenishment IX",
       "Elixir of Replenishment VI",
+      "Nature's Recovery",
       "Pack Chloroplast",
       "Pack Regeneration",
       "Regrowth of the Grove",
@@ -663,7 +670,8 @@
       "Yaulp III",
       "Yaulp IV",
       "Anthem De Arms",
-      "Screaming Mace"
+      "Screaming Mace",
+      "Yaulp V"
     ],
     "label": "Yaulp line",
     "category": "StatBuff",
@@ -861,6 +869,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The acceleration fades.",
+    "spells": [
+      "Battlecry of the Vah Shir"
+    ],
+    "label": "Battlecry of the Vah Shir",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The Aegis dies down.",
     "spells": [
       "Aegis of Ro"
@@ -928,6 +946,26 @@
       "Aura of Marr"
     ],
     "label": "Aura of Marr",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "The aura of purity fades.",
+    "spells": [
+      "Spiritual Purity"
+    ],
+    "label": "Spiritual Purity",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "The aura of radiance fades.",
+    "spells": [
+      "Spiritual Radiance"
+    ],
+    "label": "Spiritual Radiance",
     "category": "Buff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
@@ -1022,6 +1060,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The beguiling visage fades.",
+    "spells": [
+      "Beguiling Visage"
+    ],
+    "label": "Beguiling Visage",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The berserker spirit fades.",
     "spells": [
       "Berserker Spirit"
@@ -1104,6 +1152,8 @@
   {
     "message": "The blue aura fades.",
     "spells": [
+      "Magi Ward",
+      "Protection of Alendar",
       "Ward of Alendar",
       "Ward of Calrena"
     ],
@@ -1263,6 +1313,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The chorus of replenishment fades.",
+    "spells": [
+      "Chorus of Replenishment"
+    ],
+    "label": "Chorus of Replenishment",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The clarity of mind fades.",
     "spells": [
       "Elixir of Clarity I",
@@ -1329,12 +1389,32 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The dull red aura fades.",
+    "spells": [
+      "Mark of Retribution"
+    ],
+    "label": "Mark of Retribution",
+    "category": "Debuff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The elemental assault departs.",
     "spells": [
       "Wrath of the Elements"
     ],
     "label": "Wrath of the Elements",
     "category": "Debuff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "The elemental chorus fades.",
+    "spells": [
+      "Elemental Chorus"
+    ],
+    "label": "Elemental Chorus",
+    "category": "Buff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -1384,6 +1464,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The Ethereal Elixir fades.",
+    "spells": [
+      "Ethereal Elixir"
+    ],
+    "label": "Ethereal Elixir",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The ethereal light fades.",
     "spells": [
       "Ethereal Cleansing"
@@ -1424,6 +1514,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The fire fades away.",
+    "spells": [
+      "Rizlona's Fire"
+    ],
+    "label": "Rizlona's Fire",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The flames are extinguished.",
     "spells": [
       "Flame Lick",
@@ -1437,9 +1537,20 @@
   {
     "message": "The flames die away.",
     "spells": [
-      "Fixation of Ro"
+      "Fixation of Ro",
+      "Ro's Smoldering Disjunction"
     ],
-    "label": "Fixation of Ro",
+    "label": "The flames die away",
+    "category": "Other",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "The flames of nature fade away.",
+    "spells": [
+      "Vengeance of Nature"
+    ],
+    "label": "Vengeance of Nature",
     "category": "Debuff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
@@ -1611,6 +1722,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The magical barrier fades.",
+    "spells": [
+      "Spellshield"
+    ],
+    "label": "Spellshield",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The magical rhythm fades.",
     "spells": [
       "Aria of Asceticism"
@@ -1711,6 +1832,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The mystical foliage vanishes.",
+    "spells": [
+      "Foliage Shield"
+    ],
+    "label": "Foliage Shield",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The nifiliks stop biting you.",
     "spells": [
       "Swarm of Pain"
@@ -1723,10 +1854,11 @@
   {
     "message": "The non-threatening visage fades.",
     "spells": [
-      "Calming Visage"
+      "Calming Visage",
+      "Glamorous Visage"
     ],
-    "label": "Calming Visage",
-    "category": "Buff",
+    "label": "The non-threatening visage fades",
+    "category": "Other",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -1745,6 +1877,7 @@
     "spells": [
       "Scream of Pain",
       "Sermon of the Righteous",
+      "Sha's Vengeance",
       "Shroud of Pain"
     ],
     "label": "The pain subsides",
@@ -1952,10 +2085,21 @@
   {
     "message": "The pulse fades.",
     "spells": [
-      "Fufil's Curtailing Chant"
+      "Fufil's Curtailing Chant",
+      "Fufil's Diminishing Dirge"
     ],
-    "label": "Fufil's Curtailing Chant",
-    "category": "Debuff",
+    "label": "The pulse fades",
+    "category": "Other",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "The purifying chorus fades.",
+    "spells": [
+      "Purifying Chorus"
+    ],
+    "label": "Purifying Chorus",
+    "category": "Buff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -2039,6 +2183,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The savagery fades.",
+    "spells": [
+      "Savagery"
+    ],
+    "label": "Savagery",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The scarab dies.",
     "spells": [
       "Burrowing Scarab"
@@ -2095,6 +2249,16 @@
     ],
     "label": "Scent of Terris",
     "category": "Debuff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "The seasonal haze clears.",
+    "spells": [
+      "Circle of Seasons"
+    ],
+    "label": "Circle of Seasons",
+    "category": "Buff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -2329,10 +2493,11 @@
   {
     "message": "The threatening visage fades.",
     "spells": [
-      "Haunting Visage"
+      "Haunting Visage",
+      "Horrifying Visage"
     ],
-    "label": "Haunting Visage",
-    "category": "Buff",
+    "label": "The threatening visage fades",
+    "category": "Other",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -2343,6 +2508,16 @@
     ],
     "label": "Trepidation",
     "category": "Debuff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "The veil fades.",
+    "spells": [
+      "Veil of Elements"
+    ],
+    "label": "Veil of Elements",
+    "category": "Buff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -2371,6 +2546,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "The voices in your head grow quiet.",
+    "spells": [
+      "Scryer's Trespass"
+    ],
+    "label": "Scryer's Trespass",
+    "category": "Debuff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "The ward fades away.",
     "spells": [
       "Ward of Calliav"
@@ -2384,6 +2569,7 @@
     "message": "The white aura fades.",
     "spells": [
       "Guard of Vie",
+      "Protection of Vie",
       "Ward of Vie"
     ],
     "label": "The white aura fades",
@@ -2426,10 +2612,11 @@
   {
     "message": "The words soften.",
     "spells": [
+      "Epitaph of Life",
       "Turning of the Unnatural"
     ],
-    "label": "Turning of the Unnatural",
-    "category": "Debuff",
+    "label": "The words soften",
+    "category": "Other",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -2547,6 +2734,7 @@
       "Cajoling Whispers",
       "Charm",
       "Dictate",
+      "Ordinance",
       "Vampire Charm"
     ],
     "label": "You are no longer charmed",
@@ -3105,6 +3293,16 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
+    "message": "You regain your fighting edge.",
+    "spells": [
+      "Sha's Advantage"
+    ],
+    "label": "Sha's Advantage",
+    "category": "Debuff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
     "message": "You regain your strength.",
     "spells": [
       "Rage of Vallon"
@@ -3201,6 +3399,16 @@
     ],
     "label": "You return to your body",
     "category": "Other",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "You return to your true form.",
+    "spells": [
+      "Feral Pack"
+    ],
+    "label": "Feral Pack",
+    "category": "Buff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -3309,10 +3517,11 @@
   {
     "message": "Your aegolism fades.",
     "spells": [
-      "Aegolism"
+      "Aegolism",
+      "Blessing of Aegolism"
     ],
-    "label": "Aegolism",
-    "category": "Buff",
+    "label": "Your aegolism fades",
+    "category": "Other",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -3385,6 +3594,7 @@
   {
     "message": "Your blood cools.",
     "spells": [
+      "Blood of Hate",
       "Boil Blood",
       "Boiling Blood",
       "Heat Blood",
@@ -3616,10 +3826,11 @@
   {
     "message": "Your elemental armor fades.",
     "spells": [
-      "Elemental Armor"
+      "Elemental Armor",
+      "Elemental Cloak"
     ],
-    "label": "Elemental Armor",
-    "category": "Buff",
+    "label": "Your elemental armor fades",
+    "category": "Other",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
@@ -3667,12 +3878,14 @@
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
   },
   {
-    "message": "Your familiar departs.",
+    "message": "Your Familiar departs.",
     "spells": [
+      "Familiar",
+      "Greater Familiar",
       "Lesser Familiar",
       "Minor Familiar"
     ],
-    "label": "Your familiar departs",
+    "label": "Your Familiar departs",
     "category": "Other",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
@@ -3774,6 +3987,7 @@
     "spells": [
       "Frenzy",
       "Fury",
+      "Jarsath's Frenzy",
       "Rage",
       "Voice of the Berserker"
     ],
@@ -4352,6 +4566,16 @@
       "Spiritual Brawn"
     ],
     "label": "Spiritual Brawn",
+    "category": "Buff",
+    "confidence": "wiki",
+    "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."
+  },
+  {
+    "message": "Your spiritual strength fades.",
+    "spells": [
+      "Spiritual Strength"
+    ],
+    "label": "Spiritual Strength",
     "category": "Buff",
     "confidence": "wiki",
     "note": "msg_wears_off on the spell's eqlwiki page (fades-harvest.py)."

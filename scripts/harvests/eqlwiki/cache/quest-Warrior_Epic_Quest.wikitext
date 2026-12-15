@@ -1,4 +1,5 @@
 {{Epics Era}}
+{{Kunark Era}}
 
 __NOTOC__
 {| class="questTopTable"
@@ -45,12 +46,17 @@ __NOTOC__
 ** Receive [[Finely Crafted Dragon Head Hilt]]
 
 * '''The Blades'''
-** Purchase A [[Keg of Vox Tail Ale]] from various merchants across Norrath.
-** Purchase two(2) [[Rebreather]]s from other players, or craft as a Gnome with [[Tinkering]] Skill, Trivial 175.
-** Kill Ice Giants and Loot [[Block of Permafrost]] in [[Permafrost]]
-** Give [[Block of Permafrost]], A [[Keg of Vox Tail Ale]], and the two(2) [[Rebreather]]s to [[Denken Strongpick]] in [[Ocean of Tears]].
-** Receive [[Ancient Sword Blade]]
-** Kill [[Queen Velazul Di`zok]] in [[Chardok]] and loot [[Ancient Blade]]
+** [[Ancient Sword  Blade]]
+*** Option 1 (Recommended)
+**** Kill [[Denken Strongpick]] in [[Ocean of Tears]]. Loot [[Ancient Sword  Blade]].  Always drops.
+*** Option 2 (Not recommended due to being time consuming and is expensive due to rebreathers)
+**** Purchase A [[Keg of Vox Tail Ale]] from various merchants across Norrath.
+**** Purchase two(2) [[Rebreather]]s from other players, or craft as a Gnome with [[Tinkering]] Skill, Trivial 175.
+**** Kill Ice Giants and Loot [[Block of Permafrost]] in [[Permafrost]]
+**** Give [[Block of Permafrost]], A [[Keg of Vox Tail Ale]], and the two(2) [[Rebreather]]s to [[Denken Strongpick]] in [[Ocean of Tears]].
+**** Receive [[Ancient Sword Blade]]
+** [[Ancient Blade]]
+*** Kill [[Queen Velazul Di`zok]] in [[Chardok]] and loot [[Ancient Blade]]
 
 * '''The Red Scabbard'''
 ** Hail [[Kargek Redblade]] and get [[Wax Sealed Note]] by saying "what favor" 

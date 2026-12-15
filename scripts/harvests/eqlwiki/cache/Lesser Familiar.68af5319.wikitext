@@ -18,6 +18,7 @@
 {{SpellSlotRowSmart | 2 | Increase Effective Casting Level by 2 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 3 | See Invisible (1) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 4 | Increase Mana by 1 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 5 | 100% chance · Summon Lesser Familiar | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 

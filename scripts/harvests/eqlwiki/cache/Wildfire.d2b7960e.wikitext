@@ -16,11 +16,11 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 320
+| mana = 335
 | range = 200
-| casting_time = 5.80
+| casting_time = 6.25
 | fizzle_time = 2.70
-| recast_time = 2.70
+| recast_time = 1.50
 | duration = Instant
 | target_type = Single
 | spell_type = Detrimental

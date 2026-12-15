@@ -1,5 +1,5 @@
 {{Kunark Era}}
-[[File:npc_lord_gikzic.png|thumb|200px|Lord Gikzic]]
+[[File:lord_gikzic.png|thumb|200px|Lord Gikzic]]
 <div style="float:right; padding:15pt">__TOC__</div>
 {| class="questTopTable"
 ! ''' Start Zone: '''
@@ -44,11 +44,10 @@
 ** Receive [[Knave's Khukri]]
 
 * '''Crusader's Test of Pain'''
-** Talk to [[Lord Gikzic]] and acquire 1 [[Page of a Tome]] (No Drop & Lore)
+** Talk to [[Lord Gikzic]] and acquire 1 [[Page of a Tome]]
 ** Kill [[Froglok Raider]]s in [[Swamp of No Hope]]
 *** Loot 1 [[Tome Binder]]
-*** Loot 8 [[Page of a Tome]] (Lore)
-*** Loot 1 [[Page of a Tome]] (Non-Lore)
+*** Loot 9 [[Page of a Tome]] (pages One through Nine)
 ** Combine all pages in the binder to get [[Magically Locked Tome]]
 ** Turn in [[Magically Locked Tome]] and [[Knave's Khukri]] to [[Lord Gikzic]]
 ** Receive [[Squire's Khukri]]
@@ -189,12 +188,9 @@ You say, 'I will retrieve the tome.'
 
 Raiders spawn from the spawn point at 2275, -193, 15 near the tree behind the bandit camp. Another spawn point is 2390, 293 behind the statue. There is a ph and a 6min respawn timer. There are multiple spawn points. This is just one of them.
 
-To successfully combine the tome you need the following:
+Check the pages' item lore. They should all identify as "Page XXX of 'Origins Of Pain'".
 
-* One NO-DROP LORE [[Page of a Tome]] (given by Lord Gikzic)
-* Eight LORE [[Page of a Tome]]
-* One NON-LORE [[Page of a Tome]]
-* One LORE NO DROP [[Tome Binder]]
+To successfully combine the tome you need pages One through Ten.
 
 '''Combine the ten pages in the binder: You have fashioned Magically Locked Tome.'''
 
@@ -482,7 +478,7 @@ The reference to Torsis leads you to the City of Mist.
 * [[A Stone Key]]
 
 
-'''An enslaved iksar (wearing chain armor) is also found in the Droga jail. After the revamp he can be found in the goblin caves at approximately -2165, +1635, -435 (left side spawn, the placeholder is "an iksar slave" on Legion of Cabilis faction).'''
+'''An enslaved iksar (wearing chain armor) is also found in the Droga jail. After the revamp he can be found in the goblin caves at approximately -2165, +1635, -435 (left side spawn, the placeholder is "an iksar slave" on Legion of Cabilis faction). Alternatively, and probably more expediently, you can go the slave cave in Frontier Mountains at -2145, 1645, -435. Both the penkeeper and penmaster spawn in the cave with the Enslaved Iksar. Get your quest keys, turn it in to the  Enslaved Iksar to get the needle, and then run to Droga and use the machine to get your book. This version of the Iksar will not despawn after turn in.  '''
 
 You say, 'Hail, an enslaved iksar'
 
@@ -534,7 +530,7 @@ You receive the [[Lord of Pain's Khukri]].
 
 == Crusaders of Greenmist (#8) ==
 <br>
-{{Chardok Revamp Era}}
+{{Kunark Era}}
 
 You say, 'Hail, Librarian Zimor' ''(Located in the top floor of the SK Guild)''
 
@@ -564,7 +560,7 @@ You say ‘What is in this bottle of liquid?’
 
 : Heirophant Oxyn says "The bottle contains deklium in a liquid solution. The metal of prophecy has been determined to rest in a mass of living earth. Our scholars have written of a mass of ore that fell from the heavens. This ore was used in the creation of a blade of our father, Rile. We have been filled with visions of this blade. I have seen it in the hands of our Crusaders as they march towards the new age of Greenmist! Seek out the corrupted earth that guards the interlopers. We have an alchemist near there. He will be able to use the deklium to determine which golem contains the metal. Take care to go in force. I sense that there will be a battle. 
 
-'''Alchemist Granika is at The Overthere Outpost outside of East wall. '''
+'''Alchemist Granika is in The Overthere at location 2468, 1924, -48. '''
 
 You say ‘Hail Alchemist Granika’ 
 

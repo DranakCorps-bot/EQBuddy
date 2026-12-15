@@ -422,7 +422,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=PB AE
 |mana=23
-|effects=1: Decrease Hitpoints by 8 (L1) to 12 (L8)
+|effects=1: Decrease Hitpoints by 8 (L1) to 12 (L8)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted<br>Vendor
@@ -1071,7 +1071,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Targeted AE
 |mana=65
-|effects=1: Decrease Hitpoints by 49 (L12) to 51 (L14)
+|effects=1: Decrease Hitpoints by 49 (L12) to 51 (L14)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted<br>Vendor
@@ -1626,7 +1626,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=PB AE
 |mana=123
-|effects=1: Decrease Hitpoints by 89 (L22) to 96 (L29)
+|effects=1: Decrease Hitpoints by 89 (L22) to 96 (L29)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1926,7 +1926,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Summoned DD
 |targ=Construct
 |mana=108
-|effects=1: Decrease Hitpoints by 243 (L28) to 309 (L50)
+|effects=1: Decrease Hitpoints by 243 (L28) to 324 (L55)
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2443,7 +2443,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=PB AE
 |mana=199
-|effects=1: Decrease Hitpoints by 171 (L39) to 181 (L44)
+|effects=1: Decrease Hitpoints by 171 (L39) to 181 (L44)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2948,6 +2948,693 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Conjuration
 |location=
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Gift of Xev
+|kind=Summon Food/Water
+|targ=Self
+|mana=60
+|effects=1: {{:Summoned: Glowing Backpack}}<br>2: {{:Summoned: Black Bread}} (×20)<br>3: {{:Summoned: Globe of Water}} (×20)<br>4: {{:Summoned: Bandages}} (×20)
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Malosi
+|kind=Resist Debuffs
+|targ=Single
+|mana=175
+|effects=1: Decrease Cold Resist by 58 (L48) to 60 (L50)<br>2: Decrease Magic Resist by 58 (L48) to 60 (L50)<br>3: Decrease Poison Resist by 58 (L48) to 60 (L50)<br>4: Decrease Fire Resist by 58 (L48) to 60 (L50)
+|duration=14 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Scintillation
+|kind=Fire DD
+|targ=PB AE
+|mana=361
+|effects=1: Decrease Hitpoints by 597 (L51) to 608 (L54)<br>2: Hits up to 8 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vocarate: Earth
+|kind=Sum: Earth
+|targ=Self
+|mana=300
+|effects=1: Summons an Earth Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Bristlebane's Bundle
+|kind=Summon Utility
+|targ=Self
+|mana=50
+|effects=1: {{:Summoned: Ale}} (×20)<br>2: {{:Summoned: Cake}} (×20)<br>3: {{:Summoned: Spinning Bottle}}<br>4: {{:Summoned: A Firework}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Char
+|kind=Fire DD
+|targ=Single
+|mana=291
+|effects=1: Decrease Hitpoints by 974
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Elemental Empathy
+|kind=Pet Haste
+|targ=Pet
+|mana=300
+|effects=1: Increase Strength by 60<br>2: Increase Attack Speed by 60%<br>3: Increase AC by 15
+|duration=60 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Phantom Armor
+|kind=Health
+|targ=Self
+|mana=225
+|effects=1: Increase Hitpoints by 5 per tick<br>2: Increase AC by 17 (L52) to 18 (L55)
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Summon Brilliant Bauble
+|kind=Summon Focus
+|targ=Self
+|mana=160
+|effects=1: {{:Summoned: Jolum's Brilliant Bauble}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vocarate: Fire
+|kind=Sum: Fire
+|targ=Self
+|mana=300
+|effects=1: Summons a Fire Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Annul Magic
+|kind=Dispel
+|targ=Single
+|mana=75
+|effects=1: Dispel (9)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Boon of Immolation
+|kind=Damage Shield
+|targ=Group
+|mana=360
+|effects=1: Increase Damage Shield by 25<br>2: Increase Fire Resist by 25
+|duration=15 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Quiver of Marr
+|kind=Summon Weapon
+|targ=Self
+|mana=60
+|effects=1: {{:Summoned: Quiver of Marr}}<br>2: {{:Summoned: Arrow of Marr}} (×100)
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vocarate: Air
+|kind=Sum: Air
+|targ=Self
+|mana=300
+|effects=1: Summons an Air Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Bandolier of Luclin
+|kind=Summon Weapon
+|targ=Self
+|mana=60
+|effects=1: {{:Summoned: Bandolier of Luclin}}<br>2: {{:Summoned: Knife of Luclin}} (×100)
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Elemental Cloak
+|kind=Resist Buff
+|targ=Self
+|mana=125
+|effects=1: Increase Cold Resist by 45<br>2: Increase Fire Resist by 45
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Scars of Sigil
+|kind=Fire DD
+|targ=Bolt
+|mana=186
+|effects=1: Decrease Hitpoints by 622
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shield of the Magi
+|kind=Shielding
+|targ=Self
+|mana=300
+|effects=1: Increase Max Hitpoints by 232 (L54) to 235 (L55)<br>2: Increase AC by 24 (L54) to 25 (L55)<br>3: Increase Magic Resist by 22
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Summon Iron Bracelet
+|kind=Summon Focus
+|targ=Self
+|mana=160
+|effects=1: {{:Summoned: Rallican's Iron Bracelet}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Summon Ruby Bracelet
+|kind=Summon Focus
+|targ=Self
+|mana=160
+|effects=1: {{:Summoned: Gallenite's Ruby Bracelet}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Veil of Elements
+|kind=Invisibility
+|targ=Self
+|mana=100
+|effects=1: Improved Invisibility
+|duration=10 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vocarate: Water
+|kind=Sum: Water
+|targ=Self
+|mana=300
+|effects=1: Summons a Water Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Call of the Hero
+|kind=Utility Beneficial
+|targ=Group Member
+|mana=500
+|effects=1: SummonTarget
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Pouch of Quellious
+|kind=Summon Weapon
+|targ=Self
+|mana=60
+|effects=1: {{:Summoned: Pouch of Quellious}}<br>2: {{:Summoned: Shuriken of Quellious}} (×100)
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Rage of Zomm
+|kind=Sum: Swarm
+|targ=Single
+|mana=725
+|effects=1: Summons: PCSwmMagS11L055ElemErf<br>2: Decrease Hitpoints by 1<br>3: NoTwincast
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sirocco
+|kind=Fire DD
+|targ=Rain
+|mana=399
+|effects=1: Decrease Hitpoints by 630<br>2: Rain: strikes in waves for 7.5s — up to 4 total hits, repeats on the same target
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Cadeau of Flame
+|kind=Damage Shield
+|targ=Friendly
+|mana=155
+|effects=1: Increase Damage Shield by 35<br>2: Increase Fire Resist by 33
+|duration=15 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Dyzil's Deafening Decoy
+|kind=Sum: Swarm
+|targ=Single
+|mana=350
+|effects=1: Summons: PCSwmMagS12L056Decoy
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Exile Summoned
+|kind=Summoned DD
+|targ=Construct
+|mana=185
+|effects=1: Decrease Hitpoints by 798
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Mass Mystical Transvergence
+|kind=Summon Utility
+|targ=AE Bard
+|mana=2750
+|effects=1: {{:Summoned: Rod of Mystical Transvergence}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Muzzle of Mardu
+|kind=Create Item
+|targ=Self
+|mana=100
+|effects=1: {{:Summoned: Muzzle of Mardu}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Rod of Mystical Transvergence
+|kind=Summon Utility
+|targ=Friendly
+|mana=400
+|effects=1: {{:Summoned: Rod of Mystical Transvergence}}
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Eye of Tallon
+|kind=Vision
+|targ=Self
+|mana=65
+|effects=1: Eye of Zomm<br>2: Invisibility<br>3: Increase Magnify by 120<br>4: See Invisible
+|duration=1 Min
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Greater Vocaration: Earth
+|kind=Sum: Earth
+|targ=Self
+|mana=400
+|effects=1: Summons an Earth Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shock of Steel
+|kind=Magic DD
+|targ=Single
+|mana=293
+|effects=1: Decrease Hitpoints by 1,193
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Greater Vocaration: Fire
+|kind=Sum: Fire
+|targ=Self
+|mana=400
+|effects=1: Summons a Fire Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Malosini
+|kind=Resist Debuffs
+|targ=Single
+|mana=200
+|effects=1: Increase Fire Resist by 0<br>2: Decrease Cold Resist by 60<br>3: Decrease Magic Resist by 60<br>4: Decrease Poison Resist by 60<br>5: Decrease Fire Resist by 60
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Velocity
+|kind=Pet Misc Buffs
+|targ=Pet
+|mana=60
+|effects=1: Increase Movement Speed by 57%
+|duration=36 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Greater Vocaration: Air
+|kind=Sum: Air
+|targ=Self
+|mana=400
+|effects=1: Summons an Air Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Manastorm
+|kind=Magic DD
+|targ=Rain
+|mana=427
+|effects=1: Decrease Hitpoints by 675<br>2: Decrease Mana by 50<br>3: Rain: strikes in waves for 7.5s — up to 4 total hits, repeats on the same target
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Seeking Flame of Seukor
+|kind=Fire DD
+|targ=Bolt
+|mana=413
+|effects=1: Decrease Hitpoints by 1,607
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Aegis of Ro
+|kind=Damage Shield
+|targ=Group
+|mana=450
+|effects=1: Increase Damage Shield by 35<br>2: Increase Fire Resist by 33
+|duration=15 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Banishment
+|kind=Destroy DD
+|targ=Construct
+|mana=500
+|effects=1: Banish
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Greater Vocaration: Water
+|kind=Sum: Water
+|targ=Self
+|mana=400
+|effects=1: Summons a Water Elemental Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Mala
+|kind=Resist Debuffs
+|targ=Single
+|mana=350
+|effects=1: Decrease Cold Resist by 35<br>2: Decrease Magic Resist by 35<br>3: Decrease Poison Resist by 35<br>4: Decrease Fire Resist by 35
+|duration=14 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shock of Fiery Blades
+|kind=Fire DD
+|targ=Single
+|mana=335
+|effects=1: Decrease Hitpoints by 1,294
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Wind of the Desert
+|kind=Fire DD
+|targ=PB AE
+|mana=780
+|effects=1: Decrease Hitpoints by 1,050<br>2: Hits up to 8 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

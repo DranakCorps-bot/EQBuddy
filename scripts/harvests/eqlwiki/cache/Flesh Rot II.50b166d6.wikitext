@@ -1,4 +1,4 @@
-{{Chardok Revamp Era}}{{Spellpage|
+{{Kunark Era}}{{Spellpage|
 
 | spellname = Flesh Rot II
 | spellicon = E

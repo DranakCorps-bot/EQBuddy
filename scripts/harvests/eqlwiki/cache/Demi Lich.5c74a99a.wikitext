@@ -14,7 +14,7 @@ Is subject to PvP 33% damage reduction, so actually deals 32 damage per tick. Se
 
 | classes = 
 
-* [[Necromancer]] - Level 60
+* [[Necromancer]] - Level 56
 
 | slots = 
 
@@ -22,6 +22,7 @@ Is subject to PvP 33% damage reduction, so actually deals 32 damage per tick. Se
 {{SpellSlotRow | 2 | Increase Mana by 31 per tick }}
 {{SpellSlotRow | 4 | Ultravision(1) }}
 {{SpellSlotRow | 7 | Decrease Hit Points by 48 per tick }}
+{{SpellSlotRow | 8 | 100% chance · Skeletal Form }}
 
 | skill = [[Skill Alteration | Alteration]]
 

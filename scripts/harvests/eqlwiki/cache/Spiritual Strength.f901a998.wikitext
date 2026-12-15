@@ -1,0 +1,40 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Spiritual Strength
+| spellicon = 1
+| description = Fills your target with spiritual strength, increasing their hit points and attack rating for 72 Min.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Beastlord]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase ATK by 25 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Increase Max Hitpoints by 150 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 150
+| range = 100
+| casting_time = 10.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = 72 Min
+| target_type = Friendly
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = You feel imbued with spiritual strength.
+| msg_cast_on_other =  has been filled with spiritual strength.
+| msg_wears_off = Your spiritual strength fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

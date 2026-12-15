@@ -1,0 +1,41 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Selo's Assonant Strain
+| spellicon = 5
+| description = A compelling song that surrounds up to 8 nearby creatures in magical bonds, slowing their attack speed and movement rate.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Bard]] - Level 54
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Movement Speed by 43% | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Decrease Attack Speed by 23% | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Hits up to 8 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Stringed | Stringed]]
+
+| mana = 0
+| range = 0
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 0.00
+| duration = 12 Sec
+| target_type = PB AE
+| spell_type = Detrimental
+| resist = Magic
+
+| msg_cast_on_you = Silver strands of music bind you.
+| msg_cast_on_other =  is bound by silver strands of music.
+| msg_wears_off = The strands fade.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

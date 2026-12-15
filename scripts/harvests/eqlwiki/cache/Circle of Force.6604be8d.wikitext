@@ -13,6 +13,7 @@ This is a '''recommended''' quad-kiting spell for Wizards, replacing [[Column of
 | slots = 
 
 {{SpellSlotRowSmart | 1 | Decrease Hitpoints by 193 (L31) to 216 (L39) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Hits up to 4 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Evocation | Evocation]]
 

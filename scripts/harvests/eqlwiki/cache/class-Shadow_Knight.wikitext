@@ -949,7 +949,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Disempowering
 |targ=PB AE
 |mana=40
-|effects=1: Decrease Strength by 9 (L9) to 15 (L20)
+|effects=1: Decrease Strength by 9 (L9) to 15 (L20)<br>2: Hits up to 8 targets
 |duration=4 Min
 |school=Alteration
 |location=Vendor
@@ -1429,7 +1429,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Poison DoT
 |targ=Single
 |mana=172
-|effects=1: Decrease Hitpoints by 56 (L41) to 65 (L50) per tick
+|effects=1: Decrease Hitpoints by 56 (L41) to 68 (L53) per tick
 |duration=36 Sec
 |school=Alteration
 |location=Vendor
@@ -1552,7 +1552,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=133
-|effects=1: Decrease Hitpoints by 91 (L26) to 104 (L33)
+|effects=1: Decrease Hitpoints by 91 (L26) to 104 (L33)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1736,11 +1736,362 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Power Tap
 |targ=Single
 |mana=75
-|effects=1: Decrease AC by 12
+|effects=1: Decrease AC by 12 (L50) to 14 (L55)
 |duration=10 Min
 |school=Alteration
 |location=Vendor
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Malignant Dead
+|kind=Sum: Undead
+|targ=Self
+|mana=390
+|effects=1: Summons a Skeleton Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Rest the Dead
+|kind=Calm
+|targ=Undead
+|mana=75
+|effects=1: Reduce Aggro Radius (up to L50)<br>2: Assist Radius (up to L50)<br>3: Add Hate (Aggro)<br>4: Memory Blur · 1% chance
+|duration=3 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Summon Companion
+|kind=Pet
+|targ=Self
+|mana=50
+|effects=1: Call Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Boil Blood
+|kind=Fire DoT
+|targ=Single
+|mana=136
+|effects=1: Decrease Hitpoints by 67 per tick
+|duration=42 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Banshee Aura
+|kind=Damage Shield
+|targ=Self
+|mana=60
+|effects=1: Increase Damage Shield by 8 (L15) to 12 (L36)
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Panic the Dead
+|kind=Fear
+|targ=Undead
+|mana=50
+|effects=1: Fear (up to L52)
+|duration=54 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Bobbing Corpse
+|kind=Levitate
+|targ=Self
+|mana=100
+|effects=1: Enduring Breath (Water Breathing)<br>2: Levitate<br>3: Increase Poison Resist by 40
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Expel Undead
+|kind=Undead DD
+|targ=Undead
+|mana=93
+|effects=1: Decrease Hitpoints by 299 (L33) to 333 (L45)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shroud of Undeath
+|kind=Utility Beneficial
+|targ=Self
+|mana=100
+|effects=1: Procs Shroud of Death Strike<br>2: 100% chance · Icebone Skeletal Form
+|duration=Permanent
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Steelskin
+|kind=Rune
+|targ=Self
+|mana=149
+|effects=1: Increase Stoneskin by 168 (L30) to 230 (L41)
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Vampiric Curse
+|kind=Duration Tap
+|targ=Single
+|mana=144
+|effects=1: Decrease Hitpoints by 21 per tick<br>2: Reference model: returns 100% of spell damage as HP, capped at 74 per damage event
+|duration=54 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Cackling Bones
+|kind=Sum: Undead
+|targ=Self
+|mana=450
+|effects=1: Summons a Skeleton Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Nullify Magic
+|kind=Dispel
+|targ=Single
+|mana=50
+|effects=1: Dispel (4)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Cascading Darkness
+|kind=Snare DoT
+|targ=Single
+|mana=300
+|effects=1: Decrease Hitpoints by 72 per tick<br>2: Decrease Movement Speed by 60%
+|duration=1 Min 36 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Diamondskin
+|kind=Rune
+|targ=Self
+|mana=236
+|effects=1: Increase Stoneskin by 305 (L40) to 394 (L50)
+|duration=90 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Asystole
+|kind=Disease DoT
+|targ=Single
+|mana=98
+|effects=1: Increase Disease Counter by 4<br>2: Decrease Strength by 40<br>3: Decrease AC by 15<br>4: Decrease Hitpoints by 62 per tick
+|duration=42 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Augment Death
+|kind=Pet Haste
+|targ=Pet
+|mana=200
+|effects=1: Increase Strength by 37 (L35) to 45 (L50)<br>2: Increase Attack Speed by 45% (L35) to 55% (L45)<br>3: Increase AC by 8 (L35) to 10 (L50)
+|duration=60 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Drain Soul
+|kind=Lifetap
+|targ=Lifetap
+|mana=248
+|effects=1: Decrease Hitpoints by 394 (L48) to 406 (L52)
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

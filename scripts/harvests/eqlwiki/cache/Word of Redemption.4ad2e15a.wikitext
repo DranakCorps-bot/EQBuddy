@@ -2,7 +2,7 @@
 
 | spellname = Word of Redemption
 | spellicon = J
-| description = Mends the wounds of everyone in your group, healing between 7500 and @1 hit points.
+| description = Mends the wounds of everyone in your group, healing between 2500 and @1 hit points.
 
 | classes = 
 
@@ -10,7 +10,7 @@
 
 | slots = 
 
-{{SpellSlotRow | 1 | Increase Hitpoints by 10000 }}
+{{SpellSlotRow | 1 | Increase Hitpoints by 2500 }}
 
 | skill = [[Skill Alteration | Alteration]]
 

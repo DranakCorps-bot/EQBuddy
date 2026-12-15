@@ -1,0 +1,42 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Purifying Chorus
+| spellicon = 149
+| description = A mystic tune that offers protection from poison, disease, and magic to all nearby allies.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Bard]] - Level 56
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase Magic Resist by 42 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Increase Poison Resist by 42 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Increase Disease Resist by 42 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 4 | Increase AC by 1 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Percussion | Percussion]]
+
+| mana = 0
+| range = 0
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 0.00
+| duration = 12 Sec
+| target_type = AE Bard
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = You feel an aura of vigorous protection surrounding you.
+| msg_cast_on_other = 
+| msg_wears_off = The purifying chorus fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

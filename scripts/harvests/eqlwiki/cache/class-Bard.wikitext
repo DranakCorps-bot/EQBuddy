@@ -149,7 +149,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Armor Class
 |targ=Group
 |mana=0
-|effects=1: Increase AC by 1 (L1) to 4 (L50)<br>2: Increase Strength by 5 (L1) to 17 (L50)<br>3: Increase DEX by 5 (L1) to 17 (L50)
+|effects=1: Increase AC by 1 (L1) to 4 (L55)<br>2: Increase Strength by 5 (L1) to 18 (L55)<br>3: Increase DEX by 5 (L1) to 18 (L55)
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Autogranted<br>Vendor
@@ -177,7 +177,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DoT
 |targ=PB AE
 |mana=0
-|effects=1: Decrease Hitpoints by 2 (L2) to 14 (L50) per tick
+|effects=1: Decrease Hitpoints by 2 (L2) to 15 (L55) per tick<br>2: Hits up to 8 targets
 |duration=12 Sec
 |school=Stringed Instruments
 |location=Autogranted<br>Vendor
@@ -261,7 +261,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Health
 |targ=Group
 |mana=0
-|effects=1: Increase Hitpoints by 2 (L6) to 9 (L50) per tick
+|effects=1: Increase Hitpoints by 2 (L6) to 10 (L55) per tick
 |duration=12 Sec
 |school=Stringed Instruments
 |location=Autogranted<br>Vendor
@@ -289,7 +289,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Haste
 |targ=Self
 |mana=0
-|effects=1: Increase Attack Speed by 16% (L7) to 25% (L40)<br>2: Increase AC by 2 (L7) to 7 (L50)<br>3: Increase Strength by 8 (L7) to 30 (L50)
+|effects=1: Increase Attack Speed by 16% (L7) to 25% (L40)<br>2: Increase AC by 2 (L7) to 8 (L55)<br>3: Increase Strength by 8 (L7) to 32 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Autogranted<br>Vendor
@@ -345,7 +345,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Resist Buff
 |targ=Group
 |mana=0
-|effects=1: Increase Magic Resist by 9 (L9) to 30 (L50)<br>2: Increase Cold Resist by 9 (L9) to 30 (L50)<br>3: Increase Fire Resist by 9 (L9) to 30 (L50)<br>4: Increase AC by 1 (L9) to 4 (L50)
+|effects=1: Increase Magic Resist by 9 (L9) to 32 (L55)<br>2: Increase Cold Resist by 9 (L9) to 32 (L55)<br>3: Increase Fire Resist by 9 (L9) to 32 (L55)<br>4: Increase AC by 1 (L9) to 4 (L55)
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Autogranted<br>Vendor
@@ -387,7 +387,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Haste
 |targ=Group
 |mana=0
-|effects=1: Increase Attack Speed by 10%<br>2: Increase Strength by 10 (L10) to 30 (L50)
+|effects=1: Increase Attack Speed by 10%<br>2: Increase Strength by 10 (L10) to 32 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Autogranted<br>Vendor
@@ -415,7 +415,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Alliance
 |targ=Single
 |mana=0
-|effects=1: Increase Faction by 120 (L11) to 510 (L50)
+|effects=1: Increase Faction by 120 (L11) to 560 (L55)
 |duration=12 Sec
 |school=Wind Instruments
 |location=Vendor
@@ -443,7 +443,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Single
 |mana=0
-|effects=1: Decrease Hitpoints by 7 (L12) to 26 (L50)
+|effects=1: Decrease Hitpoints by 7 (L12) to 28 (L55)
 |duration=Instant
 |school=Singing
 |location=Autogranted<br>Vendor
@@ -471,7 +471,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Resist Buff
 |targ=Group
 |mana=0
-|effects=1: Increase Magic Resist by 11 (L13) to 30 (L50)<br>2: Increase Poison Resist by 11 (L13) to 30 (L50)<br>3: Increase Disease Resist by 11 (L13) to 30 (L50)<br>4: Increase AC by 2 (L13) to 4 (L50)
+|effects=1: Increase Magic Resist by 11 (L13) to 32 (L55)<br>2: Increase Poison Resist by 11 (L13) to 32 (L55)<br>3: Increase Disease Resist by 11 (L13) to 32 (L55)<br>4: Increase AC by 2 (L13) to 4 (L55)
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Autogranted<br>Vendor
@@ -566,7 +566,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Resist Buff
 |targ=Group
 |mana=0
-|effects=1: Increase AC by 3 (L17) to 7 (L50)<br>2: Increase Magic Resist by 13 (L17) to 30 (L50)
+|effects=1: Increase AC by 3 (L17) to 8 (L55)<br>2: Increase Magic Resist by 13 (L17) to 32 (L55)
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Vendor
@@ -594,7 +594,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DoT
 |targ=PB AE
 |mana=0
-|effects=1: Decrease Hitpoints by 8 (L18) to 16 (L50) per tick<br>2: Decrease AC by 4 (L18) to 12 (L50)
+|effects=1: Decrease Hitpoints by 8 (L18) to 17 (L55) per tick<br>2: Decrease AC by 4 (L18) to 14 (L55)<br>3: Hits up to 8 targets
 |duration=12 Sec
 |school=Brass Instruments
 |location=Autogranted<br>Vendor
@@ -661,7 +661,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=PB AE
 |mana=0
-|effects=1: Decrease Attack Speed by 15% (L20) to 30% (L50)<br>2: Decrease AC by 3 (L20) to 7 (L50)
+|effects=1: Decrease Attack Speed by 15% (L20) to 32% (L55)<br>2: Decrease AC by 3 (L20) to 8 (L55)<br>3: Hits up to 8 targets
 |duration=12 Sec
 |school=Singing
 |location=Autogranted<br>Vendor
@@ -745,7 +745,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=Single
 |mana=0
-|effects=1: Decrease Movement Speed by 53% (L23) to 80% (L50)<br>2: Decrease Attack Speed by 16% (L23) to 30% (L50)
+|effects=1: Decrease Movement Speed by 53% (L23) to 85% (L55)<br>2: Decrease Attack Speed by 16% (L23) to 32% (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -801,7 +801,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Damage Shield
 |targ=Group
 |mana=0
-|effects=1: Increase Damage Shield by 5 (L25) to 9 (L50)<br>2: Increase Cold Resist by 35 (L25) to 60 (L50)<br>3: Infravision<br>4: Increase AC by 2 (L25) to 4 (L50)
+|effects=1: Increase Damage Shield by 5 (L25) to 10 (L55)<br>2: Increase Cold Resist by 35 (L25) to 65 (L55)<br>3: Infravision<br>4: Increase AC by 2 (L25) to 4 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor, Erudin
@@ -829,7 +829,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fear
 |targ=PB AE
 |mana=0
-|effects=1: Fear (up to L52)
+|effects=1: Fear (up to L52)<br>2: Hits up to 8 targets
 |duration=12 Sec
 |school=Brass Instruments
 |location=Vendor
@@ -857,7 +857,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Charm
 |targ=Single
 |mana=0
-|effects=1: Charm (up to L37)<br>2: Decrease Magic Resist by 4 (L27) to 7 (L50)
+|effects=1: Charm (up to L37)<br>2: Decrease Magic Resist by 4 (L27) to 7 (L55)
 |duration=18 Sec
 |school=Wind Instruments
 |location=Vendor
@@ -885,7 +885,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Enthrall
 |targ=Single
 |mana=0
-|effects=1: Mesmerize (up to L45)<br>2: Decrease Magic Resist by 5 (L28) to 9 (L50)
+|effects=1: Mesmerize (up to L45)<br>2: Decrease Magic Resist by 5 (L28) to 10 (L55)
 |duration=18 Sec
 |school=Wind Instruments
 |location=Vendor
@@ -913,7 +913,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Damage Shield
 |targ=Group
 |mana=0
-|effects=1: Increase Damage Shield by 5 (L29) to 9 (L50)<br>2: Increase Disease Resist by 39 (L29) to 60 (L50)<br>3: Increase AC by 3 (L29) to 4 (L50)
+|effects=1: Increase Damage Shield by 5 (L29) to 10 (L55)<br>2: Increase Disease Resist by 39 (L29) to 65 (L55)<br>3: Increase AC by 3 (L29) to 4 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -941,7 +941,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Utility Beneficial
 |targ=Self
 |mana=0
-|effects=1: Increase Amplify Song Effects by 7 (L30) to 10 (L50)<br>2: Suppress · mode 4 · Amplification (#118)
+|effects=1: Increase Amplify Song Effects by 7 (L30) to 11 (L55)<br>2: Suppress · mode 4 · Amplification (#118)
 |duration=30 Sec
 |school=Singing
 |location=Vendor
@@ -952,7 +952,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DoT
 |targ=Single
 |mana=0
-|effects=1: Decrease Hitpoints by 11 (L30) to 17 (L50) per tick<br>2: 100% chance · Chant of Magic
+|effects=1: Decrease Hitpoints by 11 (L30) to 19 (L55) per tick<br>2: 100% chance · Chant of Magic
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Vendor
@@ -1036,7 +1036,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Damage Shield
 |targ=Group
 |mana=0
-|effects=1: Increase Damage Shield by 6 (L33) to 9 (L50)<br>2: Increase Fire Resist by 43 (L33) to 60 (L50)<br>3: Ultravision<br>4: Increase AC by 3 (L33) to 4 (L50)
+|effects=1: Increase Damage Shield by 6 (L33) to 10 (L55)<br>2: Increase Fire Resist by 43 (L33) to 65 (L55)<br>3: Ultravision<br>4: Increase AC by 3 (L33) to 4 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -1103,7 +1103,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Mana Drain
 |targ=PB AE
 |mana=0
-|effects=1: Decrease Mana by 22 (L35) to 30 (L50)
+|effects=1: Decrease Mana by 22 (L35) to 32 (L55)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Brass Instruments
 |location=Vendor
@@ -1131,7 +1131,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Haste
 |targ=Group
 |mana=0
-|effects=1: Increase Attack Speed by 20%<br>2: Increase AGI by 23 (L36) to 30 (L50)<br>3: Increase AC by 4 (L36) to 6 (L50)
+|effects=1: Increase Attack Speed by 20%<br>2: Increase AGI by 23 (L36) to 32 (L55)<br>3: Increase AC by 4 (L36) to 7 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -1159,7 +1159,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Damage Shield
 |targ=Group
 |mana=0
-|effects=1: Increase Damage Shield by 7 (L37) to 9 (L50)<br>2: Increase Poison Resist by 47 (L37) to 60 (L50)<br>3: Increase AC by 3 (L37) to 4 (L50)
+|effects=1: Increase Damage Shield by 7 (L37) to 10 (L55)<br>2: Increase Poison Resist by 47 (L37) to 65 (L55)<br>3: Increase AC by 3 (L37) to 4 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -1187,7 +1187,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DoT
 |targ=Single
 |mana=0
-|effects=1: Decrease Hitpoints by 20 (L38) to 26 (L50) per tick<br>2: 100% chance · Chant of Flame
+|effects=1: Decrease Hitpoints by 20 (L38) to 28 (L55) per tick<br>2: 100% chance · Chant of Flame
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Vendor
@@ -1226,7 +1226,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Charm
 |targ=Single
 |mana=60
-|effects=1: Charm (up to L51)<br>2: Decrease Magic Resist by 5 (L39) to 7 (L50)
+|effects=1: Charm (up to L51)<br>2: Decrease Magic Resist by 5 (L39) to 7 (L55)
 |duration=1 Min
 |school=Wind Instruments
 |location=
@@ -1254,7 +1254,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Enthrall
 |targ=Single
 |mana=0
-|effects=1: Mesmerize (up to L53)<br>2: Decrease Magic Resist by 7 (L40) to 9 (L50)
+|effects=1: Mesmerize (up to L53)<br>2: Decrease Magic Resist by 7 (L40) to 10 (L55)
 |duration=18 Sec
 |school=Wind Instruments
 |location=Vendor
@@ -1293,7 +1293,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Resist Buff
 |targ=Group
 |mana=0
-|effects=1: Increase Magic Resist by 51 (L41) to 60 (L50)<br>2: Increase SS by 15<br>3: Increase Hitpoints by 5 per tick<br>4: Increase AC by 3 (L41) to 4 (L50)
+|effects=1: Increase Magic Resist by 51 (L41) to 65 (L55)<br>2: Increase SS by 15<br>3: Increase Hitpoints by 5 per tick<br>4: Increase AC by 3 (L41) to 4 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -1321,7 +1321,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Haste
 |targ=Group
 |mana=0
-|effects=1: Increase Attack Speed by 18% (L42) to 20% (L50)<br>2: Increase Strength by 15 (L42) to 17 (L50)<br>3: Increase AC by 5 (L42) to 6 (L50)
+|effects=1: Increase Attack Speed by 18% (L42) to 21% (L55)<br>2: Increase Strength by 15 (L42) to 19 (L55)<br>3: Increase AC by 5 (L42) to 7 (L55)
 |duration=12 Sec
 |school=Brass Instruments
 |location=Vendor
@@ -1332,7 +1332,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Disease DoT
 |targ=Single
 |mana=0
-|effects=1: Decrease Hitpoints by 22 (L42) to 26 (L50) per tick<br>2: 100% chance · Chant of Plague
+|effects=1: Decrease Hitpoints by 22 (L42) to 28 (L55) per tick<br>2: 100% chance · Chant of Plague
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Vendor
@@ -1360,7 +1360,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=800
-|effects=1: Decrease Hitpoints by 315
+|effects=1: Decrease Hitpoints by 315<br>2: 100% chance · Denon's Desperate Echo<br>3: Hits up to 5 targets
 |duration=Instant
 |school=Singing
 |location=Vendor
@@ -1388,7 +1388,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Wisdom/Intelligence
 |targ=Group
 |mana=0
-|effects=1: Increase INT by 12 (L44) to 13 (L50)<br>2: Increase WIS by 12 (L44) to 13 (L50)
+|effects=1: Increase INT by 12 (L44) to 14 (L55)<br>2: Increase WIS by 12 (L44) to 14 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -1427,7 +1427,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Haste
 |targ=Self
 |mana=0
-|effects=1: Increase Attack Speed by 48% (L45) to 50% (L47)<br>2: Increase Strength by 13 (L45) to 14 (L50)<br>3: Increase ATK by 13 (L45) to 14 (L50)
+|effects=1: Increase Attack Speed by 48% (L45) to 50% (L47)<br>2: Increase Strength by 13 (L45) to 15 (L55)<br>3: Increase ATK by 13 (L45) to 15 (L55)
 |duration=12 Sec
 |school=Singing
 |location=Vendor
@@ -1466,7 +1466,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Cold DoT
 |targ=Single
 |mana=0
-|effects=1: Decrease Hitpoints by 24 (L46) to 26 (L50) per tick<br>2: 100% chance · Chant of Frost
+|effects=1: Decrease Hitpoints by 24 (L46) to 28 (L55) per tick<br>2: 100% chance · Chant of Frost
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Vendor
@@ -1494,7 +1494,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Utility Beneficial
 |targ=Group
 |mana=0
-|effects=1: Increase Strength by 10<br>2: Increase SS by 10<br>3: Increase Hitpoints by 6 (L47) to 7 (L50) per tick
+|effects=1: Increase Strength by 10<br>2: Increase SS by 10<br>3: Increase Hitpoints by 6 (L47) to 7 (L55) per tick
 |duration=12 Sec
 |school=Stringed Instruments
 |location=Vendor
@@ -1522,7 +1522,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=PB AE
 |mana=0
-|effects=1: Decrease Hitpoints by 26 (L48) to 27 (L50) per tick<br>2: Decrease Attack Speed by 17%
+|effects=1: Decrease Hitpoints by 26 (L48) to 29 (L55) per tick<br>2: Decrease Attack Speed by 17% (L48) to 18% (L55)<br>3: Hits up to 8 targets
 |duration=12 Sec
 |school=Stringed Instruments
 |location=Vendor
@@ -1600,7 +1600,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Poison DoT
 |targ=Single
 |mana=0
-|effects=1: Decrease Hitpoints by 26 per tick<br>2: 100% chance · Chant of Venom
+|effects=1: Decrease Hitpoints by 26 (L50) to 28 (L55) per tick<br>2: 100% chance · Chant of Venom
 |duration=12 Sec
 |school=Percussion Instruments
 |location=Vendor
@@ -1616,6 +1616,517 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Singing
 |location=Vendor
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Largo's Assonant Binding
+|kind=Slow
+|targ=Single
+|mana=0
+|effects=1: Decrease Attack Speed by 30% (L51) to 32% (L55)<br>2: Decrease Movement Speed by 52% (L51) to 56% (L55)<br>3: Decrease AGI by 45 (L51) to 47 (L55)<br>4: Decrease AC by 13 (L51) to 14 (L55)
+|duration=12 Sec
+|school=Singing
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Selo's Song of Travel
+|kind=Movement
+|targ=Group
+|mana=0
+|effects=1: Increase Movement Speed by 65%<br>2: Invisibility<br>3: See Invisible<br>4: Levitate
+|duration=12 Sec
+|school=Percussion Instruments
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Aria of Innocence
+|kind=Cure
+|targ=Friendly
+|mana=0
+|effects=1: Cure Curse: 2 counters
+|duration=Instant
+|school=Wind Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Battlecry of the Vah Shir
+|kind=Haste
+|targ=Group
+|mana=0
+|effects=1: Increase AttackSpeedMax by 15
+|duration=18 Sec
+|school=Brass Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Nillipus' March of the Wee
+|kind=Rune
+|targ=Group
+|mana=0
+|effects=1: Increase AC by 8<br>2: Increase AGI by 18<br>3: Increase Stoneskin by 12
+|duration=12 Sec
+|school=Percussion Instruments
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Rizlona's Fire
+|kind=Spell Focus
+|targ=Group
+|mana=0
+|effects=1: Focus — Spell Dmg: +1% to +15%<br>2: Only damage & healing spells<br>3: Instant spells only<br>4: Detrimental spells only<br>5: Not Targeted AE spells<br>6: Not PB AE spells<br>7: Not Uber Giants spells<br>8: Not Uber Dragons spells<br>9: Only spells up to L60 (fades 5%/level above)<br>10: Excludes weapon procs
+|duration=12 Sec
+|school=Singing
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Song of Dawn
+|kind=Enthrall
+|targ=Single
+|mana=0
+|effects=1: Decrease Hate by 181 (L53) to 182 (L55)
+|duration=Instant
+|school=Wind Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Song of Twilight
+|kind=Enthrall
+|targ=Single
+|mana=0
+|effects=1: Mesmerize (up to L55)<br>2: Decrease Magic Resist by 14
+|duration=18 Sec
+|school=Wind Instruments
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Elemental Chorus
+|kind=Resist Buff
+|targ=AE Bard
+|mana=0
+|effects=1: Increase Magic Resist by 42<br>2: Increase Cold Resist by 42<br>3: Increase Fire Resist by 42<br>4: Increase AC by 1
+|duration=12 Sec
+|school=Percussion Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Selo's Assonant Strain
+|kind=Slow
+|targ=PB AE
+|mana=0
+|effects=1: Decrease Movement Speed by 43%<br>2: Decrease Attack Speed by 23%<br>3: Hits up to 8 targets
+|duration=12 Sec
+|school=Stringed Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vilia's Chorus of Celerity
+|kind=Haste
+|targ=Group
+|mana=0
+|effects=1: Increase Attack Speed by 45%
+|duration=12 Sec
+|school=Singing
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Brusco's Bombastic Bellow
+|kind=Magic DD
+|targ=Single
+|mana=0
+|effects=1: Stun: 8s (up to L55)<br>2: Decrease Hitpoints by 222
+|duration=Instant
+|school=Singing
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Cantata of Replenishment
+|kind=Health/Mana
+|targ=Group
+|mana=0
+|effects=1: Increase Hitpoints by 11 per tick<br>2: Increase Mana by 10 per tick<br>3: Increase Endurance by 4
+|duration=12 Sec
+|school=Stringed Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Occlusion of Sound
+|kind=Resist Debuffs
+|targ=Single
+|mana=0
+|effects=1: Decrease Cold Resist by 10<br>2: Decrease Fire Resist by 10<br>3: Decrease Magic Resist by 10
+|duration=12 Sec
+|school=Percussion Instruments
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Purifying Chorus
+|kind=Resist Buff
+|targ=AE Bard
+|mana=0
+|effects=1: Increase Magic Resist by 42<br>2: Increase Poison Resist by 42<br>3: Increase Disease Resist by 42<br>4: Increase AC by 1
+|duration=12 Sec
+|school=Percussion Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Song of Highsun
+|kind=Shadowstep
+|targ=Single
+|mana=0
+|effects=1: Dispel (9)<br>2: Stun: 1s (up to L55)<br>3: Shadow Step
+|duration=Instant
+|school=Wind Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Song of Midnight
+|kind=Fear
+|targ=PB AE
+|mana=0
+|effects=1: Fear (up to L52)<br>2: Decrease Hitpoints by 7 per tick<br>3: Increase Movement Speed by 45%<br>4: Hits up to 8 targets
+|duration=12 Sec
+|school=Brass Instruments
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Cassindra's Insipid Ditty
+|kind=Mana Drain
+|targ=Single
+|mana=0
+|effects=1: Decrease Mana by 14 per tick<br>2: Decrease INT by 14<br>3: Decrease WIS by 14
+|duration=12 Sec
+|school=Stringed Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=McVaxius' Rousing Rondo
+|kind=Damage Shield
+|targ=Group
+|mana=0
+|effects=1: Increase Attack Speed by 19%<br>2: Increase Strength by 19<br>3: Increase ATK by 11<br>4: Increase Damage Shield by 8
+|duration=12 Sec
+|school=Brass Instruments
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Chorus of Replenishment
+|kind=Health/Mana
+|targ=AE Bard
+|mana=0
+|effects=1: Increase Hitpoints by 11 per tick<br>2: Increase Mana by 10 per tick
+|duration=12 Sec
+|school=Stringed Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Dreams of Ayonae
+|kind=Enthrall
+|targ=Single
+|mana=0
+|effects=1: Mesmerize (up to L57)<br>2: Memory Blur · 30% chance
+|duration=18 Sec
+|school=Wind Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Jonthan's Inspiration
+|kind=Haste
+|targ=Self
+|mana=0
+|effects=1: Increase Attack Speed by 58%<br>2: Increase Strength by 16<br>3: Increase ATK by 13
+|duration=12 Sec
+|school=Singing
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Niv's Harmonic
+|kind=Armor Class
+|targ=Group
+|mana=0
+|effects=1: Increase SS by 10<br>2: Increase AC by 20
+|duration=12 Sec
+|school=Singing
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Denon's Bereavement
+|kind=Poison DoT
+|targ=PB AE
+|mana=0
+|effects=1: Increase Poison Counter by 4<br>2: Decrease Hitpoints by 30 per tick<br>3: Stun: 0.5s (up to L55)<br>4: Decrease Magic Resist by 15<br>5: Hits up to 8 targets
+|duration=12 Sec
+|school=Stringed Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Solon's Charismatic Concord
+|kind=Charisma
+|targ=Group
+|mana=0
+|effects=1: Increase CHA by 45
+|duration=12 Sec
+|school=Singing
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Angstlich's Assonance
+|kind=Magic DoT
+|targ=Single
+|mana=0
+|effects=1: Decrease Attack Speed by 28%<br>2: Decrease Hitpoints by 23 per tick
+|duration=1 Min
+|school=Brass Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Composition of Ervaj
+|kind=Haste
+|targ=Group
+|mana=0
+|effects=1: Increase Attack Speed by 10%<br>2: Increase AC by 7
+|duration=12 Sec
+|school=Brass Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ervaj's Lost Composition
+|kind=Mana Drain
+|targ=Single
+|mana=0
+|effects=1: Decrease Mana by 220
+|duration=Instant
+|school=Brass Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Fufil's Diminishing Dirge
+|kind=Magic DoT
+|targ=Single
+|mana=0
+|effects=1: Decrease Hitpoints by 37 per tick<br>2: Decrease Magic Resist by 15
+|duration=12 Sec
+|school=Percussion Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Kazumi's Note of Preservation
+|kind=Invulnerability
+|targ=Group
+|mana=0
+|effects=1: Invulnerability
+|duration=12 Sec
+|school=Wind Instruments
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Warsong of the Vah Shir
+|kind=Haste
+|targ=Group
+|mana=0
+|effects=1: Increase AttackSpeedMax by 25
+|duration=18 Sec
+|school=Brass Instruments
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

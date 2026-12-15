@@ -15,7 +15,7 @@
 
 | slots =
 
-{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 56 (L41) to 65 (L50) per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 56 (L41) to 68 (L53) per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Alteration | Alteration]]
 

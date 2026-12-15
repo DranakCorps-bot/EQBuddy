@@ -1,0 +1,44 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Greater Familiar
+| spellicon = 125
+| description = Summons a drake familiar that grants you increased resistances and the ability to perceive normally invisible creatures. This spell will also increase mana regeneration,  mana pool, and reduce fizzle rates.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Wizard]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | 100% chance · Summon Greater Familiar | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Increase All Resists by 25 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Increase Fizzle Rate by 8 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 4 | See Invisible | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 5 | Increase Max Mana by 150 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 6 | Increase Mana by 4 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Conjuration | Conjuration]]
+
+| mana = 650
+| range = 0
+| casting_time = 14.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = Instant
+| target_type = Self
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = You summon forth a greater familiar.
+| msg_cast_on_other =  summons forth a greater familiar.
+| msg_wears_off = Your familiar departs.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

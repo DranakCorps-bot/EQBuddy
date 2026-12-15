@@ -1,0 +1,41 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Blessing of Aegolism
+| spellicon = 132
+| description = Cloaks your group in an aura of protection, granting them increased hit points and armor class for 150 Min.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Cleric]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase Max Hitpoints by 1,150 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Increase Hitpoints by 1,150 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Increase AC by 50 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Abjuration | Abjuration]]
+
+| mana = 2000
+| range = 100
+| casting_time = 24.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = 150 Min
+| target_type = Group
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = You are filled with the power of Aegolism.
+| msg_cast_on_other = 's eye gleams with the power of Aegolism.
+| msg_wears_off = Your aegolism fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

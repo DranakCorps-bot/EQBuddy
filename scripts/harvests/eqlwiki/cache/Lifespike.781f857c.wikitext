@@ -8,7 +8,7 @@
 | classes = 
 
 * [[Necromancer]] - Level 3 (Autogranted)
-* [[Shadow Knight]] - Level 8
+* [[Shadow Knight]] - Level 5
 
 | items_with_effect = 
 

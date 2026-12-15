@@ -10,7 +10,7 @@
 | classes = 
 
 
-* [[Shaman]] - Level 50+
+* [[Shaman]] - Level 58+
 | slots = 
 
 {{SpellSlotRow | 1 | Increase Current Hit Points by 300 per Tick }}

@@ -1,0 +1,107 @@
+{{Kunark Era}}
+
+Tomar's Terrorfields is a zone in EverQuest Legends.
+
+{|
+|rowspan="6" valign="top" width="160"| <div style='float:left;'>__TOC__</div>
+|valign="top"|
+{| class="zoneTopTable"
+! ''' Level of Monsters: '''
+| 23-38
+|-
+! ''' Types of Monsters: '''
+|Drachnid, Drixie, Drolvarg, Froglok, Giants, Lamprey
+|-
+! ''' Notable NPCs: '''
+|[[Nadia Starfeast]], [[Packleader Tomar]], [[Red Eye Jack]], 
+|-
+! ''' Common Loot: '''
+| @@COMMON_LOOT@@
+|-
+! ''' Unique Items: '''
+| @@UNIQUE_ITEMS@@
+|-
+! ''' Related Quests: '''
+|[[Sebilis and Veeshan%27s Peak Key Quest]], [[Enchanter Epic Quest]]
+|-
+! ''' Adjacent Zones: '''
+|[[Lake of Ill Omen]], [[Swamp of No Hope]], [[Dreadlands]]
+|-
+! ''' Name in /who: '''
+|Tomar's Terrorfields
+|-
+! ''' [[Zone Spawn Timer]]: '''
+| @@RESPAWN_TIME@@
+|-
+! ''' Succor/Evacuate: '''
+| @@SUCCOR@@
+|-
+! [[Recommended Levels and ZEM List|ZEM]] ''' Value:'''
+| @@ZEM@@
+|}
+|}
+
+== Map ==
+{|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
+|-
+|style="background:#f0f0ff;padding:10px;"|
+[[File:map_firionavie.jpg|right|border]]
+'''Tomar's Terrorfields'''
+* 1. Empty Ruins
+* 2. Empty Camp
+* 3. Ruins
+* 4. "Leech Field" - Ruins with leeches
+* 5. Drolvarg Camp
+* 6. Forest Giant Camp
+* 7. Empty Ruins
+* 8. Empty Ruins
+* 9. Drolvarg Ruins and Camp
+* 10. Underground Tunnel to Building 4 on Drolvarg Docks
+* 11. Drolvarg Docks
+* A. To Drolvarg Underground
+|}
+{|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
+|-
+|style="background:#f0f0ff;padding:10px;"|
+[[File:map_firionaviedocks.jpg|right|border]]
+'''Drolvarg - Docks'''
+* 1. 
+* 2. 
+* 3. 
+* 4. 
+* 5. 
+* 6. 
+* 7. 
+* 8. 
+* 9. 
+* 10. 
+* 11. 
+* 12. 
+* 13. 
+* 14. 
+* 15. 
+* 16. 
+* 17. [[Nadia Starfeast]], [[Packleader Tomar]]
+* 18. 
+* 19. 
+* 20. 
+* 21. 
+|}
+
+== Dangers ==
+
+?
+
+== Benefits ==
+
+?
+
+== Traveling To and From ==
+
+?
+
+== What's in this zone? ==
+
+{{Special:DynamicZoneList/Tomar's Terrorfields}}
+
+[[Category:Zones]]

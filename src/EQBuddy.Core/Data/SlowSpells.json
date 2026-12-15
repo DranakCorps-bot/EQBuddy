@@ -57,7 +57,7 @@
      "counterType": "",
      "counterMin": 0,
      "counterMax": 0,
-     "durationSeconds": 18.0
+     "durationSeconds": 12.0
     }
    ]
   },
@@ -284,6 +284,21 @@
    ]
   },
   {
+   "message": "You lose your fighting edge.",
+   "label": "Sha's Advantage",
+   "spells": [
+    {
+     "name": "Sha's Advantage",
+     "pctMin": 50,
+     "pctMax": 50,
+     "counterType": "Disease",
+     "counterMin": 16,
+     "counterMax": 16,
+     "durationSeconds": 210.0
+    }
+   ]
+  },
+  {
    "message": "You slow down.",
    "label": "Slow",
    "fadeOf": [
@@ -448,7 +463,7 @@
      "name": "Counteract Disease",
      "perCastMin": 8,
      "perCastMax": 8,
-     "classes": "Beastlord/Cleric/Druid/Necromancer/Shaman"
+     "classes": "Beastlord/Cleric/Druid/Necromancer/Paladin/Shaman"
     },
     {
      "name": "Cure Disease",

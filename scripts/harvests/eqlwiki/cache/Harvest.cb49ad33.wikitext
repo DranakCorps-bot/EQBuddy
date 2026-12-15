@@ -9,7 +9,7 @@
 | classes = * [[Wizard]] - Level 32
 | slots = 
 
-{{SpellSlotRowSmart | 1 | Increase Mana by 161 (L32) to 251 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Increase Mana by 161 (L32) to 276 (L55) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 2 | Stun for 10.0 seconds | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Alteration | Alteration]]

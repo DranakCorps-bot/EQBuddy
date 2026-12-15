@@ -15,6 +15,7 @@ No eligible class
 
 <ul>
 <li>{{:Grotesque Girdle}}</li>
+<li>{{:Froglok Bonecaster's Robe}}</li>
 </ul>
 
 | slots = 

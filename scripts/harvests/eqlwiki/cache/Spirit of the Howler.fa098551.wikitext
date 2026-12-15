@@ -21,7 +21,7 @@ Abilities Double Attack, Riposte, Shield
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 850
+| mana = 650
 | range =  
 | casting_time = 12.00
 | fizzle_time = 2.25

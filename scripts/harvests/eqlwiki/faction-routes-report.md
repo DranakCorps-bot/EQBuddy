@@ -5,19 +5,19 @@ nothing. **One engine reads `FactionRoutes.json`**: DRA-728 D2's cold-start arm 
 
 ## Coverage
 
-- Routes shipped: **54** (5 from the table only, 48 from a quest page only, 1 where both agree)
-- Faction amounts shipped: **183** (46 of them NEGATIVE — the costs are kept)
-- Quests refused: **586**
+- Routes shipped: **55** (5 from the table only, 49 from a quest page only, 1 where both agree)
+- Faction amounts shipped: **188** (46 of them NEGATIVE — the costs are kept)
+- Quests refused: **585**
 
 | Why refused | Quests |
 |---|---:|
-| direction-only facblock (no amount) | 478 |
+| direction-only facblock (no amount) | 475 |
 | several turn-in items, one faction block | 37 |
 | no turn-in item in the catalog | 35 |
-| several different faction blocks on one page | 33 |
+| several different faction blocks on one page | 35 |
 | the sources disagree | 3 |
 
-Facblock lines carrying an EDITOR's number beside a direction ("got better. (+5)"), refused as direction-only: **264**.
+Facblock lines carrying an EDITOR's number beside a direction ("got better. (+5)"), refused as direction-only: **263**.
 
 ## The survey floor — race-unlock factions with a numeric route
 
@@ -71,7 +71,7 @@ it this slice STOPS and escalates to Planner (DRA-728 plan §6 S1). The list is 
 
 ## Distinct-count telltale (trap 73)
 
-**13 distinct amounts across 183 shipped faction amounts.**
+**15 distinct amounts across 188 shipped faction amounts.**
 Faction amounts are NOT a per-row fact the way a level band is — +5 is the game's
 ordinary hand-in step, so most rows agreeing on it is the expected shape. The guard
 is that more than one value appears and that the named fixtures (Bottle of Red Wine,
@@ -92,6 +92,8 @@ Bandit Sashes' -20, Clurg's Revenge's -15) read back exactly (`FactionRoutesTest
 | +10 | 15 |
 | +15 | 8 |
 | +20 | 9 |
+| +25 | 4 |
+| +100 | 1 |
 
 ## Conflicts — refused, both readings shown, never averaged
 
@@ -241,7 +243,6 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Evil Research | page | direction-only facblock (no amount) |
 | Exotic Drinks | page | several different faction blocks on one page |
 | Experienced Courier | page | direction-only facblock (no amount) |
-| Explorer Survival Knives | page | direction-only facblock (no amount) |
 | Eye of Stormhammer | page | several different faction blocks on one page |
 | Fabian's Strings | page | several different faction blocks on one page |
 | Fang Tooth (quest) | page | no turn-in item in the catalog |
@@ -531,7 +532,7 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Respecialization | page | direction-only facblock (no amount) |
 | Ridossan's Spirit | page | direction-only facblock (no amount) |
 | Rod of Insidious Glamour Quest | page | several turn-in items, one faction block |
-| Rogue Epic Quest | page | direction-only facblock (no amount) |
+| Rogue Epic Quest | page | several different faction blocks on one page |
 | Rogue Errands | page | several different faction blocks on one page |
 | Rogue Redemption | page | direction-only facblock (no amount) |
 | Rogue Thurgadin Armor Quests | page | direction-only facblock (no amount) |
@@ -623,7 +624,7 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | The Lottery Ticket | page | direction-only facblock (no amount) |
 | The Mighty Snowfang Hero | page | direction-only facblock (no amount) |
 | The Mudtoes | page | direction-only facblock (no amount) |
-| The Mystic Cloak | page | direction-only facblock (no amount) |
+| The Mystic Cloak | page | several different faction blocks on one page |
 | The Nitrates and the Assassin | page | several different faction blocks on one page |
 | The Package | page | direction-only facblock (no amount) |
 | The Painting | page | no turn-in item in the catalog |

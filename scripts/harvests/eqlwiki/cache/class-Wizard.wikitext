@@ -229,7 +229,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Cold DD
 |targ=PB AE
 |mana=6
-|effects=1: Decrease Hitpoints by 14
+|effects=1: Decrease Hitpoints by 14<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted<br>Vendor
@@ -407,7 +407,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=PB AE
 |mana=47
-|effects=1: Decrease Hitpoints by 19 (L5) to 28 (L14)
+|effects=1: Decrease Hitpoints by 19 (L5) to 28 (L14)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted<br>Vendor
@@ -524,7 +524,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Cold DD
 |targ=Targeted AE
 |mana=39
-|effects=1: Decrease Hitpoints by 27 (L8) to 31 (L12)
+|effects=1: Decrease Hitpoints by 27 (L8) to 31 (L12)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -714,7 +714,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Cold DD
 |targ=Targeted AE
 |mana=100
-|effects=1: Decrease Hitpoints by 42 (L12) to 44 (L16)
+|effects=1: Decrease Hitpoints by 42 (L12) to 44 (L16)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -771,7 +771,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=85
-|effects=1: Decrease Hitpoints by 55 (L14) to 62 (L21)
+|effects=1: Decrease Hitpoints by 55 (L14) to 62 (L21)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted<br>Vendor
@@ -811,7 +811,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Targeted AE
 |mana=84
-|effects=1: Decrease Hitpoints by 66 (L15) to 76 (L20)
+|effects=1: Decrease Hitpoints by 66 (L15) to 76 (L20)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -951,7 +951,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Targeted AE
 |mana=150
-|effects=1: Decrease Hitpoints by 69 (L18) to 76 (L25)
+|effects=1: Decrease Hitpoints by 69 (L18) to 76 (L25)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted<br>Vendor
@@ -1268,7 +1268,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=123
-|effects=1: Decrease Hitpoints by 90 (L24) to 101 (L30)
+|effects=1: Decrease Hitpoints by 90 (L24) to 101 (L30)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1279,11 +1279,22 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Targeted AE
 |mana=130
-|effects=1: Decrease Hitpoints by 128 (L24) to 136 (L28)
+|effects=1: Decrease Hitpoints by 128 (L24) to 136 (L28)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
 |era={{Classic Short}}
+}}
+{{KhazamSpellRow
+|name=Combine Gate
+|kind=Kunark
+|targ=Self
+|mana=150
+|effects=1: Teleport target: dreadlands
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 {{KhazamSpellRow
 |name=Frost Shock
@@ -1413,7 +1424,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Single
 |mana=185
-|effects=1: Decrease Hitpoints by 430 (L26) to 550 (L50)
+|effects=1: Decrease Hitpoints by 430 (L26) to 575 (L55)
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1442,7 +1453,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Snare
 |targ=Targeted AE
 |mana=75
-|effects=1: Decrease Movement Speed by 55%
+|effects=1: Decrease Movement Speed by 55%<br>2: Hits up to 30 targets
 |duration=2 Min
 |school=Alteration
 |location=Vendor
@@ -1504,7 +1515,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=200
-|effects=1: Decrease Hitpoints by 111 (L28) to 118 (L35)
+|effects=1: Decrease Hitpoints by 111 (L28) to 118 (L35)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1594,7 +1605,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=175
-|effects=1: Decrease Hitpoints by 210 (L30) to 232 (L38)<br>2: Stun: 1s (up to L55)
+|effects=1: Decrease Hitpoints by 210 (L30) to 232 (L38)<br>2: Stun: 1s (up to L55)<br>3: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1622,7 +1633,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Targeted AE
 |mana=175
-|effects=1: Decrease Hitpoints by 193 (L31) to 216 (L39)
+|effects=1: Decrease Hitpoints by 193 (L31) to 216 (L39)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1673,7 +1684,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Mana Flow
 |targ=Self
 |mana=1
-|effects=1: Increase Mana by 161 (L32) to 251 (L50)<br>2: Stun: 5s
+|effects=1: Increase Mana by 161 (L32) to 276 (L55)<br>2: Stun: 5s
 |duration=Instant
 |school=Alteration
 |location=Vendor
@@ -1760,11 +1771,22 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
       <th>Era</th>
     </tr>
 {{KhazamSpellRow
+|name=Combine Portal
+|kind=Kunark
+|targ=Group
+|mana=300
+|effects=1: Teleport target: dreadlands
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
 |name=Ice Shock
 |kind=Cold DD
 |targ=Single
 |mana=150
-|effects=1: Decrease Hitpoints by 410 (L34) to 490 (L50)
+|effects=1: Decrease Hitpoints by 410 (L34) to 515 (L55)
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1803,7 +1825,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Root
 |targ=Single
 |mana=225
-|effects=1: Decrease Hitpoints by 295 (L35) to 325 (L50)<br>2: Root
+|effects=1: Decrease Hitpoints by 295 (L35) to 335 (L55)<br>2: Root
 |duration=24 Sec
 |school=Evocation
 |location=Vendor
@@ -1814,7 +1836,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=250
-|effects=1: Decrease Hitpoints by 162 (L35) to 172 (L45)<br>2: Stun: 1s (up to L55)
+|effects=1: Decrease Hitpoints by 162 (L35) to 172 (L45)<br>2: Stun: 1s (up to L55)<br>3: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1883,6 +1905,17 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |era={{Classic Short}}
 }}
 {{KhazamSpellRow
+|name=Tishan's Relocation
+|kind=Kunark
+|targ=Group
+|mana=300
+|effects=1: Teleport target: skyfire
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
 |name=Translocate: Greater Faydark
 |kind=Faydwer
 |targ=Single
@@ -1932,6 +1965,17 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Evocation
 |location=Vendor
 |era={{Classic Short}}
+}}
+{{KhazamSpellRow
+|name=Markar's Relocation
+|kind=Kunark
+|targ=Group
+|mana=300
+|effects=1: Teleport target: emeraldjungle
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 {{KhazamSpellRow
 |name=Translocate: Toxxulia
@@ -2005,6 +2049,17 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Divination
 |location=Vendor
 |era={{Classic Short}}
+}}
+{{KhazamSpellRow
+|name=Translocate: Combine
+|kind=Kunark
+|targ=Single
+|mana=225
+|effects=1: Teleport target: dreadlands
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>
@@ -2120,7 +2175,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Single
 |mana=200
-|effects=1: Decrease Hitpoints by 530 (L41) to 575 (L50)<br>2: Stun: 1s (up to L55)
+|effects=1: Decrease Hitpoints by 530 (L41) to 600 (L55)<br>2: Stun: 1s (up to L55)
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2244,7 +2299,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=337
-|effects=1: Decrease Hitpoints by 242 (L36) to 270 (L50)<br>2: Decrease Hit Points by 100
+|effects=1: Decrease Hitpoints by 242 (L36) to 280 (L55)<br>2: Decrease Hit Points by 100<br>3: Hits up to 4 targets
 |duration=Instant
 |school=Alteration
 |location=Vendor
@@ -2306,7 +2361,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Single
 |mana=202
-|effects=1: Decrease Hitpoints by 482 (L44) to 500 (L50)
+|effects=1: Decrease Hitpoints by 482 (L44) to 506 (L52)
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2368,7 +2423,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=PB AE
 |mana=875
-|effects=1: Decrease Hitpoints by 854
+|effects=1: Decrease Hitpoints by 854<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2498,7 +2553,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Cold DD
 |targ=Targeted AE
 |mana=500
-|effects=1: Decrease Hitpoints by 448<br>2: Stun: 1s (up to L55)
+|effects=1: Decrease Hitpoints by 448<br>2: Stun: 1s (up to L55)<br>3: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2594,6 +2649,737 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Alteration
 |location=Vendor
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Atol's Spectral Shackles
+|kind=Snare
+|targ=Targeted AE
+|mana=125
+|effects=1: Decrease Movement Speed by 60%<br>2: Hits up to 30 targets
+|duration=2 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Draught of Fire
+|kind=Fire DD
+|targ=Single
+|mana=176
+|effects=1: Decrease Hitpoints by 622
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Pillar of Frost
+|kind=Cold DD
+|targ=Targeted AE
+|mana=325
+|effects=1: Decrease Hitpoints by 755 (L51) to 775 (L55)<br>2: Hits up to 4 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tishan's Discord
+|kind=Stun DD
+|targ=Single
+|mana=130
+|effects=1: Stun: 5s (up to L55)<br>2: Decrease Hitpoints by 260
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Abscond
+|kind=Transport
+|targ=Self
+|mana=100
+|effects=1: Teleport target: same
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Frozen Harpoon
+|kind=Cold DD
+|targ=Single
+|mana=160
+|effects=1: Decrease Hitpoints by 680
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Lure of Frost
+|kind=Cold DD
+|targ=Single
+|mana=252
+|effects=1: Decrease Hitpoints by 692
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Manaskin
+|kind=Rune
+|targ=Self
+|mana=330
+|effects=1: Increase Stoneskin by 521 (L52) to 551 (L55)<br>2: Increase Mana by 1 per tick
+|duration=120 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tears of Druzzil
+|kind=Magic DD
+|targ=Rain
+|mana=338
+|effects=1: Decrease Hitpoints by 698<br>2: Rain: strikes in waves for 7.5s — up to 4 total hits, repeats on the same target
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Translocate: Group
+|kind=Transport
+|targ=Group
+|mana=600
+|effects=1: Teleport target: bind
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Annul Magic
+|kind=Dispel
+|targ=Single
+|mana=75
+|effects=1: Dispel (9)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Inferno of Al`Kabor
+|kind=Fire DD
+|targ=Targeted AE
+|mana=625
+|effects=1: Decrease Hitpoints by 750 (L53) to 770 (L55)<br>2: Hits up to 4 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Jyll's Static Pulse
+|kind=Magic DD
+|targ=PB AE
+|mana=285
+|effects=1: Decrease Hitpoints by 495<br>2: Stun: 1s (up to L55)<br>3: Hits up to 8 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Elemental Cloak
+|kind=Resist Buff
+|targ=Self
+|mana=125
+|effects=1: Increase Cold Resist by 45<br>2: Increase Fire Resist by 45
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Familiar
+|kind=Sum: Familiar
+|targ=Self
+|mana=525
+|effects=1: 100% chance · Summon Familiar<br>2: Increase All Resists by 20<br>3: Increase Fizzle Rate by 4<br>4: See Invisible<br>5: Increase Max Mana by 75<br>6: Increase Mana by 2 per tick
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Magi Ward
+|kind=Spell Guard
+|targ=Self
+|mana=30
+|effects=1: Increase SDR by 40<br>2: Decrease Mana by 2 per tick
+|duration=27 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Pillar of Lightning
+|kind=Magic DD
+|targ=Targeted AE
+|mana=344
+|effects=1: Decrease Hitpoints by 828 (L54) to 833 (L55)<br>2: Hits up to 4 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shield of the Magi
+|kind=Shielding
+|targ=Self
+|mana=300
+|effects=1: Increase Max Hitpoints by 232 (L54) to 235 (L55)<br>2: Increase AC by 24 (L54) to 25 (L55)<br>3: Increase Magic Resist by 22
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Thunderbolt
+|kind=Magic DD
+|targ=Targeted AE
+|mana=300
+|effects=1: Stun: 3s (up to L55)<br>2: Decrease Hitpoints by 600<br>3: Hits up to 5 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Voltaic Draught
+|kind=Magic DD
+|targ=Single
+|mana=176
+|effects=1: Decrease Hitpoints by 688
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Draught of Jiva
+|kind=Magic DD
+|targ=Single
+|mana=176
+|effects=1: Decrease Hitpoints by 622<br>2: Stun: 1s (up to L55)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Lure of Flame
+|kind=Fire DD
+|targ=Single
+|mana=320
+|effects=1: Decrease Hitpoints by 692
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Plainsight
+|kind=Vision
+|targ=Self
+|mana=100
+|effects=1: See Invisible<br>2: Ultravision
+|duration=Permanent
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tears of Solusek
+|kind=Fire DD
+|targ=Rain
+|mana=421
+|effects=1: Decrease Hitpoints by 896<br>2: Rain: strikes in waves for 7.5s — up to 4 total hits, repeats on the same target
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Decession
+|kind=Transport
+|targ=Group Member
+|mana=650
+|effects=1: Teleport target: same
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Jyll's Zephyr of Ice
+|kind=Cold DD
+|targ=PB AE
+|mana=313
+|effects=1: Decrease Hitpoints by 594<br>2: Hits up to 8 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Markar's Discord
+|kind=Stun DD
+|targ=Single
+|mana=300
+|effects=1: Stun: 8s (up to L55)<br>2: Decrease Hitpoints by 750
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Retribution of Al`Kabor
+|kind=Cold DD
+|targ=Targeted AE
+|mana=662
+|effects=1: Decrease Hitpoints by 851<br>2: Hits up to 4 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Draught of Ice
+|kind=Cold DD
+|targ=Single
+|mana=216
+|effects=1: Decrease Hitpoints by 793
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Evacuate
+|kind=Transport
+|targ=Group
+|mana=100
+|effects=1: Decrease Mana by 150<br>2: Teleport target: same
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Eye of Tallon
+|kind=Vision
+|targ=Self
+|mana=65
+|effects=1: Eye of Zomm<br>2: Invisibility<br>3: Increase Magnify by 120<br>4: See Invisible
+|duration=1 Min
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Pillar of Flame
+|kind=Fire DD
+|targ=Targeted AE
+|mana=364
+|effects=1: Decrease Hitpoints by 927<br>2: Hits up to 4 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Fetter
+|kind=Root
+|targ=Single
+|mana=75
+|effects=1: Root
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Lure of Lightning
+|kind=Magic DD
+|targ=Single
+|mana=310
+|effects=1: Decrease Hitpoints by 882
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Manasink
+|kind=Spellshield
+|targ=Self
+|mana=200
+|effects=1: Increase SS by 250
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spellshield
+|kind=Spellshield
+|targ=Friendly
+|mana=350
+|effects=1: Increase SS by 650
+|duration=110 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tears of Prexus
+|kind=Cold DD
+|targ=Rain
+|mana=421
+|effects=1: Decrease Hitpoints by 896<br>2: Rain: strikes in waves for 7.5s — up to 4 total hits, repeats on the same target
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Flaming Sword of Xuzl
+|kind=Sum: Animation
+|targ=Self
+|mana=250
+|effects=1: Summons a Sword Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Invert Gravity
+|kind=Magic DD
+|targ=Targeted AE
+|mana=500
+|effects=1: Decrease Hitpoints by 360<br>2: Decrease Hit Points by 350<br>3: Hits up to 4 targets
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Jyll's Wave of Heat
+|kind=Fire DD
+|targ=PB AE
+|mana=342
+|effects=1: Decrease Hitpoints by 598<br>2: Hits up to 8 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vengeance of Al`Kabor
+|kind=Magic DD
+|targ=Targeted AE
+|mana=700
+|effects=1: Decrease Hitpoints by 902<br>2: Stun: 1s (up to L55)<br>3: Hits up to 4 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Disintegrate
+|kind=Destroy DD
+|targ=Single
+|mana=650
+|effects=1: Banish
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Elnerick's Electrical Rending
+|kind=Magic DD
+|targ=Single
+|mana=421
+|effects=1: Decrease Hitpoints by 1,796
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Garrison's Superior Sundering
+|kind=Fire DD
+|targ=Single
+|mana=480
+|effects=1: Decrease Hitpoints by 2,000
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Greater Familiar
+|kind=Sum: Familiar
+|targ=Self
+|mana=650
+|effects=1: 100% chance · Summon Greater Familiar<br>2: Increase All Resists by 25<br>3: Increase Fizzle Rate by 8<br>4: See Invisible<br>5: Increase Max Mana by 150<br>6: Increase Mana by 4 per tick
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Hsagra's Wrath
+|kind=Bane DD
+|targ=Uber Giant
+|mana=450
+|effects=1: Decrease Hitpoints by 2,000
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ice Spear of Solist
+|kind=Cold DD
+|targ=Single
+|mana=221
+|effects=1: Decrease Hitpoints by 1,076
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Lure of Ice
+|kind=Cold DD
+|targ=Single
+|mana=310
+|effects=1: Decrease Hitpoints by 882
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Porlos' Fury
+|kind=Bane DD
+|targ=Uber Dragon
+|mana=450
+|effects=1: Decrease Hitpoints by 2,000
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Sunstrike
+|kind=Fire DD
+|targ=Single
+|mana=450
+|effects=1: Decrease Hitpoints by 1,800
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Winds of Gelid
+|kind=Cold DD
+|targ=PB AE
+|mana=875
+|effects=1: Decrease Hitpoints by 1,260<br>2: Hits up to 8 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

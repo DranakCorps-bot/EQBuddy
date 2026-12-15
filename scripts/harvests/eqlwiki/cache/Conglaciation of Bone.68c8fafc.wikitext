@@ -1,4 +1,4 @@
-{{bug}}{{Chardok Revamp Era}}{{Spellpage|
+{{bug}}{{Kunark Era}}{{Spellpage|
 
 | spellname = Conglaciation of Bone
 | spellicon = G

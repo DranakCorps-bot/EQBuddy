@@ -418,7 +418,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=32
-|effects=1: Decrease Hitpoints by 20 (L4) to 25 (L9)
+|effects=1: Decrease Hitpoints by 20 (L4) to 25 (L9)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted Vendor
@@ -907,7 +907,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=HP Buff (Line 1)
 |targ=Friendly
 |mana=60
-|effects=1: Increase AC by 5 (L14) to 6 (L18)<br>2: Increase Max Hitpoints by 54 (L14) to 90 (L50)<br>3: Increase Hitpoints by 54 (L14) to 90 (L50)
+|effects=1: Increase AC by 5 (L14) to 6 (L18)<br>2: Increase Max Hitpoints by 54 (L14) to 95 (L55)<br>3: Increase Hitpoints by 54 (L14) to 95 (L55)
 |duration=27 Min
 |school=Abjuration
 |location=Vendor
@@ -1129,7 +1129,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Pet Haste
 |targ=Pet
 |mana=50
-|effects=1: Increase Strength by 16 (L18) to 20 (L32)<br>2: Increase Attack Speed by 16% (L18) to 20% (L32)<br>3: Increase AC by 6 (L18) to 10 (L50)
+|effects=1: Increase Strength by 16 (L18) to 20 (L32)<br>2: Increase Attack Speed by 16% (L18) to 20% (L32)<br>3: Increase AC by 6 (L18) to 10 (L55)
 |duration=60 Min
 |school=Alteration
 |location=Autogranted Vendor
@@ -1212,7 +1212,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=HP Buff (Line 1)
 |targ=Group
 |mana=150
-|effects=1: Increase AC by 6<br>2: Increase Max Hitpoints by 59 (L19) to 90 (L50)<br>3: Increase Hitpoints by 59 (L19) to 90 (L50)
+|effects=1: Increase AC by 6<br>2: Increase Max Hitpoints by 59 (L19) to 95 (L55)<br>3: Increase Hitpoints by 59 (L19) to 95 (L55)
 |duration=27 Min
 |school=Abjuration
 |location=
@@ -1345,7 +1345,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=200
-|effects=1: Decrease Hitpoints by 106 (L21) to 122 (L29)
+|effects=1: Decrease Hitpoints by 106 (L21) to 122 (L29)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1406,7 +1406,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Blind
 |targ=Targeted AE
 |mana=40
-|effects=1: Blind
+|effects=1: Blind<br>2: Hits up to 30 targets
 |duration=12 Sec
 |school=Divination
 |location=Vendor
@@ -1491,6 +1491,17 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |era={{Classic Short}}
 }}
 {{KhazamSpellRow
+|name=Ring of the Combines
+|kind=Kunark
+|targ=Self
+|mana=150
+|effects=1: Teleport target: dreadlands
+|duration=Instant
+|school=Alteration
+|location=Roule in North Karana
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
 |name=Skin like Steel
 |kind=HP Buff (Line 1)
 |targ=Friendly
@@ -1556,7 +1567,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DoT
 |targ=Single
 |mana=72
-|effects=1: Decrease Hitpoints by 42 (L25) to 67 (L50) per tick<br>2: Decrease AC by 8 (L25) to 11 (L35)
+|effects=1: Decrease Hitpoints by 42 (L25) to 72 (L55) per tick<br>2: Decrease AC by 8 (L25) to 11 (L35)
 |duration=48 Sec
 |school=Evocation
 |location=Vendor
@@ -1967,7 +1978,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=375
-|effects=1: Decrease Hitpoints by 214 (L31) to 246 (L39)
+|effects=1: Decrease Hitpoints by 214 (L31) to 246 (L39)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -1978,7 +1989,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=149
-|effects=1: Decrease Hitpoints by 163 (L31) to 184 (L38)
+|effects=1: Decrease Hitpoints by 163 (L31) to 184 (L38)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2085,11 +2096,22 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |era={{Classic Short}}
 }}
 {{KhazamSpellRow
+|name=Circle of the Combines
+|kind=Kunark
+|targ=Group
+|mana=300
+|effects=1: Teleport target: dreadlands
+|duration=Instant
+|school=Alteration
+|location=Roule in North Karana
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
 |name=Expel Summoned
 |kind=Summoned DD
 |targ=Construct
 |mana=108
-|effects=1: Decrease Hitpoints by 243 (L28) to 309 (L50)
+|effects=1: Decrease Hitpoints by 243 (L28) to 324 (L55)
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2222,7 +2244,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Movement
 |targ=Group
 |mana=120
-|effects=1: Ancient Wolf<br>2: Increase Movement Speed by 47% (L35) to 55% (L50)<br>3: Increase ATK by 30
+|effects=1: Ancient Wolf<br>2: Increase Movement Speed by 47% (L35) to 57% (L55)<br>3: Increase ATK by 30
 |duration=36 Min
 |school=Alteration
 |location=Vendor
@@ -2344,7 +2366,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Resist Debuffs
 |targ=Single
 |mana=50
-|effects=1: Decrease Fire Resist by 36 (L37) to 38 (L50)<br>2: Decrease AC by 4 (L37) to 5 (L50)
+|effects=1: Decrease Fire Resist by 36 (L37) to 39 (L55)<br>2: Decrease AC by 4 (L37) to 5 (L55)
 |duration=5 Min
 |school=Evocation
 |location=Vendor
@@ -2371,6 +2393,17 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Abjuration
 |location=Vendor
 |era={{Classic Short}}
+}}
+{{KhazamSpellRow
+|name=Wind of the South
+|kind=Kunark
+|targ=Group
+|mana=300
+|effects=1: Teleport target: emeraldjungle
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>
@@ -2473,6 +2506,17 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |era={{Classic Short}}
 }}
 {{KhazamSpellRow
+|name=Wind of the North
+|kind=Kunark
+|targ=Group
+|mana=300
+|effects=1: Teleport target: skyfire
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
 |name=Zephyr: Feerrott
 |kind=Antonica
 |targ=Single
@@ -2527,7 +2571,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DoT
 |targ=Single
 |mana=370
-|effects=1: Decrease Hitpoints by 185 (L40) to 195 (L50) per tick
+|effects=1: Decrease Hitpoints by 185 (L40) to 198 (L53) per tick
 |duration=54 Sec
 |school=Conjuration
 |location=Vendor
@@ -2543,6 +2587,17 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Alteration
 |location=Vendor
 |era={{Classic Short}}
+}}
+{{KhazamSpellRow
+|name=Zephyr: Combines
+|kind=Kunark
+|targ=Single
+|mana=225
+|effects=1: Teleport target: dreadlands
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 {{KhazamSpellRow
 |name=Zephyr: South Ro
@@ -2627,7 +2682,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Health
 |targ=Friendly
 |mana=200
-|effects=1: Increase Hitpoints by 10 (L39) to 16 (L50) per tick<br>2: Increase Endurance by 7 (L39) to 10 (L44)
+|effects=1: Increase Hitpoints by 10 (L39) to 18 (L55) per tick<br>2: Increase Endurance by 7 (L39) to 10 (L44)
 |duration=20 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -2638,7 +2693,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Resist Debuffs
 |targ=Single
 |mana=100
-|effects=1: Decrease ATK by 51 (L42) to 55 (L50)<br>2: Decrease AC by 12 (L42) to 13 (L50)
+|effects=1: Decrease ATK by 51 (L42) to 57 (L55)<br>2: Decrease AC by 12 (L42) to 14 (L55)
 |duration=10 Min
 |school=Alteration
 |location=Vendor
@@ -2799,7 +2854,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Health
 |targ=Group
 |mana=400
-|effects=1: Increase Hitpoints by 13 (L45) to 16 (L50) per tick<br>2: Increase Endurance by 10
+|effects=1: Increase Hitpoints by 13 (L45) to 18 (L55) per tick<br>2: Increase Endurance by 10
 |duration=14 Min
 |school=Alteration
 |location=Vendor
@@ -2849,7 +2904,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=234
-|effects=1: Decrease Hitpoints by 477
+|effects=1: Decrease Hitpoints by 477<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -2899,7 +2954,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Cold DD
 |targ=Single
 |mana=142
-|effects=1: Decrease Hitpoints by 511 (L47) to 520 (L50)
+|effects=1: Decrease Hitpoints by 511 (L47) to 535 (L55)
 |duration=18 Sec
 |school=Evocation
 |location=Vendor
@@ -2971,7 +3026,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DD
 |targ=Targeted AE
 |mana=260
-|effects=1: Decrease Hitpoints by 392<br>2: Decrease Cold Resist by 50
+|effects=1: Decrease Hitpoints by 392<br>2: Decrease Cold Resist by 50<br>3: Hits up to 4 targets
 |duration=12 Sec
 |school=Evocation
 |location=Vendor
@@ -3004,7 +3059,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=PB AE
 |mana=625
-|effects=1: Decrease Hitpoints by 618 (L48) to 638 (L50)
+|effects=1: Decrease Hitpoints by 618 (L48) to 688 (L55)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Evocation
 |location=Vendor
@@ -3076,7 +3131,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DoT
 |targ=Single
 |mana=180
-|effects=1: Increase Curse Counter by 8<br>2: Decrease Hitpoints by 121 (L49) to 122 (L50) per tick
+|effects=1: Increase Curse Counter by 8<br>2: Decrease Hitpoints by 121 (L49) to 127 (L55) per tick
 |duration=30 Sec
 |school=Conjuration
 |location=Vendor
@@ -3120,6 +3175,649 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |school=Alteration
 |location=Vendor
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Circle of Winter
+|kind=Resist Buff
+|targ=Group
+|mana=150
+|effects=1: Increase Fire Resist by 45
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Repulse Animal
+|kind=Fear
+|targ=Animal
+|mana=100
+|effects=1: Fear (up to L52)
+|duration=48 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Breath of Ro
+|kind=Fire DoT
+|targ=Single
+|mana=157
+|effects=1: Decrease Hitpoints by 79 (L52) to 82 (L55) per tick<br>2: Decrease Fire Resist by 27 (L52) to 28 (L55)<br>3: Decrease AC by 15 (L52) to 16 (L55)
+|duration=54 Sec
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Call of Karana
+|kind=Charm
+|targ=Animal
+|mana=220
+|effects=1: Charm (up to L53)
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Circle of Summer
+|kind=Resist Buff
+|targ=Group
+|mana=150
+|effects=1: Increase Cold Resist by 45
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Egress I
+|kind=Transport
+|targ=Self
+|mana=100
+|effects=1: Teleport target: same
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Feral Pack
+|kind=Movement
+|targ=Group
+|mana=200
+|effects=1: Ancient Wolf<br>2: Increase Movement Speed by 30%<br>3: Increase ATK by 53 (L52) to 56 (L55)<br>4: Ultravision<br>5: See Invisible
+|duration=144 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Foliage Shield
+|kind=Invisibility
+|targ=Group
+|mana=85
+|effects=1: Invisibility
+|duration=20 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Glamour of Tunare
+|kind=Resist Debuffs
+|targ=Animal
+|mana=10
+|effects=1: Increase Poison Counter by 1<br>2: Decrease Magic Resist by 20
+|duration=20 Min 30 Sec
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Scale
+|kind=Movement
+|targ=Group
+|mana=150
+|effects=1: Fragile (Fades on Hit)<br>2: Increase Movement Speed by 70%
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Winged Death
+|kind=Magic DoT
+|targ=Single
+|mana=468
+|effects=1: Decrease Hitpoints by 267 (L53) to 269 (L55) per tick
+|duration=54 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Blizzard
+|kind=Cold DD
+|targ=Rain
+|mana=332
+|effects=1: Decrease Hitpoints by 490<br>2: Rain: strikes in waves for 7.5s — up to 4 total hits, repeats on the same target
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Form of the Howler
+|kind=Movement
+|targ=Self
+|mana=100
+|effects=1: Ancient Wolf<br>2: Increase Movement Speed by 62%<br>3: Increase Mana by 2 per tick<br>4: Ultravision
+|duration=144 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Regrowth
+|kind=Health
+|targ=Friendly
+|mana=300
+|effects=1: Increase Hitpoints by 20 (L52) to 26 (L55) per tick<br>2: Increase Endurance by 12 (L52) to 18 (L55)
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Scoriae
+|kind=Fire DD
+|targ=Single
+|mana=264
+|effects=1: Decrease Hitpoints by 986
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Annul Magic
+|kind=Dispel
+|targ=Single
+|mana=75
+|effects=1: Dispel (9)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Exile Summoned
+|kind=Summoned DD
+|targ=Construct
+|mana=185
+|effects=1: Decrease Hitpoints by 798
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Frost
+|kind=Cold DD
+|targ=Single
+|mana=202
+|effects=1: Decrease Hitpoints by 837
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Girdle of Karana
+|kind=Strength
+|targ=Friendly
+|mana=105
+|effects=1: Increase Strength by 42
+|duration=72 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tunare's Request
+|kind=Charm
+|targ=Animal
+|mana=350
+|effects=1: Charm (up to L35)
+|duration=165 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Vengeance of Nature
+|kind=Fire DoT
+|targ=Single
+|mana=487
+|effects=1: Increase Curse Counter by 8<br>2: Decrease Hitpoints by 280 per tick
+|duration=30 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Bladecoat
+|kind=Damage Shield
+|targ=Self
+|mana=235
+|effects=1: Increase AC by 31<br>2: Increase Damage Shield by 6
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Breath of Karana
+|kind=Magic DD
+|targ=Single
+|mana=180
+|effects=1: Decrease Hitpoints by 300<br>2: Stun: 1s (up to L55)
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Engorging Roots
+|kind=Root
+|targ=Single
+|mana=75
+|effects=1: Decrease Hitpoints by 175<br>2: Root
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ro's Smoldering Disjunction
+|kind=Resist Debuffs
+|targ=Single
+|mana=250
+|effects=1: Decrease Hitpoints by 150<br>2: Decrease ATK by 57<br>3: Decrease AC by 21<br>4: Decrease Fire Resist by 64
+|duration=10 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Wake of Karana
+|kind=Utility Beneficial
+|targ=Self
+|mana=400
+|effects=1: WeatherControl
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Bonds of Tunare
+|kind=Snare
+|targ=Targeted AE
+|mana=115
+|effects=1: Decrease Movement Speed by 65%<br>2: Hits up to 30 targets
+|duration=1 Min 48 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Natureskin
+|kind=HP Buff (Line 1)
+|targ=Friendly
+|mana=400
+|effects=1: Increase AC by 15<br>2: Increase Max Hitpoints by 385<br>3: Increase Hitpoints by 385<br>4: Increase Hitpoints by 4 per tick
+|duration=81 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Succor
+|kind=Transport
+|targ=Group
+|mana=100
+|effects=1: Decrease Mana by 150<br>2: Teleport target: same
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Circle of Seasons
+|kind=Resist Buff
+|targ=Group
+|mana=400
+|effects=1: Increase Fire Resist by 55<br>2: Increase Cold Resist by 55
+|duration=150 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Fist of Karana
+|kind=Magic DD
+|targ=Targeted AE
+|mana=357
+|effects=1: Decrease Hitpoints by 812<br>2: Hits up to 4 targets
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Regrowth of the Grove
+|kind=Health
+|targ=Group
+|mana=600
+|effects=1: Increase Hitpoints by 26 per tick
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shield of Blades
+|kind=Damage Shield
+|targ=Friendly
+|mana=150
+|effects=1: Increase Damage Shield by 32
+|duration=15 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tunare's Renewal
+|kind=Heals
+|targ=Friendly
+|mana=400
+|effects=
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Legacy of Thorn
+|kind=Damage Shield
+|targ=Group
+|mana=350
+|effects=1: Increase Damage Shield by 32
+|duration=15 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Spirit of Oak
+|kind=Illusion: Other
+|targ=Self
+|mana=25
+|effects=1: UNKNOWN RACE<br>2: Root<br>3: Increase Hitpoints by 10 per tick<br>4: Increase Mana by 4 per tick
+|duration=36 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Wildfire
+|kind=Fire DD
+|targ=Single
+|mana=335
+|effects=1: Decrease Hitpoints by 1,294
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Banishment
+|kind=Destroy DD
+|targ=Construct
+|mana=500
+|effects=1: Banish
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Entrapping Roots
+|kind=Root
+|targ=Targeted AE
+|mana=200
+|effects=1: Decrease Hitpoints by 175<br>2: Root<br>3: Hits up to 30 targets
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Form of the Hunter
+|kind=Movement
+|targ=Self
+|mana=150
+|effects=1: Ancient Wolf<br>2: Increase Movement Speed by 67%<br>3: Increase ATK by 57<br>4: Ultravision
+|duration=165 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Mask of the Hunter
+|kind=Mana
+|targ=Self
+|mana=100
+|effects=1: Increase Size by 125<br>2: Increase Magnify by 115<br>3: Increase Mana by 3 per tick<br>4: See Invisible
+|duration=Permanent
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Moonfire
+|kind=Cold DD
+|targ=Single
+|mana=263
+|effects=1: Decrease Hitpoints by 1,132
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Nature's Recovery
+|kind=Duration Heals
+|targ=Friendly
+|mana=250
+|effects=1: Increase Hitpoints by 30 per tick
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

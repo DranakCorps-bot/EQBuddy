@@ -33,7 +33,7 @@ __NOTOC__
 
 ''' Gleaming Crested Breastplate '''
 * [[Tainted Darksteel Breastplate]] - [[thought destroyer]] in Plane of Hate.
-* Do the [[Pure Crystal Quest]] or in other words Find Jark in North Kaladim. Tell him "I will get your dinner". Nella Stonebraids will spawn in the temple area, tell her "Do you have Jark's Dinner?" Receive: [[Cold Plate of Beef and Bread]]
+* Do the [[Pure Crystal Quest]] or in other words Find [[Jark]] in North Kaladim. Tell him "I will get your dinner". [[Nella Stonebraids]] will spawn in the temple area, tell her "Do you have Jark's Dinner?" Receive: [[Cold Plate of Beef and Bread]]
 * Give [[Cold Plate of Beef and Bread]] to Jark Receive: [[Pure Crystal]].
 * Give [[Tainted Darksteel Breastplate]] and [[Pure Crystal]] to [[Reklon Gnallen]] in Quellious Temple in Erudin for [[Gleaming Crested Breastplate]].
 
@@ -44,7 +44,7 @@ __NOTOC__
 * Give the [[Tainted Darksteel Sword]] and [[Bucket of Pure Water]] to [[Reklon Gnallen]] in Quellious Temple in Erudin Recieve: [[Gleaming Crested Sword]].
 
 ''' Gleaming Crested Shield '''
-* [[Tainted Darksteel Shield]] - [[Kirak Vil]] (56th level), Nektulous Forest.
+* [[Tainted Darksteel Shield]] - [[Kirak Vil]] (56th level), Nektulous Forest. Say "I am a Paladin" to get him to agro
 * Give to [[Elia the Pure]], in Felwithe, for [[Gleaming Crested Shield]].
 
 ''' Mark of Atonement '''

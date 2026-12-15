@@ -1,8 +1,8 @@
 # ZoneGraph merge report
 
 - Atlas zones: 121 · atlas edges (client-mined): 124
-- Wiki-supplied edges (boats, ports, wiki-only zones): 34
-- Final: 130 nodes, 158 edges
+- Wiki-supplied edges (boats, ports, wiki-only zones): 37
+- Final: 131 nodes, 161 edges
 
 ## Edges added from the wiki
 - Blackburrow ↔ Jaggedpine Forest
@@ -29,13 +29,16 @@
 - Lake Nerius ↔ Nektulos Forest
 - Lake Nerius ↔ The Nektropos Undercroft
 - Lake Rathetear ↔ The Arena
+- Lake of Ill Omen ↔ Tomar's Terrorfields
 - Nektropos Castle ↔ Nektropos Undercrofts
 - Nektropos Castle ↔ The Nektropos Undercroft
 - New Sebilis Expedition ↔ The Northern Desert of Ro
 - South Qeynos ↔ Qeynos Hills
+- The Dreadlands ↔ Tomar's Terrorfields
 - The Iceclad Ocean ↔ The Northern Desert of Ro
 - The Oasis of Marr ↔ The Plane of Hate
 - The Oasis of Marr ↔ Timorous Deep
 - The Overthere ↔ Timorous Deep
 - The Plane of Growth ↔ The Wakening Land
 - The Plane of Mischief ↔ The Temple of Veeshan
+- The Swamp of No Hope ↔ Tomar's Terrorfields

@@ -1,0 +1,50 @@
+{{Classic Era}}
+[[File:npc_triple_pets.png|thumb|A Magician with three elementals]]
+{| class="questTopTable"
+! ''' Starts In: '''
+| [[Cabilis]]
+|-
+! ''' Quest Giver: '''
+| [[Treatise on the Summoner Arte]]
+|-
+! ''' Minimum Level: '''
+| None
+|-
+! ''' Classes: '''
+| ALL
+|-
+! ''' Related Zones: '''
+| [[Burning Woods]], [[Temple of Droga]], [[Kaesora]], [[Lake of Ill Omen]], [[Karnor's Castle]], [[The Ruins of Sebilis]]
+|-
+! ''' Related NPCs: '''
+| [[a forbidden scribe]], [[Atheling Plague]], [[Soothsayer Dregzak]], [[Xalgoz]], [[Chancellor of Di`Zok]], [[Caller of Sathir]], [[Emperor Chottal]]
+|}
+
+= Treatise on the Summoner Arte Text =
+The book can be bought from [[a forbidden scribe]]. Reading the book starts the quest, adding it to your quest log.
+
+: The book contains several indicators of creatures, people and rulers that are knowledgeable about a long lost Arte. Challenging them will allow you to study their techniques.
+
+= Reward =
+
+* [[Artes|Summoner Arte]]
+
+= Summary =
+{{CheckboxList}}
+* Slay [[Atheling Plague]], who is skilled in the ways of the Summoner Arte. ([[Burning Woods]])
+* Slay [[Soothsayer Dregzak]], who is skilled in the ways of the Summoner Arte. ([[Temple of Droga]])
+* Slay [[Xalgoz]], who is skilled in the ways of the Summoner Arte. ([[Kaesora]])
+* Slay [[Chancellor of Di`Zok]], who is skilled in the ways of the Summoner Arte. ([[Lake of Ill Omen]])
+* Slay [[Caller of Sathir]], who is skilled in the ways of the Summoner Arte. ([[Karnor's Castle]])
+* Slay [[Emperor Chottal]], who is skilled in the ways of the Summoner Arte. ([[The Ruins of Sebilis]])
+{{End}}
+
+= Walkthrough =
+
+= Related Quests =
+
+* [[Triumvirate Arte Quest]]
+* [[Unyielding Arte Quest]]
+
+[[Category:Quests]]
+[[Category:Cabilis]]

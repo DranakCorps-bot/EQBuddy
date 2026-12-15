@@ -1,4 +1,5 @@
 {{Epics Era}}
+{{Kunark Era}}
 
 [[File:druid.jpg|thumb|200px|{{:Nature Walkers Scimitar}} - Druid]]
 [[File:druid.png|thumb|200px|epic {{:Nature Walkers Scimitar}}]]
@@ -40,7 +41,7 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 ** The [[Corrupted Seahorse]] summons and so is very difficult for a [[Druid]] to solo. Bring (at least) a [[Torpor]] [[Shaman]] or small group.
 ** The  [[Corrupted Brownie]] summons and so is difficult for a [[Druid]] to solo.
 * Must kill [[a black reaver]] (or buy a [[Jade Reaver]])
-* Must kill [[Venril Sathir]] (the version spawned by [[Venril Sathirs remains]]), which requires a small raid, or buy a multi-quested [[Pulsing Green Stone]]
+* Must kill [[Drusella Sathir]] in the [[Karnor's Castle]] raid
 * Must kill [[Ulump Pujluk]] (requires a small group)
 * Must kill [[Faydedar]] (triggered version)
 
@@ -78,7 +79,7 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 :* Acquire some [[Platinum Speckled Powder]]
 ::* Forage a [[Rose of Firiona]] from [[Firiona Vie]].
 ::* Hail [[Merdan Fleetfoot]] in [[Surefall Glade]], ask him "Who is Niera?", then hand him the Rose of Firiona to receive a [[Wood Painting]].
-::* Give [[a human skeleton]] in [[Frontier Mountains]] (behind the giant fort) the Wood Painting to receive a [[Silver Chained Locket]].
+::* Give [[a human skeleton]] (-814, -899) in [[Frontier Mountains]] (next to the giant fort) the Wood Painting to receive a [[Silver Chained Locket]].
 ::* Give [[Niera Farbreeze]] in [[Surefall Glade]] the Silver Chained Locket to receive [[Platinum Speckled Powder]].
 
 :* Acquire some [[Enchanted Clay]]
@@ -88,12 +89,12 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 
 * '''Trade Stones for an [[Elaborate Scimitar]]'''
 :* Give the [[Hardened Mixture]] and [[Runecrested Bowl]] to [[Ella Foodcrafter]] in [[Misty Thicket]] to receive a [[Softly Glowing Stone]].
-:* Create a [[Summoned: Firefly Globe]] (level 1 Druid spell, NO RENT, only castable at night: 7p - 4a).
-:* Purchase Scroll of [[Resurrection]] (level 49 Cleric spell).
-:* Give [[Venril Sathir Remains]] in [[Karnor's Castle]] the Summoned: Firefly Globe to spawn [[Spirit of Venril Sathir]].
-:* Give [[Spirit of Venril Sathir]] in [[Karnor's Castle]] the Spell: Resurrection to spawn [[Venril Sathir]].
-:* Slay [[Venril Sathir]] in Karnor's Castle and loot a [[Pulsing Green Stone]].
-:* Give [[Foloal Stormforest]] in [[Firiona Vie]] the Pulsing Green Stone and Softly Glowing Stone to receive a [[Warmly Glowing Stone]].
+<!--:* Create a [[Summoned: Firefly Globe]] (level 1 Druid spell, NO RENT, only castable at night: 7p - 4a).-->
+<!--:* Purchase Scroll of [[Resurrection]] (level 49 Cleric spell).-->
+<!--:* Give [[Venril Sathir Remains]] in [[Karnor's Castle]] the Summoned: Firefly Globe to spawn [[Spirit of Venril Sathir]].-->
+<!--:* Give [[Spirit of Venril Sathir]] in [[Karnor's Castle]] the Spell: Resurrection to spawn [[Venril Sathir]].-->
+:* Slay [[Drusilla Sathir]] in [[Karnor's Castle]] and loot a [[Pulsing Green Stone]].
+:* Give [[Foloal Stormforest]] in [[Tomar's Terrorfields]] (277, 5768) the Pulsing Green Stone and Softly Glowing Stone to receive a [[Warmly Glowing Stone]].
 :* Give [[Ella Foodcrafter]] in [[Misty Thicket]] the Warmly Glowing Stone to receive an [[Elaborate Scimitar]].
 
 * '''Cleanse Spirits'''
@@ -113,8 +114,8 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 ::* Kill [[Ulump Pujluk]] (level 55) in [[Swamp of No Hope]], loot [[Froglok Essence]].
 ::* Kill [[Corrupted Gorilla]] (level 47) in [[Emerald Jungle]], loot [[Green Tree Bark]].
 ::* Kill the [[Corrupted barracuda]] (level 46) in [[Lake of Ill Omen]] and loot the [[Pure Lakewater]].
-::* Give [[Dolgin Codslayer]] in [[Timorous Deep]] the Froglok Essence (he will hand it back and despawn - 14h respawn) to spawn [[Faydedar]].
-::* Kill [[Faydedar]] in [[Timorous Deep]], loot [[Pod of Seawater]].
+<!--::* Give [[Dolgin Codslayer]] in [[Timorous Deep]] the Froglok Essence (he will hand it back and despawn - 14h respawn) to spawn [[Faydedar]].-->
+::* Kill [[Faydedar]] in [[Lake of Ill Omen]], loot [[Pod of Seawater]].
 ::* Give [[Nekexin Virulence]] in [[The Overthere]] the [[Froglok Essence]], [[Pod of Seawater]], [[Green Tree Bark]] and [[Pure Lakewater]] to receive [[Cleansed Spirit of Kunark]].
 
 * '''Acquire a [[Nature Walkers Scimitar]]!'''
@@ -205,7 +206,7 @@ The pattern says that you have to combine it with a piece of enchanted clay and 
 
 [[Platinum Speckled Powder]] can be obtained through the following sub quest:
 
-Forage a [[Rose of Firiona]] in [[Firiona Vie]] and give it to [[Merdan Fleetfoot]] in [[Surefall Glade]], a male ranger in the back of the zone, near the water. In return he will give you a [[Wood Painting]]. You may find it beneficial to bind your self in Surefall at this point to save time running back from [[Frontier Mountains]]. The Wood Painting that you get from Merdan has to be brought to the human skeleton (Level 40) lives in [[Frontier Mountains]]. It can be found at (-261, -574) behind the giant fort (along the outside of the fort's West wall).
+Forage a [[Rose of Firiona]] in [[Firiona Vie]] and give it to [[Merdan Fleetfoot]] in [[Surefall Glade]], a male ranger in the back of the zone, near the water. In return he will give you a [[Wood Painting]]. You may find it beneficial to bind your self in Surefall at this point to save time running back from [[Frontier Mountains]]. The Wood Painting that you get from Merdan has to be brought to the human skeleton (Level 40) lives in [[Frontier Mountains]]. It can be found at (-814, -899) next to the giant fort (along the outside of the fort's South wall).
 
 Invis yourself to be left alone by the wandering mobs. Look for "A Human Skeleton" on track. Give him the painting and he will crumble, and you'll have a silver chained locket in your inventory.
 

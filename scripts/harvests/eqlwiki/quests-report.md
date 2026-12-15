@@ -1,10 +1,10 @@
 # Quest harvest report
 
-- Quest Items category members: 4074
-- Pages enumerated: 938
-- Parsed: 1181 (empty pages: 0)
+- Quest Items category members: 4121
+- Pages enumerated: 939
+- Parsed: 1182 (empty pages: 0)
 - With turn-in items: 861
-- Unique turn-in item names: 2443
+- Unique turn-in item names: 2439
 - Missing quest giver: 27
 - Collection pages split: 56 (243 step quests)
 - Backoff events: 0
@@ -600,6 +600,7 @@
 - Something Fishy
 - Steel Warrior Initiation
 - Strife to the Coldain
+- Summoner Arte Quest
 - Supplies for the New Sebilisian Expedition
 - Talym Shoontar's Head
 - Taxes

@@ -1,0 +1,46 @@
+{{Kunark Era}}
+{{Spellpagesmart|
+
+| spellname = Corruption of Life
+| spellicon = 161
+| focus_effect = 1
+| description = Causes your lifetap spells to deal 50% more damage but all non-lifetap sources of healing are reduced to 0.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes = 
+
+No eligible class
+
+| items_with_effect = 
+
+<ul>
+<li>{{:A Failed Phylactery}}</li>
+</ul>
+
+| slots = 
+
+{{SpellSlotRow | 1 | Increase Damage of Lifetap Spells by 50%}}
+{{SpellSlotRow | 2 | Reduce Healing from other sources to 0}}
+
+
+| skill = 
+| mana = 
+| range = 100
+| casting_time = Instant
+| fizzle_time = 
+| recast_time = 
+| duration = 2:45:00
+| target_type = Self
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = 
+| msg_cast_on_other = 
+| msg_wears_off =  
+
+| where_to_obtain = 
+
+| TableLocations = Items
+| TableEra = 
+}}

@@ -18,7 +18,7 @@
 | range = 100
 | casting_time = 6.00
 | fizzle_time = 2.25
-| recast_time = 12.00
+| recast_time = 1.50
 | duration = 1 hour 12 minutes
 | target_type = Single
 | spell_type = Beneficial

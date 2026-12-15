@@ -4987,6 +4987,8 @@
   "items": [],
   "rewards": [
    "Class_Race_Quest_List/Bard",
+   "Class_Race_Quest_List/Beastlord",
+   "Class_Race_Quest_List/Berserker",
    "Class_Race_Quest_List/Cleric",
    "Class_Race_Quest_List/Druid",
    "Class_Race_Quest_List/Enchanter",
@@ -9590,7 +9592,7 @@
   "relatedZones": [
    "Temple of Droga"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -11566,7 +11568,7 @@
    "Erudin"
   ],
   "relatedZones": [],
-  "era": "Epics",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -12538,7 +12540,7 @@
   "relatedZones": [
    "Kerafyrm's Lair"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -12679,8 +12681,8 @@
   "url": "https://eqlwiki.com/Explorer_Survival_Knives",
   "startZone": "Lake of Ill Omen",
   "questGiver": "Trooper Vaurk",
-  "minLevel": 30,
-  "classes": "?",
+  "minLevel": 0,
+  "classes": "All",
   "items": [
    {
     "name": "Explorer Survival Knife",
@@ -12692,7 +12694,7 @@
    "Lake of Ill Omen"
   ],
   "relatedZones": [],
-  "era": "Luclin",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -19975,6 +19977,7 @@
    }
   ],
   "rewards": [
+   "Manifest Elements",
    "Orb of Mastery"
   ],
   "categories": [
@@ -19982,7 +19985,7 @@
    "Magician Quests"
   ],
   "relatedZones": [],
-  "era": "Epics",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -20607,7 +20610,7 @@
  {
   "name": "Magician Spells (Good)",
   "url": "https://eqlwiki.com/Magician_Spells_%28Good%29",
-  "startZone": "Firiona Vie",
+  "startZone": "Cabilis",
   "questGiver": "Hiptal Frizzleboth",
   "minLevel": 51,
   "classes": "Magician",
@@ -22978,10 +22981,6 @@
   "classes": "Necromancer",
   "items": [
    {
-    "name": "Black Silk Cape",
-    "qty": 1
-   },
-   {
     "name": "Cloak of Spiroc Feathers",
     "qty": 1
    },
@@ -23014,15 +23013,11 @@
     "qty": 1
    },
    {
-    "name": "Silver Disc",
-    "qty": 1
-   },
-   {
-    "name": "Spiroc Feathers",
-    "qty": 1
-   },
-   {
     "name": "Tome of Instruction",
+    "qty": 1
+   },
+   {
+    "name": "Wind Rune Neza",
     "qty": 1
    }
   ],
@@ -23450,7 +23445,7 @@
     "qty": 1
    },
    {
-    "name": "Forge Hammer of Dalnir",
+    "name": "Foot of Candlestick",
     "qty": 1
    },
    {
@@ -23510,10 +23505,6 @@
     "qty": 1
    },
    {
-    "name": "Stein",
-    "qty": 1
-   },
-   {
     "name": "Stem of Candlestick",
     "qty": 1
    },
@@ -23537,7 +23528,7 @@
    "West Cabilis"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -27822,10 +27813,6 @@
     "qty": 1
    },
    {
-    "name": "Summoned: Firefly Globe",
-    "qty": 1
-   },
-   {
     "name": "Sweetened Mudroot",
     "qty": 1
    },
@@ -29219,7 +29206,7 @@
    "Temple of Droga",
    "Warsliks Woods"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -31631,11 +31618,19 @@
   "url": "https://eqlwiki.com/Sebilis_and_Veeshan%27s_Peak_Key_Quest",
   "startZone": "Trakanon's Teeth",
   "questGiver": "Emperor Ganak",
-  "minLevel": 1,
+  "minLevel": 25,
   "classes": "All",
   "items": [
    {
-    "name": "Medallion of the Jarsath",
+    "name": "Blackened Crystal Heart",
+    "qty": 1
+   },
+   {
+    "name": "Defiled Key to the Peak",
+    "qty": 1
+   },
+   {
+    "name": "Head of Troveg",
     "qty": 1
    },
    {
@@ -31643,15 +31638,11 @@
     "qty": 1
    },
    {
-    "name": "Medallion of the Kylong",
-    "qty": 1
-   },
-   {
     "name": "Medallion of the Nathsar",
     "qty": 1
    },
    {
-    "name": "Medallion of the Obulus",
+    "name": "Runic Golem Core",
     "qty": 1
    },
    {
@@ -31664,7 +31655,7 @@
    }
   ],
   "rewards": [
-   "Key of Veeshan",
+   "Defiled Key to the Peak",
    "Trakanon Idol",
    "Trakanon's Tooth"
   ],
@@ -31673,17 +31664,10 @@
    "Trakanon's Teeth"
   ],
   "relatedZones": [
-   "Burning Woods",
-   "Chardok",
-   "Dreadlands",
-   "Firiona Vie",
-   "Kaesora",
    "Karnor's Castle",
-   "Lake of Ill Omen",
    "Old Sebilis",
-   "Swamp of No Hope",
-   "Timorous Deep",
-   "Warsliks Woods"
+   "Tomar's Terrorfields",
+   "Trakanon's Teeth"
   ],
   "era": "Kunark",
   "repeatable": false
@@ -33215,10 +33199,6 @@
   "items": [
    {
     "name": "A Froglok Hex Doll",
-    "qty": 1
-   },
-   {
-    "name": "A Mandible",
     "qty": 1
    },
    {
@@ -34844,7 +34824,7 @@
    "Howling Stones",
    "Old Sebilis"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -35091,6 +35071,31 @@
    "Eastern Wastes"
   ],
   "era": "Velious",
+  "repeatable": false
+ },
+ {
+  "name": "Summoner Arte Quest",
+  "url": "https://eqlwiki.com/Summoner_Arte_Quest",
+  "startZone": "Cabilis",
+  "questGiver": "Treatise on the Summoner Arte",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [
+   "Artes"
+  ],
+  "categories": [
+   "Cabilis"
+  ],
+  "relatedZones": [
+   "Burning Woods",
+   "Kaesora",
+   "Karnor's Castle",
+   "Lake of Ill Omen",
+   "Temple of Droga",
+   "The Ruins of Sebilis"
+  ],
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -37684,7 +37689,7 @@
   "name": "The Penance",
   "url": "https://eqlwiki.com/The_Penance",
   "startZone": "Cabilis",
-  "questGiver": "Crusader Zixo",
+  "questGiver": "Master Niska (Monk), Nihilist Zeegarn (Necromancer), Squire Gristle (Shadow Knight), Hierophant Zand (Shaman), Crusader Zixo (Warrior)",
   "minLevel": 1,
   "classes": "Monk, Necromancer, Shaman, Shadowknight, Warrior",
   "items": [
@@ -37694,14 +37699,20 @@
    }
   ],
   "rewards": [
+   "Cabilis",
    "Drape of the Brood",
+   "Grotesque Mortar and Pestle",
+   "Hammer of Exoneration",
    "Iron Cudgel of the Petitioner",
    "Partisan's Pike",
    "Pawn's Khukri",
-   "Shackle of Dust"
+   "Penance Bag",
+   "Ragged Book",
+   "Shackle of Dust",
+   "a mortician"
   ],
   "categories": [
-   "East Cabilis"
+   "Cabilis"
   ],
   "relatedZones": [],
   "era": "Kunark",
@@ -41101,7 +41112,7 @@
   "relatedZones": [
    "Crypt of Dalnir"
   ],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -42828,7 +42839,7 @@
    "Wizard Quests"
   ],
   "relatedZones": [],
-  "era": "Epics",
+  "era": "Kunark",
   "repeatable": false
  },
  {

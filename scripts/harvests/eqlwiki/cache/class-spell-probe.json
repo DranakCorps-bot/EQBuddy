@@ -28,6 +28,12 @@
    "31"
   ]
  ],
+ "Aid of Khurenz": [
+  [
+   "Beastlord",
+   "52"
+  ]
+ ],
  "Alacrity": [
   [
    "Enchanter",
@@ -119,6 +125,12 @@
    "45"
   ]
  ],
+ "Aria of Innocence": [
+  [
+   "Bard",
+   "52"
+  ]
+ ],
  "Armor of Faith": [
   [
    "Cleric",
@@ -158,6 +170,12 @@
    "60"
   ]
  ],
+ "Atol's Spectral Shackles": [
+  [
+   "Wizard",
+   "51"
+  ]
+ ],
  "Atone": [],
  "Augment Death": [],
  "Augmentation": [],
@@ -168,6 +186,12 @@
   ]
  ],
  "Avalanche": [],
+ "Bandolier of Luclin": [
+  [
+   "Magician",
+   "54"
+  ]
+ ],
  "Banish Summoned": [
   [
    "Druid",
@@ -214,6 +238,12 @@
   ]
  ],
  "Barrier of Combustion": [],
+ "Battlecry of the Vah Shir": [
+  [
+   "Bard",
+   "52"
+  ]
+ ],
  "Befriend Animal": [
   [
    "Druid",
@@ -229,6 +259,12 @@
  "Beguile Animals": [],
  "Beguile Plants": [],
  "Beguile Undead": [],
+ "Beguiling Visage": [
+  [
+   "Enchanter",
+   "54"
+  ]
+ ],
  "Benevolence": [
   [
    "Enchanter",
@@ -296,6 +332,18 @@
   ]
  ],
  "Blaze": [],
+ "Blessed Armor of the Risen": [
+  [
+   "Cleric",
+   "58"
+  ]
+ ],
+ "Blessing of Aegolism": [
+  [
+   "Cleric",
+   "60"
+  ]
+ ],
  "Blessing of Faith": [
   [
    "Cleric",
@@ -386,6 +434,12 @@
    "49"
   ]
  ],
+ "Bond of the Wild": [
+  [
+   "Beastlord",
+   "52"
+  ]
+ ],
  "Bonds of Force": [],
  "Bone Walk": [
   [
@@ -451,6 +505,12 @@
   ]
  ],
  "Brilliance": [],
+ "Bristlebane's Bundle": [
+  [
+   "Magician",
+   "52"
+  ]
+ ],
  "Brusco's Boastful Bellow": [
   [
    "Bard",
@@ -634,6 +694,12 @@
   [
    "Shaman",
    "23"
+  ]
+ ],
+ "Cantata of Replenishment": [
+  [
+   "Bard",
+   "55"
   ]
  ],
  "Cantata of Soothing": [
@@ -821,6 +887,12 @@
    "2"
   ]
  ],
+ "Chorus of Replenishment": [
+  [
+   "Bard",
+   "58"
+  ]
+ ],
  "Cinda's Charismatic Carillon": [
   [
    "Bard",
@@ -844,6 +916,12 @@
   ]
  ],
  "Circle of North Karana": [],
+ "Circle of Seasons": [
+  [
+   "Druid",
+   "58"
+  ]
+ ],
  "Circle of South Ro": [
   [
    "Druid",
@@ -863,6 +941,12 @@
   [
    "Druid",
    "27"
+  ]
+ ],
+ "Circle of the Combines": [
+  [
+   "Druid",
+   "33"
   ]
  ],
  "Clarify Mana": [],
@@ -913,11 +997,29 @@
    "24"
   ]
  ],
+ "Combine Gate": [
+  [
+   "Wizard",
+   "24"
+  ]
+ ],
+ "Combine Portal": [
+  [
+   "Wizard",
+   "34"
+  ]
+ ],
  "Combust": [],
  "Companion Spirit": [
   [
    "Shaman",
    "32"
+  ]
+ ],
+ "Composition of Ervaj": [
+  [
+   "Bard",
+   "60"
   ]
  ],
  "Concussion": [],
@@ -1153,6 +1255,12 @@
    "17"
   ]
  ],
+ "Decession": [
+  [
+   "Wizard",
+   "56"
+  ]
+ ],
  "Deftness": [
   [
    "Shaman",
@@ -1346,6 +1454,12 @@
    "39"
   ]
  ],
+ "Dreams of Ayonae": [
+  [
+   "Bard",
+   "58"
+  ]
+ ],
  "Drifting Death": [],
  "Drones of Doom": [
   [
@@ -1374,6 +1488,12 @@
   ]
  ],
  "Dyn's Dizzying Draught": [],
+ "Dyzil's Deafening Decoy": [
+  [
+   "Magician",
+   "56"
+  ]
+ ],
  "Earthquake": [
   [
    "Druid",
@@ -1403,6 +1523,12 @@
    "48"
   ]
  ],
+ "Egress I": [
+  [
+   "Druid",
+   "52"
+  ]
+ ],
  "Elemental Armor": [
   [
    "Magician",
@@ -1411,6 +1537,28 @@
   [
    "Wizard",
    "42"
+  ]
+ ],
+ "Elemental Chorus": [
+  [
+   "Bard",
+   "54"
+  ]
+ ],
+ "Elemental Cloak": [
+  [
+   "Magician",
+   "54"
+  ],
+  [
+   "Wizard",
+   "54"
+  ]
+ ],
+ "Elemental Empathy": [
+  [
+   "Magician",
+   "52"
   ]
  ],
  "Elemental Maelstrom": [],
@@ -1457,6 +1605,12 @@
  "Elementalkin: Earth": [],
  "Elementalkin: Fire": [],
  "Elementalkin: Water": [],
+ "Elnerick's Electrical Rending": [
+  [
+   "Wizard",
+   "60"
+  ]
+ ],
  "Elnerick's Entombment of Ice": [
   [
    "Wizard",
@@ -1722,6 +1876,18 @@
    "35"
   ]
  ],
+ "Epitaph of Life": [
+  [
+   "Cleric",
+   "52"
+  ]
+ ],
+ "Ervaj's Lost Composition": [
+  [
+   "Bard",
+   "60"
+  ]
+ ],
  "Eternities Torment": [
   [
    "Necromancer",
@@ -1732,6 +1898,24 @@
   [
    "Paladin",
    "44"
+  ]
+ ],
+ "Ethereal Elixir": [
+  [
+   "Cleric",
+   "60"
+  ]
+ ],
+ "Ethereal Light": [
+  [
+   "Cleric",
+   "58"
+  ]
+ ],
+ "Ethereal Remedy": [
+  [
+   "Cleric",
+   "59"
   ]
  ],
  "Evacuate: Greater Faydark": [
@@ -1844,6 +2028,12 @@
  ],
  "Eyes of the Cat": [],
  "Fade": [],
+ "Familiar": [
+  [
+   "Wizard",
+   "54"
+  ]
+ ],
  "Fear": [
   [
    "Cleric",
@@ -1882,6 +2072,12 @@
   [
    "Necromancer",
    "16"
+  ]
+ ],
+ "Feral Pack": [
+  [
+   "Druid",
+   "52"
   ]
  ],
  "Feral Spirit": [],
@@ -1992,6 +2188,12 @@
   [
    "Necromancer",
    "11"
+  ]
+ ],
+ "Foliage Shield": [
+  [
+   "Druid",
+   "52"
   ]
  ],
  "Force": [
@@ -2107,10 +2309,22 @@
    "23"
   ]
  ],
+ "Frozen Harpoon": [
+  [
+   "Wizard",
+   "52"
+  ]
+ ],
  "Fufil's Curtailing Chant": [
   [
    "Bard",
    "30"
+  ]
+ ],
+ "Fufil's Diminishing Dirge": [
+  [
+   "Bard",
+   "60"
   ]
  ],
  "Furious Strength": [
@@ -2146,6 +2360,12 @@
   [
    "Wizard",
    "18"
+  ]
+ ],
+ "Garrison's Superior Sundering": [
+  [
+   "Wizard",
+   "60"
   ]
  ],
  "Gasping Embrace": [],
@@ -2196,6 +2416,12 @@
    "34"
   ]
  ],
+ "Glamorous Visage": [
+  [
+   "Enchanter",
+   "58"
+  ]
+ ],
  "Glamour": [
   [
    "Shaman",
@@ -2241,6 +2467,12 @@
    "49"
   ]
  ],
+ "Greater Familiar": [
+  [
+   "Wizard",
+   "60"
+  ]
+ ],
  "Greater Faydark Gate": [
   [
    "Wizard",
@@ -2277,6 +2509,12 @@
   [
    "Beastlord",
    "34"
+  ]
+ ],
+ "Greater Mass Distill Mana": [
+  [
+   "Enchanter",
+   "59"
   ]
  ],
  "Greater Mass Imbue Fire Opal": [
@@ -2398,7 +2636,20 @@
    "16"
   ]
  ],
+ "Hammer of Divinity": [
+  [
+   "Cleric",
+   "58"
+  ]
+ ],
+ "Hammer of Judgment": [
+  [
+   "Cleric",
+   "56"
+  ]
+ ],
  "Hammer of Requital": [],
+ "Hammer of Souls": [],
  "Hammer of Striking": [
   [
    "Cleric",
@@ -2567,6 +2818,12 @@
    "42"
   ]
  ],
+ "Horrifying Visage": [
+  [
+   "Enchanter",
+   "56"
+  ]
+ ],
  "Hungry Earth": [
   [
    "Necromancer",
@@ -2584,6 +2841,12 @@
   [
    "Wizard",
    "49"
+  ]
+ ],
+ "Ice Shard": [
+  [
+   "Beastlord",
+   "54"
   ]
  ],
  "Ice Shock": [
@@ -2629,12 +2892,19 @@
   ]
  ],
  "Illusion: Fire Elemental": [],
+ "Illusion: Frost Bone": [
+  [
+   "Enchanter",
+   "55"
+  ]
+ ],
  "Illusion: Gnome": [
   [
    "Enchanter",
    "8"
   ]
  ],
+ "Illusion: Guktan": [],
  "Illusion: Half-Elf": [],
  "Illusion: Halfling": [
   [
@@ -2656,7 +2926,19 @@
    "45"
   ]
  ],
+ "Illusion: Kerran": [
+  [
+   "Enchanter",
+   "54"
+  ]
+ ],
  "Illusion: Ogre": [],
+ "Illusion: Orc": [
+  [
+   "Enchanter",
+   "54"
+  ]
+ ],
  "Illusion: Scaled Wolf": [
   [
    "Enchanter",
@@ -3072,7 +3354,25 @@
    "7"
   ]
  ],
+ "Judgment": [
+  [
+   "Cleric",
+   "56"
+  ]
+ ],
  "Juli's Animation": [],
+ "Jyll's Static Pulse": [
+  [
+   "Wizard",
+   "53"
+  ]
+ ],
+ "Jyll's Zephyr of Ice": [
+  [
+   "Wizard",
+   "56"
+  ]
+ ],
  "Katta's Song of Sword Dancing": [
   [
    "Bard",
@@ -3113,6 +3413,12 @@
   [
    "Beastlord",
    "35"
+  ]
+ ],
+ "Largarn's Lamentation": [
+  [
+   "Enchanter",
+   "55"
   ]
  ],
  "Largo's Melodic Binding": [
@@ -3369,6 +3675,12 @@
    "24"
   ]
  ],
+ "Magi Ward": [
+  [
+   "Wizard",
+   "54"
+  ]
+ ],
  "Magical Monologue": [
   [
    "Bard",
@@ -3458,7 +3770,32 @@
   ]
  ],
  "Mana Sieve": [],
+ "Maniacal Strength": [
+  [
+   "Shaman",
+   "57"
+  ]
+ ],
+ "Mark of Retribution": [
+  [
+   "Cleric",
+   "54"
+  ]
+ ],
  "Markar's Clash": [],
+ "Markar's Discord": [
+  [
+   "Wizard",
+   "56"
+  ]
+ ],
+ "Markar's Relocation": [],
+ "Marzin's Mark": [
+  [
+   "Cleric",
+   "60"
+  ]
+ ],
  "Mass Clarify Mana": [
   [
    "Enchanter",
@@ -3621,6 +3958,12 @@
    "29"
   ]
  ],
+ "Mass Mystical Transvergence": [
+  [
+   "Magician",
+   "56"
+  ]
+ ],
  "Mass Purify Mana": [
   [
    "Enchanter",
@@ -3750,10 +4093,28 @@
    "50"
   ]
  ],
+ "Moonfire": [
+  [
+   "Druid",
+   "60"
+  ]
+ ],
+ "Muzzle of Mardu": [
+  [
+   "Magician",
+   "56"
+  ]
+ ],
  "Nature's Precision": [
   [
    "Ranger",
    "37"
+  ]
+ ],
+ "Nature's Recovery": [
+  [
+   "Druid",
+   "60"
   ]
  ],
  "Nature's Renewal": [
@@ -3892,10 +4253,28 @@
  ],
  "O`Keil's Radiation": [],
  "Obscure": [],
+ "Occlusion of Sound": [
+  [
+   "Bard",
+   "55"
+  ]
+ ],
  "Odium": [
   [
    "Shaman",
    "43"
+  ]
+ ],
+ "Omakin's Alacrity": [
+  [
+   "Beastlord",
+   "55"
+  ]
+ ],
+ "Ordinance": [
+  [
+   "Enchanter",
+   "52"
   ]
  ],
  "Pacify": [
@@ -4047,6 +4426,12 @@
    "48"
   ]
  ],
+ "Protection of Alendar": [
+  [
+   "Enchanter",
+   "55"
+  ]
+ ],
  "Protection of Diamond": [
   [
    "Druid",
@@ -4069,6 +4454,12 @@
   [
    "Druid",
    "27"
+  ]
+ ],
+ "Protection of Vie": [
+  [
+   "Cleric",
+   "54"
   ]
  ],
  "Protection of Wood": [
@@ -4108,6 +4499,12 @@
   ]
  ],
  "Purify Mana": [],
+ "Purifying Chorus": [
+  [
+   "Bard",
+   "56"
+  ]
+ ],
  "Purifying Rhythms": [
   [
    "Bard",
@@ -4518,6 +4915,12 @@
    "17"
   ]
  ],
+ "Ring of the Combines": [
+  [
+   "Druid",
+   "24"
+  ]
+ ],
  "Rising Dexterity": [
   [
    "Shaman",
@@ -4530,10 +4933,28 @@
    "45"
   ]
  ],
+ "Rizlona's Fire": [
+  [
+   "Bard",
+   "53"
+  ]
+ ],
  "Ro's Fiery Sundering": [
   [
    "Druid",
    "39"
+  ]
+ ],
+ "Ro's Smoldering Disjunction": [
+  [
+   "Druid",
+   "56"
+  ]
+ ],
+ "Rod of Mystical Transvergence": [
+  [
+   "Magician",
+   "56"
   ]
  ],
  "Root": [
@@ -4592,6 +5013,12 @@
   ]
  ],
  "Savage Spirit": [],
+ "Savagery": [
+  [
+   "Beastlord",
+   "60"
+  ]
+ ],
  "Scale Skin": [
   [
    "Shaman",
@@ -4650,6 +5077,12 @@
   ]
  ],
  "Screaming Terror": [],
+ "Scryer's Trespass": [
+  [
+   "Enchanter",
+   "52"
+  ]
+ ],
  "Scythe of Darkness": [
   [
    "Shadow Knight",
@@ -4775,10 +5208,28 @@
    "16"
   ]
  ],
+ "Sha's Advantage": [
+  [
+   "Beastlord",
+   "60"
+  ]
+ ],
+ "Sha's Ferocity": [
+  [
+   "Beastlord",
+   "59"
+  ]
+ ],
  "Sha's Lethargy": [
   [
    "Beastlord",
    "50"
+  ]
+ ],
+ "Sha's Restoration": [
+  [
+   "Beastlord",
+   "55"
   ]
  ],
  "Shackle of Bone": [
@@ -4963,6 +5414,12 @@
  "Shiftless Deeds": [],
  "Shock Spiral of Al'Kabor": [],
  "Shock of Blades": [],
+ "Shock of Fiery Blades": [
+  [
+   "Magician",
+   "60"
+  ]
+ ],
  "Shock of Fire": [
   [
    "Wizard",
@@ -5103,6 +5560,12 @@
    "7"
   ]
  ],
+ "Sloths Healing": [
+  [
+   "Shaman",
+   "58"
+  ]
+ ],
  "Slugs Healing": [],
  "Smite": [
   [
@@ -5179,6 +5642,12 @@
   [
    "Magician",
    "20"
+  ]
+ ],
+ "Spellshield": [
+  [
+   "Wizard",
+   "58"
   ]
  ],
  "Sphere of Light": [
@@ -5311,6 +5780,12 @@
    "21"
   ]
  ],
+ "Spirit of Flame": [
+  [
+   "Beastlord",
+   "56"
+  ]
+ ],
  "Spirit of Herikol": [
   [
    "Beastlord",
@@ -5341,6 +5816,18 @@
    "15"
   ]
  ],
+ "Spirit of Khati Sha": [
+  [
+   "Beastlord",
+   "60"
+  ]
+ ],
+ "Spirit of Khurenz": [
+  [
+   "Beastlord",
+   "58"
+  ]
+ ],
  "Spirit of Lightning": [
   [
    "Beastlord",
@@ -5355,6 +5842,12 @@
   [
    "Beastlord",
    "38"
+  ]
+ ],
+ "Spirit of Omakin": [
+  [
+   "Beastlord",
+   "54"
   ]
  ],
  "Spirit of Ox": [
@@ -5379,10 +5872,22 @@
    "10"
   ]
  ],
+ "Spirit of Snow": [
+  [
+   "Beastlord",
+   "54"
+  ]
+ ],
  "Spirit of Vermin": [
   [
    "Beastlord",
    "46"
+  ]
+ ],
+ "Spirit of Wind": [
+  [
+   "Beastlord",
+   "51"
   ]
  ],
  "Spirit of Wolf": [
@@ -5407,6 +5912,12 @@
   [
    "Beastlord",
    "39"
+  ]
+ ],
+ "Spirit of Zehkes": [
+  [
+   "Beastlord",
+   "56"
   ]
  ],
  "Spirit of the Blizzard": [
@@ -5445,6 +5956,12 @@
    "41"
   ]
  ],
+ "Spirit of the Storm": [
+  [
+   "Beastlord",
+   "53"
+  ]
+ ],
  "Spiritual Brawn": [
   [
    "Beastlord",
@@ -5455,6 +5972,24 @@
   [
    "Beastlord",
    "41"
+  ]
+ ],
+ "Spiritual Purity": [
+  [
+   "Beastlord",
+   "59"
+  ]
+ ],
+ "Spiritual Radiance": [
+  [
+   "Beastlord",
+   "52"
+  ]
+ ],
+ "Spiritual Strength": [
+  [
+   "Beastlord",
+   "60"
   ]
  ],
  "Spook the Dead": [
@@ -5664,6 +6199,12 @@
    "2"
   ]
  ],
+ "Summon Brilliant Bauble": [
+  [
+   "Magician",
+   "52"
+  ]
+ ],
  "Summon Coldstone": [
   [
    "Magician",
@@ -5776,6 +6317,12 @@
   ]
  ],
  "Summon Heatstone": [],
+ "Summon Iron Bracelet": [
+  [
+   "Magician",
+   "54"
+  ]
+ ],
  "Summon Jade Bracelet": [
   [
    "Magician",
@@ -5819,6 +6366,12 @@
   ]
  ],
  "Summon Ring of Flight": [],
+ "Summon Ruby Bracelet": [
+  [
+   "Magician",
+   "54"
+  ]
+ ],
  "Summon Shard of the Core": [],
  "Summon Shiny Bauble": [
   [
@@ -6089,7 +6642,19 @@
    "47"
   ]
  ],
+ "Thunderbolt": [
+  [
+   "Wizard",
+   "54"
+  ]
+ ],
  "Thunderclap": [],
+ "Tigir's Insects": [
+  [
+   "Shaman",
+   "58"
+  ]
+ ],
  "Tiny Companion": [
   [
    "Beastlord",
@@ -6121,6 +6686,13 @@
   ]
  ],
  "Tishan's Clash": [],
+ "Tishan's Discord": [
+  [
+   "Wizard",
+   "51"
+  ]
+ ],
+ "Tishan's Relocation": [],
  "Togor's Insects": [
   [
    "Shaman",
@@ -6162,6 +6734,12 @@
   [
    "Wizard",
    "44"
+  ]
+ ],
+ "Translocate: Combine": [
+  [
+   "Wizard",
+   "38"
   ]
  ],
  "Translocate: Greater Faydark": [
@@ -6223,6 +6801,12 @@
    "34"
   ]
  ],
+ "Trickster's Augmentation": [
+  [
+   "Enchanter",
+   "52"
+  ]
+ ],
  "True North": [
   [
    "Cleric",
@@ -6257,6 +6841,18 @@
   [
    "Shaman",
    "35"
+  ]
+ ],
+ "Tunare's Renewal": [
+  [
+   "Druid",
+   "58"
+  ]
+ ],
+ "Tunare's Request": [
+  [
+   "Druid",
+   "55"
   ]
  ],
  "Turning of the Unnatural": [],
@@ -6310,6 +6906,12 @@
    "27"
   ]
  ],
+ "Unswerving Hammer of Faith": [
+  [
+   "Cleric",
+   "54"
+  ]
+ ],
  "Upheaval": [
   [
    "Druid",
@@ -6354,6 +6956,18 @@
   [
    "Shadow Knight",
    "15"
+  ]
+ ],
+ "Veil of Elements": [
+  [
+   "Magician",
+   "54"
+  ]
+ ],
+ "Vengeance of Nature": [
+  [
+   "Druid",
+   "55"
   ]
  ],
  "Vengeance of the Wild": [
@@ -6507,6 +7121,12 @@
    "50"
   ]
  ],
+ "Warsong of the Vah Shir": [
+  [
+   "Bard",
+   "60"
+  ]
+ ],
  "Wave of Enfeeblement": [
   [
    "Necromancer",
@@ -6564,6 +7184,30 @@
    "1"
   ]
  ],
+ "Wind of Tashanian": [
+  [
+   "Enchanter",
+   "60"
+  ]
+ ],
+ "Wind of the Desert": [
+  [
+   "Magician",
+   "60"
+  ]
+ ],
+ "Wind of the North": [
+  [
+   "Druid",
+   "39"
+  ]
+ ],
+ "Wind of the South": [
+  [
+   "Druid",
+   "37"
+  ]
+ ],
  "Winter's Roar": [
   [
    "Shaman",
@@ -6578,6 +7222,12 @@
   [
    "Ranger",
    "48"
+  ]
+ ],
+ "Wondrous Rapidity": [
+  [
+   "Enchanter",
+   "58"
   ]
  ],
  "Word Divine": [
@@ -6669,6 +7319,12 @@
    "56"
   ]
  ],
+ "Yaulp V": [
+  [
+   "Cleric",
+   "56"
+  ]
+ ],
  "Yegoreff's Animation": [],
  "Yekan's Quickening": [
   [
@@ -6687,6 +7343,12 @@
   [
    "Druid",
    "33"
+  ]
+ ],
+ "Zephyr: Combines": [
+  [
+   "Druid",
+   "40"
   ]
  ],
  "Zephyr: Feerrott": [
@@ -6747,6 +7409,12 @@
   [
    "Druid",
    "35"
+  ]
+ ],
+ "Zumaik's Animation": [
+  [
+   "Enchanter",
+   "55"
   ]
  ]
 }

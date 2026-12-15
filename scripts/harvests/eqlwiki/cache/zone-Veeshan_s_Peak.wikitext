@@ -1,5 +1,11 @@
 {{Kunark Era}}
-'''Veeshan's Peak''' (VP) is found in [[Skyfire Mountains]], inside of a large gate guarded by elder wyverns. Veeshan's Peak is the ancient fortress of the [[Ring of Scale]], the dragons that rebelled against the Claws of Veeshan and left with Jaled'Dar to Kunark. The dragons were responsible for the death of the last Iksar Emperor Ganak over the Field of Bone. His spiteful spirit still retains the key to the ancient citadel of Veeshan's Peak. The dragons of Veeshan's Peak have warded the zone to prevent any exit by teleporting or gating. The only exits are deep in the lairs of VP's dragons. The [[Key_of_Veeshan|Key of Veeshan]] is required to gain entrance to Veeshan's Peak and it can be obtained via the [[Rune_of_Scale_Quest#Key to Veeshan's Peak|Rune of Scale Quest]].
+'''Veeshan's Peak''' (VP) is found in [[Skyfire Mountains]], inside of a large gate that was once guarded by elder wyverns. Veeshan's Peak is the ancient fortress of the [[Ring of Scale]], the dragons that rebelled against the Claws of Veeshan and left with Jaled'Dar to Kunark. The dragons were responsible for the death of the last Iksar Emperor, [[Emperor Ganak]], in the Field of Bone. Ganak's spiteful spirit, which resides in [[Trakanon's Teeth]], still retains the key to the ancient citadel of Veeshan's Peak, though more will have to be done with it in order to make it work.
+
+The fortress is currently under assault by [[Venril Sathir]] and his cursed army of undead and drolvargs, and some dragons have already fallen in battle. 
+
+The [[Defiled Key to the Peak]] is required to gain entrance to Veeshan's Peak and it can be obtained via the [[Sebilis and Veeshan's Peak Key Quest]].
+
+This version of Veeshan's Peak is a raid zone with 6 bosses. After completing the key quest, click the gate to start a raid version, solo or group.
 
 When this zone was released on live, it was accompanied by the statement below:
 
@@ -22,7 +28,7 @@ Consider yourself warned!
 |Racnar, Raptors, Lava Drake, Guardian Wurms
 |-
 ! ''' Notable NPCs: '''
-|[[Druushk]], [[Hoshkar]], [[Nexona]], [[Phara Dar]], [[Silverwing]], [[Xygoz]]
+|[[Commander Grimsnarl]], [[Venril`s Left Hand]], [[Venril Sathir]], [[Nexona]], [[Hoshkar]], [[Phara Dar]]
 |-
 ! ''' Unique Items: '''
 |{{:Blued Flower Katana}}, {{:Claw of Phara Dar}}, {{:Dragon Claw Main Gauche}}, {{:Dragon Spine Staff}}, {{:Fatesealer}}, {{:Frozen Zweihander}}, {{:Grey Suede Boots}}, {{:Hammer of the Dragonborn}}, {{:Katana of Endurance}}, {{:Lyran's Mystical Lute}}, {{:Malevolent Runeblade}}, {{:Nightfall}}, {{:Robe of Asphyxiation}}, {{:Robe of Smothering}}, {{:Robe of the Azure Sky}}, {{:Runestone Maul}}, {{:Sarnak Channeler Staff}}, {{:Shield of Elders}}, {{:Shissar Apothic Staff}}, {{:Shissar Elementalist`s Cane}}, {{:Shissar Elementalist's Staff}}, {{:Shissar Seance Staff}}, {{:Shroud of Veeshan}}, {{:Skullcrusher of Kragg}},  {{:Robe of Invocation}}, {{:Sprinkler of Suffering}}, {{:Sword of Rile}}, {{:Sword of the Shissar}}, {{:The Scimitar of Lifestealing}}, {{:Veldrak's Shortblade}}, {{:Veridix's Shortsword}}
@@ -48,7 +54,6 @@ Consider yourself warned!
 
 [[File:Map veeshanspeak p99.jpg|Map of Veeshan's Peak]]
 
-Thanks to Ploktor for the updated map, the original map is [[Media:Map_veeshanspeak.jpg|available here]].
 
 == Drop Listing ==
 
@@ -57,13 +62,20 @@ Thanks to Ploktor for the updated map, the original map is [[Media:Map_veeshansp
 ! Resist
 ! Drops
 |-
+| [[Commander Grimsnarl]]
+| N/A
+| {{:Executioner's Blade}}, {{:Robe of Smothering}}, {{:Dragon Claw Main Gauche}}, {{:Lyran's Mystical Lute}}
+|-
+| [[Venril`s Left Hand]]
+| N/A
+| {{:Frozen Zweihander}}, {{:Dragonbone Short Sword}}, {{:Left Eye of Xalgoz}}, {{:Spear of Constriction}}, {{:Malevolent Shortblade}}, {{:Smoldering Cudgel}}, {{:Envenomed Runeblade}}, {{:Solist's Robe of Abrogation}}, {{:Eye of Xalgoz}}
+
+|-
+| [[Venril Sathir]]
+|-
 | [[Phara Dar]]
 | Magic Resist
 | {{:Claw of Phara Dar}}, {{:Crown of Rile}}, {{:Katana of Flowing Water}}, {{:Robe of the Azure Sky}}, {{:Shield of Elders}}, {{:Shroud of Veeshan}}, {{:Sword of Rile}}, {{:Yunnb's Earring}}
-|-
-| [[Druushk]]
-| Magic Resist
-| {{:Maelstrom}}, {{:Blood Orchid Katana}}, {{:Katana of Endurance}}, {{:Sarnak Summoners Staff}}, {{:Shissar Deathspeaker Staff}}, {{:Shissar Focus Staff}}, {{:Skullcrusher of Kragg}}, {{:Veridix's Shortsword}}
 |-
 | [[Hoshkar]]
 | Disease Resist 
@@ -72,14 +84,6 @@ Thanks to Ploktor for the updated map, the original map is [[Media:Map_veeshansp
 | [[Nexona]]
 | Fire Resist
 | {{:Bo Staff of Trorsmang}}, {{:Blackstone Maul}}, {{:Howling Cutlass}}, {{:Nightfall}}, {{:Pulsating Gem}}, {{:Robe of Adversity}}, {{:Sprinkler of Suffering}}, {{:Star of the Guardian}}, {{:Ykeshan Broad Axe}}
-|-
-| [[Xygoz]]
-| Magic Resist
-| {{:Robe of the Spring}}, {{:Frozen Zweihander}}, {{:Left Eye of Xygoz}}, {{:Malevolent Runeblade}}, {{:Razor Fang of Xygoz}}, {{:Razor Sharp Short Sword}}, {{:Smoldering Cudgel}}, {{:Solist's Robe of Invocation}}, {{:Spear of Constriction}}, {{:Staff of Null}}, {{:Ykeshan Broad Axe}}
-|-
-| [[Silverwing]]
-| Magic Resist
-| {{:Blued Flower Katana}}, {{:Dragon Claw Main Gauche}}, {{:Dragon Spine Staff}}, {{:Executioner's Blade}}, {{:Hammer of the Dragonborn}}, {{:Lyran's Mystical Lute}}, {{:Robe of Asphyxiation}}, {{:Robe of Smothering}}, {{:Runestone Maul}}, {{:Sarnak Channeler Staff}}, {{:The Scimitar of Lifestealing}}, {{:Shissar Seance Staff}}
 |}
 
 == Dangers ==
@@ -96,19 +100,11 @@ This zone contains raid-quality items for the Kunark expansion. Many items are m
 
 == Traveling To and From Veeshan's Peak ==
 
-Veeshan's Peak is located in the heart of the [[Skyfire Mountains]], at approximate /loc of +3400, +3000. The [[Key_of_Veeshan|Key of Veeshan]] is required to gain entrance to Veeshan's Peak and it can be obtained via the [[Rune_of_Scale_Quest#Key to Veeshan's Peak|Rune of Scale Quest]]. 
-
-Port spells do not work in Veeshan's Peak, therefore the only means of exit is through one of the zone out portals in Xygoz's lair (goes to Swamp of No Hope), Druushk's lair (East Freeport), Nexona (Skyfire), or Phara Dar (Plane of Sky Isle 1).
-
-'''Note:''' Locked doors in Veeshan's Peak require a skill of 210 to pick.
-
-'''Note:''' The zone is outdoors so SoW works, however Harmony does not work in this zone.
+Veeshan's Peak is located in the heart of the [[Skyfire Mountains]], at approximate /loc of +3400, +3000. The [[Defiled Key to the Peak]] is required to gain entrance to Veeshan's Peak and it can be obtained via the [[Sebilis and Veeshan's Peak Key Quest]]. 
 
 ==See also==
 
-* [[Medallion of the Jarsath Quest]]
-* [[Medallion of the Kylong Quest]]
-* [[Medallion of the Obulus Quest]]
+[[Sebilis and Veeshan's Peak Key Quest]]
 
 == What's in this zone? ==
 

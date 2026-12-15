@@ -1,0 +1,41 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Savagery
+| spellicon = 81
+| description = Consumes your target in a spirit of savagery, increasing their resistances, attack rating, and stamina.  Consumes a peridot when cast.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Beastlord]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase STA by 25 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Increase ATK by 100 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Increase All Resists by 50 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 450
+| range = 100
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 180.00
+| duration = 6 Min 30 Sec
+| target_type = Friendly
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = Your lips curl into a feral snarl as you descend into savagery.
+| msg_cast_on_other = 's lips curl into a feral snarl as they descend into savagery.
+| msg_wears_off = The savagery fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

@@ -654,6 +654,43 @@
    ]
   },
   {
+   "Quest": "Explorer Survival Knives",
+   "Items": [
+    {
+     "Item": "Explorer Survival Knife",
+     "Count": 1
+    }
+   ],
+   "Factions": [
+    {
+     "Faction": "Legion of Cabilis",
+     "Delta": 100
+    },
+    {
+     "Faction": "Cabilis Residents",
+     "Delta": 25
+    },
+    {
+     "Faction": "Scaled Mystics",
+     "Delta": 25
+    },
+    {
+     "Faction": "Crusaders Of Greenmist",
+     "Delta": 25
+    },
+    {
+     "Faction": "Swift Tails",
+     "Delta": 25
+    }
+   ],
+   "Unquantified": [],
+   "Requirement": "",
+   "Obtain": "",
+   "Sources": [
+    "Explorer Survival Knives"
+   ]
+  },
+  {
    "Quest": "Fire Beetle Eyes",
    "Items": [
     {
@@ -1782,76 +1819,6 @@
     "Why": "amount not stated"
    }
   ],
-  "Cabilis Residents": [
-   {
-    "Quest": "Bone Chips Field of Bone",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Catfish Croak Sandwich Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Curscale Armor Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Curscale Shield",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Explorer Survival Knives",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Froglok Tad Tongues",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Geozite Tool Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Granite Pebbles",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Illweed Parchment Quest",
-    "Why": "no turn-in item in the catalog"
-   },
-   {
-    "Quest": "Legion Lager Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Marauder Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Scorpion Pincers",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Sparring Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "The Penance",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "The Restraining Order",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Warrior Pike Quests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Watcher Torches",
-    "Why": "amount not stated"
-   }
-  ],
   "CarsonMcCabe": [
    {
     "Quest": "Blackburrow Stout Quest",
@@ -2179,66 +2146,6 @@
    },
    {
     "Quest": "Vasty Deep Water",
-    "Why": "amount not stated"
-   }
-  ],
-  "Crusaders Of Greenmist": [
-   {
-    "Quest": "Bone Chips Field of Bone",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Crusader's Tests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Curscale Shield",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Explorer Survival Knives",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Froglok Tad Tongues",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Geozite Tool Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Granite Pebbles",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Legion Lager Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Marauder Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Scorpion Pincers",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Warrior Pike Quests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Watcher Torches",
-    "Why": "amount not stated"
-   }
-  ],
-  "Crusaders of Greenmist": [
-   {
-    "Quest": "Illweed Parchment Quest",
-    "Why": "no turn-in item in the catalog"
-   },
-   {
-    "Quest": "The Restraining Order",
     "Why": "amount not stated"
    }
   ],
@@ -2641,6 +2548,12 @@
   "Fairie": [
    {
     "Quest": "Rain Caller Quest",
+    "Why": "amount not stated"
+   }
+  ],
+  "Faydark Champions": [
+   {
+    "Quest": "The Mystic Cloak",
     "Why": "amount not stated"
    }
   ],
@@ -3180,6 +3093,10 @@
     "Why": "amount not stated"
    },
    {
+    "Quest": "Tergon's Spellbook Quest",
+    "Why": "several different faction blocks on one page"
+   },
+   {
     "Quest": "The Regurgitonic",
     "Why": "several different faction blocks on one page"
    }
@@ -3594,104 +3511,6 @@
    {
     "Quest": "Winds of Karana",
     "Why": "several different faction blocks on one page"
-   }
-  ],
-  "Legion of Cabilis": [
-   {
-    "Quest": "Bone Chips Field of Bone",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Bone Granite Powder Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Catfish Croak Sandwich Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Crusader's Tests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Cures",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Curscale Armor Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Curscale Shield",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Cursed Wafers Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Explorer Survival Knives",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Fern Flower Collection",
-    "Why": "several turn-in items, one faction block"
-   },
-   {
-    "Quest": "Froglok Tad Tongues",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Geozite Tool Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Granite Pebbles",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Illweed Parchment Quest",
-    "Why": "no turn-in item in the catalog"
-   },
-   {
-    "Quest": "Legion Lager Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Marauder Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Necro Spells",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Renew Bones Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Scorpion Pincers",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Sparring Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "The Penance",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "The Restraining Order",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Warrior Pike Quests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Watcher Torches",
-    "Why": "amount not stated"
    }
   ],
   "LegionofCabilis": [
@@ -4209,7 +4028,7 @@
    },
    {
     "Quest": "Rogue Epic Quest",
-    "Why": "amount not stated"
+    "Why": "several different faction blocks on one page"
    },
    {
     "Quest": "Unsar's Glory",
@@ -4256,12 +4075,6 @@
    {
     "Quest": "Chalice of Conquest Quest",
     "Why": "several different faction blocks on one page"
-   }
-  ],
-  "Pirates Of Gunthak": [
-   {
-    "Quest": "Explorer Survival Knives",
-    "Why": "amount not stated"
    }
   ],
   "Pirates of Iceclad": [
@@ -4510,72 +4323,6 @@
     "Why": "amount not stated"
    }
   ],
-  "Scaled Mystics": [
-   {
-    "Quest": "Bone Chips Field of Bone",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Crusader's Tests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Cures",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Curscale Shield",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Cursed Wafers Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Explorer Survival Knives",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Froglok Tad Tongues",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Geozite Tool Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Granite Pebbles",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Illweed Parchment Quest",
-    "Why": "no turn-in item in the catalog"
-   },
-   {
-    "Quest": "Legion Lager Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Marauder Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Scorpion Pincers",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "The Restraining Order",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Warrior Pike Quests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Watcher Torches",
-    "Why": "amount not stated"
-   }
-  ],
   "ScaledMystics": [
    {
     "Quest": "Shaman Skull Quests",
@@ -4780,68 +4527,6 @@
    {
     "Quest": "The Regurgitonic",
     "Why": "several different faction blocks on one page"
-   }
-  ],
-  "Swift Tails": [
-   {
-    "Quest": "Bone Chips Field of Bone",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Curscale Shield",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Explorer Survival Knives",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Froglok Tad Tongues",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Geozite Tool Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Granite Pebbles",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Illweed Parchment Quest",
-    "Why": "no turn-in item in the catalog"
-   },
-   {
-    "Quest": "Legion Lager Quest",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Marauder Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Scorpion Pincers",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Sparring Armor",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "The Penance",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "The Restraining Order",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Warrior Pike Quests",
-    "Why": "amount not stated"
-   },
-   {
-    "Quest": "Watcher Torches",
-    "Why": "amount not stated"
    }
   ],
   "SwiftTails": [

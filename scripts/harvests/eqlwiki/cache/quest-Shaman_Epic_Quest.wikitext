@@ -31,7 +31,7 @@ __NOTOC__
 
 == Checklist ==
 {{CheckboxList}}
-* Begin quest by talking to [[a lesser spirit]] after killing one of the mobs in RM, OoT, BBM, or FoB, receive [[Tiny Gem]] from a Lesser Spirit (do not kill him).
+* Begin quest by talking to [[a lesser spirit]] after killing one of the mobs in RM, OoT, BBM, or FoB, receive [[Tiny Gem]] from a Lesser Spirit (do not kill him). Say, in order: ''Hail, a lesser spirit'', ''Yes'', ''He threatened my life'', ''Who are you?'', ''I wish to know more''. On EverQuest Legends a wrong answer (for example ''dislike'') ends the talk with "I see. Farewell to you, wasichu." and you need a new spirit.
 * Take gem to North Freeport and give the gem to [[Bondl Felligan]] who will lead you to the Jade Tiger and spawn Greater Spirits.
 * Talk to the proper Greater Spirit for your god until you get an [[Opaque Gem]].
 * Test of Patience in [[Erud's_Crossing|Erud’s Crossing]], receive a small gem from a Greater Spirit.
@@ -48,13 +48,15 @@ __NOTOC__
 * Obtain [[Icon of the High Scale]] from the City of Mist (ground spawn in the temple).
 * Give Icon to [[High Scale Kirn]] in the Hole, kill him and loot his ring.
 * Give the ring to [[Neh`Ashiir]] in the City of Mist, kill her, loot her diary.
-* Turn in the diary to [[Spirit Sentinel]] in Emerald Jungle.
+* Turn in the diary to [[Spirit Sentinel]] in the Emerald Jungle pond. (EQL: This step gives +1000 faction moving it toward maximum)
 * Go to Fear to kill the [[Iksar Broodling]], loot [[Child's Tear]] (random spawn from killing Golems, slay either [[Dread]], [[Fright]], or [[Terror]]).
-* Give the tear to [[Lord Rak`Ashiir]] in City of Mist, kill him and loot his [[Iksar Scale]]. '''''YOU NEED ALLY FACTION FOR THIS TURN IN -- JUST NOT MAXED ALLY'''''
-* Take Scale to [[Spirit Sentinel]] wolf in Emerald Jungle '''IN THE POND''' to receive your epic! ''''' YOU NEED MAX ALLY, NOT JUST ALLY'''''
+* Give the tear to [[Lord Rak`Ashiir]] in City of Mist, kill him and loot his [[Iksar Scale]]. '''''YOU NEED ALLY FACTION FOR THIS TURN IN -- JUST NOT MAXED ALLY''''' [EQL: Faction was sufficient before the +900 hit for turning in Neh's Diary, after having done all the previous steps)
+* Take Scale to [[Spirit Sentinel]] wolf in Emerald Jungle '''IN THE POND''' to receive your epic! ''''' YOU NEED MAX ALLY, NOT JUST ALLY''''' (No faction farming needed if you just do the quest)
 {{end}}
 
 == Short Faction Walkthrough ==
+
+'''Faction grinding may no longer be possible. Following all the quests steps gives max ally faction then receiving the Spear gives a -2000 faction penalty.'''
 
 You can fast track the faction grind by using a gate + resurrection trick near any of the mobs that spawn the lesser spirit for the gem turn in. The method requires three players, the shaman, a cleric, and someone random to hail lock Bondl. Here is how I did it:
 
@@ -78,7 +80,7 @@ You can skip the majority of the entire epic quest with your faction maxed. At t
 * Ogre Rallos Zek Shaman went from indifferent to max faction by doing the Tiny Gem turn in 13 times, 1 turn in of Woe/Envy/Marr, 1 turn in of 6 CoM letters, 1 turn in of 3 CoM books, 1 turn in of Dire Pelt.
 * Iksar Shaman lvl 14 - 2x turn-ins of Envy, Woe, and Marr's Promise got me to amiable. I then went to turn in the resulting gem from the Wandering Spirit and was also able to complete the Black Fur Boots portion directly afterward (still amiable).
 * Repeating Part 2 - The Drunken Shaman took approximately 76 turn ins of the 'Tiny Gem' to Bondl Felligan to go from start to max faction with Truespirit.
-* For a Rallos Zek Ogre, it only took me 20 hand ins to Bondl Felligan to get to max ally. 
+* For a Rallos Zek Ogre, it only took me 20 hand ins to Bondl Felligan to get to max ally.
 
 == Long Walkthrough with Dialogue ==
 
@@ -848,7 +850,7 @@ Your faction standing with [[True Spirit]] got better.
 </div>
 {{YouGainExperience}}
 
-Proceed to the Plane of Fear with a raid force and slay either Dread, Fright, or Terror (the three personal guards of Cazic Thule). After you kill one of them, an "Iksar Broodling" will spawn by the corpse. She is only level one and is not KoS. Kill her an loot the tear. If your guild is not powerful enough to raid the Plane of Fear, try to tag along with another raid. Ask beforehand if anybody will be needing the tear; if nobody does you are in luck.
+Enter a Plane of Fear raid instance and slay either Dread, Fright, or Terror (the three personal guards of Cazic Thule). After you kill one of them, an "Iksar Broodling" will spawn by the corpse. She is only level one and is not KoS. Kill her an loot the tear.
 
 Return to City of Mist and give the Tear to Lord Rak'Ashiir <b>(YOU NEED ALLY FACTION FOR THIS TURN IN -- JUST NOT MAXED ALLY)</b> Rak'Ashiir can be found at the end of any Black Reaver "cycle", as explained above with Neh'Ashiir. This means he can be found at any place where Black Reavers spawn. When people are killing Reavers, they often leave without killing Rak'Ashiir (as they have no reason to and he is rather nasty). Check around with a tracker and you might find him without having to kill Reavers. Lord Rak'Ashiir is non-KoS, but will attack you immediately after you give him the Child's Tear.
 
