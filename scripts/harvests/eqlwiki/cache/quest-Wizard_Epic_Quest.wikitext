@@ -1,4 +1,4 @@
-{{Epics Era}}
+{{Kunark Era}}
 
 __NOTOC__
 {| class="questTopTable"
@@ -27,7 +27,7 @@ __NOTOC__
 </li><li>{{:Staff of the Four}}
 </li></ul>
 
-== Post-Revamp Checklist ==
+== Checklist ==
 {{CheckboxList}}
 ('''IMPORTANT NOTE''': With [[Ornate Velium Pendant]], you can skip straight to receiving the [[Golem Sprocket]] - IF YOU DO THIS, you '''MUST''' use the OVP on '''ALL''' turn in mobs thereafter, lest your turn ins be eaten).
 <br>
@@ -42,43 +42,29 @@ Consider binding at the zone line as well. Unfortunately, succor/abscond will dr
 
 <br>
 <br>
-* '''Talk to [[Solomen]] in the [[Temple of Solusek Ro]], receive a note.''' [OPTIONAL ''if using Ornate Velium Pendant''
-** Hand the note to [[Camin]] at the Vasty Deep Inn in Erudin. Hail him, then hand him 1000pp. [OPTIONAL ''if using Ornate Velium Pendant''][NOTE: Doing this part twice is NOT enough faction to get you to indifferent.]
-* '''Buy the potion called [[Ro's Breath]] from [[Dargon]] in Halas, outside the shaman guild (900-1100pp).'''
+* '''Talk to [[Solomen]] in the [[Temple of Solusek Ro]], say "agree" to receive a note.''' 
+* Obtain [[Golem Sprocket]]
+** '''Buy the potion called [[Ro's Breath]] from [[Dargon]] in Halas, outside the shaman guild (900-1100pp).'''
+** Hand the note to [[Camin]] at the Vasty Deep Inn in [[Erudin]]. 
+** Hail him, then hand him 1000pp. [NOTE: Doing this part twice is NOT enough faction to get you to indifferent.]
 ** Take the potion to [[Camin]], receive potion back with the charge missing.
-** Hand the used potion to [[Dargon]], who turns into [[Arantir Karondor]]. Hail him and receive the ring (note more than one wizard can hail Arantir after he has been triggered and each receive a ring).
-** Hand [[Challice]] the ring in the basement of the Paladin Guild in Felwithe, receive another ring back.
+** Hand the used potion to Dargon in [[Halas]], who turns into [[Arantir Karondor]]. 
+*** Hail Arantir and receive the ring (note more than one wizard can hail Arantir after he has been triggered and each receive a ring).
+** Hand [[Challice]] the ring in the basement of the Paladin Guild in [[Felwithe]], receive another ring back.
 ** Hand the ring to [[Dargon]]/[[Arantir Karondor]]. Talk to him of the other wizards and receive [[Note from  Arantir]]. (Say 'Who is the gnome?' to skip to the end of the conversation)
 ** Talk to [[Kandin Firepot]] in Butcherblock. Hand him [[Note from Arantir]], say "what oil?" to receive [[Golem Sprocket]].
 * '''Kill [[Phinigel Autropos]] in Kedge Keep. Loot the [[Blue Crystal Staff]].'''
-* '''Kill [[Venril Sathir]] in Karnors's Castle, loot [[Gnarled Staff]].'''
-* '''Give the Golem Sprocket to [[a broken golem ]] in Fear. This spawns [[an enraged golem]]. Kill him and loot [[Green Oil]]. '''
+* '''Kill [[Drusella Sathir]] in the [[Karnor's Castle]] raid, loot [[Gnarled Staff]].'''
+* '''Give the Golem Sprocket to [[a broken golem ]] in Fear. 
+**This spawns [[an enraged golem]]. Kill him and loot [[Green Oil]]. '''
 * '''Give the oil to [[Kandin Firepot]]. Receive the [[Staff of Gabstik]] and [[Note to Arantir]].'''
-* '''Give [[Note to Arantir]] to [[Dargon]] to spawn [[Arantir Karondor]], then hail him. Give him the Blue Crystal Staff, Gnarled Staff, and Staff of Gabstik. Receive a bag.'''
+* '''Give [[Note to Arantir]] to [[Dargon]] to spawn [[Arantir Karondor]], then hail him. 
+**Give him the Blue Crystal Staff, Gnarled Staff, and Staff of Gabstik. Receive a bag.'''
 * '''Give the bag to [[Solomen]], receive the [[Staff of the Four]]'''
 {{End}}
 <br>
 
-== Pre-Revamp Checklist ==
-'''Note If you have a Cazic's Skin from before the revamp, you can still turn it into Kandin to get Kandin's Bag, which you can turn into him to get the note.'''
-{{CheckboxList}}
-* Talk to [[Solomen]] in the [[Temple of Solusek Ro]], receive a note. [OPTIONAL]
-** Hand the note to [[Camin]] at the Vasty Deep Inn in Erudin. Hail him, then hand him 1000pp. [OPTIONAL]
-* Buy the potion called [[Ro's Breath]] from [[Dargon]] in Halas, outside the shaman guild (900-1100pp).
-** Take the potion to Camin, receive potion back with the charge missing.
-** Hand the used potion to Dargon, who turns into [[Arantir Karondor]], and receive the ring.
-** Hand [[Challice]] the ring in the basement of the Paladin Guild in Felwithe, receive another ring back.
-** Hand the ring to Dargon/Arantir. Talk to him of the other wizards and receive a note.
-* Kill [[Phinigel Autropos]] in Kedge Keep. Loot the [[Blue Crystal Staff]].
-* Kill [[Venril Sathir]] in Karnors's Castle, loot [[Gnarled Staff]].
-* Take the note to [[Kandin Firepot]], then:
-** 1. Give him [[Cazic's Skin]] from CT to recieve Kandin's Bag.
-** 2. Give him [[Mistletoe Powder]] to obtain the [[Staff of Gabstik]]
-** 3. Give him back Kandin's Bag to get a new note.
-* Give note to Dargon to spawn Arantir, then hail him. Give him the Blue Crystal Staff, Gnarled Staff, and Staff of Gabstik. Receive a bag.
-* Give the bag to Solomen, receive the Staff of the Four
-{{End}}
-<br>
+
 
 == Short Walkthrough ==
 
@@ -169,7 +155,7 @@ You say, 'What about Demunir Scry?'
 
 : Arantir Karondor says 'Demunir was a human in a rush for power. He was extremely intelligent and resourceful but, unfortunately, was more interested in destructive magic. Hearing of an ancient land, he immediately traveled to it, believing there to be powerful relics left undiscovered there. While exploring, he came upon a dwelling that housed a powerful warrior. Believing himself to be more powerful, he attempted to take this dwelling for himself. While in battle with this warrior, Solusek Ro stole his powers and left him helpless. It is said that Demunir's item is the warrior's most prized trophy."
 
-The item you need this time is the [[Gnarled Staff]] dropped off of [[Venril Sathir]] in Karnor's Castle, the leader of the Iksar Empire. He is a 55 Warrior with approximately 18,000 hitpoints. This is hardly anything, but his regeneration is amazing. You basically have to kill him within the first 20 seconds, or else it is hard to win the fight. You have to realize that 18khp is hardly anything. He has 2 personal clerics which heal him and never seem to run out of mana. It might be smart to have a designated group that would kill these before helping the other groups with Venril. The best type of spells to cast on him are cold and fire because he doesn't have as strong resistances in those type of spells. He has 1000 lifetap punches which can be very dangerous also. Basically, you need a strong guild to kill him and be able to loot the staff, if it drops. Venril is on a 68-72 hour spawn.
+The item you need this time is the [[Gnarled Staff]], dropped by [[Drusella Sathir]] in the [[Karnor's Castle]] raid.
 
 === The Gnome - Staff of Gabstik ===
 
@@ -301,9 +287,7 @@ You say, 'What about Demunir Scry?'
 
 : Arantir Karondor says 'Demunir was a human in a rush for power. He was extremely intelligent and resourceful but, unfortunately, was more interested in destructive magic. Hearing of an ancient land, he immediately traveled to it, believing there to be powerful relics left undiscovered there. While exploring, he came upon a dwelling that housed a powerful warrior. Believing himself to be more powerful, he attempted to take this dwelling for himself. While in battle with this warrior, Solusek Ro stole his powers and left him helpless. It is said that Demunir's item is the warrior's most prized trophy.'
 
-You're in for another not-so-enjoyable camp. The item you need now is the Gnarled Staff which can be found on Venril Sathir in Karnor's Castle (/loc?). It's his uncommon drop.
-
-Although only 55th level, Venril will take three or four groups to put down. He procs a 1500 point lifetap so your raid will need to manage aggro very carefully.
+You're in for another not-so-enjoyable camp. The item you need now is the Gnarled Staff, which drops from [[Drusella Sathir]] in the [[Karnor's Castle]] raid.
 
 You say, 'Who is the gnome?'
 

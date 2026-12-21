@@ -1,5 +1,5 @@
 {{Kunark Era}}
-[[File:npc_lord_gikzic.png|thumb|200px|Lord Gikzic]]
+[[File:lord_gikzic.png|thumb|200px|Lord Gikzic]]
 <div style="float:right; padding:15pt">__TOC__</div>
 {| class="questTopTable"
 ! ''' Start Zone: '''
@@ -44,11 +44,10 @@
 ** Receive [[Knave's Khukri]]
 
 * '''Crusader's Test of Pain'''
-** Talk to [[Lord Gikzic]] and acquire 1 [[Page of a Tome]] (No Drop & Lore)
+** Talk to [[Lord Gikzic]] and acquire 1 [[Page of a Tome]]
 ** Kill [[Froglok Raider]]s in [[Swamp of No Hope]]
 *** Loot 1 [[Tome Binder]]
-*** Loot 8 [[Page of a Tome]] (Lore)
-*** Loot 1 [[Page of a Tome]] (Non-Lore)
+*** Loot 9 [[Page of a Tome]] (pages One through Nine)
 ** Combine all pages in the binder to get [[Magically Locked Tome]]
 ** Turn in [[Magically Locked Tome]] and [[Knave's Khukri]] to [[Lord Gikzic]]
 ** Receive [[Squire's Khukri]]
@@ -100,7 +99,7 @@
 **** [[A Bone Key]]
 **** [[A Bone Necklace]]
 **** [[A Stone Key]]
-*** Give [[A Bone Key]], [[A Bone Necklace]], and [[A Stone Key]] to [[an enslaved iksar]] in [[Droga Jail]] to receive [[Coarse Iron Needle]]
+*** Give [[A Bone Key]], [[A Bone Necklace]], and [[A Stone Key]] to [[an enslaved iksar]] in [[Frontier Mountains]] to receive [[Coarse Iron Needle]]
 *** <s>Kill [[a goblin prison warden]] in [[Droga Jail]] and loot [[Droga Jail Key]]</s>
 *** Combine the 6 scrolls and [[Coarse Iron Needle]] in the [[Droga Jail]] Pottery Wheel to create [[Stupendous Tome]]
 ** Turn in [[Stupendous Tome]] and [[Hero's Khukri]] to [[Arch Duke Xog]]
@@ -119,11 +118,13 @@
 ** Kill [[a Alchemist`s Acolyte]] in Chardok's Lower Caves and loot [[Greenish Metal Shard]]
 ** Pickup [[Rile's Shattered Blade]] in [[Karnor's Castle]]
 ** Kill [[Drusella Sathir]] in [[Howling Stones]] and loot [[Mirror of Self-loathing]]
+*** The [[Mirror of Self-loathing|Mirror of Self-Loathing]] was also observed dropping from Drusella Sathir in [[Karnor's Castle]] (Group expedition).
 ** Go to Dalnir's Forge Room and clear the room until [[a tormented tradesman]] spawns
 ** Give [[Mirror of Self-loathing]] to [[a tormented tradesman]] to receive [[Cracked Mirror of Self-Loathing]] and spawn [[Haggle Baron Dalnir]]
 ** Give Piece of Parchment, Quill and [[Rile's Shattered Blade]] to [[Haggle Baron Dalnir]] to receive [[Greenmist Design Pattern]]
 ** In the [[Always Works|Dalnir Grand Forge]] combine [[Greenmist Design Pattern]], [[Chunk of Tynnonium]], [[Hammer of 1406]], and [[Notes from the Greenmist Tome]] to receive [[Greenmist Khukri Blade]]
 ** In the Dalnir Grand Forge combine [[Lord of Pain's Khukri]], [[Greenish Metal Shard]], [[Greenmist Khukri Blade]], [[Notes from the Greenmist Tome]], and [[Hammer of 1406]] to forge [[Greenmist]]
+{{End}}
 
 == Walkthrough ==
 
@@ -189,12 +190,9 @@ You say, 'I will retrieve the tome.'
 
 Raiders spawn from the spawn point at 2275, -193, 15 near the tree behind the bandit camp. Another spawn point is 2390, 293 behind the statue. There is a ph and a 6min respawn timer. There are multiple spawn points. This is just one of them.
 
-To successfully combine the tome you need the following:
+Check the pages' item lore. They should all identify as "Page XXX of 'Origins Of Pain'".
 
-* One NO-DROP LORE [[Page of a Tome]] (given by Lord Gikzic)
-* Eight LORE [[Page of a Tome]]
-* One NON-LORE [[Page of a Tome]]
-* One LORE NO DROP [[Tome Binder]]
+To successfully combine the tome you need pages One through Ten.
 
 '''Combine the ten pages in the binder: You have fashioned Magically Locked Tome.'''
 
@@ -354,6 +352,8 @@ You say, 'I am ready to depart.'
 
 '''Head to Firiona Vie.  Around 9 PM game time, Tracker Azeal despawns and reappears in a form indifferent to everyone, then walks out of the outpost.'''
 
+<nowiki>***</nowiki>In EQL, It's now Tomar's Terrorfields and Tracker Azaeal will be up at (-2571, -1559, -3)
+
 : Tracker Azeal says 'I'm going to start my patrol. I'll report back by morning.'
 
 '''He wanders off and ends up near a boulder at -2560, -1520, where he kneels (the sign he said to watch for). He still doesn't respond to hails. At this point you give him the [[Coin]].'''
@@ -415,7 +415,7 @@ You receive your [[Crusader's Khukri]].
 
 == Crusader's Test of the The Hero (#6) ==
 
-Lord Qyzar is standing on the parapet one level up in the SK guild, at +1005, -150. At the end of the previous quest, he mentioned the [visceral dagger].
+Lord Qyzar is on the bottom floor of the [[Cabilis]] Shadow Knight guild, at 956, 349. At the end of the previous quest, he mentioned the [visceral dagger].
 
 You say, 'What of the visceral dagger?'
 
@@ -436,18 +436,22 @@ Lord Qyzar gazes in astonishment at the dagger. 'Ahhh!! You have brought the sac
 You receive the [[Hero's Khukri]].
 
 == Crusader's Test of the Lord (#7) ==
+Talk to [[Arch Duke Xog]] on the second floor of the [[Cabilis]] Shadow Knight guild: 
+
+: Arch Duke Xog says, 'These are the sacred unholy grounds of the Crusaders of Greenmist and the Scaled Mystics.  If you do not belong to us, you must leave this temple at once or learn great suffering in the name of Cazic-Thule.'
 
 You say, 'What about the Crusaders of Greenmist?'
 
-: Arch Duke Xog appears surprised at your words. 'You know of Greenmist? The Unholy Khukri of Rile? We once had knowledge of this weapon, but when our great cities were destroyed in 1056 A.G., so, too, were all the great libraries. We lost all records. An explorer named [Argest] claimed to have found one library still intact. Pure babble.'
+: Arch Duke Xog appears surprised at your words.  'You know of Greenmist?  The Unholy Khukri of Rile?  We once had knowledge of this weapon, but when our great cities were destroyed in 1056 A.G., so, too, were all the great libraries.  We lost all records.  An explorer named [Argest] claimed to have found one library still intact.  Pure babble.'
 
 You say, 'Who is Argest?'
 
-: Arch Duke Xog says 'Once a Lord of Pain, Argest is now a great explorer. No lizard has seen more of Kunark than he. He returned one season ago to tell tales of an [ancient library]. He said that he believed that there he would find a tome which would reveal the location of the ancient crusader weapon, Greenmist.'
+: Arch Duke Xog says, 'Once a Lord of Pain, Argest is now a great explorer.  No lizard has seen more of Kunark than he.  He returned one season ago to tell tales of an [ancient library].  He said that he believed that there he would find a tome which would reveal the location of the ancient crusader weapon, Greenmist.'
 
 You say, 'What about the ancient libraries?'
+You say, 'ancient library'
 
-: Arch Duke Xog says 'There are many ancient libraries yet to be discovered. Our once great cities have been decimated, if not by our foes, then by nature itself. Within the outlands are many ruins which have yet to reveal themselves. We look forward to the discovery of these ruins by such explorers as Lord [Argest] the Great.'
+: Arch Duke Xog says, 'There are many ancient libraries yet to be discovered.  Our once great cities have been decimated, if not by our foes, then by nature itself.  Within the outlands are many ruins which have yet to reveal themselves.  We look forward to the discovery of these ruins by such explorers as Lord [Argest] the Great.'
 
 You say, 'Where is argest?'
 
@@ -455,72 +459,65 @@ You say, 'Where is argest?'
 
 <u>PART I</u>
 
-First you must collect six scrolls. The scrolls are located in the following places:
+First you must collect six scrolls, all named [[Illegible Scroll]], but with identifying information of "Scroll of Vok Na Zov" I through VI. The scrolls are located in the following places:
 
-* I is dropped by the "failed crypt raider" in Kaesora.
+* Illegible Scroll I is dropped by the [[Failed crypt raider]] in [[Kaesora]].
 
-He also drops a note that reads:
+The failed crypt raider also drops a note that reads:
 
  I have found one more of the scrolls and have learned the final three were en route to
  be rescribed in some ancient city called Torsis. When I find them I shall see that the
  final four are rejoined in my masters realm.
 
-The reference to Torsis leads you to the City of Mist.
+The reference to Torsis leads you to the [[City of Mist]], where you can find the [[Spectral Courier]].
 
-* II, III, and IV are dropped by the Spectral Courier.
-* V is dropped by [[a dark librarian]] in Castle Mistmoore. Spawns in room 19 on map.
-* VI is dropped by [[a dark ass`t librarian]] in Castle Mistmoore. Spawns in room 23 on map.
+* Illegible Scrolls II, III, and IV are dropped by the [[Spectral Courier]].
+* Illegible Scroll V is dropped by [[a dark librarian]] in [[Mistmoore Castle]]. Spawns in room 19 on map.
+* Illegible Scroll VI is dropped by [[a dark ass`t librarian]] in [[Mistmoore Castle]]. Spawns in room 23 on map.
 
 <u>PART II</u>
 
-'''After collecting the scrolls, you must see and free the imprisoned Argest.'''
-'''[[Droga Jail Guide]]'''
-'''In the [[Droga Jail]] area kill [[a goblin penkeeper]] and [[a goblin penmaster]] (and place holders) until you loot:'''
+After collecting the scrolls, you must see and free the imprisoned Argest. In the slave caves of the [[Frontier Mountains]], kill [[a goblin penkeeper]] and [[a goblin penmaster]] (and place holders) until you loot:
 
 * [[A Bone Key]]
 * [[A Bone Necklace]]
 * [[A Stone Key]]
 
-
-'''An enslaved iksar (wearing chain armor) is also found in the Droga jail. After the revamp he can be found in the goblin caves at approximately -2165, +1635, -435 (left side spawn, the placeholder is "an iksar slave" on Legion of Cabilis faction).'''
+[[An enslaved iksar]] (wearing chain armor) is found in same cave as the penkeeper and penmaster. 
 
 You say, 'Hail, an enslaved iksar'
 
 : an enslaved iksar looks up at you. You can tell his spirit is broken. His scars speak of a severe beating.
 
-You say, 'Where are the scrolls of Vok Na Zov?'
+You say, 'Kaesora Library'
 
-: an enslaved iksar says, 'Forget them. I believe all six scrolls lie in the [Kaesora Library] and that is no safe place for any explorer. The scrolls are not readable by any living person, but I came here in search of a machine which may be able to decipher them, the [Stupendous Contraption]. Should you return to Cabilis, see that the Arch Duke hears of the scrolls.'
+: An enslaved iksar says, 'Oh!  You heard of the ancient library I discovered in Kaesora?  I think the six [scrolls of Vok Na Zov] may lie there.  I have not yet actually found the location of the library and it is very dangerous to lurk within the ruins of Kaesora.  I would not venture there if I were you.'
 
-You say, 'What is this Stupendous Contraption?'
+You say, 'scrolls of Vok Na Zov'
 
-: an enslaved iksar says, 'I have learned it was a machine tinkered by a legendary gnome. It has many uses. It lies in the slave pens of Droga. Perhaps it may be used to decipher the [Scrolls of Vok Na Zov]. I have leearned that it will not work without a [contraption needle]. Luckily I have found one in my journeys.'
+: An enslaved iksar says, 'Forget them.  I believe all six scrolls lie in the [Kaesora Library] and that is no safe place for any explorer.  The scrolls are not readable by any living person, but I came here in search of a machine which may be able to decipher them, the [Stupendous Contraption].  Should you return to Cabilis, see that the Arch Duke hears of the scrolls.'
 
-You say, 'I need the contraption needle.'
+You say, 'Stupendous Contraption'
 
-: an enslaved iksar says, 'The contraption needle is a piece of the machine, the [Stupendous Contraption]. It won't operate without it and if you want it, you're going to have to bring me the [pen keys].'
+: An enslaved iksar says, 'I have learned it was a machine tinkered by a legendary gnome.  It has many uses. It lies in the slave pens of Droga.  Perhaps it may be used to decipher the [scrolls of Vok Na Zov]. I have learned that it will not work without a [contraption needle].  Luckily I have found one in my many journeys.'
 
-You say, 'Which pen keys?'
+You say, 'contraption needle'
 
-: an enslaved iksar says, 'Pen keys!! I need the pen keys to get out of here! Find the ones who hold these keys. Bring me the key to pen number 1 and both keys to the pen gates. Do so and I shall give you the [contraption needle].'
+: An enslaved iksar says, 'The contraption needle is a piece of the machine, the [Stupendous Contraption].  It won't operate without it and if you want it, you're going to have to bring me the [pen keys].'
 
-'''Hand him the three keys.'''
+You say, 'pen keys'
 
-: an enslaved iksar escapes with a flash, but before he goes, he speaks, 'At last!! The keys which shall bring me freedom! I thank you and here is the contraption needle. Good luck.'
+: An enslaved iksar says, 'Pen keys!  I need the pen keys to get out of here!  Find the ones who hold these keys. Bring me the key to pen number 1 and both keys to the pen gates.  Do so and I shall give you the [contraption needle].'
 
-'''You receive a[[ Coarse Iron Needle]].'''
+Hand him the three keys:
 
-'''In the pottery wheel (called Always Works / Tinmizer's Stupendous Contraption) at -197, +1114, -249 in Droga, combine:'''
+: An enslaved iksar escapes with a flash, but before he goes, he speaks,  'At last!  The keys which shall bring me freedom!  I thank you and here is the contraption needle.  Good luck.'
 
-* Coarse Iron Needle
-* Illegible Scroll
-* Illegible Scroll
-* Illegible Scroll
-* Illegible Scroll
-* Illegible Scroll
-* Illegible Scroll
+'''You receive the [[Coarse Iron Needle]].'''
 
-This produces a Stupendous Tome. Turn in this item along with your Hero's Khukri to Arch Duke Xog to complete the quest.
+Head back to the [[Temple of Droga]] and go to the jail, in the easternmost rooms past the locked doors. In the pottery wheel (called Tinmizer's Stupendous Contraption) in room at -197, +1114, -249, combine the [[Coarse Iron Needle]] and all 6 [[Illegible Scroll|Illegible Scrolls]] to receive the [[Stupendous Tome]]. 
+
+Go back to [[Arch Duke Xog]] in [[Cabilis]] and turn in this item, along with your [[Hero's Khukri]] to  to complete the quest:
 
 :Arch Duke Xog says, 'A legible tome of the scrolls of Vok Na Zov! What a find this is!! May the unholy curses of Cazic flow through you. Please accept the weapon of a Lord of Pain. To abandon it is to abandon our ways and earn yourself the hatred of our order.'
 
@@ -534,49 +531,48 @@ You receive the [[Lord of Pain's Khukri]].
 
 == Crusaders of Greenmist (#8) ==
 <br>
-{{Chardok Revamp Era}}
+[[Librarian Zimor]] can be found in [[Cabilis]] on the northeast corner of the first floor of the Shadow Knight guild.
 
-You say, 'Hail, Librarian Zimor' ''(Located in the top floor of the SK Guild)''
+You say, 'Hail, Librarian Zimor'
 
-: Librarian Zimor says 'Hail, citizen, I hope that you are here to assist. We are gathering Crusaders to make an assault on the Libraries of Chardok. The slave creations have thrived in their sanctuary for too long. The tomes and texts they have stolen to fill their library belong us. They are even rumored to have a text on the Sacred Khukri of Rile, the Greenmist. If you see such a tome, you must bring it to me immediately. May Cazic-Thule guide you! 
+: Librarian Zimor says, 'Hail, citizen, I hope that you are here to assist, there is much to do! We are gathering Crusaders to make an assault on the Libraries of Chardok while the Animists of the Khati Sha are battling a different heinous foe.  The slave creations of Chardok have thrived in their sanctuary for too long.  The tomes and texts they have stolen to fill their library belong to us.  They are even rumored to have a text on the Sacred Khukri of Rile, the Greenmist.  If you see such a tome, you must bring it to me immediately.  May Cazic-Thule guide you!'
 
-'''Kill Loremaster Piza'Tak or Grand LoreMaster Di`Korr in Chardok library. Loot [[The History of the Greenmist]].'''
+Kill [[Loremaster Piza`tak]] or [[Grand LoreMaster Di`Korr]] in the [[Chardok]] raid library. Loot [[The History of the Greenmist]]. Go back to [[Cabilis]] and hand it to [[Librarian Zimor]].
 
-'''Hand The History of the Greenmist to Librarian Zimor.'''
-
-: Librarian Zimor looks disturbed as he examines the book. His hands tremble as he mouths the words on the ancient parchment pages. "This book may alter the reality you see before you, Klissar, "the scholar says as he continues to read the tome. "The information that has been waiting in this book may have been brought to us by your hand, but your fate has obviously been chosen by our Lord. Our mystics have conveyed a new vision to us in this most recent season. Please take this note to Hierophant Oxyn, while I continue to translate this tome." the Librarian hands you a note and turns his attention back to the book. 
+: Librarian Zimor looks disturbed as he examines the book.  His hands tremble as he mouths the words on the ancient parchment pages.  'This book may alter the reality you see before you, Mazirian, 'the scholar says as he continues to read the tome. 'The information that has been waiting in this book may have been brought to us by your hand, but your fate has obviously been chosen by our Lord.  Our mystics have conveyed a new vision to us in this most recent season.  Please take this note to Hierophant Oxyn, while I continue to translate this tome.' The Librarian hands you a note and turns his attention back to the book.
 
 <div class="facblock">
-* Your faction standing with [[Brood of Kotiz]] got better. 
-* Your faction standing with [[Legion of Cabilis]] got better. 
+* Your faction standing with [[Brood of Kotiz]] has been adjusted by 5.
+* Your faction standing with [[Legion of Cabilis]] has been adjusted by 5.
 </div>
 {{YouGainExperience}}
 
-'''You receive [[Note to Oxyn]], hand the Note from Zimor to [[Hierophant Oxyn]] whom is downstairs.'''
+'''You receive [[Note to Oxyn]].'''
 
-: Hierophant Oxyn takes the note and begins to howl into the air! "The visions are true! The new prophecy begins today, Crusader," the mystics growls with pleasure. He quickly turns and takes a bottle of murky liquid from one of his potion bags and hands it to you. "Take this and keep it safe. Our visions have told of this day. We have been able to learn of the metal of prophecy. This liquid will help us to locate it's true resting place! 
+Hand the Note to [[Hierophant Oxyn]] whom is downstairs in the [[Cabilis]] Shaman guild:
 
+: Hierophant Oxyn takes the note and begins to howl into the air!  'The visions are true! The new prophecy begins today, Crusader,' the mystic growls with pleasure.  He quickly turns and takes a bottle of murky liquid from one of his potion bags and hands it to you. 'Take this and keep it safe. Our visions have told of this day.  We have been able to learn of the metal of prophecy.  This liquid will help us to locate its true resting place!'
 {{YouGainExperience}}
 
 '''You receive a [[Bottle of Liquid Deklium]].'''
 
-You say ‘What is in this bottle of liquid?’ 
+You say, 'What is this bottle of liquid'
 
-: Heirophant Oxyn says "The bottle contains deklium in a liquid solution. The metal of prophecy has been determined to rest in a mass of living earth. Our scholars have written of a mass of ore that fell from the heavens. This ore was used in the creation of a blade of our father, Rile. We have been filled with visions of this blade. I have seen it in the hands of our Crusaders as they march towards the new age of Greenmist! Seek out the corrupted earth that guards the interlopers. We have an alchemist near there. He will be able to use the deklium to determine which golem contains the metal. Take care to go in force. I sense that there will be a battle. 
+: Hierophant Oxyn says, 'The bottle contains deklium in a liquid solution.  The metal of prophecy has been determined to rest in a mass of living earth.  Our scholars have written of a mass of ore that fell from the heavens.  This ore was used in the creation of the blade of our father, Rile.  We have been filled with visions of this blade.  I have seen it in the hands of our Crusaders as they march towards the new age of the Greenmist!  Seek out the corrupted earth that guards the interlopers. We have an alchemist near there.  He will be able to use the deklium to determine which golem contains the metal.  Take care to go in force.  I sense that there will be a battle.'
 
-'''Alchemist Granika is at The Overthere Outpost outside of East wall. '''
+Go to [[The Overthere]] and find [[Alchemist Granika]] in the northwest at location (2488, 1930, -49).
 
-You say ‘Hail Alchemist Granika’ 
+You say, 'Hail, Alchemist Granika'
 
-: Alchemist Granika says, 'If you were sent to me, show proof or be gone from my sight! 
+: Alchemist Granika says, 'If you were sent to me, show proof or begone from my sight.'
 
-'''Hand Alchemist Granika the Bottle of Liquid Deklium.'''
+Hand him the [[Bottle of Liquid Deklium]]:
 
-: Alchemist Granika says "If Heirophant Oxyn has sent this with you, I can assume that our visions were corect. The new age is calling us from the heavens. Prepare for battle. I will take this solution to the Outlander's gates and use it to reveal the location of the metal of prophecy. Should I not return, you will only need to find the creature that glows without the use of a torch. Deklium glows when it gets near the smallest trace of tynnomium. Prepare for battle, Crusader... I am off". 
+: Alchemist Granika says, 'If Hierophant Oxyn has sent this with you, I can assume that our visions were correct.  The new age is calling us from the heavens.  Prepare for battle.  I will take this solution to the ruined pyramid and use it to reveal the location of the metal of prophecy.  Should I not return, you will only need to find the creature that glows without the use of a torch.  Deklium glows when it gets near the smallest fleck of tynnonium.  Prepare for battle, Crusader... I am off!'
 
-'''[[A Glowing Cliff Golem]] spawns just inside the east exit of the Outpost. He and 5 skeletal guards walk straight out of the Outpost with the golem trailing, then form a defensive position with the golem in the rear. If you watch him for a moment, the golem will walk away from the other mobs and you can snag him easily by himself. Cliff Golem being Cliff Golem, expect a negative faction hit to Venril Sathir. Kill him and loot a [[Chunk of Tynnonium]].'''
+Granika despawns, and [[A Glowing Cliff Golem]] spawns just to the north. He paths a bit to the east and then waits. Cliff Golem being Cliff Golem, expect a negative faction hit to Venril Sathir. Kill him and loot a [[Chunk of Tynnonium]].
 
-'''Return to Cabilis and hand the Chunk of Tynnonium to Heirophant Oxyn.'''
+Return to [[Cabilis]] and hand the [[Chunk of Tynnonium]] to [[Hierophant Oxyn]]:
 
 : Heirophant Oxyn holds the ore in his hands and begins to chant. His eyes go white as he raises the chunk of ore above his head. He lowers his arms and shakes his head for a moment. His eyes return to their normal state as they focus on you. The shaman hands you the ore and says, 'Seek out the creator of Rile's blade. He is still on this plane. I have felt his torment. Take this note to Librarian Zimor. He learned a great deal from the tome and can instruct you further. Librarian Zimor says 'I am very glad you have returned. 
 
@@ -622,12 +618,12 @@ You say ‘Hail Alchemist Granika’
 
 * Kill [[Weaponsmith Ko`Zirr]] in Lake of Ill Omen. He's down the hall from the chancellor's room along with 3 imperial escorts.
 ** Loot [[Hammer of 1406]].
-* Kill [[An Apprentice Herbalist]] in Chardok lower caves.
+* Kill [[An Apprentice Herbalist]] or [[An Alchemist%60s Acolyte]] in Chardok lower caves.
 ** Loot the [[Greenish Metal Shard]].
 * Pick up [[Rile's Shattered Blade]] ("Shattered Blade of Rile") in Karnor's Castle. It is sitting on top of a large wooden box adjacent to the jail area where the Drovlarg Warlord spawns. (location 12 on the map) It looks like a dagger that's been dropped on the ground.
 * Kill [[Drusella Sathir]] in Howling Stones.
 ** Loot the [[Mirror of Self-loathing]].
-* In the necromancer guild in West Cabilis, purchase a parchment, and quill from Visar Glolith.
+* In the necromancer guild in West Cabilis, purchase a parchment, and quill from Visar Glolith. (2026-12-17: Visar does not stock this item, try Xylania Rainsparkle in Tox Forest. Unknown if she's on Heretics faction or one of the Erudin factions.)
 
 '''Head to Dalnir's Forge room, keep the room clear until [[a tormented tradesman]] spawns then hand him the Mirror of Self Loathing. He spawns The Haggle Baron Dalnir, the following text appears: '''
 

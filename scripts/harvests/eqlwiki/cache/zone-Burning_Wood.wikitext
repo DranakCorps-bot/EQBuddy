@@ -30,7 +30,7 @@
 |6:40
 |-
 ! ''' Succor/Evacuate: '''
-| -4942, -821 (Zone line to Dreadlands)
+| (-4942, -821, 200) (Zone line to Dreadlands)
 |-
 ! [[Recommended Levels and ZEM List | ZEM]] ''' Value:'''
 |<s>85</s> '''94''' (125%)
@@ -41,7 +41,7 @@
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_burningwood.jpg|right|border]]
 '''Burning Wood
 

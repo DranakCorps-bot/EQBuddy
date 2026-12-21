@@ -1,4 +1,4 @@
-{{Epics Era}}
+{{Kunark Era}}
 
 __NOTOC__
 {| class="questTopTable"
@@ -34,40 +34,38 @@ __NOTOC__
 * (optional) Hail [[Venenzi Oberzendi]] in Nektulos Forest
 * (optional) Hail [[Kazen Fecae]] in Lake Rathetear
 * Kill [[Sir Edwin Motte]] and loot his Head
-:* Give the Head to Kazen Fecae for the Symbol of the Apprentice
+:* Give the Head to [[Kazen Fecae]] for the Symbol of the Apprentice
 
 === Symbol of the Serpent ===
-* Give the Symbol to Venenzi Oberzendi in Nektulos Forest for the Twisted Symbol of the Apprentice
-* Kill [[Najena (NPC)]] and loot the [[Flowing Black Robe]]
-:* Give the Flowing Black Robe to Venenzi for [[Rolling Stone Moss]]
+* Give the Symbol to [[Venenzi Oberzendi]] in [[Nektulos Forest]] for the Twisted Symbol of the Apprentice
+* Kill [[Najena (NPC)|Najena]] and loot the [[Flowing Black Robe]]
+:* Give the [[Flowing Black Robe]] to [[Venenzi Oberzendi]] for [[Rolling Stone Moss]]
 * Head to Lake Rathetear, Give the Rolling Stone Moss and the Twisted Symbol of the Apprentice to [[Emkel Kabae]].
 :* Receive Symbol of the Serpent
 
 === Symbol of Testing ===
 * Hail [[Ssessthrass]] in [[Swamp of No Hope]] and give him the Symbol of the Serpent for the [[Scaled Symbol of the Serpent]]
 * Kill [[Grand Herbalist Mak`ha]]/[[Royal Sarnak Herbalist]] in [[Chardok]] and loot the [[Manisi Herb]]
-:* Give the Manisi Herb and the Scaled Symbol of the Serpent to Ssessthrass for a Refined Mainsi Herb
+:* Give the [[Manisi Herb]] and the [[Scaled Symbol of the Serpent]] to [[Ssessthrass]] for a Refined Mainsi Herb
 :* Give the Refined Mainsi Herb to [[Emkel Kabae]] for the Symbol of Testing
 
 === Symbol of Insanity ===
-* OPTIONAL: Give the Symbol of Testing to [[Kazen Fecae]]
-:* OR Kill [[Kazen Fecae]] (see Kazen's page for more info on the fight)
-* Go to the small inlet east of Emkel and kill [[a bone golem]]
+* Give the Symbol of Testing to [[Kazen Fecae]]
+* Go to the small inlet east of [[Emkel Kabae]] and kill [[a bone golem]]
 * Kill [[a failed apprentice]]
 * Kill [[A tortured soul]] and loot the Symbol of Insanity
 
 === Gzallk in a Box ===
-* Give the Symbol of Insanity to [[Drendico Metalbones]] in [[Timorous Deep]] and receive the Journal
-* Speak to [[Jzil GSix]] in Plane of Sky
-* Kill [[An azarack]]'s and other second isle monsters for the [[Silver Disc]]
-* Kill [[A gorgalask]] and other third isle monsters for the [[Spiroc Feathers]]
-* Kill [[Keeper of Souls]] for the [[Black Silk Cape]]
-:* Give the items to [[Jzil GSix]] for the [[Cloak of Spiroc Feathers]]
-* Kill Mini-Bosses <span class='grayout'>formerly [[Innoruuk (God)]]</span> from Plane of Hate for the [[Eye of Innoruuk]]
-* Kill [[Cazic Thule (God)]] or the golems from Plane of Fear for the [[Slime Blood of Cazic Thule]]
-:* Give the [[Cloak of Spiroc Feathers]], [[Eye of Innoruuk]], [[Slime Blood of Cazic Thule]], and Journal to [[Drendico Metalbones]] and receive the Prepared Regents Box
-:* Give the Prepared Regents Box to Kazen for the Tome of Instruction
-:* Give the Tome of Instruction to [[Gkzzallk]] for [[Gkzzallk in a Box]] -- '''See the note below. Do not do this step on someone else's (or your own Guild's) Sky slot without contacting their officers first. This will despawn the island 1 boss AND prevent them from raiding normally until respawn.'''
+* Give the Symbol of Insanity to [[Drendico Metalbones]] in [[Timorous Deep]] and receive the Journal.
+* Collect [[Cloak of Spiroc Feathers]] from the [[Plane of Sky#Necromancer Tests|Necromancer Test of Power]].
+:* Kill [[Keeper of Souls]] for the [[Black Silk Cape]]
+:* Collect [[Wind Rune Neza]] from [[Plane of Sky]] kills.
+:* Turn [[Black Silk Cape]] and 1 [[Wind Rune Neza]] in to [[Drakis Bloodcaster]].
+* Kill Mini-Bosses or [[Innoruuk (God)|Innoruuk]] from [[Plane of Hate]] for the [[Eye of Innoruuk]]
+* Kill [[Cazic Thule (God)|Cazic Thule]] or the golems from [[Plane of Fear]] for the [[Slime Blood of Cazic Thule]]
+* Give the [[Cloak of Spiroc Feathers]], [[Eye of Innoruuk]], [[Slime Blood of Cazic Thule]], and Journal to [[Drendico Metalbones]] and receive the Prepared Regents Box
+* Give the Prepared Regents Box to [[Kazen Fecae]] for the Tome of Instruction
+* Give the Tome of Instruction to [[Gkzzallk]] for [[Gkzzallk in a Box]]
 
 === Scythe of the Shadowed Soul ===
 * Give [[Gkzzallk in a Box]] to [[Kazen Fecae]] for [[Scythe of the Shadowed Soul]]
@@ -154,7 +152,7 @@ Loot the Symbol of Insanity and take it to Drendico Metalbones in Timorous Deep.
 
 '''Reagents'''
 
-To get the [[Cloak of Spiroc Feathers]] you will need to speak with [[Jzil GSix]] in the Plane of Sky Quest Room. He asks for you to bring him a Silver Disc, Spiroc Feathers, and a Black Silk Cape. The Silver Disc is most commonly dropped off of Azeracks on the second isle. The Spiroc Feathers are dropped from the Watchful Guardian on the 3rd Isle. They are level 53-55. The final item, Black Silk Cape, is dropped by the boss of the fourth island, [[Keeper of Souls]]. He is a level 60 mob that death touches every 30 seconds. He can quad hit for 400 which is a real nuisance. Bring along many of your friends to kill him. The cape frequently. Finally, take the three items to Jzil and he will give you the Cloak of Spiroc Feathers.
+To get the [[Cloak of Spiroc Feathers]] you will need to do the [[Plane of Sky#Necromancer Tests|Necromancer Test of Power]] quest.
 
 The {{:Eye of Innoruuk}} drops from  <span class='grayout'>[[Innoruuk (God)]]</span> minibosses in [[Plane of Hate]], like [[Lord of Ire]], [[Lord of Loathing]], [[Master of Spite]], etc. 
 

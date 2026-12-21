@@ -74,6 +74,12 @@
    ]
   },
   {
+   "message": "A harpoon of ice pierces your body.",
+   "spells": [
+    "Frozen Harpoon"
+   ]
+  },
+  {
    "message": "A malevolent force drags you across physical space!",
    "spells": [
     "Call of the Zero"
@@ -199,6 +205,12 @@
    ]
   },
   {
+   "message": "Chords of chaos fill your mind.",
+   "spells": [
+    "Ervaj's Lost Composition"
+   ]
+  },
+  {
    "message": "Dancing lights flicker in and out of your vision.",
    "spells": [
     "Entrancing Lights"
@@ -269,6 +281,12 @@
    ]
   },
   {
+   "message": "Hatred burns your veins.",
+   "spells": [
+    "Blood of Hate"
+   ]
+  },
+  {
    "message": "Insidious imagery clouds your mind.",
    "spells": [
     "Dementing Visions"
@@ -314,6 +332,12 @@
    "message": "N/A",
    "spells": [
     "FireBomb"
+   ]
+  },
+  {
+   "message": "Raging sand tears over your body.",
+   "spells": [
+    "Wind of the Desert"
    ]
   },
   {
@@ -564,6 +588,12 @@
    ]
   },
   {
+   "message": "You are consumed by the flames of nature.",
+   "spells": [
+    "Vengeance of Nature"
+   ]
+  },
+  {
    "message": "You are consumed by the flames of the wild.",
    "spells": [
     "Vengeance of the Wild"
@@ -787,6 +817,12 @@
    ]
   },
   {
+   "message": "You are seared by a thousand fiery blades.",
+   "spells": [
+    "Shock of Fiery Blades"
+   ]
+  },
+  {
    "message": "You are seared by the Seeking Flame of Seukor.",
    "spells": [
     "Seeking Flame of Seukor"
@@ -867,7 +903,8 @@
   {
    "message": "You are surrounded by an outline of cold flame.",
    "spells": [
-    "Fixation of Ro"
+    "Fixation of Ro",
+    "Ro's Smoldering Disjunction"
    ]
   },
   {
@@ -1037,6 +1074,12 @@
    "message": "You feel a gut-wrenching hatred.",
    "spells": [
     "Scream of Hate"
+   ]
+  },
+  {
+   "message": "You feel a pulse of static energy engulf you.",
+   "spells": [
+    "Fufil's Diminishing Dirge"
    ]
   },
   {
@@ -1572,6 +1615,7 @@
     "Cajoling Whispers",
     "Charm",
     "Dictate",
+    "Ordinance",
     "Vampire Charm"
    ]
   },
@@ -1720,6 +1764,12 @@
    ]
   },
   {
+   "message": "You have been struck down by the judgment of the gods.",
+   "spells": [
+    "Judgment"
+   ]
+  },
+  {
    "message": "You have been struck down by the wrath of nature.",
    "spells": [
     "Nature's Wrath"
@@ -1740,7 +1790,8 @@
   {
    "message": "You have been stunned by thunder.",
    "spells": [
-    "Thunderbold"
+    "Thunderbold",
+    "Thunderbolt"
    ]
   },
   {
@@ -1795,6 +1846,12 @@
    "message": "You hear the music of twilight.",
    "spells": [
     "Song of Twilight"
+   ]
+  },
+  {
+   "message": "You hear voices in your head.",
+   "spells": [
+    "Scryer's Trespass"
    ]
   },
   {
@@ -1884,6 +1941,12 @@
    ]
   },
   {
+   "message": "You stagger as a shard of ice hits you.",
+   "spells": [
+    "Ice Shard"
+   ]
+  },
+  {
    "message": "You stagger as spirits of frost slam against you.",
    "spells": [
     "Blizzard Blast",
@@ -1906,6 +1969,7 @@
   {
    "message": "You stagger as the light of divine words enter your mind.",
    "spells": [
+    "Epitaph of Life",
     "Turning of the Unnatural"
    ]
   },
@@ -2054,6 +2118,12 @@
    ]
   },
   {
+   "message": "Your body is consumed in the vengeance of moonfire.",
+   "spells": [
+    "Moonfire"
+   ]
+  },
+  {
    "message": "Your body is electrified as lightning strikes you.",
    "spells": [
     "Electric Blast"
@@ -2086,9 +2156,21 @@
    ]
   },
   {
+   "message": "Your body is rent by vicious arcs of electricity.",
+   "spells": [
+    "Elnerick's Electrical Rending"
+   ]
+  },
+  {
    "message": "Your body is surrounded by an aura of nature.",
    "spells": [
     "Blessing of Nature"
+   ]
+  },
+  {
+   "message": "Your body is torn asunder by a blast of intense heat.",
+   "spells": [
+    "Garrison's Superior Sundering"
    ]
   },
   {
@@ -2496,6 +2578,12 @@
    ]
   },
   {
+   "message": "Your skin gleams with a dull red aura.",
+   "spells": [
+    "Mark of Retribution"
+   ]
+  },
+  {
    "message": "Your skin gleams with a pure aura.",
    "spells": [
     "Mark of Karn"
@@ -2590,6 +2678,12 @@
    "message": "Your stomach begins to cramp.",
    "spells": [
     "Disease Cloud"
+   ]
+  },
+  {
+   "message": "Your thoughts drift into the dreamscape.",
+   "spells": [
+    "Dreams of Ayonae"
    ]
   },
   {

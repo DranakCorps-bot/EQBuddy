@@ -13,6 +13,7 @@
 * [[Cleric]] - Level 30
 * [[Shaman]] - Level 35
 * [[Druid]] - Level 44
+* [[Beastlord]] - Level 54
 
 | slots = 
 

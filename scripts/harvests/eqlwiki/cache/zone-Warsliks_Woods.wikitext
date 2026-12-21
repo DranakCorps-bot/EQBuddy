@@ -42,7 +42,7 @@ Warsliks Woods is a massive, rough forest that spreads from Cabilis to the ocean
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_warslikswood.jpg|frame|Map of Warsliks Woods]]
 '''Warslik's Wood'''
 
@@ -62,7 +62,7 @@ Warsliks Woods is a massive, rough forest that spreads from Cabilis to the ocean
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_warwoodstunels.jpg|frame|Map of Warsliks Woods Tunnels]]
 '''Warslik's Wood Tunnels'''
 

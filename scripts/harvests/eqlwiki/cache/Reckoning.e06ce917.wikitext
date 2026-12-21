@@ -14,11 +14,11 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 250
+| mana = 206
 | range = 200
-| casting_time = 7.00
+| casting_time = 4.50
 | fizzle_time = 2.50
-| recast_time = 7.50
+| recast_time = 1.50
 | duration = Instant
 | target_type = Single
 | spell_type = Detrimental
@@ -29,12 +29,7 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* Kunark Level 50+ Mob Drop
-
-==Related Quests==
-
-* [[Cleric Spells (Good)]]
-* [[Cleric Spells (Evil)]]
-
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 }}

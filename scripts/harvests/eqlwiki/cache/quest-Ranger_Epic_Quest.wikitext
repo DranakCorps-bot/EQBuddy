@@ -43,8 +43,7 @@
 ** Purchase one
 ** Slay [[a black reaver|black reavers]] in [[City of Mist]] and loot one
 * Acquire a [[Pulsing Green Stone]]
-** Slay [[Venril Sathir]] (spawned version) in [[Karnor's Castle]] and loot one
-** Purchase a Multi-quested one
+** Slay [[Drusella Sathir]] in [[Karnor's Castle]] raid and loot one
 * Acquire a [[ Soulbound Hammer]] by spawning and killing [[Jaeil the Insane]] in [[The Hole]]
 * Acquire a [[Swirling Sphere of Color]] by slaying [[an essence tamer|essence tamers]] in [[Plane of Sky]]
 * Acquire a [[Shattered Emerald of Corruption]] from the [[Plane of Hate]] "mini bosses" (72 hour respawn) or [[Innoruuk]]
@@ -79,14 +78,14 @@ This section does not require completing the earlier section.
 * '''[[Ancient Pattern]] + [[Platinum Speckled Powder]] + [[Enchanted Clay]] = [[Runecrested Bowl]]'''
 ** The [[Ancient Pattern]]
 *** Talk to [[Alrik Farsight]] in [[Timorous Deep]] and receive a [[Crushed Pot]].
-*** Give [[Farios Elianos]] in [[Felwithe]] the Crushed Pot and receive a [[Grocery List]].
-*** Give [[Merchant Nora]] in [[Northern Felwithe]] the Grocery List and receive a [[Bag of Provisions]].
-*** Give the Bag of Provisions to Farios Elianos and receive a [[Receipt]].
-*** Give the Receipt to Alrik Farsight and receive an [[Ancient Pattern]].
+*** Give [[Farios Elianos]] in [[Felwithe]] the [[Crushed Pot]] and receive a [[Grocery List]].
+*** Give [[Merchant Nora]] in [[Northern Felwithe]] the [[Grocery List]] and receive a [[Bag of Provisions]].
+*** Give the [[Bag of Provisions]] to [[Farios Elianos]] and receive a [[Receipt]].
+*** Give the [[Receipt]] to [[Alrik Farsight]] and receive an [[Ancient Pattern]].
 ** The [[Platinum Speckled Powder]]
 *** Forage a [[Rose of Firiona]] from [[Firiona Vie]].
 *** Hail [[Merdan Fleetfoot]], ask him "Who is Niera?", then hand him the Rose of Firiona receiving a [[Wood Painting]].
-*** Track down [[a human skeleton]] in [[Frontier Mountains]], give it the [[Wood Painting]] receiving a [[Silver Chained Locket]].
+*** Track down [[a human skeleton]] in [[Frontier Mountains]] (-814, -899), give it the [[Wood Painting]] receiving a [[Silver Chained Locket]].
 *** Give [[Niera Farbreeze]] in [[Surefall Glade]] the Silver Chained Locket receiving [[Platinum Speckled Powder]].
 ** The [[Enchanted Clay]]
 *** Slay [[a black reaver|black reavers]] in [[City of Mist]] and loot a [[Jade Reaver]].
@@ -96,12 +95,8 @@ This section does not require completing the earlier section.
 == Making Swiftwind ==
 * '''[[Hardened Mixture]] + [[Runecrested Bowl]] + [[Venril Sathir]] [[Pulsing Green Stone|Stone]] = [[Ancient Longsword]] = [[Swiftwind ]]'''
 ** Give the [[Hardened Mixture]] and [[Runecrested Bowl]] to Ella Foodcrafter, receiving a [[Softly glowing stone]].
-** Create a [[Summoned: Firefly Globe]] (level 1 Druid spell, NO RENT, only castable at night: 7p - 4a).
-** Purchase Scroll of [[Resurrection]] (level 49 Cleric spell).
-** Give [[Venril Sathir Remains]] in [[Karnor's Castle]] the Summoned: Firefly Globe to spawn [[Spirit of Venril Sathir]].
-** Give [[Spirit of Venril Sathir]] in [[Karnor's Castle]] the Spell: Resurrection to spawn [[Venril Sathir]].
-** Slay [[Venril Sathir]] in Karnor's Castle and loot a [[Pulsing Green Stone]].
-** Give [[Foloal Stormforest]] in [[Firiona Vie]] the Pulsing Green Stone and Softly Glowing Stone, receiving a [[Warmly Glowing Stone]].
+** Slay [[Drusella Sathir]] in Karnor's Castle raid and loot a [[Pulsing Green Stone]].
+** Give [[Foloal Stormforest]] in [[Tomar's Terrorfields]] (in Dreadlands zone tunnel) the Pulsing Green Stone and Softly Glowing Stone, receiving a [[Warmly Glowing Stone]].
 ** Give [[Telin Darkforest]] the [[Warmly Glowing Stone]] receiving an [[Ancient Longsword]].
 ** '''Check Below for How to Spawn Usbak the Old'''
 ** Hail [[Usbak the Old]] and give him the [[Ancient Longsword]] receiving a [[Refined Ancient Sword]].
@@ -179,7 +174,7 @@ The pattern says that you have to combine it with a piece of enchanted clay and 
 
 [[Platinum Speckled Powder]] can be obtained through another sub quest.
 
-Forage a [[Rose of Firiona]] in Firiona Vie and give it to Merdan Fleetfoot in Surefall Glades, a male ranger in the back of the zone, near the water. The old wooden painting that you receive has to be brought to the human skeleton (Level 40) spawns in [[Frontier Mountains]] at -261 -574, behind the giant fort, against the wall, on the mountain side. 
+Forage a [[Rose of Firiona]] in Firiona Vie and give it to Merdan Fleetfoot in Surefall Glades, a male ranger in the back of the zone, near the water. The old wooden painting that you receive has to be brought to the human skeleton (Level 40) spawns in [[Frontier Mountains]] at -814, -899, next to the giant fort, against the wall. 
 
 Invis yourself to be left alone by the wandering mobs. Look for "A Human Skeleton" on track. Give it the painting and it will crumble, and you'll have a silver chained locket in your inventory.
 
@@ -197,14 +192,8 @@ Hand Kinlo the axe and you get the enchanted clay. If you hunted dwarf citizens 
 
 Go Back to Misty Thicket and hand Ella Foodcrafter the hardened mixture and the rune crested bowl. She will make for you a softly glowing stone from it. Ella tells you to find one such as yourself.
 
-Go to Karnor's Castle. Kill [[Venril Sathir]] for the [[Pulsing Green Stone]].
+Kill [[Drusella Sathir]] in Karnor's Castle raid for the [[Pulsing Green Stone]].
 
-Kill VS to spawn Venril Sathirs remains. If Venril Sathir has already been killed by another guild, the remains should already be up. If not it spawns every 20 hours +1/-1.
-
-Cast the spell Dance of the Fireflies to Summon a Firefly Globe. Give the Firefly Globe to Venril Sathirs remains to spawn the Spirit of Venril Sathir. Give the scroll for the spell Resurrection to the Spirit of Venril Sathir to respawn Venril Sathir.
-
-After you kill this respawned version of Venril Sathir two [[Pulsing Green Stone]] will drop.
-</div>
 Go to Firiona Vie. Give the Softly Glowing Stone and the Pulsing Green Stone to Foloal Stormforest to get the Warmly Glowing Stone.
 
 Head back to Burning Woods and give Telin Darkforest the Warmly Glowing Stone to get the Ancient Longsword.

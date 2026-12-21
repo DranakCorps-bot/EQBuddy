@@ -10,11 +10,12 @@
 | classes = 
 
 * [[Beastlord]] - Level 31
-* [[Enchanter]] - Level 43 
 * [[Magician]] - Level 36
-* [[Necromancer]] - Level 40 
-* [[Druid]] - Level 41 
-* [[Shaman]] - Level 40 
+* [[Necromancer]] - Level 40
+* [[Shaman]] - Level 40
+* [[Druid]] - Level 41
+* [[Enchanter]] - Level 43
+* [[Shadowknight]] - Level 52 
 
 | slots = 
 

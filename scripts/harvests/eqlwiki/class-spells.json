@@ -48,7 +48,17 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Bard",
   "spells": {
@@ -72,6 +82,11 @@
     "era": "Classic",
     "level": 26
    },
+   "Angstlich's Assonance": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Anthem de Arms": {
     "description": "",
     "era": "Classic",
@@ -82,10 +97,30 @@
     "era": "Classic",
     "level": 45
    },
+   "Aria of Innocence": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Battlecry of the Vah Shir": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Brusco's Boastful Bellow": {
     "description": "",
     "era": "Classic",
     "level": 12
+   },
+   "Brusco's Bombastic Bellow": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Cantata of Replenishment": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Cantata of Soothing": {
     "description": "",
@@ -107,6 +142,11 @@
     "era": "Classic",
     "level": 44
    },
+   "Cassindra's Insipid Ditty": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Chant of Battle": {
     "description": "",
     "era": "Classic",
@@ -117,15 +157,30 @@
     "era": "Classic",
     "level": 2
    },
+   "Chorus of Replenishment": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Cinda's Charismatic Carillon": {
     "description": "",
     "era": "Classic",
     "level": 11
    },
+   "Composition of Ervaj": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Crission's Pixie Strike": {
     "description": "",
     "era": "Classic",
     "level": 28
+   },
+   "Denon's Bereavement": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Denon's Desperate Dirge": {
     "description": "",
@@ -142,15 +197,35 @@
     "era": "Classic",
     "level": 35
    },
+   "Dreams of Ayonae": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Elemental Chorus": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Elemental Rhythms": {
     "description": "",
     "era": "Classic",
     "level": 9
    },
+   "Ervaj's Lost Composition": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Fufil's Curtailing Chant": {
     "description": "",
     "era": "Classic",
     "level": 30
+   },
+   "Fufil's Diminishing Dirge": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Guardian Rhythms": {
     "description": "",
@@ -167,6 +242,11 @@
     "era": "Classic",
     "level": 3
    },
+   "Jonthan's Inspiration": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Jonthan's Provocation": {
     "description": "",
     "era": "Classic",
@@ -182,6 +262,11 @@
     "era": "Classic",
     "level": 39
    },
+   "Kazumi's Note of Preservation": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Kelin's Lucid Lullaby": {
     "description": "",
     "era": "Classic",
@@ -191,6 +276,11 @@
     "description": "",
     "era": "Classic",
     "level": 8
+   },
+   "Largo's Assonant Binding": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Largo's Melodic Binding": {
     "description": "",
@@ -217,6 +307,11 @@
     "era": "Classic",
     "level": 42
    },
+   "McVaxius' Rousing Rondo": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Melanie's Mellifluous Motion": {
     "description": "",
     "era": "Classic",
@@ -227,10 +322,25 @@
     "era": "Classic",
     "level": 50
    },
+   "Nillipus' March of the Wee": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Niv's Harmonic": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Niv's Melody of Preservation": {
     "description": "",
     "era": "Classic",
     "level": 47
+   },
+   "Occlusion of Sound": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Psalm of Cooling": {
     "description": "",
@@ -257,6 +367,11 @@
     "era": "Classic",
     "level": 25
    },
+   "Purifying Chorus": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Purifying Rhythms": {
     "description": "",
     "era": "Classic",
@@ -266,6 +381,11 @@
     "description": "",
     "era": "Classic",
     "level": 45
+   },
+   "Rizlona's Fire": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Selo's Accelerando": {
     "description": "",
@@ -277,6 +397,11 @@
     "era": "",
     "level": 49
    },
+   "Selo's Assonant Strain": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Selo's Chords of Cessation": {
     "description": "",
     "era": "Classic",
@@ -286,6 +411,11 @@
     "description": "",
     "era": "Classic",
     "level": 23
+   },
+   "Selo's Song of Travel": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Shauri's Sonorous Clouding": {
     "description": "",
@@ -307,15 +437,40 @@
     "era": "",
     "level": 39
    },
+   "Solon's Charismatic Concord": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Solon's Song of the Sirens": {
     "description": "",
     "era": "Classic",
     "level": 27
    },
+   "Song of Dawn": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Song of Highsun": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Song of Midnight": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Song of Sustenance": {
     "description": "",
     "era": "Classic",
     "level": 15
+   },
+   "Song of Twilight": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Syvelian's Anti-Magic Aria": {
     "description": "",
@@ -352,10 +507,20 @@
     "era": "Classic",
     "level": 50
    },
+   "Vilia's Chorus of Celerity": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Vilia's Verses of Celerity": {
     "description": "",
     "era": "Classic",
     "level": 36
+   },
+   "Warsong of the Vah Shir": {
+    "description": "",
+    "era": "",
+    "level": 60
    }
   }
  },
@@ -409,19 +574,54 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Beastlord",
   "spells": {
+   "Aid of Khurenz": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Alacrity": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Blast of Frost": {
     "description": "",
     "era": "Classic",
     "level": 12
    },
+   "Blizzard Blast": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Bond of the Wild": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Cancel Magic": {
     "description": "",
     "era": "",
     "level": 35
+   },
+   "Chloroplast": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Counteract Disease": {
     "description": "",
@@ -437,6 +637,16 @@
     "description": "",
     "era": "Classic",
     "level": 13
+   },
+   "Deftness": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Dexterity": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Drowsy": {
     "description": "",
@@ -503,6 +713,11 @@
     "era": "",
     "level": 47
    },
+   "Furious Strength": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Greater Healing": {
     "description": "",
     "era": "",
@@ -513,15 +728,30 @@
     "era": "",
     "level": 24
    },
+   "Health": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Herikol's Soothing": {
     "description": "",
     "era": "",
     "level": 27
    },
+   "Ice Shard": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Ice Spear": {
     "description": "",
     "era": "",
     "level": 33
+   },
+   "Incapacitate": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Inner Fire": {
     "description": "",
@@ -568,6 +798,16 @@
     "era": "Classic",
     "level": 1
    },
+   "Nullify Magic": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Omakin's Alacrity": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Pack Shrew": {
     "description": "",
     "era": "",
@@ -582,6 +822,21 @@
     "description": "",
     "era": "",
     "level": 41
+   },
+   "Resist Disease": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Resist Poison": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Savagery": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Scale Skin": {
     "description": "",
@@ -598,15 +853,35 @@
     "era": "Classic",
     "level": 16
    },
+   "Sha's Advantage": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Sha's Ferocity": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Sha's Lethargy": {
     "description": "",
     "era": "",
     "level": 50
    },
+   "Sha's Restoration": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Sharik's Replenishing": {
     "description": "",
     "era": "Classic",
     "level": 9
+   },
+   "Shifting Shield": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Shrink": {
     "description": "",
@@ -643,6 +918,11 @@
     "era": "",
     "level": 17
    },
+   "Spirit of Flame": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Spirit of Herikol": {
     "description": "",
     "era": "",
@@ -668,6 +948,16 @@
     "era": "Classic",
     "level": 15
    },
+   "Spirit of Khati Sha": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Spirit of Khurenz": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Spirit of Lightning": {
     "description": "",
     "era": "Classic",
@@ -677,6 +967,11 @@
     "description": "",
     "era": "",
     "level": 38
+   },
+   "Spirit of Omakin": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Spirit of Ox": {
     "description": "",
@@ -688,10 +983,20 @@
     "era": "Classic",
     "level": 8
    },
+   "Spirit of Snow": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Spirit of Vermin": {
     "description": "",
     "era": "",
     "level": 46
+   },
+   "Spirit of Wind": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Spirit of Wolf": {
     "description": "",
@@ -702,6 +1007,11 @@
     "description": "",
     "era": "",
     "level": 39
+   },
+   "Spirit of Zehkes": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Spirit of the Blizzard": {
     "description": "",
@@ -718,6 +1028,11 @@
     "era": "",
     "level": 39
    },
+   "Spirit of the Storm": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Spiritual Brawn": {
     "description": "",
     "era": "",
@@ -727,6 +1042,26 @@
     "description": "",
     "era": "",
     "level": 41
+   },
+   "Spiritual Purity": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Spiritual Radiance": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Spiritual Strength": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Stamina": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Strengthen": {
     "description": "",
@@ -753,6 +1088,16 @@
     "era": "",
     "level": 19
    },
+   "Talisman of Altuna": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Talisman of Tnarg": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Tame Spirit": {
     "description": "",
     "era": "Classic",
@@ -767,6 +1112,16 @@
     "description": "",
     "era": "",
     "level": 26
+   },
+   "Ultravision": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Venom of the Snake": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Vigor of Zehkes": {
     "description": "",
@@ -851,7 +1206,17 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Cleric",
   "spells": {
@@ -869,6 +1234,26 @@
     "description": "",
     "era": "Classic",
     "level": 33
+   },
+   "Aegis": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Aegolism": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Annul Magic": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Antidote": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Armor of Faith": {
     "description": "",
@@ -890,15 +1275,35 @@
     "era": "Classic",
     "level": 32
    },
+   "Banish Summoned": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Banish Undead": {
     "description": "",
     "era": "Classic",
     "level": 43
    },
+   "Banishment of Shadows": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Bind Affinity": {
     "description": "",
     "era": "Classic",
     "level": 10
+   },
+   "Blessed Armor of the Risen": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Blessing of Aegolism": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Blessing of Faith": {
     "description": "",
@@ -940,6 +1345,11 @@
     "era": "Classic",
     "level": 22
    },
+   "Bulwark of Faith": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Calm": {
     "description": "",
     "era": "Classic",
@@ -954,6 +1364,11 @@
     "description": "",
     "era": "",
     "level": 34
+   },
+   "Celestial Elixir": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Celestial Healing": {
     "description": "",
@@ -1010,6 +1425,11 @@
     "era": "Classic",
     "level": 17
    },
+   "Death Pact": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
    "Dismiss Summoned": {
     "description": "",
     "era": "Classic",
@@ -1029,6 +1449,21 @@
     "description": "",
     "era": "Classic",
     "level": 29
+   },
+   "Divine Intervention": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Divine Light": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Dread of Night": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Earthquake": {
     "description": "",
@@ -1070,6 +1505,36 @@
     "era": "Classic",
     "level": 6
    },
+   "Enforced Reverence": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Epitaph of Life": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Ethereal Elixir": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Ethereal Light": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Ethereal Remedy": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Exile Undead": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Expel Summoned": {
     "description": "",
     "era": "Classic",
@@ -1104,6 +1569,11 @@
     "description": "",
     "era": "Classic",
     "level": 31
+   },
+   "Fortitude": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Frenzied Strength": {
     "description": "",
@@ -1140,10 +1610,25 @@
     "era": "Classic",
     "level": 12
    },
+   "Hammer of Divinity": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Hammer of Judgment": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Hammer of Requital": {
     "description": "",
     "era": "Classic",
     "level": 40
+   },
+   "Hammer of Souls": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Hammer of Striking": {
     "description": "",
@@ -1164,6 +1649,16 @@
     "description": "",
     "era": "",
     "level": 45
+   },
+   "Heroic Bond": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Heroism": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Holy Armor": {
     "description": "",
@@ -1265,6 +1760,11 @@
     "era": "Classic",
     "level": 36
    },
+   "Judgment": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Light Healing": {
     "description": "",
     "era": "Classic",
@@ -1274,6 +1774,21 @@
     "description": "",
     "era": "Classic",
     "level": 1
+   },
+   "Mark of Karn": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Mark of Retribution": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Marzin's Mark": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Mass Imbue Amber": {
     "description": "",
@@ -1340,6 +1855,11 @@
     "era": "Classic",
     "level": 1
    },
+   "Naltron's Mark": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Nullify Magic": {
     "description": "",
     "era": "Classic",
@@ -1355,10 +1875,20 @@
     "era": "Classic",
     "level": 26
    },
+   "Paralyzing Earth": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Promised Renewal": {
     "description": "",
     "era": "Classic",
     "level": 39
+   },
+   "Protection of Vie": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Reanimation": {
     "description": "",
@@ -1370,10 +1900,20 @@
     "era": "Classic",
     "level": 2
    },
+   "Reckoning": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Reconstitution": {
     "description": "",
     "era": "",
     "level": 18
+   },
+   "Remedy": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Remove Curse": {
     "description": "",
@@ -1460,6 +2000,11 @@
     "era": "Classic",
     "level": 27
    },
+   "Reviviscence": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Root": {
     "description": "",
     "era": "Classic",
@@ -1545,10 +2090,20 @@
     "era": "Classic",
     "level": 8
    },
+   "Sunskin": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
    "Superior Healing": {
     "description": "",
     "era": "Classic",
     "level": 30
+   },
+   "Symbol of Marzin": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Symbol of Naltron": {
     "description": "",
@@ -1570,10 +2125,20 @@
     "era": "Classic",
     "level": 11
    },
+   "The Unspoken Word": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Tremor": {
     "description": "",
     "era": "Classic",
     "level": 34
+   },
+   "Trepidation": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "True North": {
     "description": "",
@@ -1585,10 +2150,25 @@
     "era": "Classic",
     "level": 37
    },
+   "Unswerving Hammer of Faith": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Upheaval": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Valor": {
     "description": "",
     "era": "Classic",
     "level": 32
+   },
+   "Wake of Tranquility": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Ward Summoned": {
     "description": "",
@@ -1635,6 +2215,16 @@
     "era": "Classic",
     "level": 9
    },
+   "Word of Redemption": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Word of Restoration": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Word of Shadow": {
     "description": "",
     "era": "Classic",
@@ -1649,6 +2239,11 @@
     "description": "",
     "era": "Classic",
     "level": 26
+   },
+   "Word of Vigor": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Wrath": {
     "description": "",
@@ -1669,6 +2264,16 @@
     "description": "",
     "era": "Classic",
     "level": 41
+   },
+   "Yaulp IV": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Yaulp V": {
+    "description": "",
+    "era": "",
+    "level": 56
    }
   }
  },
@@ -1723,7 +2328,17 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Druid",
   "spells": {
@@ -1731,6 +2346,11 @@
     "description": "",
     "era": "Classic",
     "level": 43
+   },
+   "Annul Magic": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Avalanche": {
     "description": "",
@@ -1741,6 +2361,11 @@
     "description": "",
     "era": "Classic",
     "level": 43
+   },
+   "Banishment": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Barbcoat": {
     "description": "",
@@ -1767,6 +2392,16 @@
     "era": "Classic",
     "level": 12
    },
+   "Bladecoat": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Blizzard": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Blooming Heal": {
     "description": "",
     "era": "Classic",
@@ -1777,10 +2412,25 @@
     "era": "Classic",
     "level": 40
    },
+   "Bonds of Tunare": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Bramblecoat": {
     "description": "",
     "era": "Classic",
     "level": 27
+   },
+   "Breath of Karana": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Breath of Ro": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Budding Heal": {
     "description": "",
@@ -1796,6 +2446,11 @@
     "description": "",
     "era": "Classic",
     "level": 1
+   },
+   "Call of Karana": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Calm Animal": {
     "description": "",
@@ -1857,6 +2512,16 @@
     "era": "Classic",
     "level": 25
    },
+   "Circle of Seasons": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Circle of Skyfire Mountains": {
+    "description": "",
+    "era": "",
+    "level": 39
+   },
    "Circle of South Ro": {
     "description": "",
     "era": "Classic",
@@ -1872,6 +2537,11 @@
     "era": "Classic",
     "level": 28
    },
+   "Circle of Summer": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Circle of Surefall Glade": {
     "description": "",
     "era": "Classic",
@@ -1886,6 +2556,21 @@
     "description": "",
     "era": "Classic",
     "level": 27
+   },
+   "Circle of Winter": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Circle of the Combines": {
+    "description": "",
+    "era": "Kunark",
+    "level": 33
+   },
+   "Circle of the Emerald Jungle": {
+    "description": "",
+    "era": "",
+    "level": 37
    },
    "Combust": {
     "description": "",
@@ -1957,6 +2642,11 @@
     "era": "Classic",
     "level": 48
    },
+   "Egress I": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Endure Cold": {
     "description": "",
     "era": "Classic",
@@ -1987,6 +2677,11 @@
     "era": "Classic",
     "level": 6
    },
+   "Engorging Roots": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Engulfing Roots": {
     "description": "",
     "era": "Classic",
@@ -2002,6 +2697,11 @@
     "era": "Classic",
     "level": 21
    },
+   "Entrapping Roots": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Enveloping Roots": {
     "description": "",
     "era": "Classic",
@@ -2012,6 +2712,11 @@
     "era": "Classic",
     "level": 50
    },
+   "Exile Summoned": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Expel Summoned": {
     "description": "",
     "era": "Classic",
@@ -2021,6 +2726,11 @@
     "description": "",
     "era": "Classic",
     "level": 13
+   },
+   "Feral Pack": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Feral Spirit": {
     "description": "",
@@ -2042,6 +2752,11 @@
     "era": "Classic",
     "level": 38
    },
+   "Fist of Karana": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Fixation of Ro": {
     "description": "",
     "era": "Classic",
@@ -2057,6 +2772,11 @@
     "era": "Classic",
     "level": 20
    },
+   "Foliage Shield": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Forest's Renewal": {
     "description": "",
     "era": "Classic",
@@ -2067,6 +2787,21 @@
     "era": "Classic",
     "level": 40
    },
+   "Form of the Howler": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Form of the Hunter": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Frost": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Fury of Air": {
     "description": "",
     "era": "Classic",
@@ -2076,6 +2811,16 @@
     "description": "",
     "era": "Classic",
     "level": 5
+   },
+   "Girdle of Karana": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Glamour of Tunare": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Grasping Roots": {
     "description": "",
@@ -2162,6 +2907,11 @@
     "era": "Classic",
     "level": 49
    },
+   "Legacy of Thorn": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Lesser Succor": {
     "description": "",
     "era": "Classic",
@@ -2197,6 +2947,11 @@
     "era": "Classic",
     "level": 1
    },
+   "Mask of the Hunter": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Mass Imbue Emerald": {
     "description": "",
     "era": "Classic",
@@ -2212,10 +2967,25 @@
     "era": "Classic",
     "level": 1
    },
+   "Moonfire": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Nature's Recovery": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Nature's Renewal": {
     "description": "",
     "era": "Classic",
     "level": 39
+   },
+   "Natureskin": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Nullify Magic": {
     "description": "",
@@ -2282,6 +3052,16 @@
     "era": "Classic",
     "level": 34
    },
+   "Regrowth": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Regrowth of the Grove": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Remove Curse": {
     "description": "",
     "era": "Classic",
@@ -2296,6 +3076,11 @@
     "description": "",
     "era": "Classic",
     "level": 8
+   },
+   "Repulse Animal": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Resist Cold": {
     "description": "",
@@ -2377,10 +3162,20 @@
     "era": "Classic",
     "level": 17
    },
+   "Ring of the Combines": {
+    "description": "",
+    "era": "Kunark",
+    "level": 24
+   },
    "Ro's Fiery Sundering": {
     "description": "",
     "era": "Classic",
     "level": 37
+   },
+   "Ro's Smoldering Disjunction": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Savage Spirit": {
     "description": "",
@@ -2391,6 +3186,11 @@
     "description": "",
     "era": "Classic",
     "level": 26
+   },
+   "Scoriae": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "See Invisible": {
     "description": "",
@@ -2416,6 +3216,11 @@
     "description": "",
     "era": "Classic",
     "level": 17
+   },
+   "Shield of Blades": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Shield of Brambles": {
     "description": "",
@@ -2477,6 +3282,16 @@
     "era": "Classic",
     "level": 21
    },
+   "Spirit of Oak": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Spirit of Scale": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Spirit of Wolf": {
     "description": "",
     "era": "Classic",
@@ -2521,6 +3336,11 @@
     "description": "",
     "era": "Classic",
     "level": 34
+   },
+   "Succor": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Succor: Butcherblock": {
     "description": "",
@@ -2612,15 +3432,35 @@
     "era": "Classic",
     "level": 21
    },
+   "Tunare's Renewal": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Tunare's Request": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Upheaval": {
     "description": "",
     "era": "Classic",
     "level": 48
    },
+   "Vengeance of Nature": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Vengeance of the Wild": {
     "description": "",
     "era": "Classic",
     "level": 49
+   },
+   "Wake of Karana": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Ward Summoned": {
     "description": "",
@@ -2632,6 +3472,16 @@
     "era": "Classic",
     "level": 3
    },
+   "Wildfire": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Winged Death": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Wolf Form": {
     "description": "",
     "era": "Classic",
@@ -2641,6 +3491,11 @@
     "description": "",
     "era": "Classic",
     "level": 33
+   },
+   "Zephyr: Combines": {
+    "description": "",
+    "era": "",
+    "level": 40
    },
    "Zephyr: Feerrott": {
     "description": "",
@@ -2744,7 +3599,17 @@
    46,
    47,
    48,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Enchanter",
   "spells": {
@@ -2752,6 +3617,11 @@
     "description": "",
     "era": "Classic",
     "level": 37
+   },
+   "Aanya's Quickening": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Adorning Grace": {
     "description": "",
@@ -2783,15 +3653,30 @@
     "era": "Classic",
     "level": 40
    },
+   "Augment": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Augmentation": {
     "description": "",
     "era": "Classic",
     "level": 28
    },
+   "Bedlam": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Beguile": {
     "description": "",
     "era": "Classic",
     "level": 23
+   },
+   "Beguiling Visage": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Benevolence": {
     "description": "",
@@ -2822,6 +3707,11 @@
     "description": "",
     "era": "Classic",
     "level": 46
+   },
+   "Boltran's Agacerie": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Boltran's Animation": {
     "description": "",
@@ -2918,6 +3808,11 @@
     "era": "Classic",
     "level": 26
    },
+   "Clarity II": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Cloud": {
     "description": "",
     "era": "Classic",
@@ -2943,6 +3838,16 @@
     "era": "Classic",
     "level": 43
    },
+   "Color Slant": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Cripple": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Crystallize Mana": {
     "description": "",
     "era": "Classic",
@@ -2957,6 +3862,21 @@
     "description": "",
     "era": "Classic",
     "level": 47
+   },
+   "Dementia": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Dementing Visions": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Dictate": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Discordant Mind": {
     "description": "",
@@ -3023,6 +3943,11 @@
     "era": "Classic",
     "level": 4
    },
+   "Enlightenment": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Enthrall": {
     "description": "",
     "era": "Classic",
@@ -3043,6 +3968,11 @@
     "era": "Classic",
     "level": 5
    },
+   "Fascination": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Fear": {
     "description": "",
     "era": "Classic",
@@ -3057,6 +3987,16 @@
     "description": "",
     "era": "Classic",
     "level": 25
+   },
+   "Fetter": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Forlorn Deeds": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Gasping Embrace": {
     "description": "",
@@ -3073,10 +4013,30 @@
     "era": "Classic",
     "level": 34
    },
+   "Gift of Pure Thought": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Glamorous Visage": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Glamour of Kintaz": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Gravity Flux": {
     "description": "",
     "era": "Classic",
     "level": 36
+   },
+   "Greater Mass Distill Mana": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Greater Shielding": {
     "description": "",
@@ -3102,6 +4062,11 @@
     "description": "",
     "era": "Classic",
     "level": 3
+   },
+   "Horrifying Visage": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Illusion: Air Elemental": {
     "description": "",
@@ -3143,10 +4108,20 @@
     "era": "Classic",
     "level": 33
    },
+   "Illusion: Frost Bone": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Illusion: Gnome": {
     "description": "",
     "era": "Classic",
     "level": 8
+   },
+   "Illusion: Guktan": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Illusion: Half-Elf": {
     "description": "",
@@ -3178,10 +4153,20 @@
     "era": "Classic",
     "level": 45
    },
+   "Illusion: Kerran": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Illusion: Ogre": {
     "description": "",
     "era": "Classic",
     "level": 17
+   },
+   "Illusion: Orc": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Illusion: Scaled Wolf": {
     "description": "",
@@ -3298,6 +4283,11 @@
     "era": "Classic",
     "level": 9
    },
+   "Largarn's Lamentation": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Lesser Shielding": {
     "description": "",
     "era": "Classic",
@@ -3388,6 +4378,11 @@
     "era": "Classic",
     "level": 10
    },
+   "Memory Flux": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Mesmerization": {
     "description": "",
     "era": "Classic",
@@ -3433,6 +4428,16 @@
     "era": "Classic",
     "level": 27
    },
+   "Ordinance": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Overwhelming Splendor": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Pacify": {
     "description": "",
     "era": "Classic",
@@ -3453,6 +4458,11 @@
     "era": "Classic",
     "level": 42
    },
+   "Protection of Alendar": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Purify Mana": {
     "description": "",
     "era": "Classic",
@@ -3472,6 +4482,16 @@
     "description": "",
     "era": "Classic",
     "level": 38
+   },
+   "Rapture": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Recant Magic": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Reclaim Energy": {
     "description": "",
@@ -3513,6 +4533,11 @@
     "era": "Classic",
     "level": 40
    },
+   "Rune V": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Sagar's Animation": {
     "description": "",
     "era": "Classic",
@@ -3522,6 +4547,11 @@
     "description": "",
     "era": "Classic",
     "level": 16
+   },
+   "Scryer's Trespass": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "See Invisible": {
     "description": "",
@@ -3557,6 +4587,11 @@
     "description": "",
     "era": "Classic",
     "level": 1
+   },
+   "Shield of the Magi": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Shielding": {
     "description": "",
@@ -3633,6 +4668,11 @@
     "era": "Classic",
     "level": 41
    },
+   "Tashanian": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Tashina": {
     "description": "",
     "era": "Classic",
@@ -3658,6 +4698,21 @@
     "era": "Classic",
     "level": 19
    },
+   "Torment of Argli": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Trepidation": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Trickster's Augmentation": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "True North": {
     "description": "",
     "era": "Classic",
@@ -3672,6 +4727,21 @@
     "description": "",
     "era": "Classic",
     "level": 27
+   },
+   "Umbra": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Visions of Grandeur": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Wake of Tranquility": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Wandering Mind": {
     "description": "",
@@ -3698,10 +4768,30 @@
     "era": "Classic",
     "level": 9
    },
+   "Wind of Tashani": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Wind of Tashanian": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Wondrous Rapidity": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Yegoreff's Animation": {
     "description": "",
     "era": "Classic",
     "level": 41
+   },
+   "Zumaik's Animation": {
+    "description": "",
+    "era": "",
+    "level": 55
    }
   }
  },
@@ -3755,19 +4845,49 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Magician",
   "spells": {
+   "Aegis of Ro": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Annul Magic": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Arch Shielding": {
     "description": "",
     "era": "Classic",
     "level": 43
    },
+   "Bandolier of Luclin": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Banish Summoned": {
     "description": "",
     "era": "Classic",
     "level": 48
+   },
+   "Banishment": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Barrier of Combustion": {
     "description": "",
@@ -3789,10 +4909,20 @@
     "era": "Classic",
     "level": 18
    },
+   "Boon of Immolation": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Bounce": {
     "description": "",
     "era": "",
     "level": 42
+   },
+   "Bristlebane's Bundle": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Burn": {
     "description": "",
@@ -3819,10 +4949,25 @@
     "era": "Classic",
     "level": 1
    },
+   "Cadeau of Flame": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Call of the Hero": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Cancel Magic": {
     "description": "",
     "era": "Classic",
     "level": 10
+   },
+   "Char": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Cinder Bolt": {
     "description": "",
@@ -3879,10 +5024,25 @@
     "era": "Classic",
     "level": 25
    },
+   "Dyzil's Deafening Decoy": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Elemental Armor": {
     "description": "",
     "era": "Classic",
     "level": 41
+   },
+   "Elemental Cloak": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Elemental Empathy": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Elemental Maelstrom": {
     "description": "",
@@ -3959,6 +5119,11 @@
     "era": "Classic",
     "level": 22
    },
+   "Exile Summoned": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Expedience": {
     "description": "",
     "era": "Classic",
@@ -3973,6 +5138,11 @@
     "description": "",
     "era": "Classic",
     "level": 18
+   },
+   "Eye of Tallon": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Eye of Zomm": {
     "description": "",
@@ -4008,6 +5178,11 @@
     "description": "",
     "era": "Classic",
     "level": 4
+   },
+   "Gift of Xev": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Greater Conjuration: Air": {
     "description": "",
@@ -4053,6 +5228,26 @@
     "description": "",
     "era": "Classic",
     "level": 26
+   },
+   "Greater Vocaration: Air": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Greater Vocaration: Earth": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Greater Vocaration: Fire": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Greater Vocaration: Water": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Inferno Shield": {
     "description": "",
@@ -4119,6 +5314,11 @@
     "era": "Classic",
     "level": 24
    },
+   "Mala": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Malaise": {
     "description": "",
     "era": "Classic",
@@ -4128,6 +5328,26 @@
     "description": "",
     "era": "Classic",
     "level": 44
+   },
+   "Malosi": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Malosini": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Manastorm": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Mass Mystical Transvergence": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Minor Conjuration: Air": {
     "description": "",
@@ -4189,10 +5409,20 @@
     "era": "Classic",
     "level": 50
    },
+   "Muzzle of Mardu": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Nullify Magic": {
     "description": "",
     "era": "Classic",
     "level": 32
+   },
+   "Phantom Armor": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Phantom Chain": {
     "description": "",
@@ -4209,10 +5439,25 @@
     "era": "Classic",
     "level": 41
    },
+   "Pouch of Quellious": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Primal Remedy": {
     "description": "",
     "era": "",
     "level": 44
+   },
+   "Quiver of Marr": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Rage of Zomm": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Rain of Blades": {
     "description": "",
@@ -4259,10 +5504,30 @@
     "era": "Classic",
     "level": 18
    },
+   "Rod of Mystical Transvergence": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Scars of Sigil": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Scintillation": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
    "See Invisible": {
     "description": "",
     "era": "Classic",
     "level": 16
+   },
+   "Seeking Flame of Seukor": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Sense Summoned": {
     "description": "",
@@ -4284,6 +5549,11 @@
     "era": "Classic",
     "level": 45
    },
+   "Shield of the Magi": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Shielding": {
     "description": "",
     "era": "Classic",
@@ -4293,6 +5563,11 @@
     "description": "",
     "era": "Classic",
     "level": 7
+   },
+   "Shock of Fiery Blades": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Shock of Flame": {
     "description": "",
@@ -4304,10 +5579,20 @@
     "era": "Classic",
     "level": 23
    },
+   "Shock of Steel": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Shock of Swords": {
     "description": "",
     "era": "Classic",
     "level": 41
+   },
+   "Sirocco": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Spear of Warding": {
     "description": "",
@@ -4348,6 +5633,11 @@
     "description": "",
     "era": "",
     "level": 2
+   },
+   "Summon Brilliant Bauble": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Summon Coldstone": {
     "description": "",
@@ -4399,6 +5689,11 @@
     "era": "Classic",
     "level": 15
    },
+   "Summon Iron Bracelet": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Summon Jade Bracelet": {
     "description": "",
     "era": "",
@@ -4438,6 +5733,11 @@
     "description": "",
     "era": "Classic",
     "level": 37
+   },
+   "Summon Ruby Bracelet": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Summon Shard of the Core": {
     "description": "",
@@ -4534,6 +5834,36 @@
     "era": "Classic",
     "level": 1
    },
+   "Veil of Elements": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Velocity": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Vocarate: Air": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Vocarate: Earth": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Vocarate: Fire": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Vocarate: Water": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Ward Summoned": {
     "description": "",
     "era": "Classic",
@@ -4543,6 +5873,11 @@
     "description": "",
     "era": "",
     "level": 46
+   },
+   "Wind of the Desert": {
+    "description": "",
+    "era": "",
+    "level": 60
    }
   }
  },
@@ -4602,7 +5937,17 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Necromancer",
   "spells": {
@@ -4615,6 +5960,11 @@
     "description": "",
     "era": "Classic",
     "level": 20
+   },
+   "Annul Magic": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Arch Shielding": {
     "description": "",
@@ -4640,6 +5990,11 @@
     "description": "",
     "era": "Classic",
     "level": 46
+   },
+   "Banishment of Shadows": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Banshee Aura": {
     "description": "",
@@ -4716,10 +6071,20 @@
     "era": "Classic",
     "level": 1
    },
+   "Cessation of Cor": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Cessation of Life": {
     "description": "",
     "era": "Classic",
     "level": 37
+   },
+   "Chill Bones": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Chilling Embrace": {
     "description": "",
@@ -4735,6 +6100,11 @@
     "description": "",
     "era": "Classic",
     "level": 1
+   },
+   "Convergence": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Convoke Shadow": {
     "description": "",
@@ -4791,6 +6161,26 @@
     "era": "Classic",
     "level": 5
    },
+   "Deflux": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Defoliation": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Demi Lich": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Devouring Darkness": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Diamondskin": {
     "description": "",
     "era": "Classic",
@@ -4826,6 +6216,16 @@
     "era": "Classic",
     "level": 39
    },
+   "Dread of Night": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Emissary of Thule": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Endure Cold": {
     "description": "",
     "era": "Classic",
@@ -4841,6 +6241,11 @@
     "era": "Classic",
     "level": 11
    },
+   "Enslave Death": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Envenomed Bolt": {
     "description": "",
     "era": "Classic",
@@ -4850,6 +6255,11 @@
     "description": "",
     "era": "Classic",
     "level": 27
+   },
+   "Exile Undead": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Expel Undead": {
     "description": "",
@@ -4885,6 +6295,11 @@
     "description": "",
     "era": "",
     "level": 16
+   },
+   "Gangrenous Touch of Zum`uul": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Gate": {
     "description": "",
@@ -4941,6 +6356,11 @@
     "era": "Classic",
     "level": 42
    },
+   "Immobilize": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Impart Strength": {
     "description": "",
     "era": "Classic",
@@ -4961,10 +6381,20 @@
     "era": "Classic",
     "level": 15
    },
+   "Infusion": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Insidious Retrogression": {
     "description": "",
     "era": "Classic",
     "level": 46
+   },
+   "Instill": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Intensify Death": {
     "description": "",
@@ -5011,6 +6441,11 @@
     "era": "Classic",
     "level": 8
    },
+   "Levant": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Lich": {
     "description": "",
     "era": "Classic",
@@ -5046,10 +6481,20 @@
     "era": "Classic",
     "level": 39
    },
+   "Manaskin": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Mend Bones": {
     "description": "",
     "era": "Classic",
     "level": 7
+   },
+   "Minion of Shadows": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Minor Shielding": {
     "description": "",
@@ -5086,10 +6531,25 @@
     "era": "Classic",
     "level": 46
    },
+   "Plague": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Poison Bolt": {
     "description": "",
     "era": "Classic",
     "level": 4
+   },
+   "Pyrocruor": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Quivering Veil of Xarn": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Rapacious Subvention": {
     "description": "",
@@ -5131,6 +6591,11 @@
     "era": "Classic",
     "level": 34
    },
+   "Sacrifice": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
    "Scent of Darkness": {
     "description": "",
     "era": "Classic",
@@ -5146,6 +6611,11 @@
     "era": "Classic",
     "level": 21
    },
+   "Scent of Terris": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Scourge": {
     "description": "",
     "era": "Classic",
@@ -5156,10 +6626,20 @@
     "era": "Classic",
     "level": 22
    },
+   "Sedulous Subversion": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Sense the Dead": {
     "description": "",
     "era": "Classic",
     "level": 1
+   },
+   "Servant of Bones": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Shackle of Bone": {
     "description": "",
@@ -5191,6 +6671,16 @@
     "era": "Classic",
     "level": 19
    },
+   "Shadowbond": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Shield of the Magi": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Shielding": {
     "description": "",
     "era": "Classic",
@@ -5221,6 +6711,11 @@
     "era": "Classic",
     "level": 1
    },
+   "Skin of the Shadow": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Spirit Armor": {
     "description": "",
     "era": "Classic",
@@ -5230,6 +6725,11 @@
     "description": "",
     "era": "Classic",
     "level": 26
+   },
+   "Splurt": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Spook the Dead": {
     "description": "",
@@ -5256,6 +6756,11 @@
     "era": "Classic",
     "level": 32
    },
+   "Thrall of Bones": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Tiny Companion": {
     "description": "",
     "era": "Classic",
@@ -5270,6 +6775,21 @@
     "description": "",
     "era": "Classic",
     "level": 49
+   },
+   "Touch of Night": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Trepidation": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Trucidation": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "True North": {
     "description": "",
@@ -5290,6 +6810,11 @@
     "description": "",
     "era": "Classic",
     "level": 34
+   },
+   "Vexing Mordinia": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Voice Graft": {
     "description": "",
@@ -5372,7 +6897,14 @@
    47,
    48,
    49,
-   50
+   50,
+   52,
+   54,
+   55,
+   56,
+   58,
+   59,
+   60
   ],
   "served": "Paladin",
   "spells": {
@@ -5405,6 +6937,11 @@
     "description": "",
     "era": "Classic",
     "level": 20
+   },
+   "Counteract Disease": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Counteract Poison": {
     "description": "",
@@ -5446,6 +6983,11 @@
     "era": "Classic",
     "level": 48
    },
+   "Divine Favor": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Divine Might": {
     "description": "",
     "era": "Classic",
@@ -5481,6 +7023,11 @@
     "era": "",
     "level": 44
    },
+   "Expel Undead": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Expulse Undead": {
     "description": "",
     "era": "Classic",
@@ -5495,6 +7042,16 @@
     "description": "",
     "era": "Classic",
     "level": 2
+   },
+   "Force": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Frenzied Strength": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Furor": {
     "description": "",
@@ -5541,6 +7098,11 @@
     "era": "Classic",
     "level": 42
    },
+   "Instill": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Instrument of Nife": {
     "description": "",
     "era": "Classic",
@@ -5565,6 +7127,11 @@
     "description": "",
     "era": "Classic",
     "level": 1
+   },
+   "Nullify Magic": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Pacify": {
     "description": "",
@@ -5616,6 +7183,26 @@
     "era": "Classic",
     "level": 50
    },
+   "Resist Magic": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Resolution": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Restoration": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Resurrection": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Retribution": {
     "description": "",
     "era": "",
@@ -5635,6 +7222,11 @@
     "description": "",
     "era": "Classic",
     "level": 4
+   },
+   "Shield of Words": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Smite": {
     "description": "",
@@ -5670,6 +7262,11 @@
     "description": "",
     "era": "Classic",
     "level": 46
+   },
+   "Symbol of Naltron": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Symbol of Pinzarn": {
     "description": "",
@@ -5730,6 +7327,16 @@
     "description": "",
     "era": "Classic",
     "level": 38
+   },
+   "Yaulp III": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Yaulp IV": {
+    "description": "",
+    "era": "",
+    "level": 60
    }
   }
  },
@@ -5782,7 +7389,16 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   58,
+   59,
+   60
   ],
   "served": "Ranger",
   "spells": {
@@ -5846,6 +7462,21 @@
     "era": "Classic",
     "level": 37
    },
+   "Chill Sight": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
+   "Chloroplast": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Cinder Jolt": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Cure Disease": {
     "description": "",
     "era": "Classic",
@@ -5866,6 +7497,16 @@
     "era": "Classic",
     "level": 33
    },
+   "Drones of Doom": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Dustdevil": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Endure Cold": {
     "description": "",
     "era": "Classic",
@@ -5881,10 +7522,20 @@
     "era": "Classic",
     "level": 20
    },
+   "Ensnare": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
    "Ensnaring Roots": {
     "description": "",
     "era": "Classic",
     "level": 45
+   },
+   "Enveloping Roots": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Eyes of the Cat": {
     "description": "",
@@ -5900,6 +7551,11 @@
     "description": "",
     "era": "Classic",
     "level": 17
+   },
+   "Firestrike": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Flame Lick": {
     "description": "",
@@ -5930,6 +7586,11 @@
     "description": "",
     "era": "Classic",
     "level": 38
+   },
+   "Greater Wolf Form": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Harmony": {
     "description": "",
@@ -5996,6 +7657,11 @@
     "era": "Classic",
     "level": 37
    },
+   "Nullify Magic": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Pack Shrew": {
     "description": "",
     "era": "Classic",
@@ -6005,6 +7671,11 @@
     "description": "",
     "era": "Classic",
     "level": 16
+   },
+   "Resist Cold": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Resist Fire": {
     "description": "",
@@ -6036,10 +7707,25 @@
     "era": "Classic",
     "level": 43
    },
+   "Shield of Spikes": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Shield of Thistles": {
     "description": "",
     "era": "Classic",
     "level": 24
+   },
+   "Skin like Diamond": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Skin like Nature": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Skin like Rock": {
     "description": "",
@@ -6081,10 +7767,20 @@
     "era": "Classic",
     "level": 25
    },
+   "Storm Strength": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Strength of Earth": {
     "description": "",
     "era": "Classic",
     "level": 26
+   },
+   "Strength of Nature": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Superior Camouflage": {
     "description": "",
@@ -6105,6 +7801,11 @@
     "description": "",
     "era": "Classic",
     "level": 13
+   },
+   "Thorncoat": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Ward Summoned": {
     "description": "",
@@ -6244,7 +7945,16 @@
    47,
    48,
    49,
-   50
+   50,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Shadow Knight",
   "spells": {
@@ -6253,10 +7963,35 @@
     "era": "Classic",
     "level": 38
    },
+   "Asystole": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Augment Death": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Banshee Aura": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Blood of Pain": {
     "description": "",
     "era": "Classic",
     "level": 41
+   },
+   "Bobbing Corpse": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Boil Blood": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Bone Walk": {
     "description": "",
@@ -6268,6 +8003,11 @@
     "era": "Classic",
     "level": 45
    },
+   "Cackling Bones": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Cancel Magic": {
     "description": "",
     "era": "Classic",
@@ -6277,6 +8017,11 @@
     "description": "",
     "era": "Classic",
     "level": 18
+   },
+   "Cascading Darkness": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Clinging Darkness": {
     "description": "",
@@ -6313,6 +8058,11 @@
     "era": "Classic",
     "level": 9
    },
+   "Diamondskin": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Disease Cloud": {
     "description": "",
     "era": "Classic",
@@ -6327,6 +8077,11 @@
     "description": "",
     "era": "Classic",
     "level": 44
+   },
+   "Drain Soul": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Drain Spirit": {
     "description": "",
@@ -6347,6 +8102,11 @@
     "description": "",
     "era": "Classic",
     "level": 20
+   },
+   "Expel Undead": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Expulse Undead": {
     "description": "",
@@ -6428,20 +8188,40 @@
     "era": "Classic",
     "level": 1
    },
+   "Malignant Dead": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Negation of Life": {
     "description": "",
     "era": "Classic",
     "level": 31
+   },
+   "Nullify Magic": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Numb the Dead": {
     "description": "",
     "era": "Classic",
     "level": 9
    },
+   "Panic the Dead": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Resist Cold": {
     "description": "",
     "era": "Classic",
     "level": 35
+   },
+   "Rest the Dead": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Restless Bones": {
     "description": "",
@@ -6503,6 +8283,11 @@
     "era": "Classic",
     "level": 50
    },
+   "Shroud of Undeath": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Siphon Life": {
     "description": "",
     "era": "Classic",
@@ -6538,10 +8323,20 @@
     "era": "Classic",
     "level": 20
    },
+   "Steelskin": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Strengthen Death": {
     "description": "",
     "era": "Classic",
     "level": 29
+   },
+   "Summon Companion": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Summon Dead": {
     "description": "",
@@ -6562,6 +8357,11 @@
     "description": "",
     "era": "Classic",
     "level": 19
+   },
+   "Vampiric Curse": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Vampiric Embrace": {
     "description": "",
@@ -6646,7 +8446,17 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Shaman",
   "spells": {
@@ -6654,6 +8464,11 @@
     "description": "",
     "era": "Classic",
     "level": 48
+   },
+   "Acumen": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Affliction": {
     "description": "",
@@ -6675,10 +8490,25 @@
     "era": "Classic",
     "level": 28
    },
+   "Annul Magic": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Assiduous Vision": {
     "description": "",
     "era": "Classic",
     "level": 36
+   },
+   "Avatar": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Bane of Nife": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Befriend Animal": {
     "description": "",
@@ -6725,6 +8555,16 @@
     "era": "Classic",
     "level": 23
    },
+   "Cannibalize III": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Celerity": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Charisma": {
     "description": "",
     "era": "Classic",
@@ -6760,6 +8600,11 @@
     "era": "Classic",
     "level": 20
    },
+   "Cripple": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Cure Blindness": {
     "description": "",
     "era": "Classic",
@@ -6784,6 +8629,11 @@
     "description": "",
     "era": "Classic",
     "level": 39
+   },
+   "Deliriously Nimble": {
+    "description": "",
+    "era": "",
+    "level": 53
    },
    "Dexterity": {
     "description": "",
@@ -6945,6 +8795,11 @@
     "era": "Classic",
     "level": 30
    },
+   "Ice Strike": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Imbue Amber": {
     "description": "",
     "era": "Classic",
@@ -6970,6 +8825,11 @@
     "era": "Classic",
     "level": 29
    },
+   "Immobilize": {
+    "description": "",
+    "era": "Kunark",
+    "level": 51
+   },
    "Impassivity": {
     "description": "",
     "era": "Classic",
@@ -6994,6 +8854,11 @@
     "description": "",
     "era": "Classic",
     "level": 1
+   },
+   "Insidious Decay": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Insidious Fever": {
     "description": "",
@@ -7050,10 +8915,25 @@
     "era": "Classic",
     "level": 32
    },
+   "Malo": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Malosi": {
     "description": "",
     "era": "Classic",
     "level": 48
+   },
+   "Malosini": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Maniacal Strength": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Mass Imbue Amber": {
     "description": "",
@@ -7085,6 +8965,11 @@
     "era": "Classic",
     "level": 1
    },
+   "Mortal Deftness": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Nimble": {
     "description": "",
     "era": "Classic",
@@ -7110,6 +8995,11 @@
     "era": "Classic",
     "level": 34
    },
+   "Paralyzing Earth": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Plague": {
     "description": "",
     "era": "Classic",
@@ -7119,6 +9009,11 @@
     "description": "",
     "era": "Classic",
     "level": 22
+   },
+   "Pox of Bertoxxulous": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Protect": {
     "description": "",
@@ -7144,6 +9039,11 @@
     "description": "",
     "era": "Classic",
     "level": 23
+   },
+   "Regrowth": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Remove Curse": {
     "description": "",
@@ -7184,6 +9084,11 @@
     "description": "",
     "era": "Classic",
     "level": 35
+   },
+   "Riotous Health": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Rising Dexterity": {
     "description": "",
@@ -7240,17 +9145,27 @@
     "era": "Classic",
     "level": 15
    },
+   "Shroud of the Spirits": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Sicken": {
     "description": "",
     "era": "Classic",
     "level": 4
    },
-   "Slugs Healing": {
+   "Sloth's Healing": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Slug's Healing": {
     "description": "",
     "era": "Classic",
     "level": 42
    },
-   "Snails Healing": {
+   "Snail's Healing": {
     "description": "",
     "era": "Classic",
     "level": 14
@@ -7315,6 +9230,11 @@
     "era": "Classic",
     "level": 21
    },
+   "Spirit of Scale": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Spirit of Snake": {
     "description": "",
     "era": "Classic",
@@ -7324,6 +9244,11 @@
     "description": "",
     "era": "Classic",
     "level": 9
+   },
+   "Spirit of the Howler": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Spirit of the Puma": {
     "description": "",
@@ -7395,6 +9320,16 @@
     "era": "Classic",
     "level": 50
    },
+   "Talisman of Kragg": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Talisman of Shadoo": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Talisman of Tnarg": {
     "description": "",
     "era": "Classic",
@@ -7404,6 +9339,36 @@
     "description": "",
     "era": "Classic",
     "level": 8
+   },
+   "Talisman of the Brute": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Talisman of the Cat": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Talisman of the Raptor": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Talisman of the Rhino": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Talisman of the Serpent": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Tigir's Insects": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Tiny Companion": {
     "description": "",
@@ -7415,7 +9380,17 @@
     "era": "Classic",
     "level": 38
    },
-   "Tortoises Healing": {
+   "Torpor": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Torrent of Poison": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Tortoise's Healing": {
     "description": "",
     "era": "Classic",
     "level": 28
@@ -7430,6 +9405,11 @@
     "era": "Classic",
     "level": 35
    },
+   "Turgur's Insects": {
+    "description": "",
+    "era": "Kunark",
+    "level": 51
+   },
    "Turtle Skin": {
     "description": "",
     "era": "Classic",
@@ -7439,6 +9419,11 @@
     "description": "",
     "era": "Classic",
     "level": 26
+   },
+   "Unfailing Reverence": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Venom of the Snake": {
     "description": "",
@@ -7454,6 +9439,11 @@
     "description": "",
     "era": "Classic",
     "level": 17
+   },
+   "Voice of the Berserker": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Walking Sleep": {
     "description": "",
@@ -7523,10 +9513,25 @@
    47,
    48,
    49,
-   50
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
   ],
   "served": "Wizard",
   "spells": {
+   "Abscond": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Alter Plane: Hate": {
     "description": "",
     "era": "Classic",
@@ -7537,10 +9542,20 @@
     "era": "Classic",
     "level": 46
    },
+   "Annul Magic": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Arch Shielding": {
     "description": "",
     "era": "Classic",
     "level": 44
+   },
+   "Atol's Spectral Shackles": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Bind Affinity": {
     "description": "",
@@ -7607,6 +9622,16 @@
     "era": "Classic",
     "level": 24
    },
+   "Combine Gate": {
+    "description": "",
+    "era": "",
+    "level": 24
+   },
+   "Combine Portal": {
+    "description": "",
+    "era": "",
+    "level": 34
+   },
    "Concussion": {
     "description": "",
     "era": "Classic",
@@ -7617,25 +9642,65 @@
     "era": "Classic",
     "level": 43
    },
+   "Decession": {
+    "description": "",
+    "era": "",
+    "level": 56
+   },
    "Diamondskin": {
     "description": "",
     "era": "Classic",
     "level": 40
+   },
+   "Disintegrate": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Draught of Fire": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Draught of Ice": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Draught of Jiva": {
+    "description": "",
+    "era": "",
+    "level": 55
    },
    "Elemental Armor": {
     "description": "",
     "era": "Classic",
     "level": 42
    },
+   "Elemental Cloak": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Elemental Shield": {
     "description": "",
     "era": "Classic",
     "level": 20
    },
+   "Elnerick's Electrical Rending": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Elnerick's Entombment of Ice": {
     "description": "",
     "era": "Classic",
     "level": 35
+   },
+   "Emerald Jungle Portal": {
+    "description": "",
+    "era": "",
+    "level": 37
    },
    "Energy Storm": {
     "description": "",
@@ -7646,6 +9711,11 @@
     "description": "",
     "era": "Classic",
     "level": 44
+   },
+   "Evacuate": {
+    "description": "",
+    "era": "",
+    "level": 57
    },
    "Evacuate: Greater Faydark": {
     "description": "",
@@ -7672,6 +9742,11 @@
     "era": "Classic",
     "level": 47
    },
+   "Eye of Tallon": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
    "Eye of Zomm": {
     "description": "",
     "era": "Classic",
@@ -7681,6 +9756,16 @@
     "description": "",
     "era": "Classic",
     "level": 3
+   },
+   "Familiar": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Fetter": {
+    "description": "",
+    "era": "",
+    "level": 58
    },
    "Fingers of Fire": {
     "description": "",
@@ -7706,6 +9791,11 @@
     "description": "",
     "era": "Classic",
     "level": 15
+   },
+   "Flaming Sword of Xuzl": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Force Snap": {
     "description": "",
@@ -7742,10 +9832,20 @@
     "era": "Classic",
     "level": 41
    },
+   "Frozen Harpoon": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Garrison's Mighty Mana Shock": {
     "description": "",
     "era": "Classic",
     "level": 18
+   },
+   "Garrison's Superior Sundering": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Gate": {
     "description": "",
@@ -7766,6 +9866,11 @@
     "description": "",
     "era": "Classic",
     "level": 43
+   },
+   "Greater Familiar": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Greater Faydark Gate": {
     "description": "",
@@ -7802,6 +9907,11 @@
     "era": "Classic",
     "level": 16
    },
+   "Hsagra's Wrath": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Ice Comet": {
     "description": "",
     "era": "Classic",
@@ -7811,6 +9921,11 @@
     "description": "",
     "era": "Classic",
     "level": 34
+   },
+   "Ice Spear of Solist": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Icestrike": {
     "description": "",
@@ -7832,10 +9947,20 @@
     "era": "Classic",
     "level": 26
    },
+   "Inferno of Al`Kabor": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
    "Instill": {
     "description": "",
     "era": "Classic",
     "level": 17
+   },
+   "Invert Gravity": {
+    "description": "",
+    "era": "",
+    "level": 59
    },
    "Invisibility": {
     "description": "",
@@ -7846,6 +9971,21 @@
     "description": "",
     "era": "Classic",
     "level": 39
+   },
+   "Jyll's Static Pulse": {
+    "description": "",
+    "era": "",
+    "level": 53
+   },
+   "Jyll's Wave of Heat": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
+   "Jyll's Zephyr of Ice": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Lava Storm": {
     "description": "",
@@ -7897,6 +10037,31 @@
     "era": "Classic",
     "level": 23
    },
+   "Lure of Flame": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Lure of Frost": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Lure of Ice": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
+   "Lure of Lightning": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Magi Ward": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
    "Magnify": {
     "description": "",
     "era": "Classic",
@@ -7917,10 +10082,25 @@
     "era": "Classic",
     "level": 44
    },
+   "Manasink": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Manaskin": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
    "Markar's Clash": {
     "description": "",
     "era": "Classic",
     "level": 47
+   },
+   "Markar's Discord": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Mass Imbue Fire Opal": {
     "description": "",
@@ -8007,6 +10187,31 @@
     "era": "Classic",
     "level": 15
    },
+   "Pillar of Flame": {
+    "description": "",
+    "era": "",
+    "level": 57
+   },
+   "Pillar of Frost": {
+    "description": "",
+    "era": "",
+    "level": 51
+   },
+   "Pillar of Lightning": {
+    "description": "",
+    "era": "",
+    "level": 54
+   },
+   "Plainsight": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
+   "Porlos' Fury": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Project Lightning": {
     "description": "",
     "era": "Classic",
@@ -8021,6 +10226,11 @@
     "description": "",
     "era": "Classic",
     "level": 9
+   },
+   "Retribution of Al`Kabor": {
+    "description": "",
+    "era": "",
+    "level": 56
    },
    "Root": {
     "description": "",
@@ -8041,6 +10251,11 @@
     "description": "",
     "era": "Classic",
     "level": 7
+   },
+   "Shield of the Magi": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Shielding": {
     "description": "",
@@ -8082,6 +10297,16 @@
     "era": "Classic",
     "level": 19
    },
+   "Skyfire Mountains Portal": {
+    "description": "",
+    "era": "",
+    "level": 36
+   },
+   "Spellshield": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
    "Sphere of Light": {
     "description": "",
     "era": "Classic",
@@ -8102,15 +10327,40 @@
     "era": "Classic",
     "level": 27
    },
+   "Sunstrike": {
+    "description": "",
+    "era": "",
+    "level": 60
+   },
    "Supernova": {
     "description": "",
     "era": "Classic",
     "level": 45
    },
+   "Tears of Druzzil": {
+    "description": "",
+    "era": "",
+    "level": 52
+   },
+   "Tears of Prexus": {
+    "description": "",
+    "era": "",
+    "level": 58
+   },
+   "Tears of Solusek": {
+    "description": "",
+    "era": "",
+    "level": 55
+   },
    "Thunder Strike": {
     "description": "",
     "era": "Classic",
     "level": 28
+   },
+   "Thunderbolt": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Thunderclap": {
     "description": "",
@@ -8121,6 +10371,11 @@
     "description": "",
     "era": "Classic",
     "level": 19
+   },
+   "Tishan's Discord": {
+    "description": "",
+    "era": "",
+    "level": 51
    },
    "Toxxulia Gate": {
     "description": "",
@@ -8142,10 +10397,20 @@
     "era": "Classic",
     "level": 44
    },
+   "Translocate: Combine": {
+    "description": "",
+    "era": "",
+    "level": 38
+   },
    "Translocate: Greater Faydark": {
     "description": "",
     "era": "Classic",
     "level": 36
+   },
+   "Translocate: Group": {
+    "description": "",
+    "era": "",
+    "level": 52
    },
    "Translocate: Nektulos": {
     "description": "",
@@ -8187,10 +10452,20 @@
     "era": "Classic",
     "level": 1
    },
+   "Vengeance of Al`Kabor": {
+    "description": "",
+    "era": "",
+    "level": 59
+   },
    "Vision Shift": {
     "description": "",
     "era": "Classic",
     "level": 40
+   },
+   "Voltaic Draught": {
+    "description": "",
+    "era": "",
+    "level": 54
    },
    "Ward of Calrena": {
     "description": "",
@@ -8216,6 +10491,11 @@
     "description": "",
     "era": "Classic",
     "level": 37
+   },
+   "Winds of Gelid": {
+    "description": "",
+    "era": "",
+    "level": 60
    },
    "Wrath of Al'Kabor": {
     "description": "",

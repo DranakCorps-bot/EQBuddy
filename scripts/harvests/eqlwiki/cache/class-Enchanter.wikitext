@@ -342,7 +342,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Stun DD
 |targ=PB AE
 |mana=20
-|effects=1: Stun: 4s (up to L55)
+|effects=1: Stun: 4s (up to L55)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Divination
 |location=Autogranted Vendor
@@ -741,7 +741,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=Single
 |mana=50
-|effects=1: Decrease Attack Speed by 17% (L9) to 27% (L50)<br>2: Increase Disease Counter by 6
+|effects=1: Decrease Attack Speed by 17% (L9) to 28% (L55)<br>2: Increase Disease Counter by 6
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Autogranted Vendor
@@ -1190,7 +1190,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Enthrall
 |targ=Targeted AE
 |mana=60
-|effects=1: Mesmerize (up to L55)
+|effects=1: Mesmerize (up to L55)<br>2: Hits up to 30 targets
 |duration=24 Sec
 |school=Conjuration
 |location=Autogranted Vendor
@@ -1373,7 +1373,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Strength
 |targ=Friendly
 |mana=45
-|effects=1: Increase Strength by 19 (L19) to 25 (L30)<br>2: Increase Stoneskin by 29 (L19) to 45 (L50)<br>3: Decrease AGI by 10 (L19) to 15 (L28)
+|effects=1: Increase Strength by 19 (L19) to 25 (L30)<br>2: Increase Stoneskin by 29 (L19) to 47 (L55)<br>3: Decrease AGI by 10 (L19) to 15 (L28)
 |duration=3 Min
 |school=Alteration
 |location=Vendor
@@ -1445,7 +1445,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Stun DD
 |targ=PB AE
 |mana=40
-|effects=1: Stun: 6s (up to L55)
+|effects=1: Stun: 6s (up to L55)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Divination
 |location=Vendor
@@ -1628,7 +1628,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=Single
 |mana=100
-|effects=1: Decrease Attack Speed by 31% (L23) to 45% (L50)<br>2: Increase Disease Counter by 9
+|effects=1: Decrease Attack Speed by 31% (L23) to 47% (L55)<br>2: Increase Disease Counter by 9
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -1867,7 +1867,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Haste
 |targ=Friendly
 |mana=90
-|effects=1: Increase Attack Speed by 22% (L28) to 27% (L50)<br>2: Increase AGI by 19 (L28) to 30 (L50)<br>3: Increase AC by 4 (L28) to 7 (L50)
+|effects=1: Increase Attack Speed by 22% (L28) to 28% (L52)<br>2: Increase AGI by 19 (L28) to 30 (L50)<br>3: Increase AC by 4 (L28) to 7 (L50)
 |duration=27 Min
 |school=Alteration
 |location=Vendor
@@ -2000,7 +2000,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Enthrall
 |targ=PB AE
 |mana=75
-|effects=1: Mesmerize (up to L55)
+|effects=1: Mesmerize (up to L55)<br>2: Hits up to 8 targets
 |duration=6 Sec
 |school=Divination
 |location=Vendor
@@ -2011,7 +2011,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Mana Drain
 |targ=Single
 |mana=150
-|effects=1: Decrease Mana by 190 (L30) to 310 (L50)
+|effects=1: Decrease Mana by 190 (L30) to 340 (L55)
 |duration=Instant
 |school=Alteration
 |location=Vendor
@@ -2101,7 +2101,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |targ=Single
 |mana=45
 |effects=1: Bind Sight<br>2: Ultravision
-|duration=150 Min
+|duration=165 Min
 |school=Divination
 |location=Vendor
 |era={{Classic Short}}
@@ -2228,7 +2228,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Wisdom/Intelligence
 |targ=Friendly
 |mana=125
-|effects=1: Increase WIS by 9 (L35) to 13 (L50)<br>2: Increase INT by 5 (L35) to 7 (L50)
+|effects=1: Increase WIS by 9 (L35) to 14 (L52)<br>2: Increase INT by 5 (L35) to 7 (L55)
 |duration=40 Min
 |school=Alteration
 |location=Vendor
@@ -2289,7 +2289,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=337
-|effects=1: Decrease Hitpoints by 242 (L36) to 270 (L50)<br>2: Decrease Hit Points by 100
+|effects=1: Decrease Hitpoints by 242 (L36) to 280 (L55)<br>2: Decrease Hit Points by 100<br>3: Hits up to 4 targets
 |duration=Instant
 |school=Alteration
 |location=Vendor
@@ -2422,7 +2422,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Rune
 |targ=Friendly
 |mana=90
-|effects=1: Increase Strength by 29 (L38) to 35 (L50)<br>2: Increase Stoneskin by 78 (L38) to 90 (L50)<br>3: Decrease AGI by 20
+|effects=1: Increase Strength by 29 (L38) to 37 (L55)<br>2: Increase Stoneskin by 78 (L38) to 90 (L50)<br>3: Decrease AGI by 20
 |duration=6 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -2572,7 +2572,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Wisdom/Intelligence
 |targ=Friendly
 |mana=125
-|effects=1: Increase WIS by 6 (L41) to 7 (L50)<br>2: Increase INT by 11 (L41) to 13 (L50)
+|effects=1: Increase WIS by 6 (L41) to 7 (L55)<br>2: Increase INT by 11 (L41) to 14 (L52)
 |duration=40 Min
 |school=Alteration
 |location=Vendor
@@ -2583,7 +2583,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Slow
 |targ=Single
 |mana=200
-|effects=1: Decrease Attack Speed by 46% (L41) to 55% (L50)<br>2: Increase Disease Counter by 12
+|effects=1: Decrease Attack Speed by 46% (L41) to 60% (L55)<br>2: Increase Disease Counter by 12
 |duration=3 Min 30 Sec
 |school=Alteration
 |location=Vendor
@@ -2633,7 +2633,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Mana
 |targ=Group
 |mana=175
-|effects=1: Increase Mana by 6 (L42) to 7 (L50) per tick
+|effects=1: Increase Mana by 6 (L42) to 7 (L55) per tick
 |duration=27 Min
 |school=Alteration
 |location=Vendor
@@ -2705,7 +2705,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Stun DD
 |targ=PB AE
 |mana=60
-|effects=1: Stun: 8s (up to L55)
+|effects=1: Stun: 8s (up to L55)<br>2: Hits up to 8 targets
 |duration=Instant
 |school=Divination
 |location=Vendor
@@ -2888,7 +2888,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Memory Blur
 |targ=Targeted AE
 |mana=175
-|effects=1: Memory Blur · 20% chance
+|effects=1: Memory Blur · 20% chance<br>2: Hits up to 100 targets
 |duration=Instant
 |school=Alteration
 |location=Vendor
@@ -2938,7 +2938,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DoT
 |targ=Single
 |mana=150
-|effects=1: Decrease Hitpoints by 113<br>2: Decrease Strength by 28 (L47) to 30 (L50)<br>3: Decrease AGI by 28 (L47) to 30 (L50)<br>4: Decrease Hitpoints by 86 (L47) to 89 (L50) per tick
+|effects=1: Decrease Hitpoints by 113<br>2: Decrease Strength by 28 (L47) to 30 (L50)<br>3: Decrease AGI by 28 (L47) to 30 (L50)<br>4: Decrease Hitpoints by 86 (L47) to 91 (L52) per tick
 |duration=48 Sec
 |school=Alteration
 |location=Vendor
@@ -3060,11 +3060,676 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Mana Drain
 |targ=Lifetap
 |mana=25
-|effects=1: Decrease Mana by 340
+|effects=1: Decrease Mana by 340 (L50) to 370 (L55)
 |duration=Instant
 |school=Alteration
 |location=Vendor
 |era={{Classic Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Wake of Tranquility
+|kind=Calm
+|targ=Targeted AE
+|mana=300
+|effects=1: Reduce Aggro Radius (up to L60)<br>2: Assist Radius (up to L60)<br>3: Add Hate (Aggro)
+|duration=42 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Clarity II
+|kind=Mana
+|targ=Friendly
+|mana=115
+|effects=1: Increase Mana by 9 (L52) to 10 (L55) per tick
+|duration=35 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Color Slant
+|kind=Stun DD
+|targ=PB AE
+|mana=125
+|effects=1: Stun: 8s (up to L55)<br>2: Decrease Mana by 100<br>3: Hits up to 8 targets
+|duration=Instant
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Fascination
+|kind=Enthrall
+|targ=Targeted AE
+|mana=175
+|effects=1: Mesmerize (up to L55)<br>2: Hits up to 30 targets
+|duration=36 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Illusion: Guktan
+|kind=Illusion: Adventurer
+|targ=Self
+|mana=10
+|effects=1: Froglok
+|duration=36 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Ordinance
+|kind=Charm
+|targ=Single
+|mana=350
+|effects=1: Charm (up to L52)
+|duration=48 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Rune V
+|kind=Rune
+|targ=Friendly
+|mana=350
+|effects=1: Increase Stoneskin by 620 (L52) to 650 (L55)
+|duration=110 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Scryer's Trespass
+|kind=Mana Drain
+|targ=Single
+|mana=5
+|effects=1: Decrease Mana by 50 per tick
+|duration=1 Min
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Trickster's Augmentation
+|kind=Combat Innates
+|targ=Group Member
+|mana=150
+|effects=1: Procs Trickster's Torment<br>2: Imp<br>3: Levitate<br>4: Increase Fire Resist by 30
+|duration=6 Min 30 Sec
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Aanya's Quickening
+|kind=Haste
+|targ=Friendly
+|mana=275
+|effects=1: Increase Attack Speed by 64%
+|duration=24 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Boltran's Agacerie
+|kind=Charm
+|targ=Single
+|mana=400
+|effects=1: Charm (up to L53)
+|duration=7 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Cripple
+|kind=Disempowering
+|targ=Single
+|mana=225
+|effects=1: Decrease DEX by 58 (L53) to 60 (L55)<br>2: Decrease AGI by 68 (L53) to 70 (L55)<br>3: Decrease Strength by 68 (L53) to 70 (L55)<br>4: Decrease AC by 25 (L53) to 26 (L55)
+|duration=7 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Recant Magic
+|kind=Dispel
+|targ=Single
+|mana=90
+|effects=1: Dispel (9)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Beguiling Visage
+|kind=Visages
+|targ=Self
+|mana=250
+|effects=1: Decrease Hate by 50
+|duration=24 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Dementia
+|kind=Magic DD
+|targ=Single
+|mana=169
+|effects=1: Decrease Hitpoints by 571<br>2: Stun: 1s (up to L55)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Glamour of Kintaz
+|kind=Enthrall
+|targ=Single
+|mana=110
+|effects=1: Mesmerize (up to L57)
+|duration=54 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Illusion: Kerran
+|kind=Illusion: Adventurer
+|targ=Self
+|mana=10
+|effects=1: Kerran
+|duration=36 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Illusion: Orc
+|kind=Illusion: Other
+|targ=Self
+|mana=150
+|effects=1: Orc
+|duration=36 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shield of the Magi
+|kind=Shielding
+|targ=Self
+|mana=300
+|effects=1: Increase Max Hitpoints by 232 (L54) to 235 (L55)<br>2: Increase AC by 24 (L54) to 25 (L55)<br>3: Increase Magic Resist by 22
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Illusion: Frost Bone
+|kind=Illusion: Other
+|targ=Self
+|mana=50
+|effects=1: Ancient Skeleton
+|duration=36 Min
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Largarn's Lamentation
+|kind=Mana Drain
+|targ=Single
+|mana=120
+|effects=1: Stun: 8s (up to L55)<br>2: Decrease Mana by 75
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Memory Flux
+|kind=Memory Blur
+|targ=Single
+|mana=350
+|effects=1: Memory Blur · 30% chance
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Protection of Alendar
+|kind=Spell Guard
+|targ=Friendly
+|mana=250
+|effects=1: Increase SDR by 20
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Wind of Tashani
+|kind=Resist Debuffs
+|targ=Targeted AE
+|mana=45
+|effects=1: Increase Poison Counter by 1<br>2: Decrease Magic Resist by 23<br>3: Hits up to 30 targets
+|duration=14 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Zumaik's Animation
+|kind=Sum: Animation
+|targ=Self
+|mana=350
+|effects=1: Summons an Animation Pet
+|duration=Instant
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Augment
+|kind=Haste
+|targ=Friendly
+|mana=135
+|effects=1: Increase Attack Speed by 42%<br>2: Increase AGI by 32<br>3: Increase AC by 14
+|duration=36 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Gift of Pure Thought
+|kind=Mana
+|targ=Group
+|mana=300
+|effects=1: Increase Mana by 10 per tick
+|duration=33 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Horrifying Visage
+|kind=Visages
+|targ=Friendly
+|mana=200
+|effects=1: Increase Hate by 10
+|duration=36 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Overwhelming Splendor
+|kind=Charisma
+|targ=Friendly
+|mana=175
+|effects=1: Increase CHA by 50
+|duration=81 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Torment of Argli
+|kind=Magic DoT
+|targ=Single
+|mana=147
+|effects=1: Increase WIS by 1<br>2: Decrease Mana by 35 per tick<br>3: Increase INT by 1<br>4: Decrease Hitpoints by 28 per tick
+|duration=2 Min
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Trepidation
+|kind=Fear
+|targ=Single
+|mana=200
+|effects=1: Fear (up to L52)
+|duration=36 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_57">
+==Level 57==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Enlightenment
+|kind=Wisdom/Intelligence
+|targ=Friendly
+|mana=200
+|effects=1: Increase WIS by 19<br>2: Increase INT by 19
+|duration=60 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Forlorn Deeds
+|kind=Slow
+|targ=Single
+|mana=225
+|effects=1: Decrease Attack Speed by 65%<br>2: Increase Disease Counter by 16
+|duration=3 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Tashanian
+|kind=Resist Debuffs
+|targ=Single
+|mana=40
+|effects=1: Increase Poison Counter by 1<br>2: Decrease Magic Resist by 36
+|duration=14 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Umbra
+|kind=Armor Class
+|targ=Friendly
+|mana=80
+|effects=1: Increase AC by 18
+|duration=99 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Bedlam
+|kind=Rune
+|targ=Friendly
+|mana=200
+|effects=1: Increase Strength by 50<br>2: Increase Stoneskin by 350<br>3: Decrease AGI by 25
+|duration=7 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Dementing Visions
+|kind=Magic DD
+|targ=Single
+|mana=239
+|effects=1: Decrease Hitpoints by 836
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Fetter
+|kind=Root
+|targ=Single
+|mana=75
+|effects=1: Root
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Glamorous Visage
+|kind=Visages
+|targ=Friendly
+|mana=200
+|effects=1: Decrease Hate by 10
+|duration=36 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Wondrous Rapidity
+|kind=Haste
+|targ=Friendly
+|mana=325
+|effects=1: Increase Attack Speed by 70%
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Greater Mass Distill Mana
+|kind=Create Item
+|targ=Self
+|mana=4800
+|effects=1: {{:Summoned: Vial of Distilled Mana}} (×20)
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Rapture
+|kind=Enthrall
+|targ=Single
+|mana=250
+|effects=1: Mesmerize (up to L61)<br>2: Memory Blur · 40% chance
+|duration=42 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Dictate
+|kind=Charm
+|targ=Single
+|mana=750
+|effects=1: Charm (up to L58)
+|duration=48 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Visions of Grandeur
+|kind=Haste
+|targ=Friendly
+|mana=275
+|effects=1: Increase Attack Speed by 58%<br>2: Increase AGI by 40<br>3: Increase DEX by 25<br>4: Increase ATK by 20
+|duration=42 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Wind of Tashanian
+|kind=Resist Debuffs
+|targ=Targeted AE
+|mana=70
+|effects=1: Increase Poison Counter by 1<br>2: Decrease Magic Resist by 37<br>3: Hits up to 30 targets
+|duration=14 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
 }}
 </table>
 </div>

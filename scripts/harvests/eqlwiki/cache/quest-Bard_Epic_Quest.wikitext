@@ -1,4 +1,5 @@
 {{Epics Era}}
+{{Kunark Era}}
 
 [[File:epic.jpg|200px|thumb|Singing Short Sword]]
 [[File:Epic.PNG|200px|thumb|Wearing Bard Epic]]
@@ -56,14 +57,12 @@ __NOTOC__
 * Give all the guts to [[Kelkim Menkia]] in [[South Karana]], receive [[Maestro's Symphony Page 25]]
 
 ==== Mystical Lute Head ====
-* ('''OPTIONAL''') Kill [45][[Quag Maelstrom]] in [[Ocean of Tears]], loot [[Alluring Horn]].
-* ('''OPTIONAL''') Give [[Alluring Horn]] to [[Vedico Windwhisper]] in [[Butcherblock Mountains]], receive a [[Note to Forpar Fizfla]].
-* ('''OPTIONAL''') Give [[Note to Forpar Fizfla]] to [[Forpar Fizfla]] in [[Steamfont Mountains]].
-
 * Kill [53][[Phinigel Autropos]] in [[Kedge Keep]], loot [[Kedge Backbone]]
 * Kill an [48][[Amygdalan warrior]] in [[Plane of Fear]], loot [[Amygdalan Tendril]]
 * Kill [52][[Drolvarg Warlord]] in [[Karnor's Castle]], loot [[Petrified Werewolf Skull]]
-* Say "What Components" to [[Forpar Fizfla]] in [[Steamfont Mountains]], Receive [[Forpar's Note to Himself]].
+* Kill [45][[Quag Maelstrom]] in [[Ocean of Tears]], loot [[Alluring Horn]].
+* Give [[Alluring Horn]] to [[Vedico Windwhisper]] in [[Butcherblock Mountains]], receive a [[Note to Forpar Fizfla]].
+* Give [[Note to Forpar Fizfla]] to [[Forpar Fizfla]] in [[Steamfont Mountains]], Receive [[Forpar's Note to Himself]].
 * Give [[Forpar's Note to Himself]], [[Kedge Backbone]], [[Amygdalan Tendril]], [[Petrified Werewolf Skull]] to [[Forpar Fizfla|Forpar]] and receive [[Mystical Lute Head]]
 
 ==== Mystical Lute Body ====
@@ -72,7 +71,7 @@ __NOTOC__
 * Give 1 [[metal bits]] (smithed), [[Red Dragon Scales]] and [[White Dragon Scales]] to [[Forpar Fizfla|Forpar]], receive [[Mystical Lute Body]]
 
 ==== Undead Dragongut Strings ====
-* Give [[An Undead Bard]] your [[Mystical Lute Body]]. Kill [[An Undead Bard]], upon death he spawns [[Trakanon (triggered)]], kill [[Trakanon (triggered)]] and loot [[Undead Dragongut Strings]].
+* Kill [[Trakanon]] in a raid instance and loot [[Undead Dragongut Strings]].
 
 ==== Mystical Lute ====
 * Give [[Mystical Lute Head]], [[Mystical Lute Body]] and [[Undead Dragongut Strings]] to [[Forpar Fizfla|Forpar]], receive the [[Mystical Lute]]
@@ -154,10 +153,7 @@ Turn these three items in for the body of the lute.
 
 Once you get the body, Forpar will offer to give you the strings to the lute as long as you bring him one thing: [[Undead Dragongut Strings]] from [[Trakanon]].
 
-
-This method with "An Undead Bard" implemented later.
-
-Once you get the body, Forpar will offer to give you the strings to the lute as long as you bring him one thing: Trakanon's Guts.  These drop off of a clone of [[Trakanon]].  He is exactly the same except he always drops the guts.  To get him to spawn, go to Trak's lair while he is not spawned.  Give the body of the lute to An Undead Bard which spawns about 18 hours after a normal Trakanon is killed.   He will hand it back to you and then attack you.  He is level 55 monster.  Once he is killed, the clone of Trakanon will spawn.  Trakanon claws for 650, with a sickening melee range, and his breath attack has been known to kill whole groups in minutes.  The regular Trakanon does not drop the guts.  You must force spawn the clone through the undead bard.   Now give Forpar the Trakanon Guts, the Head and Neck of the Lute (One Item) and the Body of the Lute for Forpar's Mystical Lute.
+To do this create a raid instance from the Voidling in Sebilis and kill him; they are part of his normal loot pool. Now give Forpar the Trakanon Guts, the Head and Neck of the Lute (One Item) and the Body of the Lute for Forpar's Mystical Lute.
 
 
 '''The End'''
@@ -438,50 +434,6 @@ Forpar Fizfla says 'The next pieces are a little harder to come by than those. T
 Forpar Fizfla says 'Woooooo! You are doing a wonderful job, ______. I wish I could go out and gather these things myself.' Forpar sits back down at his desk and pulls several very strange looking tools out. Eventually he looks up at you and says, 'The body is done! Only one more piece to go!'
 
 Next, gather your raid force and kill [[Trakanon]]. Loot his [[Undead Dragongut Strings]].
-
-
-This mechanism with "An Undead Bard" was not implemented until March 14, 2001 which is Warrens/Fear/Hate on the timeline.
-
-'''Find An Undead Bard in [[Old Sebilis]] at -2085, -705.'''
-
-You say, 'Hail, An Undead Bard'
-
-: An Undead Bard says 'Hail, ______. Are you perchance a minstrel?'
-
-You say, 'I am a minstrel.'
-
-: An Undead Bard says 'I, too, am a bard, or was rather. I have been cursed by that blasted pile of bones who calls itself, Trakanon'
-
-You say, 'Who is Trakanon?'
-
-: An Undead Bard says 'He is the undead dragon who rules this realm. I came on a quest seeking strings for my new instrument.'
-
-You say, 'What instrument?'
-
-: An Undead Bard says 'I sought to create a Magical Lute.'
-
-You say, 'What Magical Lute?'
-
-: An Undead Bard says 'One that would make me the greatest bard in all the lands! Are you on a similar quest?'
-
-You say, 'I am on a similar quest.'
-
-: An Undead Bard says 'Well then, I would ask you a favor for one in return. If I bring that cursed dragon here, will you kill it for me?'
-
-You say, 'I will kill it for you.'
-
-: An Undead Bard says 'Excellent. I have stayed here far too long and I wish to go to my eternal slumber. But before I do so, I ask for one last request'
-
-You say, 'What last request?'
-
-: An Undead Bard says 'Give me the Mystical Lute Body you have. I will return it, don't worry. I only wish to hold an instrument one last time before I leave.'
-
-'''Give it the Mystical Lute Body.'''
-
-: An Undead Bard says 'I feel so powerful once again...a strange feeling is overcoming me!'
-
-'''You get the Mystical Lute Body back. It respawns and attacks. Kill it to spawn the triggered version of Trakanon. Loot the [[Undead Dragongut Strings]] from this triggered version. If the real version is up, it will kill An Undead Bard and you must wait until UDB spawns again.'''
-
 
 '''Once you have all three lute parts, give the following to Forpar to receive the mystical lute: the head, body and gut strings.'''
 

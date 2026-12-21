@@ -35,6 +35,7 @@
 
 <ul>
 <li>[[Necromancer#Spell Vendors|Necromancer Spell Vendors]]</li>
+<li>{{:Deathcaller's Ring}}</li>
 </ul>
 
 }}

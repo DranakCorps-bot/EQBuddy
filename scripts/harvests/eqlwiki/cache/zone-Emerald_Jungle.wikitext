@@ -42,7 +42,7 @@ The Emerald Jungle is a vast, beautiful, and dangerous jungle. It is separated f
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_emeraldjungle.jpg|frame|Map of the Emerald Jungle]]
 '''Emerald Jungle'''
 

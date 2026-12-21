@@ -51,7 +51,7 @@
 
 ==== '''The Corrupted Ghoulbane''' ====
 * Kill the [[The froglok shin lord]] in Ruins of [[Upper Guk]] and loot The [[Ghoulbane]]
-* Kill [[Cazic-Thule]] and Loot The [[Soul Leech, Dark Sword of Blood]] (NOTE: Post Fear Revamp this now drops off Fear Golems [[Fright]], [[Dread]], and [[Terror]])
+* Kill [[Cazic-Thule (God)|Cazic-Thule]] and Loot The [[Soul Leech, Dark Sword of Blood]]
 * Kill monsters in [[Plane of Sky]] for the [[Blade of Abrogation]]
 * Kill [[Rharzar]] in [[Rathe Mountains]] for a [[Drake Spine]]
 * Kill [[An ashenbone drake]]s in [[Plane of Hate]] for a [[Decrepit Hide]]
@@ -59,6 +59,10 @@
 * Open trade window, click Hide and make sure you con INDIFFERENT STATUS (Hiding is not needed if you have better faction). SUPER IMPORTANT! DO NOT HAND IN ITEMS W/O indifferent status or better. [[Teydar]] in the evil guild area of the [[Qeynos Aqueducts]]
 * Give the [[Drake Spine]], [[Decrepit Hide]] and [[Enchanted Platinum Bar]] to [[Teydar]] for a [[Decrepit Sheath]]
 * Go to Duriek. Open trade window, click Hide and make sure you con INDIFFERENT STATUS (Hiding is not needed if you have better faction). SUPER IMPORTANT! DO NOT HAND IN ITEMS W/O indifferent status or better. Give the [[Ghoulbane]], the [[Soul Leech, Dark Sword of Blood]], the [[Blade of Abrogation]] and the [[Decrepit Sheath]] to [[Duriek Bloodpool | Duriek]] for the [[Corrupted Ghoulbane]].
+Quick way to raise your TrueSpirit faction
+You can quickly raise your TrueSpirit faction by completing the Dark Shroud step of the Shadow Knight epic quest, described further down this page.
+Go to Kerra Isle and speak to Marl Kastane. He’s inside a small hut in the village, around (565, 63). Ask him “What prophecy?” to receive a Seal of Kastane. You can repeat this dialogue to obtain multiple seals before leaving Kerra Isle — you don’t have to make the trip to Paineel after each one.
+Give the seals to his brother, Gerot Kastane, in Paineel. Each turn-in gives +5 TrueSpirit faction.
 
 ==== '''The Dark Shroud''' ====
 * (Optional) Hail [[Lhranc]] in the [[City of Mist]]
@@ -77,8 +81,8 @@
 * Give the [[Head of Glohnor]] to [[Gerot Kastane]] and receive the [[Head of the Valiant]] (Make sure to con indifferent w/ hide!)
 * Give the [[Glohnor wrappings]] to [[Marl Kastane]] and receive the [[Will of Innoruuk]] (Make sure to con indifferent w/ hide!)
 * Combine the [[Heart of Kyrenna]] with the [[Soulcase]] to produce the [[Heart of the Innocent]]
-* Give the [[Corrupted Ghoulbane]], the [[Heart of the Innocent]], the [[Head of the Valiant]] and the [[Will of Innoruuk]] to [[Lhranc]] - Make sure you are indifferent to him before you do the hand in, have someone else cast IVU on you before you hit trade. He will respawn with the sword... prepare for a fight.  If you wipe in fight, Lhranc won't despawn. Bring at least 2 groups.
-*  '''Kill [[Lhranc]] and LOOT [[Innoruuk's Curse]]! Gratz!'''{{End}}
+* Give the [[Corrupted Ghoulbane]], the [[Heart of the Innocent]], the [[Head of the Valiant]] and the [[Will of Innoruuk]] to [[Lhranc]] - Make sure you are indifferent to him before you do the hand in, have someone else cast IVU on you before you hit trade. He will respawn with the sword... prepare for a fight. You will receive [[Lhranc's Token]]. If you wipe in fight, Lhranc won't despawn.
+* A special version of [[Marl Kastane]] will spawn in City of Mist just outside of Lhranc's building when Lhranc dies. Don't miss him! Give [[Lhranc's Token]] to [[Marl Kastane]] (City of Mist) to receive [[Innoruuk's Curse]]! Gratz! '''{{End}}
 
 == Short Walkthrough ==
 
@@ -208,7 +212,7 @@ Duriek Bloodpool says 'I will need the Ghoulbane, the Soul Leech, the Blade of A
 
 The Ghoulbane can be obtained by camping the Froglok Shin Lord in Upper Guk You can also do it via [[The Sword of Nobility (Ghoulbane)]] Quest.
 
-The Soul Leech is dropped from Cazic-Thule himself (only pre-Fear revamp, drops off [[Fright]], [[Dread]], and [[Terror]] post revamp). He has the ability to harmtouch (his harmtouch essentially kills anyone) anyone in the zone, no matter how far they are. He is pretty hard to kill unless you have a strong guild and to make this even harder, Soul Leech is a rare drop!
+The Soul Leech is dropped from Cazic-Thule himself. He has the ability to harmtouch (his harmtouch essentially kills anyone) anyone in the zone, no matter how far they are. He is pretty hard to kill unless you have a strong guild and to make this even harder, Soul Leech is a rare drop!
 
 The Blade of Abrogation is dropped by various mobs within Plane of Air.
 

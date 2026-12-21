@@ -1,0 +1,37 @@
+{{Kunark Era}}
+{{Spellpage|
+
+| spellname = Elemental Mastery Blast
+| spellicon = 56
+| description = Slashes your enemy with shards of elemental power.
+
+| classes = 
+
+This spell is cast by NPCs only.
+
+| slots = 
+
+{{SpellSlotRow | 1 | Decrease Hitpoints by 155 (L55) }}
+
+
+| other = 
+
+* [[Magician|Magician's]] Epic Pet Ability
+
+| skill = 
+| mana = 0
+| range = 60
+| casting_time = 0.00
+| fizzle_time = 0.00
+| recast_time = 6.00
+| duration = Instant
+| target_type = Single
+| spell_type = Direct Damage
+| resist = Cold (0)
+
+| msg_cast_on_you = You are slashed by shards of elemental power.
+| msg_cast_on_other = Someone is slashed by shards of elemental power.        
+| msg_wears_off =                
+
+}}
+[[Category:NPC Only Spells]]

@@ -12,6 +12,7 @@
 
 {{SpellSlotRow | 1 | Increase Poison Counter by 1 }}
 {{SpellSlotRow | 2 | Decrease Magic Resist by 23 }}
+{{SpellSlotRow | 3 | Hits up to 30 targets }}
 
 | skill = [[Skill Abjuration | Abjuration]]
 

@@ -19,6 +19,7 @@
 {{SpellSlotRowSmart | 2 | Increase Movement Speed by 57% (L44) to 60% (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 3 | Increase ATK by 45 (L44) to 51 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 4 | Ultravision(1) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 5 | 100% chance · Illusion Benefit Dena | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Alteration | Alteration]]
 

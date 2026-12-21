@@ -1,5 +1,7 @@
 {{Classic Era}}
-{{Spellpage|
+<noinclude>''Looking for the companion app? See [[Eye of Zomm (Tool)]].''
+
+</noinclude>{{Spellpage|
 
 | spellname = Eye of Zomm
 | spellicon = 88

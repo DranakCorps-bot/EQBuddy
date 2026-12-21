@@ -1,3 +1,4 @@
+{{Classic Era}}
 {{Spellpage|
 
 | spellname = Air Elemental Attack

@@ -15,6 +15,7 @@
 
 {{SpellSlotRow | 1 | Memblur(20%) }}
 {{SpellSlotRow | 2 | Memblur(20%) }}
+{{SpellSlotRow | 3 | Hits up to 100 targets }}
 
 | skill = [[Skill Alteration | Alteration]]
 

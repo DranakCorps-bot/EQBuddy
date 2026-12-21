@@ -1,5 +1,5 @@
-__NOTOC__
-[[File:npc_master_xydoz.png|frame|Master Xydoz]]
+{{Kunark Era}}
+[[File:npc_master_xydoz.png|thumb|Master Xydoz]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Cabilis|West Cabilis]]
@@ -29,6 +29,8 @@ __NOTOC__
 </li><li> {{:Occultist Skullcap}} (#5)
 </li><li> {{:Revenant Skullcap}} (#6)
 </li><li> {{:Sorcerer Skullcap}} (#7)
+</li><li> {{:Necromancer Skullcap}} (#8)
+</li><li> {{:Demi Lich Skullcap}} (#9)
 </li></ul>
 
 == Necromancer 1st Rank ==
@@ -37,11 +39,13 @@ Ask [[Master Xydoz]] in the Tower of Death about the Apprentice Skullcap. He wan
 
 == Necromancer 2nd Rank ==
 
-Talk to [[Master Xydoz]] again and ask him about the Second Rank Skullcap.  He tells you he wants a [[Mended Tapestry]].  You need to acquire two pieces of the now-destroyed tapestry and repair them. The pieces are [[Torn Tapestry]] and [[Ripped Tapestry]], which you find off of [[A Sarnak Hatchling]] in the [[Lake of Ill Omen]]. [[Skill_Tailoring|Tailor]] the two pieces together (the result is a [[Mended Tapestry]], not a faded one, and EQTraders lists the trivial for this at 23) and hand them in along with your {{:Apprentice Skullcap - 1st Rank}} for your {{:Apprentice Skullcap - 2nd Rank}}.(Hint: [[Klok Sargin]] in [[Lake of Ill Omen]] usually has both components for sale).
+Talk to [[Master Xydoz]] again and ask him about the Second Rank Skullcap ("What second rank skullcap").  He tells you he wants a [[Mended Tapestry]].  You need to acquire two pieces of the now-destroyed tapestry and repair them. The pieces are [[Torn Tapestry]] and [[Ripped Tapestry]], which you find off of [[A Sarnak Hatchling]] in the [[Lake of Ill Omen]]. [[Skill_Tailoring|Tailor]] the two pieces together (the result is a [[Mended Tapestry]], not a faded one, and EQTraders lists the trivial for this at 23) and hand them in along with your {{:Apprentice Skullcap - 1st Rank}} for your {{:Apprentice Skullcap - 2nd Rank}}.(Hint: [[Klok Sargin]] in [[Lake of Ill Omen]] usually has both components for sale).
 
 == Necromancer 3rd Rank ==
 
-Talk to [[Master Rixiz]] and ask about the Third Rank Skullcap.  He tells you he wants the brain of a Sarnak Crypt Raider and hands you a glass canopic.  In this you must place the brain of a Sarnak Crypt Raider and embalming fluid.  This quest is going to take a little [[Smithing]] and [[Brewing]] to complete.
+Talk to [[Master Rixiz]] and ask about the Third Rank Skullcap ("I will do the bidding of the tower").  He tells you he wants the brain of a Sarnak Crypt Raider and hands you a glass canopic.  In this you must place the brain of a Sarnak Crypt Raider and embalming fluid.  This quest is going to take a little [[Smithing]] and [[Brewing]] to complete.
+
+You can search for Embalming Fluid in a Brew Barrel, and [[Jondin]] mentions an [[Alchemy]] recipe to make Bone Granite Powder, but that recipe doesn't seem to work. Instead use Blacksmithing:
 
 * [[Bone Granite Powder]]  '''TEMPORARY''' - [[Blacksmithing]] (Trivial: 21) in [[Forge]]:
 :* 2 x [[Bone Chips]] - Bought, Dropped
@@ -70,22 +74,25 @@ Combine all 4 of these in your Brood Sack and head back to Master Kyvix and hand
 
 == Necromancer 5th Rank ==
 
-After you complete the fourth rank quest, Master Kyvix says something about the "true mission".  When asked about this "true mission," he gives you a Spectacle and sends you to see someone named Ryx.
+After you complete the fourth rank quest, Master Kyvix says something about the "true mission".  When asked about this "true mission," he gives you a Spectacle and sends you to see someone named Ryx:
 
-Ryx is in the Overthere at the Dark Elf Outpost. Bind yourself outside the Outpost if you feel you are in danger of dying during the hand-ins! (It's less annoying to rebind than it is to do a CR back to Overthere). Ryx is disguised as [[a skeleton worker]] on top of the westernmost boat (aka hammer hill) and cons indifferent. Levitate from the hillside into the boat to get up to him. Place yourself north-west of him to be as far away from the Skeletons who are on the ground. He doesn't reply anything to hails. Give him the spectacle first and he will say:
+: Master Kyvix says, 'I have been waiting for a Nihilist to return.  His name was Ryx and I fear his love of ale and the high seas has kept him from his mission.  All I want you to do is find him. He should be disguised as a worker and he will give you a tome to bring to me.  Return it with your Dark Binder cap.  I am sure that is simple enough for one as simple as you.  Be sure to give him this.'
 
-''"I live to study and quench my thirst. I live to bash the faces of the Pariah and entangle myself in the ivy of evergreen. I live. I want to remember."''
-
-This translates into the following four items:
+Ryx is in the Field of Bone on the eastern island at the north end of the zone, disguised as [[a skeleton worker]] Give him these items to proceed (there is currently no indication of which items to give him, but this worked in pre-EQL versions of EQ):
 
 * [[Spectacle]] (received from Master Kyvix)
 * [[Green Death Rum]] (bought in [[Cabilis|East Cabilis]])
 * [[Forsaken Pariah Mask]] from an Iksar Pariah ([[Lake of Ill Omen]], [[Warsliks Woods]], [[Swamp of No Hope]])
 * [[Evergreen Ivy Ringband]] from the Forest Giant Evergreens ([[Warsliks Woods]])
 
-Give him the remaining 3 items.
+: A skeleton worker stops working and his  jaw creaks open.  'I live to study and quench my thirst...  I live to... bash the faces of pariahs and entangle myself in the ivy of evergreen.  I live... I want to remember...'
+: A skeleton worker takes your hand and guides it into his ribcage.  You feel something odd.  It is a book!
 
-Once he has all these four items he gives you a metal key.  Give the Metal Key to [[Tin Banker Assistant]] at the Overthere outpost. You have to wait till (Evening, Nighttime) the General who is in the bank leaves to check up on his troops.  You have to be at least level 20** to finish this part.  Giving the key to the banker will get you a tome (A Journal), 6 gold, 6 silver and 6 copper.  Give the tome (A Journal) together with your 4th level "Dark Binder Skullcap" to Master Kyvix to receive the [[Occultist Skullcap]], 5 gold pieces and 3 blues of experience @ level 20.
+'''You receive a [[Journal]] and some coin.'''
+
+The Journal identifies as "Tagrazz's Journal". Give the Journal together with your 4th level "Dark Binder Skullcap" to Master Kyvix to receive the [[Occultist Skullcap]], 5 gold pieces and 3 blues of experience @ level 20, and to continue the skullcap quests:
+
+: Master Kyvix says, 'I did not expect you to return.  You have made me lose a bet with one of the other scholars.  Seeing as you have delivered the tome, I shall not harm you, but rather welcome you into the rank of occultist.  Now go see Keeper Rott and tell him you are [the chosen occultist].'
 
 == Necromancer 6th Rank ==
 
@@ -93,43 +100,150 @@ Once he has all these four items he gives you a metal key.  Give the Metal Key t
 
 Master Kyvix now wants you to track down an item called the Kor Sha Candlestick, which is in 2 pieces. He sends you to speak with [[Keeper Rott]]. The magic words are 'I am the chosen occultist'. Keeper Rott tells you he doesn't have the pieces but tells you where to find them...on Sarnak Revenants in the [[Lake of Ill Omen]].
 
-Although Keeper Rott tells you that both pieces of the Candlestick can be found on [[A sarnak revenant]], this quest has been reverted to it's original form and the Revenants will only drop the first piece. The revenants also drop a note which makes reference to the candlestick, and indicates where to look for the other half.
+Keeper Rott tells you that both pieces of the Candlestick can be found on [[A sarnak revenant]]: 
 
-*[[Stem of Candlestick]] (identifies as: Stem of a Kor Sha Candlestick) from [[A sarnak revenant]] at the Sarnak Fort
+* [[Stem of Candlestick]] (identifies as: Stem of a Kor Sha Candlestick)
+* [[Foot of Candlestick]] (identifies as: Foot of a Kor Sha Candlestick)
 
-Head to [[Firiona Vie]]. In the North East corner roughly at location +4000, -2200. Head south and you'll see an open field with mainly Drolvargs and Frogloks moving about, this is the general area you want to be at. To your east you'll see a hill with a small Giant fort and to your west the zone just continues onward with more Drolvargs and Frogloks (with the occasional Drachnid) keep in mind to Con everything you see, as some Drolvargs can see right through your invis.
+Take the pieces to Master Kyvix and hand them in along with your current Skullcap to receive your [[Revenant Skullcap]]:
 
-* [[Stein]] (identifies as: crafted in West Cabilis - GRYPE) from the [[a halfling swashbuckler]], Most sites agree that he can be found roughly at +2200, -1700 so you'll want to check around there first.
+:  Master Kyvix grabs the candle parts and puts them in an odd pouch, then takes your cap, which disintegrates in his palm.  He hands you another cap.  'Welcome, Revenant Mazirian.  You have done well.  The Harbinger awaits you.  He seeks a [new revenant].'
 
-Once you've gotten that stein, head back to [[Cabilis|East Cabilis]] and go to #2 on the map, just directly south-west of the Shaman/Shadow Knight guild. One the top floor of that building you'll find an iksar named [[Grype]], who only spawns at night. Grype responds to the question "what candlestick?" and will tell you about the swashbuckler when asked. Give him the stein and in exchange he'll give you: Foot of Candlestick (identifies as: Foot of a Kor Sha Candlestick).
-
-Take the pieces to Master Kyvix and hand them in along with your current Skullcap to receive your [[Revenant Skullcap]].
+Seek out [[Harbinger Glosk]] and tell him "new revenant" for the next step.
 
 == Necromancer 7th Rank ==
 
 '''Kindly faction with [[Brood of Kotiz]] is required to be able to receive the Unfinished Scepter from Harbringer Glosk. Being in Skeletal form boosts this faction.'''
 
-Time to talk to Harbinger Glosk. Hail him and say "I am the new revenant." He wants your help finishing a scepter for the Emperor. He hands you an '''Unfinished Scepter''' and tells you to find 4 gems and combine the gems and the scepter in the Forge of Dalnir.
+Time to talk to [[Harbinger Glosk]]. Hail him and say "I am the new revenant":
 
-First the gems. The gems you want are:
+: Harbinger Glosk ceases his chanting and gazes into your mind. 'Yes.  You are.  You shall do as I command.  Take this.  It is incomplete and must be ready for the emperor within the half season.  You must find the [four missing gems].  When you have them, you will have to quest for the [Grand Forge of Dalnir].  Within its fire, all shall combine.  Return the sceptre to me with your revenant skullcap.  Go.'
 
-* [[Eye of RokGus]] (dropped from [[a burynai slave]] in [[Mines of Nurga]])
-* [[Gem of Yet to Come]] (dropped from [[A Sarnak gem oracle]] in [[Lake of Ill Omen]])
-* [[Jewel of Ganak]] (dropped from [[Red Eye Jack]] in [[Firiona Vie]])
-* [[Shiny Emerald]] (dropped from [[greater charbone]] in [[Emerald Jungle]]).
+He wants your help finishing a scepter for the Emperor. He hands you an [[Unfinished Sceptre]] and tells you to find 4 gems and combine the gems and the scepter in the Forge of Dalnir.
 
-After you have the gems, the next step is to find the Forge of Dalnir (aka the "Always Works" forge).  The forge is located on the third level of [[Dalnir]] (#10 on the map).  In order to be able to use the forge, you need the
+You will need to combine 6 items in total:
+
+* [[Unfinished Sceptre]] you received from [[Harbinger Glosk]]
+* [[Eye of RokGus]] from [[Chief RokGus]] in [[Temple of Droga]] (southwest corner)
+* [[Gem of Yet to Come]] from [[A Sarnak gem oracle]] in [[Lake of Ill Omen]] (southwest fort) or [[The Overthere]] (south ruins)
+* [[Jewel of Ganak]] from [[Red Eye Jack]] in [[Tomar's Terrorfields]] (roams the middle of the zone)
+* [[Shiny Emerald]] from [[greater charbone]] in [[Emerald Jungle]] (northwest corner)
 * [[Forge Hammer of Dalnir]] from [[An Undead Blacksmith]] located on the third level of [[Dalnir]] (#9 on the map)
 
-Combine the scepter, gems and hammer in the forge to receive the Scepter of Emperor Vekin. Return this to Harbinger Glosk and receive your shiny new [[Sorcerer Skullcap]].
+After you have all of the items, the next step is to find the Forge of Dalnir (aka the "Always Works" forge), which is located on the third level of [[Dalnir]] (#10 on the map).  
+
+Combine the scepter, gems, and hammer in the forge to receive the [[Sceptre of Emperor Vekin]]. Give this and your [[Revenant Skullcap]] to Harbinger Glosk:
+
+: Harbinger Glosk presents to you a glowing skullcap.  'This is the treasured cap of the sorcerers of this tower.  Let all gaze upon you in awe.  You are what others aspire to be.  I look forward to reading of your adventures, Sorceror _________.'
+
+You receive a shiny new [[Sorcerer Skullcap]].
 
 == Necromancer 8th Rank ==
-I got the {{:Yellow Whip}} on the west wall from [[a wulfware lonewolf]].  Seemed to path in like all the other Lycanthrope spawns.   Posting in case we can ever do this quest.
+For the eighth skullcap, start by talking to [[An Iksar hermit]] in [[Cabilis]]: 
 
-Note:
+You say, 'Hail, an Iksar hermit'
 
-Got the {{:Yellow Whip}} from a decaying skeleton in nektulos forest.
+: An Iksar hermit looks at you with one good eye.  His left eye is covered with pus.  'I seek a [great sorcerer].'
+
+You say, 'great sorcerer'
+
+'''Your faction standing with Brood of Kotiz has been adjusted by 5.''' (This is a way to farm [[Brood of Kotiz]] faction very easily!)
+'''You receive a [[Flaxen Hilt]].'''
+
+: An Iksar hermit hands you a flaxen hilt or handle of sorts.  It has four round slots on one end.  'Insert within what used to be.  Return it to me when all is complete.  With it shall you gain your Sorcerer's Skullcap.  Go and prove your knowledge.'
+
+You must combine 3 items in the hilt:
+* [[Flaxen Lock of Hair]] from [[Chief RokGus]] in [[Temple of Droga]] (rare drop)
+* [[Yellow Whip]] from [[A wulfware lonewolf]] in [[Dreadlands]] (wanders the east end)
+* [[Large Tassel Bookmark]] from [[The Tome Raider]] quest which starts in [[Kaesora]]
+
+It creates the [[Barbed Scale Whip]] (lore of "The Lash of Kozzdavada"). Take this back to [[Cabilis]] and give it, and your [[Sorcerer Skullcap]], to [[an Iksar hermit]]:
+
+: An Iksar hermit takes the flail and vanishes with a brilliant flash!  Within your hands appears a skullcap.  You hear a voice echo through the cave.   'Well done.  You are a formidable necromancer.  We thank you.'
+
+'''You receive the [[Necromancer Skullcap]].'''
+
+The next quest starts outside of Cabilis, so head to [[The Overthere]].
+
+== Necromancer 9th rank ==
+
+To begin the next step, find the Iksar [[Ixpacan]] at (51, -1066, -564) in [[The Overthere]], deep in the southeastern crevasse. 
+
+You say, 'Hail, Ixpacan'
+
+: Ixpacan says, 'Hmm...is there something I can help you with? I am far too [busy] to listen to your problems though so I take that back.'
+
+You say, 'busy'
+
+: Ixpacan says, 'It is none of your concern unless you are truly gifted in the dark art of necromancy. If so, you will have some form of proof to show me.'
+
+Give Ixpacan your [[Necromancer Skullcap]] (he gives it back).
+
+: Ixpacan says, 'Oh, I see you are truly gifted in the dark arts. Well I will explain my dilemma to you now if you [wish to hear].'
+
+You say, 'wish to hear'
+
+: Ixpacan says, 'I have recently found a volume on summoning a great minion from the Great Library of Charasis but I can't find all of the needed items. Being as I am one of the [sages of Cabilis], I request you go and [collect these items] for me.'
+
+You say, 'sages of Cabilis'
+
+: Ixpacan says, 'Ah, they are all but a memory now. We used to be welcome within the city of Cabilis but our quest for greater power led to our exile. No matter now, go retrieve the items and you will be one of the chosen to walk beside greatness.'
+
+You say, 'collect these items'
+
+: Ixpacan says, 'As you should, broodling. The the first is a brittle bone, which was once used for reincarnations. The second item is a poisoned soul, this is from an iksar that died a cruel and twisted death. The death was so awful, its spirit still haunts this world. The third you will find in the burning heat. The final item is a gem of reflection. I have yet to find someone that knows how to create one. Even those fools in Cabilis probably wouldn't know. Maybe you can locate that one yourself. Bring all of these items back to me and I shall do the rest.'
+
+'''You receive [[Ixpacan's Tome]], a 4-slot combinable container.'''
+
+You'll need to combine 4 itmes in the tome:
+* A brittle bone: [[Brittle Bone]] drops from [[a helot skeleton|helot skeletons]] and [[a sepulcher skeleton|sepulcher skeletons]] in [[Howling Stones]]
+* A poisoned soul: [[Poisoned Soul]] drops from [[an angered spirit]] in northern [[Emerald Jungle]]
+* From the burning heat: [[Fiery Orb]] drops from [[a lava walker]] in [[Skyfire Mountains]], in the lake of lava just northeast of the Druid portal spot.
+* A gem of reflection: [[Gem of Reflection]] is a reward from [[Harbinger Glosk]] for a sub-quest:
+
+''Please note that you'll need to get the tome from [[Ixpacan]] before Glosk will respond to your question about the gem!''
+
+Find [[Harbinger Glosk]] in the [[Cabilis]] Necromancer guild. 
+
+You say, 'Gem of Reflection'
+
+: Harbinger Glosk says, 'I have not been asked that in ages, but I can recall the last person that asked me. If you are in league with that scoundrel Ixpacan, I will slay you where you stand! But if you are not, you will not mind ridding your kin of a [menace] as of late.'
+
+You say, 'menace'
+
+: Harbinger Glosk says, 'It seems as though a rogue marauder in a jungle near here has attacked several of our trade suppliers. If you can bring me back his head, I will gladly share the information you have asked for.'
+
+Go to [[Trakanon's Teeth]] and find [[a rogue marauder]], a static spawn in the south of the zone. (His spawn time is over 20 minutes.) Slay him, then take the [[Rogue Marauder's Head]] back to [[Harbinger Glosk]]:
+
+: Harbinger Glosk says, 'You have done well in doing what I have asked. To make a gem of reflection you will need some Mt Death mineral salts, a green goblin skin, spiroc bone dust, essence of rathe, blue slumber fungus, and a vial of pure essence. Combine all of these in this container and you will have what it is you seek.'
+
+Glosk gives you [[Glosk's Sack]], a 6-slot combinable container. Use it to combine the following:
+
+* [[Mt. Death Mineral Salts]]: drops from goblins in [[Frontier Mountains]], [[Temple of Droga]], and [[Mines of Nurga]]
+* [[Green Goblin Skin]]: also drops from goblins in [[Frontier Mountains]], [[Temple of Droga]], and [[Mines of Nurga]]
+* [[Spiroc Bone Dust]]: drops from Spirocs in the [[Timorous Deep]]
+* [[Essence of Rathe]]: drops from level 40-50 mobs throughout Norrath; was previously a spell research item
+* [[Blue Slumber Fungus]]: a ground spawn in [[Lesser Faydark]] at the pixie camp (#2 on the map), and also dropped by myconids in [[Sebilis]]
+* [[Pure Essence]]: drops from [[Marinda Flockwings]], a named drixie that roams [[Tomar's Terrorfields]]
+
+All of this combines into the [[Gem of Reflection]]. 
+
+Once you have it, combine the [[Brittle Bone]], the [[Poisoned Soul]], the [[Fiery Orb]], and the [[Gem of Reflection]] in [[Ixpacan's Tome]], to get [[Ixpacan's Tome-Full]] (the lore is different).
+
+Head back to [[Ixpacan]] in [[The Overthere]] and get ready for a fight. Hand him the [[Ixpacan's Tome-Full]]:
+
+: Ixpacan says, 'Wonderful! You have brought all of the items I have asked for. Your future seems very bright with the rest of the Sages. Step back now as I conjure the child of Charasis.'
+: As Ixpacan starts his incantations, you can see an image begin to appear from the shadows.
+: Ixpacan says, 'It's out of my control! Defeat it before it destroys us both!'
+
+A hostile [[child of Charasis]] spawns and attacks. Defeat it and loot the [[Child of Charasis Remains]]. 
+
+Give the remains to Ixpacan:
+
+: Ixpacan says, 'I see now that I lack the skill necessary to control the Dark Arts. Maybe it would be wiser to allow another such as yourself continue forward. Please accept this token as a reward in your mastering of the Dark Arts.'
+
+'''You receive the [[Demi Lich Skullcap]].'''
 
 [[Category:Quests]]
-[[Category:West Cabilis]]
+[[Category:Cabilis]]
 [[Category:Necromancer Quests]]

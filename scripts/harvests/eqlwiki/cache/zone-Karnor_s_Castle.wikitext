@@ -46,7 +46,7 @@
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray;"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_karnor1.jpg|600px|right|border]]
 '''Upper Level'''
 <ul><li>  1. "Left Corner"
@@ -88,7 +88,7 @@ C leads to area C on the Catacombs map
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; margin-top:1em;"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_karnor2.jpg|frame|border]]
 '''Catacombs'''
 <ul><li>  1. Rooms with [[Skeletal Caretaker]] who drops {{:Jarsath Scale Vambraces}} (Common), {{:Mrylokar's Gift}} (Uncommon) and {{:Tolan's Darkwood Boots}} (Rare), easternmost area is also area of Verix Kylox's Remains who drops Kylong Medallion

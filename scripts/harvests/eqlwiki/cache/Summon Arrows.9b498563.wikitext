@@ -13,7 +13,7 @@
 
 | items_with_effect = 
 
-<ul><li> {{:Tolan's Darkwood Bracer}}
+<ul><li> 
 </li></ul>
 
 | slots = 

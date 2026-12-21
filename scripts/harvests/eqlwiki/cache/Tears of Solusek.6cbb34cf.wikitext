@@ -16,7 +16,7 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 408
+| mana = 421
 | range = 150
 | casting_time = 5.00
 | fizzle_time = 2.50
@@ -31,9 +31,9 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* This spell is obtained via quests: [[Wizard Spells (Evil)]] or [[Wizard Spells (Good)]].
-| TableLocations = [[Wizard Spells (Evil)]] or [[Wizard Spells (Good)]]
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 | TableEra = {{{TableEra|Kunark}}}
 
 }}

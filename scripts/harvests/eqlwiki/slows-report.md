@@ -1,6 +1,6 @@
 # Slow-debuff catalog report
 
-- 31 slow spells across 20 landing lines (4 lines shared by several spells)
+- 32 slow spells across 21 landing lines (4 lines shared by several spells)
 - cures: Curse ×3, Disease ×7, Poison ×8
 - AA cures: Purify Soul, Purify Body, Purge Poison
 

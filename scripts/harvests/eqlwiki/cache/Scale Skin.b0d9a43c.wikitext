@@ -10,6 +10,11 @@
 * [[Shaman]] - Level 3
 * [[Beastlord]] - Level 10
 
+| items_with_effect = 
+
+<ul><li>{{:Slithinis's Shield}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 4 | Increase AC by 3 (L1) to 5 (L9) }}

@@ -1,0 +1,40 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Spiritual Purity
+| spellicon = 72
+| description = Envelops your target in an aura of spiritual purity, increasing their mana and hit point regeneration.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Beastlord]] - Level 59
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase Mana by 7 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Increase Hitpoints by 7 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 700
+| range = 0
+| casting_time = 5.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = 72 Min
+| target_type = Group
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = An aura of spiritual purity envelops you.
+| msg_cast_on_other =  is enveloped by an aura of spiritual purity.
+| msg_wears_off = The aura of purity fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

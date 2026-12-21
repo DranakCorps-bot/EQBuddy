@@ -43,7 +43,7 @@ Long before the elves discovered Kunark, a great war took place between the Iksa
 == Map ==
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:Map_fieldofbone.jpg|right|border]]
 ''' Field of Bone '''
 
@@ -61,7 +61,7 @@ Long before the elves discovered Kunark, a great war took place between the Iksa
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 
 [[File:Map_fieldsubmap1.jpg|frame|border]]
 ''' Sub Areas '''

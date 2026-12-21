@@ -16,6 +16,7 @@ No eligible class
 <ul>
 <li>{{:A Shimmering Orb}}</li>
 <li>{{:Adamantite Band}}</li>
+<li>{{:Earring of Essence}}</li>
 </ul>
 
 | slots = 

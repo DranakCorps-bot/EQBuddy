@@ -12,18 +12,18 @@ Harvested: 2026-08-06 from https://eqlwiki.com/wiki/Alternate_Advancement (Media
 
 ## Totals
 
-- **Total abilities: 145**
-  - General: 32
-  - Archetype: 35
-  - Class: 78
-  - Per class: Bard 7, Beastlord 5, Berserker 4, Cleric 6, Druid 3, Enchanter 2, Magician 5, Monk 5, Necromancer 5, Paladin 7, Ranger 4, Rogue 6, Shadow Knight 6, Shaman 2, Warrior 6, Wizard 5
+- **Total abilities: 158**
+  - General: 34
+  - Archetype: 39
+  - Class: 85
+  - Per class: Bard 7, Beastlord 6, Berserker 4, Cleric 6, Druid 3, Enchanter 2, Magician 5, Monk 7, Necromancer 6, Paladin 7, Ranger 4, Rogue 6, Shadow Knight 6, Shaman 4, Warrior 7, Wizard 5
 
 Cost and effect numbers are slash-separated per rank exactly as the wiki gives them; `?` means the wiki itself doesn't know the value (unconfirmed ranks). Nothing is invented.
 
 ## AAs with DURATION / TIMING effects
 
 Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, charm, root, snare, lull, buff, tick, recast, reuse, faster, haste, regen.
-**27 abilities matched.** Exact effect sentences quoted; per-rank numbers pulled from each quoted sentence.
+**31 abilities matched.** Exact effect sentences quoted; per-rank numbers pulled from each quoted sentence.
 
 ### Adamant Will (General; 4 rank(s), cost 2/4/6/9)
 *Requirements: Level 1.*
@@ -32,12 +32,18 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
   > This passive ability grants you an additional 20/40/60/80% chance to resist charm, and 15/30/45/60% chance to resist mesmerization spells.
   - Per-rank numbers: 20/40/60/80%; 15/30/45/60%
 
-### Circular Breathing (General; 4 rank(s), cost 2/3/4/5)
+### Circular Breathing (General; 8 rank(s), cost 2/3/4/5/6<br><small>Ranks 1–5</small>)
 *Requirements: Level 1.*
 
 - Keywords `regen`:
-  > This passive ability increases your endurance regeneration by 1/2/3/4 point(s).
+  > Ranks 1–4<br>This passive ability increases your endurance regeneration by 1/2/3/4 point(s).
   - Per-rank numbers: 1/2/3/4
+
+### Energetic Attunement (General; 10 rank(s), cost 5/?/?/?/?/?/?/?/?/?)
+*Requirements: Level 51/?/?/?/?/?/?/?/?/?.*
+
+- Keywords `regen`:
+  > This passive ability increases the maximum that your health regeneration can be increased with items by 2 point.
 
 ### Innate Regeneration (General; 7 rank(s), cost 1/1/1/2/3/5/5)
 *Requirements: Level 1.*
@@ -52,18 +58,24 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - Keywords `duration, extend`:
   > This passive ability extends the duration of your beneficial illusion spells to 16.6 hours and allows them to persist when zoning.
 
-### Healing Adept (Archetype; 3 rank(s), cost 2/4/6)
+### Quick Buff (General; 1 rank(s), cost 5)
+*Requirements: Level 1.*
+
+- Keywords `lull`:
+  > It does not cast lull or pacify spells.
+
+### Healing Adept (Archetype; 6 rank(s), cost 2/4/6/8<br><small>Ranks 1–4</small>)
 *Requirements: Level 1.*
 
 - Keywords `duration`:
-  > This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%.
+  > Ranks 1–3<br>This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%.
   - Per-rank numbers: 2/5/10%
 
-### Healing Gift (Archetype; 3 rank(s), cost 2/4/6)
+### Healing Gift (Archetype; 6 rank(s), cost 2/4/6/8<br><small>Ranks 1–4</small>)
 *Requirements: Level 1.*
 
 - Keywords `duration`:
-  > This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal.
+  > Ranks 1–3<br>This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal.
   - Per-rank numbers: 3%/6%/10%
 
 ### Mass Group Buff (Archetype; 1 rank(s), cost 9)
@@ -72,7 +84,7 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - Keywords `buff`:
   > This ability, when activated, doubles the mana cost of your next spell or ability that can be affected by the Mass Group Buff and causes it to land on all allies within the spell's radius.
 
-### Mental Clarity (Archetype; 4 rank(s), cost 2/3/4/5)
+### Mental Clarity (Archetype; 8 rank(s), cost 2/3/4/5/6/?/?/?)
 *Requirements: Level 1.*
 
 - Keywords `regen`:
@@ -105,7 +117,7 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
   > This passive ability reduces the reuse time of your Sense Traps and Disarm Traps skills by 1/3/5/5 seconds.<br><br>Final rank: grants a chance to innately sense traps when near them.
   - Per-rank numbers: 1/3/5/5
 
-### Reaching Notes (Bard; 3 rank(s), cost 2/4/6)
+### Reaching Notes (Bard; 6 rank(s), cost 2/4/6<br><small>Ranks 1–3</small>)
 *Requirements: Level 1.*
 
 - Keywords `extend`:
@@ -151,7 +163,7 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - Keywords `haste`:
   > Frenzied Burnout I increases your pet's armor class by 75 points, overhaste by 15%, strength by 20 points, attack power by 200 points, chance to perform a flurry of attacks on a successful double attack by 5%, and accuracy by 10%.
 
-### Purify Body (Monk; 1 rank(s), cost 9)
+### Purify Body (Monk; 4 rank(s), cost 9/9/?/?)
 *Requirements: Level 15.*
 
 - Keywords `charm`:
@@ -177,20 +189,32 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - Keywords `mesmeri`:
   > Dead Mesmerization I, when activated, mesmerizes up to 12 level 59 or lower undead creatures within a 35 foot radius of your target for 0:00:36.
 
-### Unbound Lethality (Rogue; 3 rank(s), cost 0)
+### Unbound Lethality (Rogue; 4 rank(s), cost 0<br><small>Ranks 1–3</small>)
 *Requirements: Level 12/30/50.*
 
 - Keywords `duration`:
-  > Gives a passive 10/15/20% bonus to the duration of all poisons.
+  > Ranks 1–3<br>Gives a passive 10/15/20% bonus to the duration of all poisons.
   - Per-rank numbers: 10/15/20%
 
-### Warrior's Endurance (Warrior; 1 rank(s), cost 6)
+### Virulent Paralysis (Shaman; 3 rank(s), cost 3/?/?)
+*Requirements: Level 51/?/?.*
+
+- Keywords `root`:
+  > This ability, when activated, pushes your target backwards then roots them in place for up to 1 minute 12 seconds with a 10 point resist modifier and a 2 second cast time.
+
+### Living Shield (Warrior; 2 rank(s), cost 2/?)
+*Requirements: Level 51/?.*
+
+- Keywords `duration, extend`:
+  > This passive ability extends the duration of your /shield ability by 12 seconds.
+
+### Warriors Endurance (Warrior; 1 rank(s), cost 6)
 *Requirements: Level 30.*
 
 - Keywords `regen`:
   > This passive ability increases your hit point regeneration rate by 1% of your maximum health per 6 seconds.
 
-### Improved Familiar (Wizard; 1 rank(s), cost 6)
+### Improved Familiar (Wizard; 2 rank(s), cost 6/8)
 *Requirements: Level 45.*
 
 - Keywords `regen`:
@@ -237,4 +261,5 @@ Keyword scan (case-insensitive) of effect text for: duration, extend, mesmeri, c
 - [Special AAs] cells=['Race Reincarnation: Ogre', '10%', '20%', '30%', 'This passive ability increases your chance to resist any stun by 10%.']
 - [Special AAs] cells=['Race Reincarnation: Troll', '+3 HP gen', '+6 HP gen', '+9 HP gen', 'This passive ability increases your hitpoint regeneration by 3.']
 - [Special AAs] cells=['Race Reincarnation: Wood Elf', '10', '20', '30', 'This passive ability will increase the range of your spells and ranged attacks by 10 units.']
-- [Special AAs] cells=['Reincarnation: Completionist', '1', '2', '3', 'This passive ability increases the damage of your melee by 1%. You can raise your rank in this ability by completing all Class Reincarnations.']
+- [Special AAs] cells=['Reincarnation: Class Completionist', '1', '2', '3', 'This passive ability increases the damage of your melee by 1%. You can raise your rank in this ability by completing all Class Reincarnations.']
+- [Special AAs] cells=['Reincarnation: Race Completionist', '1', '?', '?', 'This passive ability increases your maximum hitpoints by 1%. You can raise your rank in this ability by completing all Race Reincarnations. Requirements: Level 1.']

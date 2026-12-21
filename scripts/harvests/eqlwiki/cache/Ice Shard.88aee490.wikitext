@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Ice Shard
+| spellicon = 56
+| description = Strikes your target with an ice shard, causing between 404 and 404 damage.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Beastlord]] - Level 54
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 404 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Evocation | Evocation]]
+
+| mana = 156
+| range = 200
+| casting_time = 0.50
+| fizzle_time =
+| recast_time = 30.00
+| duration = Instant
+| target_type = Single
+| spell_type = Detrimental
+| resist = Cold
+
+| msg_cast_on_you = You stagger as a shard of ice hits you.
+| msg_cast_on_other =  staggers as an ice shard slams against them.
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

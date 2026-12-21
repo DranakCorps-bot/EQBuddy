@@ -1,0 +1,40 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Fufil's Diminishing Dirge
+| spellicon = 161
+| description = A magical chant that causes damage to an enemy and makes them more vulnerable to magic.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Bard]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 37 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Decrease Magic Resist by 15 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Percussion | Percussion]]
+
+| mana = 0
+| range = 200
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 0.00
+| duration = 12 Sec
+| target_type = Single
+| spell_type = Detrimental
+| resist = Magic
+
+| msg_cast_on_you = You feel a pulse of static energy engulf you.
+| msg_cast_on_other = 's hair stands on end.
+| msg_wears_off = The pulse fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

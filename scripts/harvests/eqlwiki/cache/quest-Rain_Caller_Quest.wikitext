@@ -211,7 +211,7 @@ Upon turning in 1 small lantern:
 :Princess Joleena says 'My wing!! I am so happy!! Thank you ____. You have proved that I can trust giants once again. Please take a Pouch of Fairie Gold Dust. Its magical properties are desired by all.'
 
 <div class="facblock">
-* Your faction standing with [[Fairie]] got better.
+* Your faction standing with [[Faerie]] has been adjusted by 10.
 </div>
 {{YouGainExperience}}
 

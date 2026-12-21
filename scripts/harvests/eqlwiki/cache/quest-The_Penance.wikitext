@@ -2,10 +2,10 @@
 [[File:npc_crusader_zixo.png|frame|Crusader Zixo]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
-| [[Cabilis|East Cabilis]]
+| [[Cabilis]]
 |-
 ! ''' Quest Giver: '''
-| [[Crusader Zixo]]
+| [[Master Niska]] (Monk), [[Nihilist Zeegarn]] (Necromancer), [[Squire Gristle]] (Shadow Knight), [[Hierophant Zand]] (Shaman), [[Crusader Zixo]] (Warrior)
 |-
 ! ''' Minimum Level: '''
 | 1
@@ -34,22 +34,39 @@
 </li>
 </ul>
 
+{{CheckboxList}}
+* Checklist for quick reference
+** Obtain [[Ragged Book]] from the class specific starter, using the unique dialogue for that NPC. (See below)
+** Speak with the class specific starter in [[Cabilis]].
+** Obtain [[Ragged Book]].
+** Turn in the [[Ragged Book]] to the Toilmaster and keep the book he returns to you
+** Obtain [[Hammer of Exoneration]] from Toilmaster (/say 'I need the Hammer of Exoneration' to him)
+*** TIP: (You can get multiple hammers and combine them up to +4 to move the proc to a better weapon)
+** Obtain [[Penance Bag]] from Toilmaster (/say 'I need the bag' to him)
+** Obtain [[Grotesque Mortar and Pestle]] from [[a mortician]] in a building next to the Necromancer guild (/say 'I need the mortar and pestle' to him)
+** Farm with the hammer proc until you have 8 Bones, combine them in the mortar and pestle.  Repeat 7 times.
+** Combine 7 Bone Dust and one {{:Flask of Bloodwater}} in the Penance Bag
+** Return Combined Bag and Book back to the Class quest giver
+{{End}}
+
 == Walkthrough ==
 
 ''This quest lets you get back your newbie robe/weapon in case you lost it so that you can do the quests that require it.  Hail your Guild Master to start the quest.  Each class starts a little different, but the phrases are pretty obvious ("I do not have my _____"). Once you get to the toilmaster, the path is the same.''
 
-* [[Squire Gristle]] is for shadow knights
-* [[Master Niska]] for monks
-* [[Hierophant Zand]] for shamans
-* [[Nihilist Zeegarn]] for necros
+* [[Squire Gristle]] is for Shadow Knights (/say no)
+* [[Master Niska]] for Monks (/say no)
+* [[Hierophant Zand]] for Shamans (/say yes)
+* [[Nihilist Zeegarn]] for Necros (/say no)
+* [[Crusader Zixo]] for Warriors (He patrols outside the Warrior's Guild, /say no)
+* Beastlords do not require Penance.  Just do the first quest from [[Prime Patriarch Vuzx]]
 
 '''As an example, here is the necromancer version:'''
 
 You say, 'Hail Nihilist Zeegarn'
 
-: [[Nihilist Zeegarn]] says 'Mind yourself within Cabilis. We will not tolerate any mischief. If you don't heed my warnings, you may be sentenced to the pit of the Crusaders of Greenmist. You don't want that! Also, you should always wear your robe when entering these walls. You do have your [[Drape of the Brood]], correct?
+: [[Nihilist Zeegarn]] says 'Mind yourself within Cabilis. We will not tolerate any mischief. If you don't heed my warnings, you may be sentenced to the pit of the Crusaders of Greenmist. You don't want that! Also, you should always wear your robe when entering these walls. You do have your [[Drape of the Brood]], [no]?
 
-You say, '''''I do not have my''' drape of the brood'
+You say, 'No'
 
 : Nihilist Zeegarn says 'What is this?' the Nihilist barks in disbelief. 'You have lost your drape? This is unacceptable! Take this note and report to the Toilmaster at once. Read it on the way and praise Cazic-Thule for any mercy that you may be granted!'
 
@@ -57,7 +74,7 @@ You say, '''''I do not have my''' drape of the brood'
 
 '''This part is the same for everyone.'''
 
-'''Then you get [[Ragged Book]]. Read it (it is quite interesting). Then go to East Cabilis and find [[the Toilmaster]]. Give him A Ragged Book and...'''
+'''Then you get [[Ragged Book]]. Read it (it is quite interesting). Then go to [[the Toilmaster]]. Give him A Ragged Book and...'''
 
 : The Toilmaster looks at the tome and speaks to you, scowling, 'Very well Broodling, I have a task for you. I should make you work at the feet of my Froglok Slaves, crushing granite, but the lore of the Brood has a specific rite for this situation. Take this book and learn the will of Cazic-Thule. Read it and ask me any questions that you may have before you start your penance. It would be a shame for you to fail at this task as well... though I wouldn't mind destroying you.'
 
@@ -79,7 +96,7 @@ You say, 'I need the bag'
 
 '''(Hands you an 8 slot bag, that you will put 7 Bone dusts in, and 1 [[Flask of Bloodwater]].)'''
 
-''Next you go back to West [[Cabilis]], in the building near the necro guild on the wall, there's [[a mortician]]. He's a skelly, but he won't hurt you.''
+''Next you go back to the west side of [[Cabilis]], in the building near the necro guild on the wall, there's [[a mortician]]. He's a skelly, but he won't hurt you.''
 
 You say, 'Hail a mortician'
 
@@ -92,6 +109,8 @@ You say, 'I desire a mortar and pestle'
 You receive [[Grotesque Mortar and Pestle]].
 
 '''This is what you combine the [[Bone Fragment]]s in that you get. It's an 8 slot container. Here's the part where it gets BORING. I went to LoIO, there's lots of mobs there that you can fight for a long time without causing too much harm. If you get low on life, cast leach or something. Bloodmaw in the Great Divide is the perfect mob to proc on.'''
+
+Or got to the Arena, spawn a level 70 Test dummy and hammer away.
 
 ===Final combine===
 
@@ -121,4 +140,4 @@ Hand the book and Filled bag to Master Niska.
 </div>
 
 [[Category:Quests]]
-[[Category:East Cabilis]]
+[[Category:Cabilis]]

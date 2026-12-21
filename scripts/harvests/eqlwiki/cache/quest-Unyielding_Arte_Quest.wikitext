@@ -1,0 +1,50 @@
+{{Classic Era}}
+[[File:npc_my_pic_here.png|thumb|note about picture]]
+{| class="questTopTable"
+! ''' Starts In: '''
+| [[Cabilis]]
+|-
+! ''' Quest Giver: '''
+| [[Treatise on the Unyielding Arte]]
+|-
+! ''' Minimum Level: '''
+| None
+|-
+! ''' Classes: '''
+| ALL
+|-
+! ''' Related Zones: '''
+| [[The Warsliks Woods]], [[Temple of Droga]], [[The City of Mist]], [[Karnor's Castle]], [[Howling Stones]], [[The Ruins of Sebilis]]
+|-
+! ''' Related NPCs: '''
+| [[a forbidden scribe]], [[Chief RokGus]], [[Grachnist the Destroyer]], [[a black reaver]], [[Knight of Sathir]], [[Skeletal Procurator]], [[Baron Yosig]]
+|}
+
+= Treatise on the Unyielding Arte Text =
+The book can be bought from [[a forbidden scribe]]. Reading the book starts the quest, adding it to your quest log.
+
+: The book contains several indicators of creatures, people and rulers that are knowledgeable about a long lost Arte. Challenging them will allow you to study their techniques.
+
+= Reward =
+
+* [[Artes|Triumvirate Arte]]
+
+= Summary =
+{{CheckboxList}}
+* Slay [[Grachnist the Destroyer]], who is skilled in the ways of the Unyielding Arte. ([[The Warsliks Woods]])
+* Slay [[Chief RokGus]], who is skilled in the ways of the Unyielding Arte. ([[Temple of Droga]])
+* Slay [[a black reaver]], who is skilled in the ways of the Unyielding Arte. ([[The City of Mist]])
+* Slay [[Knight of Sathir]], who is skilled in the ways of the Unyielding Arte. ([[Karnor's Castle]])
+* Slay the [[Skeletal Procurator]], who is skilled in the ways of the Unyielding Arte. ([[Howling Stones]])
+* Slay [[Baron Yosig]], who is skilled in the ways of the Unyielding Arte. ([[The Ruins of Sebilis]])
+{{End}}
+
+= Walkthrough =
+
+= Related Quests =
+
+* [[Summoner Arte Quest]]
+* [[Triumvirate Arte Quest]]
+
+[[Category:Quests]]
+[[Category:Cabilis]]

@@ -42,7 +42,7 @@ The Timorous Deep is the name of the ocean that lies between Kunark and the othe
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_timdeep.jpg|right|border]]
 '''Timorous Deep
 <ul><li>  1. Ogre Camp with the [[The Great Oowomp]] who drops {{:Batfang Headband}}, {{:Batskull Earring}}, {{:Bone Armplates}}, {{:Bone Legplates}}, {{:Chipped Bone Bracelet}}, {{:Chipped Bone Collar}}, {{:Giant Snakespine Belt}}, {{:Sheer Bone Mask}}, {{:Turtleshell Helm}}

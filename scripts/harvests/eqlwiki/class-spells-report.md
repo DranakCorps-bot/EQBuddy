@@ -10,23 +10,23 @@ section for that level, and flagged as derived. This table is what that costs.
 
 | Class | Class-page rows | Catalog rows | On page, not in catalog | In catalog, not on page | Level disagrees |
 |---|---:|---:|---:|---:|---:|
-| Bard | 61 | 84 | 0 | 23 | 0 |
-| Beastlord | 76 | 77 | 0 | 1 | 0 |
+| Bard | 92 | 84 | 13 | 5 | 0 |
+| Beastlord | 112 | 77 | 35 | 0 | 0 |
 | Berserker | 0 | 0 | 0 | 0 | 0 |
-| Cleric | 163 | 198 | 0 | 35 | 0 |
-| Druid | 193 | 232 | 0 | 39 | 0 |
-| Enchanter | 191 | 228 | 0 | 37 | 0 |
-| Magician | 157 | 198 | 0 | 41 | 0 |
+| Cleric | 211 | 198 | 15 | 2 | 0 |
+| Druid | 241 | 232 | 15 | 6 | 1 |
+| Enchanter | 236 | 228 | 16 | 8 | 2 |
+| Magician | 204 | 198 | 14 | 8 | 0 |
 | Monk | 0 | 0 | 0 | 0 | 0 |
-| Necromancer | 144 | 185 | 0 | 41 | 0 |
-| Paladin | 71 | 88 | 0 | 17 | 0 |
-| Ranger | 66 | 85 | 0 | 19 | 0 |
+| Necromancer | 180 | 185 | 0 | 5 | 1 |
+| Paladin | 86 | 88 | 2 | 4 | 0 |
+| Ranger | 83 | 85 | 3 | 5 | 0 |
 | Rogue | 12 | 19 | 0 | 7 | 0 |
-| Shadow Knight | 69 | 87 | 0 | 18 | 0 |
-| Shaman | 163 | 204 | 0 | 41 | 0 |
+| Shadow Knight | 87 | 87 | 3 | 3 | 0 |
+| Shaman | 199 | 204 | 6 | 11 | 0 |
 | Warrior | 0 | 0 | 0 | 0 | 0 |
-| Wizard | 140 | 183 | 0 | 43 | 0 |
-| **Total** | **1506** | **1868** | **0** | **362** | **0** |
+| Wizard | 196 | 183 | 20 | 7 | 0 |
+| **Total** | **1939** | **1868** | **142** | **71** | **4** |
 
 ## Per class, by name
 
@@ -48,22 +48,22 @@ silently pad from spell pages" is what makes that honest rather than invisible.
 
 | Class | Sections | Range | Interior gaps |
 |---|---:|---|---|
-| Bard | 48 | 1-50 | 4, 14 |
-| Beastlord | 49 | 1-50 | 6 |
+| Bard | 58 | 1-60 | 4, 14 |
+| Beastlord | 59 | 1-60 | 6 |
 | Berserker | 0 | — | no spell table at all |
-| Cleric | 50 | 1-50 | none |
-| Druid | 50 | 1-50 | none |
-| Enchanter | 49 | 1-50 | 49 |
-| Magician | 49 | 1-50 | 40 |
+| Cleric | 60 | 1-60 | none |
+| Druid | 60 | 1-60 | none |
+| Enchanter | 59 | 1-60 | 49 |
+| Magician | 59 | 1-60 | 40 |
 | Monk | 0 | — | no spell table at all |
-| Necromancer | 50 | 1-50 | none |
-| Paladin | 43 | 1-50 | 6, 12, 26, 27, 36, 40, 41 |
-| Ranger | 48 | 1-50 | 8, 23 |
+| Necromancer | 60 | 1-60 | none |
+| Paladin | 50 | 1-60 | 6, 12, 26, 27, 36, 40, 41, 51, 53, 57 |
+| Ranger | 57 | 1-60 | 8, 23, 57 |
 | Rogue | 11 | 1-46 | 3, 6, 8, 10, 12, 13, 14, 16, 17, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45 |
-| Shadow Knight | 47 | 1-50 | 3, 8, 25 |
-| Shaman | 50 | 1-50 | none |
+| Shadow Knight | 56 | 1-60 | 3, 8, 25, 51 |
+| Shaman | 60 | 1-60 | none |
 | Warrior | 0 | — | no spell table at all |
-| Wizard | 50 | 1-50 | none |
+| Wizard | 60 | 1-60 | none |
 
 ## Case-only differences, folded before comparing
 
@@ -91,51 +91,100 @@ The cause is in the EXISTING harvest, not in the class pages. A spell page's
 a wrong `spellname` is filed under another spell and dropped. **This affects the
 "New at level N" list that ships today**, not just the new feature.
 
+- **Bard** (13): Aria of Innocence [Bard 52] · Battlecry of the Vah Shir [Bard 52] · Cantata of Replenishment [Bard 55] · Chorus of Replenishment [Bard 58] · Composition of Ervaj [Bard 60] · Dreams of Ayonae [Bard 58] · Elemental Chorus [Bard 54] · Ervaj's Lost Composition [Bard 60] · Fufil's Diminishing Dirge [Bard 60] · Occlusion of Sound [Bard 55] · Purifying Chorus [Bard 56] · Rizlona's Fire [Bard 53] · Warsong of the Vah Shir [Bard 60]
+- **Beastlord** (34): Aid of Khurenz [Beastlord 52] · Alacrity [Enchanter 21; Shaman 42] · Blizzard Blast [Shaman 44] · Bond of the Wild [Beastlord 52] · Chloroplast [Shaman 39; Druid 42] · Deftness [Shaman 39] · Dexterity [Shaman 48] · Furious Strength [Shaman 39] · Health [Shaman 30] · Ice Shard [Beastlord 54] · Incapacitate [Enchanter 40; Shaman 41] · Nullify Magic [Enchanter 28; Magician 32; Wizard 34; Necromancer 37; Cleric 38; Druid 43; Shaman 44] · Omakin's Alacrity [Beastlord 55] · Resist Poison [Cleric 30; Shaman 35; Druid 44] · Savagery [Beastlord 60] · Sha's Advantage [Beastlord 60] · Sha's Ferocity [Beastlord 59] · Sha's Restoration [Beastlord 55] · Shifting Shield [Shaman 31] · Spirit of Flame [Beastlord 56] · Spirit of Khati Sha [Beastlord 60] · Spirit of Khurenz [Beastlord 58] · Spirit of Omakin [Beastlord 54] · Spirit of Snow [Beastlord 54] · Spirit of Wind [Beastlord 51] · Spirit of Zehkes [Beastlord 56] · Spirit of the Storm [Beastlord 53] · Spiritual Purity [Beastlord 59] · Spiritual Radiance [Beastlord 52] · Spiritual Strength [Beastlord 60] · Talisman of Altuna [Shaman 40] · Talisman of Tnarg [Shaman 32] · Ultravision [Shaman 26; Enchanter 27] · Venom of the Snake [Shaman 37; Necromancer 34]
+- **Cleric** (14): Blessed Armor of the Risen [Cleric 58] · Blessing of Aegolism [Cleric 60] · Epitaph of Life [Cleric 52] · Ethereal Elixir [Cleric 60] · Ethereal Light [Cleric 58] · Ethereal Remedy [Cleric 59] · Hammer of Divinity [Cleric 58] · Hammer of Judgment [Cleric 56] · Judgment [Cleric 56] · Mark of Retribution [Cleric 54] · Marzin's Mark [Cleric 60] · Protection of Vie [Cleric 54] · Unswerving Hammer of Faith [Cleric 54] · Yaulp V [Cleric 56]
+- **Druid** (15): Circle of Seasons [Druid 58] · Circle of Skyfire Mountains [Druid 39] · Circle of the Combines [Druid 33] · Circle of the Emerald Jungle [Druid 37] · Egress I [Druid 52] · Feral Pack [Druid 52] · Foliage Shield [Druid 52] · Moonfire [Druid 60] · Nature's Recovery [Druid 60] · Ring of the Combines [Druid 24] · Ro's Smoldering Disjunction [Druid 56] · Tunare's Renewal [Druid 58] · Tunare's Request [Druid 55] · Vengeance of Nature [Druid 55] · Zephyr: Combines [Druid 40]
+- **Enchanter** (15): Beguiling Visage [Enchanter 54] · Glamorous Visage [Enchanter 58] · Greater Mass Distill Mana [Enchanter 59] · Horrifying Visage [Enchanter 56] · Illusion: Frost Bone [Enchanter 55] · Illusion: Kerran [Enchanter 54] · Illusion: Orc [Enchanter 54] · Largarn's Lamentation [Enchanter 55] · Ordinance [Enchanter 52] · Protection of Alendar [Enchanter 55] · Scryer's Trespass [Enchanter 52] · Trickster's Augmentation [Enchanter 52] · Wind of Tashanian [Enchanter 60] · Wondrous Rapidity [Enchanter 58] · Zumaik's Animation [Enchanter 55]
+- **Magician** (14): Bandolier of Luclin [Magician 54] · Bristlebane's Bundle [Magician 52] · Dyzil's Deafening Decoy [Magician 56] · Elemental Cloak [Magician 54; Wizard 54] · Elemental Empathy [Magician 52] · Mass Mystical Transvergence [Magician 56] · Muzzle of Mardu [Magician 56] · Rod of Mystical Transvergence [Magician 56] · Shock of Fiery Blades [Magician 60] · Summon Brilliant Bauble [Magician 52] · Summon Iron Bracelet [Magician 54] · Summon Ruby Bracelet [Magician 54] · Veil of Elements [Magician 54] · Wind of the Desert [Magician 60]
+- **Paladin** (2): Counteract Disease [Shaman 22; Cleric 28; Druid 28; Necromancer 36; Beastlord 45] · Nullify Magic [Enchanter 28; Magician 32; Wizard 34; Necromancer 37; Cleric 38; Druid 43; Shaman 44]
+- **Ranger** (3): Chloroplast [Shaman 39; Druid 42] · Dustdevil [Druid 43] · Nullify Magic [Enchanter 28; Magician 32; Wizard 34; Necromancer 37; Cleric 38; Druid 43; Shaman 44]
+- **Shadow Knight** (2): Nullify Magic [Enchanter 28; Magician 32; Wizard 34; Necromancer 37; Cleric 38; Druid 43; Shaman 44] · Summon Companion [Beastlord 31; Enchanter 43; Magician 36; Necromancer 40; Druid 41; Shaman 40]
+- **Shaman** (5): Maniacal Strength [Shaman 57] · Sloth's Healing [Shaman 58] · Snail's Healing [Shaman 14] · Tigir's Insects [Shaman 58] · Tortoise's Healing [Shaman 28]
+- **Wizard** (18): Atol's Spectral Shackles [Wizard 51] · Combine Gate [Wizard 24] · Combine Portal [Wizard 34] · Decession [Wizard 56] · Elemental Cloak [Magician 54; Wizard 54] · Elnerick's Electrical Rending [Wizard 60] · Familiar [Wizard 54] · Frozen Harpoon [Wizard 52] · Garrison's Superior Sundering [Wizard 60] · Greater Familiar [Wizard 60] · Jyll's Static Pulse [Wizard 53] · Jyll's Zephyr of Ice [Wizard 56] · Magi Ward [Wizard 54] · Markar's Discord [Wizard 56] · Spellshield [Wizard 58] · Thunderbolt [Wizard 54] · Tishan's Discord [Wizard 51] · Translocate: Combine [Wizard 38]
+
+## On a class page, no spell page of its own
+
+Neither source is complete here. Listed rather than resolved — PR 1 does not
+invent a rule for them.
+
+- Augment Death · Emerald Jungle Portal · Hammer of Souls · Illusion: Guktan · Skyfire Mountains Portal · Slug's Healing · Stamina
 
 ### Bard
 
-**In catalog, not on page** (23):
-- Angstlich's Assonance · Brusco's Bombastic Bellow · Cantana of Replenishment · Cassindra's Insipid Ditty · Denon's Bereavement · Jonthan's Inspiration · Kazumi's Note of Preservation · Largo's Assonant Binding · Lyssa's Cataloging Libretto · Lyssa's Locating Lyric · McVaxius' Rousing Rondo · Nillipus' March of the Wee · Niv's Harmonic · Selo's Assonant Strain · Selo's Song of Travel · Solon's Charismatic Concord · Song of Dawn · Song of Highsun · Song of Midnight · Song of Twilight · Song: Composition of Ervaj · Song: Occlusion of Sound · Vilia's Chorus of Celerity
+**On page, not in catalog** (13):
+- Aria of Innocence · Battlecry of the Vah Shir · Cantata of Replenishment · Chorus of Replenishment · Composition of Ervaj · Dreams of Ayonae · Elemental Chorus · Ervaj's Lost Composition · Fufil's Diminishing Dirge · Occlusion of Sound · Purifying Chorus · Rizlona's Fire · Warsong of the Vah Shir
+
+**In catalog, not on page** (5):
+- Cantana of Replenishment · Lyssa's Cataloging Libretto · Lyssa's Locating Lyric · Song: Composition of Ervaj · Song: Occlusion of Sound
 
 ### Beastlord
 
-**In catalog, not on page** (1):
-- Resist Disease
+**On page, not in catalog** (35):
+- Aid of Khurenz · Alacrity · Blizzard Blast · Bond of the Wild · Chloroplast · Deftness · Dexterity · Furious Strength · Health · Ice Shard · Incapacitate · Nullify Magic · Omakin's Alacrity · Resist Poison · Savagery · Sha's Advantage · Sha's Ferocity · Sha's Restoration · Shifting Shield · Spirit of Flame · Spirit of Khati Sha · Spirit of Khurenz · Spirit of Omakin · Spirit of Snow · Spirit of Wind · Spirit of Zehkes · Spirit of the Storm · Spiritual Purity · Spiritual Radiance · Spiritual Strength · Stamina · Talisman of Altuna · Talisman of Tnarg · Ultravision · Venom of the Snake
 
 ### Cleric
 
-**In catalog, not on page** (35):
-- Aegis · Aegolism · Annul Magic · Antidote · Banish Summoned · Banishment of Shadows · Bulwark of Faith · Celestial Elixir · Death Pact · Divine Intervention · Divine Light · Dread of Night · Enforced Reverence · Exile Undead · Fortitude · Heroic Bond · Heroism · Mark of Karn · Naltron's Mark · Paralyzing Earth · Reckoning · Remedy · Reviviscence · Stun Command · Sunskin · Symbol of Marzin · The Unspoken Word · Trepidation · Unswerving Hammer · Upheaval · Wake of Tranquility · Word of Redemption · Word of Restoration · Word of Vigor · Yaulp IV
+**On page, not in catalog** (15):
+- Blessed Armor of the Risen · Blessing of Aegolism · Epitaph of Life · Ethereal Elixir · Ethereal Light · Ethereal Remedy · Hammer of Divinity · Hammer of Judgment · Hammer of Souls · Judgment · Mark of Retribution · Marzin's Mark · Protection of Vie · Unswerving Hammer of Faith · Yaulp V
+
+**In catalog, not on page** (2):
+- Stun Command · Unswerving Hammer
 
 ### Druid
 
-**In catalog, not on page** (39):
-- Annul Magic · Banishment · Bladecoat · Blizzard · Bonds of Tunare · Breath of Karana · Breath of Ro · Call of Karana · Chloroblast · Circle of Summer · Circle of Winter · Egress · Engorging Roots · Entrapping Roots · Exile Summoned · Fist of Karana · Form of the Howler · Form of the Hunter · Frost · Girdle of Karana · Glamour of Tunare · Legacy of Thorn · Mask of the Hunter · Nature Walkers Behest · Nature's Touch · Natureskin · Protection of the Glades · Regrowth · Regrowth of the Grove · Repulse Animal · Scoriae · Shield of Blades · Spirit of Oak · Spirit of Scale · Succor · Tunare`s Request · Wake of Karana · Wildfire · Winged Death
+**Level disagrees** (class page wins):
+- Frost: page 55, catalog 57
+
+**On page, not in catalog** (15):
+- Circle of Seasons · Circle of Skyfire Mountains · Circle of the Combines · Circle of the Emerald Jungle · Egress I · Feral Pack · Foliage Shield · Moonfire · Nature's Recovery · Ring of the Combines · Ro's Smoldering Disjunction · Tunare's Renewal · Tunare's Request · Vengeance of Nature · Zephyr: Combines
+
+**In catalog, not on page** (6):
+- Chloroblast · Egress · Nature Walkers Behest · Nature's Touch · Protection of the Glades · Tunare`s Request
 
 ### Enchanter
 
-**In catalog, not on page** (37):
-- Aanya's Quickening · Asphyxiate · Augment · Bedlam · Boltran's Agacerie · Clarity II · Color Slant · Cripple · Dementia · Dementing Visions · Dictate · Enchant Brellium · Enlightenment · Fascination · Fetter · Forlorn Deeds · Gift of Brilliance · Gift of Insight · Gift of Pure Thought · Glamour of Kintaz · Largarn`s Lamentation · Memory Flux · Overwhelming Splendor · Rapture · Recant Magic · Rune V · Shield of the Magi · Tashanian · Torment of Argli · Trepidation · Umbra · Visions of Grandeur · Wake of Tranquility · Wind of Tashani · Wind of Tishanian · Wonderous Rapidity · Zumaik`s Animation
+**Level disagrees** (class page wins):
+- Clarity II: page 52, catalog 54
+- Gift of Pure Thought: page 56, catalog 59
+
+**On page, not in catalog** (16):
+- Beguiling Visage · Glamorous Visage · Greater Mass Distill Mana · Horrifying Visage · Illusion: Frost Bone · Illusion: Guktan · Illusion: Kerran · Illusion: Orc · Largarn's Lamentation · Ordinance · Protection of Alendar · Scryer's Trespass · Trickster's Augmentation · Wind of Tashanian · Wondrous Rapidity · Zumaik's Animation
+
+**In catalog, not on page** (8):
+- Asphyxiate · Enchant Brellium · Gift of Brilliance · Gift of Insight · Largarn`s Lamentation · Wind of Tishanian · Wonderous Rapidity · Zumaik`s Animation
 
 ### Magician
 
-**In catalog, not on page** (41):
-- Aegis of Ro · Annul Magic · Bandoleer of Luclin · Banishment · Boon of Immolation · Bristlebane`s Bundle · Burnout IV · Cadeau of Flame · Call of the Hero · Char · Dyzil`s Deafening Decoy · Exile Summoned · Eye of Tallon · Gift of Xev · Greater Vocaration: Air · Greater Vocaration: Earth · Greater Vocaration: Fire · Greater Vocaration: Water · Mala · Malosi · Malosini · Manastorm · Monster Summoning III · Phantom Armor · Pouch of Quellious · Quiver of Marr · Rage of Zomm · Scars of Sigil · Scintillation · Seeking Flame of Seukor · Shield of the Magi · Shock of Steel · Sirocco · Summon: Muzzle of Mardu · Valiant Companion · Velocity · Vocarate: Air · Vocarate: Earth · Vocarate: Fire · Vocarate: Water · Wrath of the Elements
+**On page, not in catalog** (14):
+- Bandolier of Luclin · Bristlebane's Bundle · Dyzil's Deafening Decoy · Elemental Cloak · Elemental Empathy · Mass Mystical Transvergence · Muzzle of Mardu · Rod of Mystical Transvergence · Shock of Fiery Blades · Summon Brilliant Bauble · Summon Iron Bracelet · Summon Ruby Bracelet · Veil of Elements · Wind of the Desert
+
+**In catalog, not on page** (8):
+- Bandoleer of Luclin · Bristlebane`s Bundle · Burnout IV · Dyzil`s Deafening Decoy · Monster Summoning III · Summon: Muzzle of Mardu · Valiant Companion · Wrath of the Elements
 
 ### Necromancer
 
-**In catalog, not on page** (41):
-- Annul Magic · Arch Lich · Augmentation of Death · Banishment of Shadows · Cessation of Cor · Chill Bones · Conglaciation of Bone · Conjure Corpse · Convergence · Deflux · Defoliation · Demi Lich · Devouring Darkness · Dread of Night · Emissary of Thule · Enslave Death · Exile Undead · Funeral Pyre of Kelador · Gangrenous Touch of Zum`uul · Immobilize · Infusion · Instill · Levant · Manaskin · Minion of Shadows · Plague · Pyrocruor · Quivering Veil of Xarn · Sacrifice · Scent of Terris · Sedulous Subversion · Servant of Bones · Shadowbond · Shield of the Magi · Skin of the Shadow · Splurt · Thrall of Bones · Touch of Night · Trepidation · Trucidation · Vexing Mordinia
+**Level disagrees** (class page wins):
+- Demi Lich: page 56, catalog 60
+
+**In catalog, not on page** (5):
+- Arch Lich · Augmentation of Death · Conglaciation of Bone · Conjure Corpse · Funeral Pyre of Kelador
 
 ### Paladin
 
-**In catalog, not on page** (17):
-- Celestial Cleansing · Divine Favor · Divine Glory · Divine Strength · Expel Undead · Force · Frenzied Strength · Instill · Resist Magic · Resolution · Restoration · Resurrection · Shield of Words · Symbol of Naltron · Wave of Healing · Yaulp III · Yaulp IV
+**On page, not in catalog** (2):
+- Counteract Disease · Nullify Magic
+
+**In catalog, not on page** (4):
+- Celestial Cleansing · Divine Glory · Divine Strength · Wave of Healing
 
 ### Ranger
 
-**In catalog, not on page** (19):
-- Calefaction · Call of Fire · Call of Fire Strike · Call of the Predator · Chill Sight · Cinder Jolt · Drones of Doom · Ensnare · Enveloping Roots · Extinguish Fatigue · Firestrike · Greater Wolf Form · Resist Cold · Shield of Spikes · Skin like Diamond · Skin like Nature · Storm Strength · Strength of Nature · Thorncoat
+**On page, not in catalog** (3):
+- Chloroplast · Dustdevil · Nullify Magic
+
+**In catalog, not on page** (5):
+- Calefaction · Call of Fire · Call of Fire Strike · Call of the Predator · Extinguish Fatigue
 
 ### Rogue
 
@@ -144,16 +193,25 @@ a wrong `spellname` is filed under another spell and dropped. **This affects the
 
 ### Shadow Knight
 
-**In catalog, not on page** (18):
-- Asystole · Banshee Aura · Bobbing Corpse · Boil Blood · Cackling Bones · Cascading Darkness · Death Peace · Diamondskin · Drain Soul · Expel Undead · Malignant Dead · Panic the Dead · Rest the Dead · Shroud of Death · Shroud of Undeath · Steelskin · Summon Corpse · Vampiric Curse
+**On page, not in catalog** (3):
+- Augment Death · Nullify Magic · Summon Companion
+
+**In catalog, not on page** (3):
+- Death Peace · Shroud of Death · Summon Corpse
 
 ### Shaman
 
-**In catalog, not on page** (41):
-- Acumen · Annul Magic · Avatar · Bane of Nife · Cannibalize III · Cannibalize IV · Celerity · Chloroblast · Cripple · Deliriously Nimble · Focus of Spirit · Form of the Great Bear · Ice Strike · Immobilize · Insidious Decay · Malo · Malosini · Manicial Strength · Mortal Deftness · Paralyzing Earth · Pox of Bertoxxulous · Primal Avatar · Regrowth · Riotous Health · Shroud of the Spirits · Spirit of Scale · Spirit of the Howler · Talisman of Kragg · Talisman of Shadoo · Talisman of the Brute · Talisman of the Cat · Talisman of the Raptor · Talisman of the Rhino · Talisman of the Serpent · Tigir`s Insects · Torpor · Torrent of Poison · Turgur's Insects · Turgur`s Insects · Unfailing Reverence · Voice of the Berserker
+**On page, not in catalog** (6):
+- Maniacal Strength · Sloth's Healing · Slug's Healing · Snail's Healing · Tigir's Insects · Tortoise's Healing
+
+**In catalog, not on page** (11):
+- Cannibalize IV · Chloroblast · Focus of Spirit · Form of the Great Bear · Manicial Strength · Primal Avatar · Slugs Healing · Snails Healing · Tigir`s Insects · Tortoises Healing · Turgur`s Insects
 
 ### Wizard
 
-**In catalog, not on page** (43):
-- Abscond · Annul Magic · Atol`s Spectral Shackles · Disintegrate · Draught of Fire · Draught of Ice · Draught of Jiva · Evacuate · Eye of Tallon · Fetter · Flaming Sword of Xuzl · Hsagra's Wrath · Ice Spear of Solist · Improved Invisibility · Inferno of Al`Kabor · Invert Gravity · Jyll's Wave of Heat · Jyll`s Static Pulse · Jyll`s Zephyr of Ice · Lure of Flame · Lure of Frost · Lure of Ice · Lure of Lightning · Manasink · Manaskin · Markar`s Discord · Pillar of Flame · Pillar of Frost · Pillar of Lightning · Plainsight · Porlos' Fury · Retribution of Al`Kabor · Shield of the Magi · Sunstrike · Tears of Druzzil · Tears of Prexus · Tears of Solusek · Thunderbold · Tishan`s Discord · Translocate: Group · Vengeance of Al`Kabor · Voltaic Draught · Winds of Gelid
+**On page, not in catalog** (20):
+- Atol's Spectral Shackles · Combine Gate · Combine Portal · Decession · Elemental Cloak · Elnerick's Electrical Rending · Emerald Jungle Portal · Familiar · Frozen Harpoon · Garrison's Superior Sundering · Greater Familiar · Jyll's Static Pulse · Jyll's Zephyr of Ice · Magi Ward · Markar's Discord · Skyfire Mountains Portal · Spellshield · Thunderbolt · Tishan's Discord · Translocate: Combine
+
+**In catalog, not on page** (7):
+- Atol`s Spectral Shackles · Improved Invisibility · Jyll`s Static Pulse · Jyll`s Zephyr of Ice · Markar`s Discord · Thunderbold · Tishan`s Discord
 

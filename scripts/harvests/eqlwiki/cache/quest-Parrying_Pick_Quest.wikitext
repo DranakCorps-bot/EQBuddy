@@ -43,31 +43,37 @@ You say, 'What great favor?'
 
 :Diggins, 'Well, if you think you are up to it...there is unfortunate business of the Dunfires of the Butcherblock Bandits. Giving honest rogues a bad name they be. Return their tongues and be rewarded!'
 
-'''Go loot 4 different bandit tongues that are No Drop. Three of them [[Barma Dunfire]], [[Crytil Dunfire]] and [[Keldyn Dunfire]] are from the bandit camp in [[Butcherblock Mountains]] located at 280, 1648 (10 on the Map) not far from the three Goblin Warrior camp.'''  
+'''Go loot 4 different bandit tongues that are No Drop. Three of them [[Barma Dunfire]], [[Crytil Dunfire]] and [[Keldyn Dunfire]] are from two bandit camps in [[Butcherblock Mountains]]. One is  located at 280, 1648 (10 on the Map) not far from the three Goblin Warrior camp.'''  
+
+<h4>Camp #1</h4>
+|location @ (280, 1648)
 
 You have slain Crytil Dunfire!
 <div class=facblock>
-* Your faction standing with [[Butcherblock Bandits]] got worse.
-* Your faction standing with [[Miners Guild 628]] got better.
-* Your faction standing with [[Storm Guard]] got better.
+* Your faction standing with [[Butcherblock Bandits]] got worse (-5).
+* Your faction standing with [[Miners Guild 628]] got better (+5).
+* Your faction standing with [[Storm Guard]] got better (+5).
 </div>
 
 --You have looted [[Crytil's Tongue]].--
 
-You have slain Keldyn Dunfire!
+You have slain Keldyn Dunfire! (have seen at camp 2 rarely)
 <div class=facblock>
-* Your faction standing with [[Butcherblock Bandits]] got worse.
-* Your faction standing with [[Miners Guild 628]] got better.
-* Your faction standing with [[Storm Guard]] got better.
+* Your faction standing with [[Butcherblock Bandits]] got worse (-5).
+* Your faction standing with [[Miners Guild 628]] got better (+5).
+* Your faction standing with [[Storm Guard]] got better (+5).
 </div>
 
 --You have looted [[Keldyn's Tongue]].--
 
+<h4>Camp #2</h4>
+|location @ (-538, -650)
+
 You have slain Barma Dunfire!
 <div class=facblock>
-* Your faction standing with [[Butcherblock Bandits]] got worse.
-* Your faction standing with [[Miners Guild 628]] got better.
-* Your faction standing with [[Storm Guard]] got better.
+* Your faction standing with [[Butcherblock Bandits]] got worse (-5).
+* Your faction standing with [[Miners Guild 628]] got better (+5).
+* Your faction standing with [[Storm Guard]] got better (+5).
 </div>
 
 --You have looted [[Barma's Tongue]].--
@@ -78,9 +84,9 @@ You have slain Barma Dunfire!
 
 You have slain Rondo Dunfire!
 <div class=facblock>
-* Your faction standing with [[Butcherblock Bandits]] got worse.
-* Your faction standing with [[Miners Guild 628]] got better.
-* Your faction standing with [[Storm Guard]] got better.
+* Your faction standing with [[Butcherblock Bandits]] got worse (+25).
+* Your faction standing with [[Miners Guild 628]] got better (+5).
+* Your faction standing with [[Storm Guard]] got better (?).
 </div>
 
 --You have looted [[Rondo's Tongue]].--
@@ -88,11 +94,11 @@ You have slain Rondo Dunfire!
 '''Return to [[Diggins]] and hand all 4 tongues in to him to receive your Parrying Pick 628 (a Magic weapon Dwarf Rogue only item).''' 
 
 <div class=facblock>
-* Your faction standing with [[Miners Guild 628]] got better.
-* Your faction standing with [[Circle Of Unseen Hands]] got worse.
-* Your faction standing with [[Butcherblock Bandits]] got worse.
-* Your faction standing with [[DeepPockets]] got better.
-* Your faction standing with [[Hall of the Ebon Mask]] got worse.
+* Your faction standing with [[Miners Guild 628]] got better (+50).
+* Your faction standing with [[Circle Of Unseen Hands]] got worse (-2).
+* Your faction standing with [[Butcherblock Bandits]] got worse (-2).
+* Your faction standing with [[DeepPockets]] got better (?).
+* Your faction standing with [[Hall of the Ebon Mask]] got worse (-7).
 </div>
 {{experience}}
 

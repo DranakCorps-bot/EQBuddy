@@ -1,4 +1,4 @@
-{{Chardok Era}}[[File:npc_westernwastes_-_melalafen.png|frame|Melalafen]]
+{{Kunark Era}}[[File:npc_westernwastes_-_melalafen.png|frame|Melalafen]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Western Wastes]]

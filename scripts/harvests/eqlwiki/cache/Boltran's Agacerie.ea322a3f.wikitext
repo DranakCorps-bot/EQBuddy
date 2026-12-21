@@ -20,7 +20,7 @@ Merchant class npcs can '''not''' be charmed.[https://www.project1999.com/forums
 | range = 200
 | casting_time = 4.00
 | fizzle_time = 2.25
-| recast_time = 0.00
+| recast_time = 1.50
 | duration = 6.3 minutes @L53 to 7.0 minutes @L60
 | target_type = Single
 | spell_type = Detrimental

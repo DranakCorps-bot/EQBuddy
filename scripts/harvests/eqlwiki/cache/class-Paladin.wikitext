@@ -757,7 +757,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=HP Buff (Line 1)
 |targ=Friendly
 |mana=40
-|effects=1: Increase AC by 4 (L7) to 5 (L14)<br>2: Increase Max Hitpoints by 42 (L7) to 85 (L50)<br>3: Increase Hitpoints by 42 (L7) to 85 (L50)
+|effects=1: Increase AC by 4 (L7) to 5 (L14)<br>2: Increase Max Hitpoints by 42 (L7) to 90 (L55)<br>3: Increase Hitpoints by 42 (L7) to 90 (L55)
 |duration=27 Min
 |school=Abjuration
 |location=Vendor
@@ -1215,7 +1215,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=HP Buff (Line 1)
 |targ=Friendly
 |mana=60
-|effects=1: Increase AC by 6 (L17) to 7 (L26)<br>2: Increase Max Hitpoints by 82 (L17) to 115 (L50)<br>3: Increase Hitpoints by 82 (L17) to 115 (L50)
+|effects=1: Increase AC by 6 (L17) to 7 (L26)<br>2: Increase Max Hitpoints by 82 (L17) to 120 (L55)<br>3: Increase Hitpoints by 82 (L17) to 120 (L55)
 |duration=36 Min
 |school=Abjuration
 |location=Vendor
@@ -1686,6 +1686,290 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 </table>
 </div>
 
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Force
+|kind=Stun DD
+|targ=Single
+|mana=90
+|effects=1: Stun: 6s (up to L58)<br>2: Decrease Hitpoints by 71 (L31) to 90 (L50)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Frenzied Strength
+|kind=Strength
+|targ=Friendly
+|mana=90
+|effects=1: Increase Strength by 40
+|duration=3 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Expel Undead
+|kind=Undead DD
+|targ=Undead
+|mana=93
+|effects=1: Decrease Hitpoints by 299 (L33) to 333 (L45)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Instill
+|kind=Root
+|targ=Single
+|mana=60
+|effects=1: Root
+|duration=1 Min 36 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Divine Favor
+|kind=HP Buff (Line 2)
+|targ=Friendly
+|mana=150
+|effects=1: Increase Stoneskin by 150
+|duration=5 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Resist Magic
+|kind=Resist Buff
+|targ=Friendly
+|mana=85
+|effects=1: Increase Magic Resist by 40
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Restoration
+|kind=Resurrection
+|targ=Corpse
+|mana=700
+|effects=1: Resurrect 75%
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Counteract Disease
+|kind=Cure
+|targ=Friendly
+|mana=50
+|effects=1: Cure Disease: 8 counters
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Yaulp III
+|kind=Attack
+|targ=Self
+|mana=1
+|effects=1: Increase Strength by 30<br>2: Increase AC by 10
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Nullify Magic
+|kind=Dispel
+|targ=Single
+|mana=50
+|effects=1: Dispel (4)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Symbol of Naltron
+|kind=Symbol
+|targ=Friendly
+|mana=315
+|effects=1: Increase Max Hitpoints by 406 (L41) to 525 (L50)<br>2: Increase Hitpoints by 406 (L41) to 525 (L50)
+|duration=54 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Resurrection
+|kind=Resurrection
+|targ=Corpse
+|mana=700
+|effects=1: Resurrect 90%
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Resolution
+|kind=HP Buff (Line 1)
+|targ=Friendly
+|mana=110
+|effects=1: Increase AC by 12 (L42) to 13 (L50)<br>2: Increase Max Hitpoints by 226 (L42) to 250 (L50)<br>3: Increase Hitpoints by 226 (L42) to 250 (L50)
+|duration=63 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shield of Words
+|kind=Armor Class
+|targ=Friendly
+|mana=300
+|effects=1: Increase AC by 26
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Yaulp IV
+|kind=Attack
+|targ=Self
+|mana=1
+|effects=1: Increase ATK by 17<br>2: Increase Strength by 40<br>3: Increase AC by 12
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
 = Paladin AAs =
 All AAs are available at [[Alternate Advancement]], the class AAs listed here are updated automatically from there.
 {{#lsth:Alternate Advancement|Paladin Class AAs}}
@@ -1810,6 +2094,8 @@ For a full list, view the [[:Category:Paladin_Equipment|Paladin Equipment]] cate
 == Kunark ==
 
 {{#lsth:Players:Kunark Gear|[[Paladin]]}}
+
+Paladin Class Kunark Set: [[Deepwater Armor]]
 
 == Velious Pre-Raid/Group ==
 

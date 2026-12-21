@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Foliage Shield
+| spellicon = 18
+| description = Surrounds your group in a veil of foliage, causing them to become invisible to most creatures.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Druid]] - Level 52
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Invisibility | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Divination | Divination]]
+
+| mana = 85
+| range = 100
+| casting_time = 6.50
+| fizzle_time =
+| recast_time = 1.50
+| duration = 20 Min
+| target_type = Group
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = You are surrounded by mystical foliage.
+| msg_cast_on_other =  is surrounded by mystical foliage.
+| msg_wears_off = The mystical foliage vanishes.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

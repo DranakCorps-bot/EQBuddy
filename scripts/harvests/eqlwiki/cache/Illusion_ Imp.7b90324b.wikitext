@@ -13,6 +13,7 @@
 
 {{SpellSlotRow | 1 | Illusion: Imp}}
 {{SpellSlotRow | 3 | Levitate(1) }}
+{{SpellSlotRow | 4 | 100% chance · Illusion Benefit Levitation }}
 
 | skill = [[Skill Divination | Divination]]
 

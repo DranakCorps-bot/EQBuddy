@@ -13,6 +13,7 @@
 
 {{SpellSlotRowSmart | 1 | Decrease Hitpoints by 392 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 2 | Decrease Cold Resist by 50 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Hits up to 4 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Evocation | Evocation]]
 

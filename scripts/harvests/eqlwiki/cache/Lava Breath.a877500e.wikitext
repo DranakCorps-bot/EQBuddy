@@ -5,7 +5,7 @@
 
 | description = 
 
-This is the area-effect damage and dispel cast by [[Lord Nagafen]] and [[Zordakalicus Ragefire]].
+This is an area-effect damage and dispel cast by various raid-level dragons such as [[Lord Nagafen]], [[Faydedar]] and [[Zordakalicus Ragefire]].
 
 | classes = 
 

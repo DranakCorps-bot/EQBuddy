@@ -1,4 +1,5 @@
 {{Epics Era}}
+{{Kunark Era}}
 
 [[File:druid.jpg|thumb|200px|{{:Nature Walkers Scimitar}} - Druid]]
 [[File:druid.png|thumb|200px|epic {{:Nature Walkers Scimitar}}]]
@@ -40,9 +41,9 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 ** The [[Corrupted Seahorse]] summons and so is very difficult for a [[Druid]] to solo. Bring (at least) a [[Torpor]] [[Shaman]] or small group.
 ** The  [[Corrupted Brownie]] summons and so is difficult for a [[Druid]] to solo.
 * Must kill [[a black reaver]] (or buy a [[Jade Reaver]])
-* Must kill [[Venril Sathir]] (the version spawned by [[Venril Sathirs remains]]), which requires a small raid, or buy a multi-quested [[Pulsing Green Stone]]
+* Must kill [[Drusella Sathir]] in the [[Karnor's Castle]] raid
 * Must kill [[Ulump Pujluk]] (requires a small group)
-* Must kill [[Faydedar]] (triggered version)
+* Must kill [[Faydedar]] in the [[Lake of Ill Omen]] raid
 
 == Checklist ==
 {{CheckboxList}}
@@ -52,7 +53,7 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 :* Give [[Giz X`Tin]] in [[Kithicor Forest]] Faelin`s Ring to receive a [[Dark Metal Coin]].
 :* Give [[Telin Darkforest]] in [[Burning Wood]] the Dark Metal Coin to receive [[Worn Dark Metal Coin]].
 :* Give [[Althele]] in [[East Karana]] the Worn Dark Metal Coin to receive [[Braided Grass Amulet]].
-:* Give [[Sionae]] (-2300, -930 in [[East Karana]]) the Braided Grass Amulet. (Amulet is returned)
+:* Give [[Sionae]] (-2300, -930 in [[East Karana]]) the Braided Grass Amulet. (Amulet is returned) Note: it may take a minute or 2 for her to spawn.  She and other people in quest have an * in fornt of name and will appear top of trakcing window sorted by alpha
 :* Give [[Nuien]] (-3650, 300 in [[East Karana]]) the Braided Grass Amulet. (Amulet is returned)
 :* '''CAUTION, THIS STEP SPAWNS AN ENEMY YOU MUST INTERCEPT''': Give [[Teloa]] (-3800, -2860 in [[East Karana]]) the Braided Grass Amulet, spawning the [[Dark Elf Corruptor]] and two [[Dark Elf Reaver]] at (-700, -1450) '''Note: They run really fast when spawned, almost SoW fast'''
 :* Kill the [[Dark Elf Corruptor]], loot [[Fleshbound Tome]].
@@ -78,7 +79,7 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 :* Acquire some [[Platinum Speckled Powder]]
 ::* Forage a [[Rose of Firiona]] from [[Firiona Vie]].
 ::* Hail [[Merdan Fleetfoot]] in [[Surefall Glade]], ask him "Who is Niera?", then hand him the Rose of Firiona to receive a [[Wood Painting]].
-::* Give [[a human skeleton]] in [[Frontier Mountains]] (behind the giant fort) the Wood Painting to receive a [[Silver Chained Locket]].
+::* Give [[a human skeleton]] (-814, -899) in [[Frontier Mountains]] (next to the giant fort) the Wood Painting to receive a [[Silver Chained Locket]].
 ::* Give [[Niera Farbreeze]] in [[Surefall Glade]] the Silver Chained Locket to receive [[Platinum Speckled Powder]].
 
 :* Acquire some [[Enchanted Clay]]
@@ -88,12 +89,12 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 
 * '''Trade Stones for an [[Elaborate Scimitar]]'''
 :* Give the [[Hardened Mixture]] and [[Runecrested Bowl]] to [[Ella Foodcrafter]] in [[Misty Thicket]] to receive a [[Softly Glowing Stone]].
-:* Create a [[Summoned: Firefly Globe]] (level 1 Druid spell, NO RENT, only castable at night: 7p - 4a).
-:* Purchase Scroll of [[Resurrection]] (level 49 Cleric spell).
-:* Give [[Venril Sathir Remains]] in [[Karnor's Castle]] the Summoned: Firefly Globe to spawn [[Spirit of Venril Sathir]].
-:* Give [[Spirit of Venril Sathir]] in [[Karnor's Castle]] the Spell: Resurrection to spawn [[Venril Sathir]].
-:* Slay [[Venril Sathir]] in Karnor's Castle and loot a [[Pulsing Green Stone]].
-:* Give [[Foloal Stormforest]] in [[Firiona Vie]] the Pulsing Green Stone and Softly Glowing Stone to receive a [[Warmly Glowing Stone]].
+<!--:* Create a [[Summoned: Firefly Globe]] (level 1 Druid spell, NO RENT, only castable at night: 7p - 4a).-->
+<!--:* Purchase Scroll of [[Resurrection]] (level 49 Cleric spell).-->
+<!--:* Give [[Venril Sathir Remains]] in [[Karnor's Castle]] the Summoned: Firefly Globe to spawn [[Spirit of Venril Sathir]].-->
+<!--:* Give [[Spirit of Venril Sathir]] in [[Karnor's Castle]] the Spell: Resurrection to spawn [[Venril Sathir]].-->
+:* Slay [[Drusella Sathir]] in [[Karnor's Castle]] and loot a [[Pulsing Green Stone]].
+:* Give [[Foloal Stormforest]] in [[Tomar's Terrorfields]] (277, 5768) the Pulsing Green Stone and Softly Glowing Stone to receive a [[Warmly Glowing Stone]].
 :* Give [[Ella Foodcrafter]] in [[Misty Thicket]] the Warmly Glowing Stone to receive an [[Elaborate Scimitar]].
 
 * '''Cleanse Spirits'''
@@ -113,8 +114,8 @@ These sections of the quest are the most difficult parts.  Unlike the rest of th
 ::* Kill [[Ulump Pujluk]] (level 55) in [[Swamp of No Hope]], loot [[Froglok Essence]].
 ::* Kill [[Corrupted Gorilla]] (level 47) in [[Emerald Jungle]], loot [[Green Tree Bark]].
 ::* Kill the [[Corrupted barracuda]] (level 46) in [[Lake of Ill Omen]] and loot the [[Pure Lakewater]].
-::* Give [[Dolgin Codslayer]] in [[Timorous Deep]] the Froglok Essence (he will hand it back and despawn - 14h respawn) to spawn [[Faydedar]].
-::* Kill [[Faydedar]] in [[Timorous Deep]], loot [[Pod of Seawater]].
+<!--::* Give [[Dolgin Codslayer]] in [[Timorous Deep]] the Froglok Essence (he will hand it back and despawn - 14h respawn) to spawn [[Faydedar]].-->
+::* Kill [[Faydedar]] in [[Lake of Ill Omen]], loot [[Pod of Seawater]].
 ::* Give [[Nekexin Virulence]] in [[The Overthere]] the [[Froglok Essence]], [[Pod of Seawater]], [[Green Tree Bark]] and [[Pure Lakewater]] to receive [[Cleansed Spirit of Kunark]].
 
 * '''Acquire a [[Nature Walkers Scimitar]]!'''
@@ -205,7 +206,7 @@ The pattern says that you have to combine it with a piece of enchanted clay and 
 
 [[Platinum Speckled Powder]] can be obtained through the following sub quest:
 
-Forage a [[Rose of Firiona]] in [[Firiona Vie]] and give it to [[Merdan Fleetfoot]] in [[Surefall Glade]], a male ranger in the back of the zone, near the water. In return he will give you a [[Wood Painting]]. You may find it beneficial to bind your self in Surefall at this point to save time running back from [[Frontier Mountains]]. The Wood Painting that you get from Merdan has to be brought to the human skeleton (Level 40) lives in [[Frontier Mountains]]. It can be found at (-261, -574) behind the giant fort (along the outside of the fort's West wall).
+Forage a [[Rose of Firiona]] in [[Firiona Vie]] and give it to [[Merdan Fleetfoot]] in [[Surefall Glade]], a male ranger in the back of the zone, near the water. In return he will give you a [[Wood Painting]]. You may find it beneficial to bind your self in Surefall at this point to save time running back from [[Frontier Mountains]]. The Wood Painting that you get from Merdan has to be brought to the human skeleton (Level 40) lives in [[Frontier Mountains]]. It can be found at (-814, -899) next to the giant fort (along the outside of the fort's South wall).
 
 Invis yourself to be left alone by the wandering mobs. Look for "A Human Skeleton" on track. Give him the painting and he will crumble, and you'll have a silver chained locket in your inventory.
 
@@ -279,11 +280,11 @@ The 3 corrupted mobs of Kunark are the Corrupted Gorilla, Corrupted Barracuda, a
 
 The second monster, Corrupted Barracuda, is found in the main lake of Lake of Ill Omen at around -900, -900. Same old story here, kill the placeholder, a Deepwater Barracuda and a Stuffed Barracuda, until the Tainted spawns. Placeholders are on a 60 second timer. Kill him and get the Pure Lakewater.
 
-The last, final and toughest mob in this whole ordeal is the dragon [[Faydedar]] in Timorous Deep. He's a really small for a dragon and looks like a lowland basilisk in Butcherblock, but don't be fooled. He is at least level 53 and hits rapidly for up to 250 damage and has major magic resist. 
+The last, final and toughest mob in this whole ordeal is the dragon [[Faydedar]], now a raid encounter in [[Lake of Ill Omen]]. He's a really small for a dragon and looks like a lowland basilisk in Butcherblock, but don't be fooled. He is at least level 53 and hits rapidly for up to 250 damage and has major magic resist. 
 
-The spot to spawn his triggered version: the entrance is at approximately -11300, -3500. It's a large mountain range with a hidden cove. On the far eastern side is an underwater cavern. Swim in and you come up in an inside ring, with yet a second circular area to enter, like a circle within a circle. The second entrance is on the north side of the inside ring. So when you get inside, go right and follow the inside wall, so it's on your left. There is a second underwater entrance that will bring you into the lagoon.
+<!--The spot to spawn his triggered version: the entrance is at approximately -11300, -3500. It's a large mountain range with a hidden cove. On the far eastern side is an underwater cavern. Swim in and you come up in an inside ring, with yet a second circular area to enter, like a circle within a circle. The second entrance is on the north side of the inside ring. So when you get inside, go right and follow the inside wall, so it's on your left. There is a second underwater entrance that will bring you into the lagoon.
 
-When you go to trigger him, have the casters hiding in the second tunnel that leads into the oasis. This will keep them out of range of the AoEs and Dragon Roar. Take the tanks with you to the shore where you will see a dwarf fisherman named [[Dolgin Codslayer]]. Give him the Froglok Essence you got from Ulump. Dolgin will give it back to you and depop (he has a 12 hour respawn). This triggers Fay. Have the tanks melee him down to 80 or 70 percent, then bring in the casters from the tunnel to nuke him and start healing the tanks. His magic resists are very high, but cold spells and wizard lures can stick, as will Tashan. But to be honest, lots of tanks and lots of clerics really are the tactic here. Casters won't be much help except wizards for lures and enchanters to haste the tanks.
+When you go to trigger him, have the casters hiding in the second tunnel that leads into the oasis. This will keep them out of range of the AoEs and Dragon Roar. Take the tanks with you to the shore where you will see a dwarf fisherman named [[Dolgin Codslayer]]. Give him the Froglok Essence you got from Ulump. Dolgin will give it back to you and depop (he has a 12 hour respawn). This triggers Fay. Have the tanks melee him down to 80 or 70 percent, then bring in the casters from the tunnel to nuke him and start healing the tanks. His magic resists are very high, but cold spells and wizard lures can stick, as will Tashan. But to be honest, lots of tanks and lots of clerics really are the tactic here. Casters won't be much help except wizards for lures and enchanters to haste the tanks.-->
 
 The tactics are: load up with about four or five useless, dummy buffs like see invisible, save vs. poison, etc. Then put on your good buffs. He will dispel you several times, so let the garbage buffs go first. You need as high fire and magic resist as possible, those are his main weapons. Get all the fire and magic resist gear you can and have a bard to twist Psalm of Mystic Shielding and Psalm of Cooling. Also, remove SoW and turn run to walk. He will fear people. If you are SoWed and running you will go quite a distance. Never, under any circumstances, should a caster sit to med when they go OOM. You will be summoned and killed. Last, never heal yourself. Have someone else do it.
 
@@ -738,7 +739,7 @@ You say, 'What corruption?'
 
 Kill him. He's a warrior that doubles for 250, has ~32k HPs, and cannot be slowed or tashed. Loot Froglok Essence (identifies as "Soul of a Cleansed Froglok").
 
-The three corrupted mobs of Kunark are the corrupted gorilla in the Emerald Jungle, the corrupted barracuda in the Lake of Ill Omen, and the dragon Faydedar that lives in Timorous Deep.
+The three corrupted mobs of Kunark are the corrupted gorilla in the Emerald Jungle, the corrupted barracuda in the Lake of Ill Omen, and the dragon Faydedar, who is a raid encounter in the Lake of Ill Omen.
 
 To spawn the corrupted gorilla, kill tottering gorillas in the northern part of the plateau until you spawn a tainted gorilla. Kill non-undead tainted gorillas until you spawn the corrupted version, which you must kill to loot Green Tree Bark (identifies as ""Tree sample from Emerald Jungle"). Note that it has SoW speed.
 
@@ -746,9 +747,9 @@ To spawn the corrupted barracuda, kill barracudas in the lake at -900, -835 unti
 
 * {{Loc|Lake of Ill Omen|831, 903}} Corrupted_Barracuda_-_Druid_1.0
 
-Finally, find [[Faydedar]] up and kill him to loot the [[Pod of Seawater]] (identifies as "Seawater from Timorous").
+Finally, kill [[Faydedar]] in the [[Lake of Ill Omen]] raid to loot the [[Pod of Seawater]] (identifies as "Seawater from Timorous").
 
-The triggered version of Faydedar spawns in the hidden oasis in Timorous Deep. To spawn it, find [[Dolgin Codslayer]] at -11840, -1855, on the beach in the oasis. Map location:
+<!--The triggered version of Faydedar spawns in the hidden oasis in Timorous Deep. To spawn it, find [[Dolgin Codslayer]] at -11840, -1855, on the beach in the oasis. Map location:
 
 * {{Loc|Timorous Deep|-11840, -1855}} Dolgin_Codslayer_-_Druid_1.0
 
@@ -772,7 +773,7 @@ Hand him the froglok essence looted from Ulump.
 
 : Dolgin Codslayer says 'What's this? Egads! It's perfect. Now all we gotta do is hope he bites.' Dolgin takes a little of the essence and smears it on a piece of bread. He places the bait into the water and watches intently.'
 
-He will hand it back and despawn. Faydedar will now be spawned in the water in the middle of the oasis. Kill it to loot a Pod of Seawater (identifies as "Seawater from Timorous").
+He will hand it back and despawn. Faydedar will now be spawned in the water in the middle of the oasis. Kill it to loot a Pod of Seawater (identifies as "Seawater from Timorous").-->
 
 Find Nekexin Virulence in The Overthere at +3660, -790. Occasionally he emotes:
 

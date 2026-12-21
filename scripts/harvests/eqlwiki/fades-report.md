@@ -1,9 +1,9 @@
 # Fade-message catalog report
 
-- spells in harvest: 2027
-- curated entries kept: 61 (+119 harvested candidate spells unioned in)
-- generated entries: 340
-- total catalog: 401 messages, 971 spell candidates
+- spells in harvest: 2128
+- curated entries kept: 61 (+128 harvested candidate spells unioned in)
+- generated entries: 361
+- total catalog: 422 messages, 1017 spell candidates
 
 ## Excluded
 
@@ -46,6 +46,7 @@
 - `The portal shimmers and fades.` (Cobalt Scar Portal)
 - `The portal shimmers and fades.` (Combine Portal)
 - `The portal shimmers and fades.` (Common Portal)
+- `The portal shimmers and fades.` (Emerald Jungle Portal)
 - `The portal shimmers and fades.` (Evacuate)
 - `The portal shimmers and fades.` (Evacuate: Fay)
 - `The portal shimmers and fades.` (Evacuate: Greater Faydark)
@@ -63,7 +64,6 @@
 - `The portal shimmers and fades.` (Iceclad Portal)
 - `The portal shimmers and fades.` (Lesser Evacuate)
 - `The portal shimmers and fades.` (Lesser Succor)
-- `The portal shimmers and fades.` (Markar's Relocation)
 - `The portal shimmers and fades.` (Nek Portal)
 - `The portal shimmers and fades.` (Nektulos Portal)
 - `The portal shimmers and fades.` (North Karana Portal)
@@ -71,6 +71,7 @@
 - `The portal shimmers and fades.` (North Ro Portal)
 - `The portal shimmers and fades.` (Ring of South Ro)
 - `The portal shimmers and fades.` (Ro Portal)
+- `The portal shimmers and fades.` (Skyfire Mountains Portal)
 - `The portal shimmers and fades.` (Stonebrunt Portal)
 - `The portal shimmers and fades.` (Succor)
 - `The portal shimmers and fades.` (Succor: Butcher)
@@ -82,7 +83,6 @@
 - `The portal shimmers and fades.` (Succor: North Karana)
 - `The portal shimmers and fades.` (Succor: Ro)
 - `The portal shimmers and fades.` (Succor: South Ro)
-- `The portal shimmers and fades.` (Tishan's Relocation)
 - `The portal shimmers and fades.` (Tox Portal)
 - `The portal shimmers and fades.` (Toxxulia Portal)
 - `The portal shimmers and fades.` (Trakanon's Touch)

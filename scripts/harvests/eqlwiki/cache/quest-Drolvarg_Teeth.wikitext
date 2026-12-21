@@ -2,7 +2,7 @@
 [[File:npc_captain_nealith.png|frame|Captain Nealith]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
-| [[Firiona Vie]]
+| [[Cabilis]]
 |-
 ! ''' Quest Giver: '''
 | [[Captain Nealith]]
@@ -11,7 +11,7 @@
 | 27
 |-
 ! ''' Classes: '''
-| All (Good Races)
+| All
 |-
 ! ''' Related Zones: '''
 | [[Crypt_of_Dalnir|Dalnir]], [[Dreadlands|Dreadlands]], [[Firiona_Vie|Firiona Vie]]
@@ -35,7 +35,7 @@
 </ul>
 == Walkthrough ==
 
-Captain Nealith may be found at -3900, +2600. He will respond to hails and give rewards at '''dubious''' faction.
+Captain Nealith may be found at -80, +130. He will respond to hails and give rewards at '''dubious''' faction.
 
 You say, 'Hail, Captain Nealith'
 
@@ -54,15 +54,11 @@ Captain Nealith will say on [[a canine]] turn in one thru three "Good work, but 
 Captain Nealith tosses the teeth into a very large cask full of similar teeth.  'Fine work, ______.  I wish all my own troops showed the same tenacity.  I salute you.  This will keep you well fed during your long patrols.  Use your wages to better equip yourself.  Continue the fight!!  The General is pleased.'
 
 <div class="facblock">
-* Your faction standing with [[Inhabitants of Firiona Vie]] got better.
-* Your faction standing with [[Emerald Warriors]] got better.
-* Your faction standing with [[Storm Guard]] got better.
-* Your faction standing with [[Legion of Cabilis]] got worse.
-* Your faction standing with [[Pirates Of Gunthak]] got worse.
+* Your faction standing with [[Cabilisian Visitors]] got better.
 </div>
 {{exp}}
 
 [[Category:Quests]]
-[[Category:Firiona Vie]]
+[[Category:Cabilis]]
 [[Category:All Classes Quests]]
 [[Category: Repeatable Turn-in Quests]]

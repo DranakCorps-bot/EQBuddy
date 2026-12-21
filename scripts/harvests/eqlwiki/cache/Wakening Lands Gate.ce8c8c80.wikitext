@@ -1,4 +1,4 @@
-<noinclude>{{Chardok Revamp Era}}</noinclude>{{Spellpagesmart|
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
 
 | spellname = Wakening Lands Gate
 | spellicon = V

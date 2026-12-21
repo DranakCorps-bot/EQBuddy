@@ -47,7 +47,7 @@ Brother Balatin says 'Seek the broken flute of our master, taken from us by the 
 
 '''Notes on turn in methods:
 *[[Sneak]] You can sneak to turn-in pieces.  While in sneak behind him (without hailing him) you can open a trade window and he will not aggro. '''warning''': ''While in sneak, do not hail him, he will turn and aggro you.''
-*Charming him to do the turn-in does work, need confirmation of this.'''
+*Charming him to do the turn-in does work. Confirmed'''
 * Enchanter Pacify may not work, need confirmation of this.
 * Enchanter [[Pacify]] then after the trade window is opened casting [[Invisibility]] (not [[Invisibility versus Undead]]) may work, need confirmation.
 *[[Feign Death]] turn-in does not work, need confirmation of this.

@@ -15,6 +15,7 @@ No eligible class
 | items_with_effect = 
 
 <ul>
+<li>{{:Bone-Covered Plate Arms}} ([[Kurn's Tower]])</li> 
 <li>{{:Smoldering Robe}}</li>
 </ul>
 

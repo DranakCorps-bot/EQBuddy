@@ -31,6 +31,7 @@
 </li><li> {{:Staff_of_Null}}
 </li><li> {{:Vindication}}
 </li><li> {{:Potion of Copal's Demise}}
+</li><li>{{:Iron Bound Tome}}
 </li></ul>
 
 | slots = 

@@ -38,7 +38,7 @@ The Swamp of No Hope is a vast marsh, extending from the southeast corner of Cab
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_swampofnohope.jpg|right|border]]
 '''Swamp of No Hope
 

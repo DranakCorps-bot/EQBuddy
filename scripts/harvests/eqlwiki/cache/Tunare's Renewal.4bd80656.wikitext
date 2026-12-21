@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Tunare's Renewal
+| spellicon = 99
+| description = Blesses your target with a healing touch, healing up to 2925 damage.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Druid]] - Level 58
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase Hitpoints by up to 2925 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 400
+| range = 100
+| casting_time = 10.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = Instant
+| target_type = Friendly
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = The healing force of nature flows through you.
+| msg_cast_on_other =  is infused with the healing force of nature.
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

@@ -16,6 +16,7 @@ No eligible class
 <ul>
 <li>{{:Chrysoberyl Talisman}}</li>
 <li>{{:Green Silken Drape}}</li>
+<li>{{:Swamp Leather Tunic}}</li>
 </ul>
 
 | slots = 

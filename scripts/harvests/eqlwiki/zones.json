@@ -15,8 +15,7 @@
   "Dreadlands",
   "Skyfire Mountains",
   "Chardok",
-  "Chardok (Post-Revamp)",
-  "Chardok (Pre-Revamp)"
+  "Chardok (Post-Revamp)"
  ],
  "Butcherblock Mountains": [
   "Greater Faydark",
@@ -35,10 +34,10 @@
  "Cazic Thule (Zone)": [
   "Feerrott"
  ],
- "Chardok (Post-Revamp)": [
+ "Chardok": [
   "Burning Wood"
  ],
- "Chardok (Pre-Revamp)": [
+ "Chardok (Post-Revamp)": [
   "Burning Wood"
  ],
  "City of Mist": [
@@ -70,7 +69,8 @@
   "Burning Wood",
   "Frontier Mountains",
   "Firiona Vie",
-  "Karnor's Castle"
+  "Karnor's Castle",
+  "Tomar's Terrorfields"
  ],
  "East Commonlands": [
   "West Commonlands",
@@ -238,7 +238,8 @@
   "Cabilis",
   "Firiona Vie",
   "Frontier Mountains",
-  "Warsliks Woods"
+  "Warsliks Woods",
+  "Tomar's Terrorfields"
  ],
  "Lake Rathetear": [
   "Southern Plains of Karana",
@@ -430,7 +431,8 @@
   "Cabilis",
   "Field of Bone",
   "Firiona Vie",
-  "Trakanon's Teeth"
+  "Trakanon's Teeth",
+  "Tomar's Terrorfields"
  ],
  "Temple of Droga": [
   "Mines of Nurga",
@@ -498,6 +500,11 @@
   "Firiona Vie",
   "Oasis of Marr",
   "The Overthere"
+ ],
+ "Tomar's Terrorfields": [
+  "Lake of Ill Omen",
+  "Swamp of No Hope",
+  "Dreadlands"
  ],
  "Tower of Frozen Shadow": [
   "Iceclad Ocean"

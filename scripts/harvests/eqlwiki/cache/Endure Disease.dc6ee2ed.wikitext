@@ -18,6 +18,11 @@
 * [[Shaman]] - Level 8
 * [[Necromancer]] - Level 11
 
+| items_with_effect =
+
+<ul><li> {{:Swamp Leather Boots}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRowSmart | 1 | Increase Disease Resist by 18 (L8) to 20 (L10) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}

@@ -273,7 +273,20 @@
   "questGiver": "Dorian G`Wyn",
   "minLevel": 10,
   "classes": "ALL",
-  "items": [],
+  "items": [
+   {
+    "name": "Defiled Fish Scales",
+    "qty": 1
+   },
+   {
+    "name": "Encoded Missive",
+    "qty": 1
+   },
+   {
+    "name": "Fetid Lake Muck",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "What's going on here?"
   ],
@@ -1328,6 +1341,10 @@
    },
    {
     "name": "Red Wurm Gut",
+    "qty": 1
+   },
+   {
+    "name": "Singing Short Sword",
     "qty": 1
    },
    {
@@ -2897,6 +2914,10 @@
   "classes": "",
   "items": [
    {
+    "name": "Azarack Blood",
+    "qty": 1
+   },
+   {
     "name": "Djinni War Blade",
     "qty": 1
    },
@@ -4158,6 +4179,7 @@
   "rewards": [],
   "categories": [
    "Paladin Quests",
+   "Quest Items",
    "Shadow Knight Quests",
    "Southern Karana"
   ],
@@ -4176,7 +4198,9 @@
   "rewards": [],
   "categories": [
    "Paladin Quests",
-   "Shadow Knight Quests"
+   "Quest Items",
+   "Shadow Knight Quests",
+   "Splitpaw Lair"
   ],
   "relatedZones": [],
   "era": "",
@@ -4194,6 +4218,7 @@
   "categories": [
    "Paladin Quests",
    "Plane of Sky",
+   "Quest Items",
    "Shadow Knight Quests"
   ],
   "relatedZones": [],
@@ -4357,11 +4382,23 @@
     "qty": 1
    },
    {
+    "name": "Appeal of Neriak",
+    "qty": 1
+   },
+   {
     "name": "Exorbitant Commission",
     "qty": 1
    },
    {
     "name": "Ordination of Might",
+    "qty": 1
+   },
+   {
+    "name": "Plea to Freeport",
+    "qty": 1
+   },
+   {
+    "name": "Solusek Petition",
     "qty": 1
    }
   ],
@@ -4799,6 +4836,10 @@
     "qty": 1
    },
    {
+    "name": "Fairy Dust",
+    "qty": 1
+   },
+   {
     "name": "Foot of Candlestick",
     "qty": 1
    },
@@ -4987,6 +5028,8 @@
   "items": [],
   "rewards": [
    "Class_Race_Quest_List/Bard",
+   "Class_Race_Quest_List/Beastlord",
+   "Class_Race_Quest_List/Berserker",
    "Class_Race_Quest_List/Cleric",
    "Class_Race_Quest_List/Druid",
    "Class_Race_Quest_List/Enchanter",
@@ -5229,6 +5272,10 @@
    },
    {
     "name": "Black Marble",
+    "qty": 1
+   },
+   {
+    "name": "Chipped Onyx Sapphire",
     "qty": 1
    },
    {
@@ -5550,6 +5597,10 @@
     "qty": 1
    },
    {
+    "name": "Chipped Onyx Sapphire",
+    "qty": 1
+   },
+   {
     "name": "Crushed Flame Emerald",
     "qty": 1
    },
@@ -5634,6 +5685,34 @@
   ],
   "rewards": [
    "Akkirus' Gauntlets of the Risen"
+  ],
+  "categories": [
+   "Cleric Quests",
+   "Skyshrine",
+   "Skyshrine Armor Quests"
+  ],
+  "relatedZones": [
+   "Temple of Veeshan"
+  ],
+  "era": "Velious",
+  "repeatable": false
+ },
+ {
+  "name": "Akkirus' Greaves of the Risen",
+  "url": "https://eqlwiki.com/Cleric_Skyshrine_Armor_Quests",
+  "parent": "Cleric Skyshrine Armor Quests",
+  "startZone": "Skyshrine",
+  "questGiver": "Fardonad Fe`Dhar",
+  "minLevel": 50,
+  "classes": "Cleric",
+  "items": [
+   {
+    "name": "Chipped Onyx Sapphire",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Akkirus' Greaves of the Risen"
   ],
   "categories": [
    "Cleric Quests",
@@ -5752,6 +5831,10 @@
    },
    {
     "name": "Breastplate of Forbidden Rites",
+    "qty": 1
+   },
+   {
+    "name": "Chipped Onyx Sapphire",
     "qty": 1
    },
    {
@@ -8588,6 +8671,10 @@
     "qty": 1
    },
    {
+    "name": "Illegible Scroll",
+    "qty": 1
+   },
+   {
     "name": "Knave's Khukri",
     "qty": 1
    },
@@ -9590,7 +9677,7 @@
   "relatedZones": [
    "Temple of Droga"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -10173,17 +10260,17 @@
  {
   "name": "Drolvarg Teeth",
   "url": "https://eqlwiki.com/Drolvarg_Teeth",
-  "startZone": "Firiona Vie",
+  "startZone": "Cabilis",
   "questGiver": "Captain Nealith",
   "minLevel": 27,
-  "classes": "All (Good Races)",
+  "classes": "All",
   "items": [],
   "rewards": [
    "Elven Trail Mix"
   ],
   "categories": [
    "All Classes Quests",
-   "Firiona Vie",
+   "Cabilis",
    "Repeatable Turn-in Quests"
   ],
   "relatedZones": [
@@ -10474,6 +10561,10 @@
    },
    {
     "name": "Black Marble",
+    "qty": 1
+   },
+   {
+    "name": "Chipped Onyx Sapphire",
     "qty": 1
    },
    {
@@ -10771,6 +10862,10 @@
     "qty": 1
    },
    {
+    "name": "Chipped Onyx Sapphire",
+    "qty": 1
+   },
+   {
     "name": "Crushed Flame Emerald",
     "qty": 1
    },
@@ -10941,6 +11036,10 @@
   "items": [
    {
     "name": "Black Marble",
+    "qty": 1
+   },
+   {
+    "name": "Chipped Onyx Sapphire",
     "qty": 1
    },
    {
@@ -11566,7 +11665,7 @@
    "Erudin"
   ],
   "relatedZones": [],
-  "era": "Epics",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -12538,7 +12637,7 @@
   "relatedZones": [
    "Kerafyrm's Lair"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -12679,8 +12778,8 @@
   "url": "https://eqlwiki.com/Explorer_Survival_Knives",
   "startZone": "Lake of Ill Omen",
   "questGiver": "Trooper Vaurk",
-  "minLevel": 30,
-  "classes": "?",
+  "minLevel": 0,
+  "classes": "All",
   "items": [
    {
     "name": "Explorer Survival Knife",
@@ -12692,7 +12791,7 @@
    "Lake of Ill Omen"
   ],
   "relatedZones": [],
-  "era": "Luclin",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -16165,7 +16264,19 @@
   "classes": "ALL",
   "items": [
    {
+    "name": "Ancient Signet Ring of House Everling",
+    "qty": 1
+   },
+   {
     "name": "Blessing of the Betrayer",
+    "qty": 1
+   },
+   {
+    "name": "Exquisite Gem Setter",
+    "qty": 1
+   },
+   {
+    "name": "Peerless Sapphire",
     "qty": 1
    }
   ],
@@ -16502,7 +16613,12 @@
   "questGiver": "kerran tseq",
   "minLevel": 1,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Heretics' Toy",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Kerran Toy"
   ],
@@ -16524,7 +16640,12 @@
   "questGiver": "kerran tseq",
   "minLevel": 1,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Heretics' Toy",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Kerran Toy"
   ],
@@ -18317,6 +18438,10 @@
   "classes": "All",
   "items": [
    {
+    "name": "Green Jade Chokidai Prod",
+    "qty": 1
+   },
+   {
     "name": "Xalgozian Fang",
     "qty": 1
    }
@@ -19975,6 +20100,7 @@
    }
   ],
   "rewards": [
+   "Manifest Elements",
    "Orb of Mastery"
   ],
   "categories": [
@@ -19982,7 +20108,7 @@
    "Magician Quests"
   ],
   "relatedZones": [],
-  "era": "Epics",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -20607,7 +20733,7 @@
  {
   "name": "Magician Spells (Good)",
   "url": "https://eqlwiki.com/Magician_Spells_%28Good%29",
-  "startZone": "Firiona Vie",
+  "startZone": "Cabilis",
   "questGiver": "Hiptal Frizzleboth",
   "minLevel": 51,
   "classes": "Magician",
@@ -22978,10 +23104,6 @@
   "classes": "Necromancer",
   "items": [
    {
-    "name": "Black Silk Cape",
-    "qty": 1
-   },
-   {
     "name": "Cloak of Spiroc Feathers",
     "qty": 1
    },
@@ -23014,15 +23136,11 @@
     "qty": 1
    },
    {
-    "name": "Silver Disc",
-    "qty": 1
-   },
-   {
-    "name": "Spiroc Feathers",
-    "qty": 1
-   },
-   {
     "name": "Tome of Instruction",
+    "qty": 1
+   },
+   {
+    "name": "Wind Rune Neza",
     "qty": 1
    }
   ],
@@ -23039,7 +23157,7 @@
    "Nektulos Forest"
   ],
   "relatedZones": [],
-  "era": "Epics",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -23422,6 +23540,10 @@
     "qty": 1
    },
    {
+    "name": "Blue Slumber Fungus",
+    "qty": 1
+   },
+   {
     "name": "Bone Chips",
     "qty": 2
    },
@@ -23442,11 +23564,23 @@
     "qty": 1
    },
    {
+    "name": "Essence of Rathe",
+    "qty": 1
+   },
+   {
     "name": "Evergreen Ivy Ringband",
     "qty": 1
    },
    {
     "name": "Eye of RokGus",
+    "qty": 1
+   },
+   {
+    "name": "Flaxen Lock of Hair",
+    "qty": 1
+   },
+   {
+    "name": "Foot of Candlestick",
     "qty": 1
    },
    {
@@ -23466,6 +23600,10 @@
     "qty": 1
    },
    {
+    "name": "Green Goblin Skin",
+    "qty": 1
+   },
+   {
     "name": "Intact Brutling Choppers",
     "qty": 1
    },
@@ -23474,7 +23612,19 @@
     "qty": 1
    },
    {
+    "name": "Large Tassel Bookmark",
+    "qty": 1
+   },
+   {
     "name": "Mended Tapestry",
+    "qty": 1
+   },
+   {
+    "name": "Mt. Death Mineral Salts",
+    "qty": 1
+   },
+   {
+    "name": "Necromancer Skullcap",
     "qty": 1
    },
    {
@@ -23510,7 +23660,7 @@
     "qty": 1
    },
    {
-    "name": "Stein",
+    "name": "Spiroc Bone Dust",
     "qty": 1
    },
    {
@@ -23527,17 +23677,18 @@
    "Apprentice Skullcap - 2nd Rank",
    "Apprentice Skullcap - 3rd Rank",
    "Dark Binder Skullcap",
+   "Demi Lich Skullcap",
+   "Necromancer Skullcap",
    "Occultist Skullcap",
    "Revenant Skullcap",
-   "Sorcerer Skullcap",
-   "Yellow Whip"
+   "Sorcerer Skullcap"
   ],
   "categories": [
-   "Necromancer Quests",
-   "West Cabilis"
+   "Cabilis",
+   "Necromancer Quests"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -26078,7 +26229,12 @@
   "questGiver": "Zok Zribb",
   "minLevel": 1,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Phosphorous Powder",
+    "qty": 1
+   }
+  ],
   "rewards": [],
   "categories": [
    "All Classes Quests",
@@ -27822,10 +27978,6 @@
     "qty": 1
    },
    {
-    "name": "Summoned: Firefly Globe",
-    "qty": 1
-   },
-   {
     "name": "Sweetened Mudroot",
     "qty": 1
    },
@@ -28959,7 +29111,7 @@
   ],
   "categories": [
    "All Classes Quests",
-   "The Rathe Mountains"
+   "Rathe Mountains"
   ],
   "relatedZones": [
    "The Rathe Mountains"
@@ -29219,7 +29371,7 @@
    "Temple of Droga",
    "Warsliks Woods"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -31631,11 +31783,19 @@
   "url": "https://eqlwiki.com/Sebilis_and_Veeshan%27s_Peak_Key_Quest",
   "startZone": "Trakanon's Teeth",
   "questGiver": "Emperor Ganak",
-  "minLevel": 1,
+  "minLevel": 25,
   "classes": "All",
   "items": [
    {
-    "name": "Medallion of the Jarsath",
+    "name": "Blackened Crystal Heart",
+    "qty": 1
+   },
+   {
+    "name": "Defiled Key to the Peak",
+    "qty": 1
+   },
+   {
+    "name": "Head of Troveg",
     "qty": 1
    },
    {
@@ -31643,15 +31803,11 @@
     "qty": 1
    },
    {
-    "name": "Medallion of the Kylong",
-    "qty": 1
-   },
-   {
     "name": "Medallion of the Nathsar",
     "qty": 1
    },
    {
-    "name": "Medallion of the Obulus",
+    "name": "Runic Golem Core",
     "qty": 1
    },
    {
@@ -31664,7 +31820,7 @@
    }
   ],
   "rewards": [
-   "Key of Veeshan",
+   "Defiled Key to the Peak",
    "Trakanon Idol",
    "Trakanon's Tooth"
   ],
@@ -31673,17 +31829,10 @@
    "Trakanon's Teeth"
   ],
   "relatedZones": [
-   "Burning Woods",
-   "Chardok",
-   "Dreadlands",
-   "Firiona Vie",
-   "Kaesora",
    "Karnor's Castle",
-   "Lake of Ill Omen",
    "Old Sebilis",
-   "Swamp of No Hope",
-   "Timorous Deep",
-   "Warsliks Woods"
+   "Tomar's Terrorfields",
+   "Trakanon's Teeth"
   ],
   "era": "Kunark",
   "repeatable": false
@@ -32892,6 +33041,10 @@
     "qty": 1
    },
    {
+    "name": "Chipped Onyx Sapphire",
+    "qty": 1
+   },
+   {
     "name": "Crushed Flame Emerald",
     "qty": 1
    },
@@ -33218,10 +33371,6 @@
     "qty": 1
    },
    {
-    "name": "A Mandible",
-    "qty": 1
-   },
-   {
     "name": "Dai Nozok skull canopic",
     "qty": 1
    },
@@ -33289,10 +33438,12 @@
   "rewards": [
    "Iron Cudgel of the Channeler",
    "Iron Cudgel of the Clairvoyant",
+   "Iron Cudgel of the Hierophant",
    "Iron Cudgel of the Mystic",
    "Iron Cudgel of the Petitioner",
    "Iron Cudgel of the Prophet",
-   "Iron Cudgel of the Seer"
+   "Iron Cudgel of the Seer",
+   "SkyIron Cudgel of the Arisen"
   ],
   "categories": [
    "East Cabilis",
@@ -33312,6 +33463,10 @@
   "items": [
    {
     "name": "Black Marble",
+    "qty": 1
+   },
+   {
+    "name": "Chipped Onyx Sapphire",
     "qty": 1
    },
    {
@@ -33647,6 +33802,10 @@
   "items": [
    {
     "name": "Black Marble",
+    "qty": 1
+   },
+   {
+    "name": "Chipped Onyx Sapphire",
     "qty": 1
    },
    {
@@ -34525,7 +34684,12 @@
   "questGiver": "Nikko Canti",
   "minLevel": 0,
   "classes": "ALL",
-  "items": [],
+  "items": [
+   {
+    "name": "Defiled Fish Scales",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Alchemical Solution"
   ],
@@ -34844,7 +35008,7 @@
    "Howling Stones",
    "Old Sebilis"
   ],
-  "era": "Chardok Revamp",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -35091,6 +35255,31 @@
    "Eastern Wastes"
   ],
   "era": "Velious",
+  "repeatable": false
+ },
+ {
+  "name": "Summoner Arte Quest",
+  "url": "https://eqlwiki.com/Summoner_Arte_Quest",
+  "startZone": "Cabilis",
+  "questGiver": "Treatise on the Summoner Arte",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [
+   "Artes"
+  ],
+  "categories": [
+   "Cabilis"
+  ],
+  "relatedZones": [
+   "Burning Woods",
+   "Kaesora",
+   "Karnor's Castle",
+   "Lake of Ill Omen",
+   "Temple of Droga",
+   "The Ruins of Sebilis"
+  ],
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -37684,7 +37873,7 @@
   "name": "The Penance",
   "url": "https://eqlwiki.com/The_Penance",
   "startZone": "Cabilis",
-  "questGiver": "Crusader Zixo",
+  "questGiver": "Master Niska (Monk), Nihilist Zeegarn (Necromancer), Squire Gristle (Shadow Knight), Hierophant Zand (Shaman), Crusader Zixo (Warrior)",
   "minLevel": 1,
   "classes": "Monk, Necromancer, Shaman, Shadowknight, Warrior",
   "items": [
@@ -37694,14 +37883,21 @@
    }
   ],
   "rewards": [
+   "Cabilis",
    "Drape of the Brood",
+   "Flask of Bloodwater",
+   "Grotesque Mortar and Pestle",
+   "Hammer of Exoneration",
    "Iron Cudgel of the Petitioner",
    "Partisan's Pike",
    "Pawn's Khukri",
-   "Shackle of Dust"
+   "Penance Bag",
+   "Ragged Book",
+   "Shackle of Dust",
+   "a mortician"
   ],
   "categories": [
-   "East Cabilis"
+   "Cabilis"
   ],
   "relatedZones": [],
   "era": "Kunark",
@@ -38531,6 +38727,22 @@
     "qty": 4
    },
    {
+    "name": "Burning Soul of the Pestilent",
+    "qty": 1
+   },
+   {
+    "name": "Burning Soul of the Pious",
+    "qty": 1
+   },
+   {
+    "name": "Burning Soul of the Virtuous",
+    "qty": 1
+   },
+   {
+    "name": "Dark Reaver",
+    "qty": 1
+   },
+   {
     "name": "Fire Beetle Eye",
     "qty": 4
    },
@@ -38545,6 +38757,10 @@
    {
     "name": "Spiderling Silk",
     "qty": 4
+   },
+   {
+    "name": "Torrid Corruptor",
+    "qty": 1
    }
   ],
   "rewards": [
@@ -39767,6 +39983,10 @@
     "qty": 1
    },
    {
+    "name": "Giant Bat Fur",
+    "qty": 1
+   },
+   {
     "name": "Spider Venom Sac",
     "qty": 1
    },
@@ -39828,6 +40048,31 @@
   ],
   "relatedZones": [
    "Qeynos"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
+  "name": "Triumvirate Arte Quest",
+  "url": "https://eqlwiki.com/Triumvirate_Arte_Quest",
+  "startZone": "Cabilis",
+  "questGiver": "Treatise on the Triumvirate Arte",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [
+   "Artes"
+  ],
+  "categories": [
+   "Cabilis"
+  ],
+  "relatedZones": [
+   "Field of Bone",
+   "Karnor's Castle",
+   "Temple of Droga",
+   "The City of Mist",
+   "The Crypt of Dalnir",
+   "The Ruins of Sebilis"
   ],
   "era": "Classic",
   "repeatable": false
@@ -40813,6 +41058,31 @@
   "repeatable": false
  },
  {
+  "name": "Unyielding Arte Quest",
+  "url": "https://eqlwiki.com/Unyielding_Arte_Quest",
+  "startZone": "Cabilis",
+  "questGiver": "Treatise on the Unyielding Arte",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [
+   "Artes"
+  ],
+  "categories": [
+   "Cabilis"
+  ],
+  "relatedZones": [
+   "Howling Stones",
+   "Karnor's Castle",
+   "Temple of Droga",
+   "The City of Mist",
+   "The Ruins of Sebilis",
+   "The Warsliks Woods"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Urako's Big Mistake",
   "url": "https://eqlwiki.com/Urako%27s_Big_Mistake",
   "startZone": "Grobb",
@@ -41101,7 +41371,7 @@
   "relatedZones": [
    "Crypt of Dalnir"
   ],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -42828,7 +43098,7 @@
    "Wizard Quests"
   ],
   "relatedZones": [],
-  "era": "Epics",
+  "era": "Kunark",
   "repeatable": false
  },
  {

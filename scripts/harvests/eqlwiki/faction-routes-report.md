@@ -5,19 +5,19 @@ nothing. **One engine reads `FactionRoutes.json`**: DRA-728 D2's cold-start arm 
 
 ## Coverage
 
-- Routes shipped: **54** (5 from the table only, 48 from a quest page only, 1 where both agree)
-- Faction amounts shipped: **183** (46 of them NEGATIVE — the costs are kept)
-- Quests refused: **586**
+- Routes shipped: **58** (5 from the table only, 52 from a quest page only, 1 where both agree)
+- Faction amounts shipped: **191** (46 of them NEGATIVE — the costs are kept)
+- Quests refused: **582**
 
 | Why refused | Quests |
 |---|---:|
-| direction-only facblock (no amount) | 478 |
-| several turn-in items, one faction block | 37 |
-| no turn-in item in the catalog | 35 |
-| several different faction blocks on one page | 33 |
+| direction-only facblock (no amount) | 474 |
+| several turn-in items, one faction block | 39 |
+| several different faction blocks on one page | 35 |
+| no turn-in item in the catalog | 31 |
 | the sources disagree | 3 |
 
-Facblock lines carrying an EDITOR's number beside a direction ("got better. (+5)"), refused as direction-only: **264**.
+Facblock lines carrying an EDITOR's number beside a direction ("got better. (+5)"), refused as direction-only: **278**.
 
 ## The survey floor — race-unlock factions with a numeric route
 
@@ -39,7 +39,7 @@ it this slice STOPS and escalates to Planner (DRA-728 plan §6 S1). The list is 
 | Dreadguard Inner | routed | Book of Turmoil Quest, Bottle of Red Wine |
 | Dreadguard Outer | routed | Book of Turmoil Quest, Bottle of Red Wine |
 | Eldritch Collective | routed | The Telescope |
-| Emerald Warriors | direction-only | Beguile Plants Quest, Brain Bite (Good), Cannibalize II (Good), Captain Nealith's Brother, Crude Stein Quest, Dragon Scales Quest, Drolvarg Teeth, Druid Epic Quest, Emerald Warriors' Items, Guard of Ik Quest, Guild Summons - Emerald Warriors, Handy Shillelagh, Hogcaller's Inn, Illegible Scrolls (Felwithe), Illusion: Iksar Quest, Kilij's Plans, Muffin Quests, Orc Runner (Felwithe), Orc Runner (Kelethin), Orc Vest, Rare Coins, Red Wine to Lady Shae, Shark Meat Quest, Slave Keys, Tergon's Spellbook Quest, The Bread Shipment (Kelethin) |
+| Emerald Warriors | direction-only | Beguile Plants Quest, Brain Bite (Good), Cannibalize II (Good), Captain Nealith's Brother, Crude Stein Quest, Dragon Scales Quest, Druid Epic Quest, Emerald Warriors' Items, Guard of Ik Quest, Guild Summons - Emerald Warriors, Handy Shillelagh, Hogcaller's Inn, Illegible Scrolls (Felwithe), Illusion: Iksar Quest, Kilij's Plans, Muffin Quests, Orc Runner (Felwithe), Orc Runner (Kelethin), Orc Vest, Rare Coins, Red Wine to Lady Shae, Shark Meat Quest, Slave Keys, Tergon's Spellbook Quest, The Bread Shipment (Kelethin) |
 | Freeport Militia | routed | Cutthroat Rings, Exotic Drinks, Orc Scalp Collecting, The Frikniller Family |
 | Gem Choppers | routed | The Telescope |
 | Grobb Merchants | routed | A Job for Nanrum |
@@ -66,12 +66,12 @@ it this slice STOPS and escalates to Planner (DRA-728 plan §6 S1). The list is 
 | Protectors of Gukta | none | — |
 | Rogues of the White Rose | routed | Cindl's Polar Bear Collection, Cindl's Wristband Collection, Mammoth Calf Hides, McMannus Revenge |
 | Soldiers of Tunare | routed | Bracers of Erollisi Quest, Muffin for Pandos |
-| Storm Guard | direction-only | Aviak Chicks, Beguile Plants Quest, Brain Bite (Good), Cannibalize II (Good), Captain Nealith's Brother, Cleaner Clockwork, Crushbone Belts, Crushbone Shoulderpads Quest, Dragon Scales Quest, Drolvarg Teeth, Eye of Stormhammer, Fresh Baked Muffins (Kaladim), Gretta's Baking Supplies Quest, Guard of Ik Quest, Guild Summons - Stormguard, Handy Shillelagh, Illegible Scrolls (Felwithe), Illusion: Iksar Quest, Knight Card Quest, Muffin Quests, Ogre Heads, Orc Runner (Felwithe), Orc Runner (Kelethin), Parrying Pick Quest, Rare Coins, Rat Pelts, Runnyeye Warbeads (Kaladim Warrior), Scarab Armor Quests, Slave Keys, Tergon's Spellbook Quest, The Bread Shipment (Kaladim), The Mudtoes, Trueshot Longbow Quest, Trumpy Irontoe, Tumpy Tonics |
+| Storm Guard | direction-only | Aviak Chicks, Beguile Plants Quest, Brain Bite (Good), Cannibalize II (Good), Captain Nealith's Brother, Cleaner Clockwork, Crushbone Belts, Crushbone Shoulderpads Quest, Dragon Scales Quest, Eye of Stormhammer, Fresh Baked Muffins (Kaladim), Gretta's Baking Supplies Quest, Guard of Ik Quest, Guild Summons - Stormguard, Handy Shillelagh, Illegible Scrolls (Felwithe), Illusion: Iksar Quest, Knight Card Quest, Muffin Quests, Ogre Heads, Orc Runner (Felwithe), Orc Runner (Kelethin), Parrying Pick Quest, Rare Coins, Rat Pelts, Runnyeye Warbeads (Kaladim Warrior), Scarab Armor Quests, Slave Keys, Tergon's Spellbook Quest, The Bread Shipment (Kaladim), The Mudtoes, Trueshot Longbow Quest, Trumpy Irontoe, Tumpy Tonics |
 | Wolves of the North | routed | Cindl's Polar Bear Collection, Cindl's Wristband Collection, McMannus Revenge |
 
 ## Distinct-count telltale (trap 73)
 
-**13 distinct amounts across 183 shipped faction amounts.**
+**15 distinct amounts across 191 shipped faction amounts.**
 Faction amounts are NOT a per-row fact the way a level band is — +5 is the game's
 ordinary hand-in step, so most rows agreeing on it is the expected shape. The guard
 is that more than one value appears and that the named fixtures (Bottle of Red Wine,
@@ -89,9 +89,11 @@ Bandit Sashes' -20, Clurg's Revenge's -15) read back exactly (`FactionRoutesTest
 | +5 | 99 |
 | +7 | 3 |
 | +8 | 1 |
-| +10 | 15 |
+| +10 | 16 |
 | +15 | 8 |
-| +20 | 9 |
+| +20 | 11 |
+| +25 | 4 |
+| +100 | 1 |
 
 ## Conflicts — refused, both readings shown, never averaged
 
@@ -119,7 +121,7 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Aenia and Behroe | page | direction-only facblock (no amount) |
 | Aid the Dar Brood | page | direction-only facblock (no amount) |
 | Air Tight Box Quest | page | no turn-in item in the catalog |
-| Alchemical Solution | page | no turn-in item in the catalog |
+| Alchemical Solution | page | several turn-in items, one faction block |
 | Armor of Ro Quests | page | direction-only facblock (no amount) |
 | Assist the Great Xelha | page | several different faction blocks on one page |
 | Aviak Chicks | page | direction-only facblock (no amount) |
@@ -200,7 +202,7 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Crest of the Sifaye Quest | page | direction-only facblock (no amount) |
 | Crest of the Wood Nymphs Quest | page | several turn-in items, one faction block |
 | Crude Stein Quest | page | direction-only facblock (no amount) |
-| Crusader's Tests | page | direction-only facblock (no amount) |
+| Crusader's Tests | page | several turn-in items, one faction block |
 | Crush the Undead | page | direction-only facblock (no amount) |
 | Crushbone Belts | page | direction-only facblock (no amount) |
 | Crushbone Shoulderpads Quest | page | direction-only facblock (no amount) |
@@ -241,7 +243,6 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Evil Research | page | direction-only facblock (no amount) |
 | Exotic Drinks | page | several different faction blocks on one page |
 | Experienced Courier | page | direction-only facblock (no amount) |
-| Explorer Survival Knives | page | direction-only facblock (no amount) |
 | Eye of Stormhammer | page | several different faction blocks on one page |
 | Fabian's Strings | page | several different faction blocks on one page |
 | Fang Tooth (quest) | page | no turn-in item in the catalog |
@@ -381,8 +382,6 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Helms of Giant Warriors | page | direction-only facblock (no amount) |
 | Help Hergor Get Fatter | page | direction-only facblock (no amount) |
 | Heretic Battle | page | direction-only facblock (no amount) |
-| Heretic Toy | page | no turn-in item in the catalog |
-| Heretic's Toy | page | no turn-in item in the catalog |
 | Hero Bracers Quest | page | several different faction blocks on one page |
 | High Guard Battlestaff | page | direction-only facblock (no amount) |
 | Hogcaller's Inn | page | several turn-in items, one faction block |
@@ -531,7 +530,7 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Respecialization | page | direction-only facblock (no amount) |
 | Ridossan's Spirit | page | direction-only facblock (no amount) |
 | Rod of Insidious Glamour Quest | page | several turn-in items, one faction block |
-| Rogue Epic Quest | page | direction-only facblock (no amount) |
+| Rogue Epic Quest | page | several different faction blocks on one page |
 | Rogue Errands | page | several different faction blocks on one page |
 | Rogue Redemption | page | direction-only facblock (no amount) |
 | Rogue Thurgadin Armor Quests | page | direction-only facblock (no amount) |
@@ -572,7 +571,6 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | Soil of Underfoot | page | direction-only facblock (no amount) |
 | Soil of Underfoot Quest | page | direction-only facblock (no amount) |
 | Solusek's Flower | page | no turn-in item in the catalog |
-| Something Fishy | page | no turn-in item in the catalog |
 | Sparring Armor | page | direction-only facblock (no amount) |
 | Spider Legs Quest | page | direction-only facblock (no amount) |
 | Spirit Aid | page | several turn-in items, one faction block |
@@ -623,7 +621,7 @@ The catalog's spelling ships (it is what `QuestMatcher` and the bags use).
 | The Lottery Ticket | page | direction-only facblock (no amount) |
 | The Mighty Snowfang Hero | page | direction-only facblock (no amount) |
 | The Mudtoes | page | direction-only facblock (no amount) |
-| The Mystic Cloak | page | direction-only facblock (no amount) |
+| The Mystic Cloak | page | several different faction blocks on one page |
 | The Nitrates and the Assassin | page | several different faction blocks on one page |
 | The Package | page | direction-only facblock (no amount) |
 | The Painting | page | no turn-in item in the catalog |

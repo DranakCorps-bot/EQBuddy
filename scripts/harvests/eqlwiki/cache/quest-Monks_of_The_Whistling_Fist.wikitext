@@ -1,7 +1,5 @@
-
-__NOTOC__
-[[File:npc_brother_qwinn.jpg|frame|Brother Qwinn]]
-[[File:npc_brother_zephyl.jpg|frame|Brother Zephyl]]
+[[File:npc_brother_qwinn.jpg|thumb|Brother Qwinn]]
+[[File:npc_brother_zephyl.jpg|thumb|Brother Zephyl]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Southern Karana]]

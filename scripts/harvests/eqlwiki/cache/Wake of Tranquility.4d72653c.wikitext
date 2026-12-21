@@ -34,8 +34,8 @@ Affects creatures up to level 60. This spell affects a maximum of 10 Targets per
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* This spell is obtained via a quest - [[Enchanter Spells (Good)]] or [[Enchanter Spells (Evil)]].
-* Kunark Level 50+ Mob Drop
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

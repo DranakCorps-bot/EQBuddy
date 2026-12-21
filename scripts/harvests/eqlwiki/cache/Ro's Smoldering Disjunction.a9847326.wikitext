@@ -1,0 +1,42 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Ro's Smoldering Disjunction
+| spellicon = 51
+| description = Surrounds your target in dancing flames for 10 Min, causing 150 damage initially as well as lowering their fire resistance and armor class.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Druid]] - Level 56
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 150 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Decrease ATK by 57 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Decrease AC by 21 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 4 | Decrease Fire Resist by 64 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 250
+| range = 200
+| casting_time = 4.50
+| fizzle_time =
+| recast_time = 6.00
+| duration = 10 Min
+| target_type = Single
+| spell_type = Detrimental
+| resist = Fire
+
+| msg_cast_on_you = You are surrounded by an outline of cold flame.
+| msg_cast_on_other =  is surrounded by an outline of cold flame.
+| msg_wears_off = The flames die away.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

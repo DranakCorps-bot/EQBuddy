@@ -30,7 +30,7 @@
 | skill = Percussion
 | mana = 0
 | range = 250
-| casting_time = 0.00
+| casting_time = 3.00
 | fizzle_time = 0.00
 | recast_time = 0.00
 | duration = 3 ticks

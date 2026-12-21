@@ -21,7 +21,7 @@ Note: Must have a Fire Beetle Eye equipped, in your inventory, or in your bags w
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 250
+| mana = 157
 | range = 200
 | casting_time = 3.00
 | fizzle_time = 2.50

@@ -2,7 +2,7 @@
   "source": "https://eqlwiki.com/wiki/Alternate_Advancement",
   "harvested": "2026-08-06",
   "note": "eqlwiki keeps all AAs on this single page; there are no per-AA pages. Per-rank values are embedded in effect_text as slash-separated numbers (e.g. 20/40/60%); '?' = value unknown on the wiki.",
-  "count": 145,
+  "count": 158,
   "abilities": [
     {
       "name": "Adamant Will",
@@ -63,45 +63,45 @@
       "name": "Circular Breathing",
       "category": "General",
       "class": null,
-      "max_rank": 4,
-      "ranks_raw": "4",
-      "cost_per_rank_raw": "2/3/4/5",
+      "max_rank": 8,
+      "ranks_raw": "8",
+      "cost_per_rank_raw": "2/3/4/5/6<br><small>Ranks 1–5</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases your endurance regeneration by 1/2/3/4 point(s). Requirements: Level 1."
+      "effect_text": "Ranks 1–4<br>This passive ability increases your endurance regeneration by 1/2/3/4 point(s). Requirements: Level 1."
     },
     {
       "name": "Combat Agility",
       "category": "General",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "2/4/6",
+      "max_rank": 8,
+      "ranks_raw": "8",
+      "cost_per_rank_raw": "2/4/6/8/10/12<br><small>Ranks 1–6</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases your melee avoidance by 2/5/10%. Melee avoidance is the component of armor class that allows you to avoid incoming attacks and is derived from agility, item avoidance, and your defense skill. Requirements: Level 1."
+      "effect_text": "Ranks 1–3<br>This passive ability increases your melee avoidance by 2/5/10%. Melee avoidance is the component of armor class that allows you to avoid incoming attacks and is derived from agility, item avoidance, and your defense skill. Requirements: Level 1."
     },
     {
       "name": "Combat Fury",
       "category": "General",
       "class": null,
-      "max_rank": 4,
-      "ranks_raw": "4",
-      "cost_per_rank_raw": "1/2/3/4",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "1/2/3/4/6<br><small>Ranks 1–5</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases your chance of performing a critical melee hit with all skills by 1/2/3/5%. Requirements: Level 1."
+      "effect_text": "Ranks 1–4<br>This passive ability increases your chance of performing a critical melee hit with all skills by 1/2/3/5%. Requirements: Level 1."
     },
     {
       "name": "Combat Stability",
       "category": "General",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "2/4/6",
+      "max_rank": 8,
+      "ranks_raw": "8",
+      "cost_per_rank_raw": "2/4/6/8/10/12/14/16",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases the armor class soft cap of your class by 2/5/10%. The armor class soft cap is the amount of armor class that functions at 100% effectiveness. Armor class gains in excess of this cap are reduced in effectiveness by a percentage based on your class and level. Requirements: Level 1."
+      "effect_text": "Ranks 1–3<br>This passive ability increases the armor class soft cap of your class by 2/5/10%. The armor class soft cap is the amount of armor class that functions at 100% effectiveness. Armor class gains in excess of this cap are reduced in effectiveness by a percentage based on your class and level. Requirements: Level 1."
     },
     {
       "name": "Crafting Mastery",
@@ -113,6 +113,17 @@
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
       "effect_text": "Training with the sages and merchants of Norrath gives adventurers the chance to hone their crafting skills. This passive ability allows you to raise 1/2/3/4/5/6 additional standard tradeskill (Baking, Blacksmithing, Brewing, Fletching, Jewelcraft, Pottery, or Tailoring) from its initial Specialization cap of 200 up to 300. Requirements: Level 1."
+    },
+    {
+      "name": "Energetic Attunement",
+      "category": "General",
+      "class": null,
+      "max_rank": 10,
+      "ranks_raw": "10",
+      "cost_per_rank_raw": "5/?/?/?/?/?/?/?/?/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?/?/?/?/?/?/?/?/?.",
+      "effect_text": "This passive ability increases the maximum that your health regeneration can be increased with items by 2 point. Requirements: Level 51/?/?/?/?/?/?/?/?/?."
     },
     {
       "name": "Fear Resistance",
@@ -129,12 +140,12 @@
       "name": "First Aid",
       "category": "General",
       "class": null,
-      "max_rank": 6,
-      "ranks_raw": "6",
-      "cost_per_rank_raw": "1/1/1/3/6/9",
+      "max_rank": 8,
+      "ranks_raw": "8",
+      "cost_per_rank_raw": "1/1/1/3/6/9/12/?",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases the maximum health you can bind wound to 80/90/100/100/100/100% and increases the amount of healing provided by a single bandage by 0/0/0/10/25/50%. Requirements: Level 1."
+      "effect_text": "This passive ability increases the maximum health you can bind wound to 80/90/100/100/100/100/?/?% and increases the amount of healing provided by a single bandage by 0/0/0/10/25/50/?/?%. Requirements: Level 1."
     },
     {
       "name": "Fletching Mastery",
@@ -184,12 +195,12 @@
       "name": "Innate Eminence",
       "category": "General",
       "class": null,
-      "max_rank": 5,
-      "ranks_raw": "5",
-      "cost_per_rank_raw": "3/3/3/3/3",
+      "max_rank": 15,
+      "ranks_raw": "15",
+      "cost_per_rank_raw": "3/3/3/3/3/3/3<br><small>Ranks 1–7</small>",
       "level_requirement": 1,
-      "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases your strength, stamina, agility, dexterity, wisdom, intelligence, and charisma by 2/4/6/8/10 points. Requirements: Level 1."
+      "requirements_raw": "Requirements: Level 1.<br>Rank 7<br>Requires level 51 and increases each of the seven attributes by 14 points.",
+      "effect_text": "Ranks 1–5<br>This passive ability increases your strength, stamina, agility, dexterity, wisdom, intelligence, and charisma by 2/4/6/8/10 points. Requirements: Level 1.<br>Rank 7<br>Requires level 51 and increases each of the seven attributes by 14 points."
     },
     {
       "name": "Innate Lung Capacity",
@@ -228,12 +239,12 @@
       "name": "Innate Spell Resistance",
       "category": "General",
       "class": null,
-      "max_rank": 5,
-      "ranks_raw": "5",
-      "cost_per_rank_raw": "2/2/2/2/2",
+      "max_rank": 15,
+      "ranks_raw": "15",
+      "cost_per_rank_raw": "2/2/2/2/2/2<br><small>Ranks 1–6</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability improves your cold, disease, fire, magic, and poison resistances by 2/4/6/8/10 points. Requirements: Level 1."
+      "effect_text": "Ranks 1–5<br>This passive ability improves your cold, disease, fire, magic, and poison resistances by 2/4/6/8/10 points. Requirements: Level 1."
     },
     {
       "name": "Jewel Craft Mastery",
@@ -250,12 +261,12 @@
       "name": "Natural Durability",
       "category": "General",
       "class": null,
-      "max_rank": 4,
-      "ranks_raw": "4",
-      "cost_per_rank_raw": "2/4/6/2",
+      "max_rank": 7,
+      "ranks_raw": "7",
+      "cost_per_rank_raw": "2/4/6/2/4/6/8",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases your maximum base health (derived from your stamina) by 2/5/10/12%. Requirements: Level 1."
+      "effect_text": "Ranks 1–4<br>This passive ability increases your maximum base health (derived from your stamina) by 2/5/10/12%. Requirements: Level 1."
     },
     {
       "name": "Origin",
@@ -291,6 +302,17 @@
       "effect_text": "This passive ability extends the duration of your beneficial illusion spells to 16.6 hours and allows them to persist when zoning. Requirements: Level 1."
     },
     {
+      "name": "Planar Power",
+      "category": "General",
+      "class": null,
+      "max_rank": 5,
+      "ranks_raw": "5",
+      "cost_per_rank_raw": "2/2/2/2/2",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?/?/?/?.",
+      "effect_text": "This passive ability increases the maximum that your strength, stamina, agility, dexterity, wisdom, intelligence, and charisma can be raised to by 5/10/15/20/? points. Requirements: Level 51/?/?/?/?."
+    },
+    {
       "name": "Pottery Mastery",
       "category": "General",
       "class": null,
@@ -310,7 +332,7 @@
       "cost_per_rank_raw": "5",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "Ability Activation ID: 4 - Refresh Time: 0:10:00 - Ability Timer(s): 98. This ability, when activated, will cast all currently memorized beneficial spells on all valid group and raid targets in range, for full mana and reagent cost. NOTE: This ability will continue casting spells even if you have no mana left. Requirements: Level 1."
+      "effect_text": "Ability Activation ID: 4 - Refresh Time: 0:10:00 - Ability Timer(s): 98. This ability, when activated, will cast all currently memorized beneficial spells on all valid group and raid targets in range, for full mana and reagent cost. NOTE: This ability will continue casting spells even if you have no mana left. It cannot be used in combat. It turns off any invocation and restores it after. It does not cast lull or pacify spells. Its timer resets on death. Requirements: Level 1."
     },
     {
       "name": "Steadfast Will",
@@ -371,23 +393,23 @@
       "name": "Ambidexterity",
       "category": "Archetype",
       "class": null,
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "9",
+      "max_rank": 2,
+      "ranks_raw": "2",
+      "cost_per_rank_raw": "9/12",
       "level_requirement": 1,
-      "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases your chance to successfully dual wield by 32%. Requirements: Level 1."
+      "requirements_raw": "Requirements: Level 1/51.",
+      "effect_text": "This passive ability increases your chance to successfully dual wield by 32%.<br>Rank 2: Allows your offhand weapon to utilize 20% of its minimum damage bonus.<br>Requirements: Level 1/51."
     },
     {
       "name": "Burst of Power",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "3/6/9",
+      "max_rank": 12,
+      "ranks_raw": "12",
+      "cost_per_rank_raw": "3/6/9/11/13<br><small>Ranks 1–5</small>",
       "level_requirement": 46,
       "requirements_raw": "Requirements: Level 46.",
-      "effect_text": "This passive ability increases your flurry chance (up to two extra attacks after a primary slot triple attack) by 7/11/15%. Requirements: Level 46."
+      "effect_text": "Ranks 1–3<br>This passive ability increases your flurry chance (up to two extra attacks after a primary slot triple attack) by 7/11/15%. Requirements: Level 46."
     },
     {
       "name": "Companion's Discipline",
@@ -404,9 +426,9 @@
       "name": "Critical Affliction",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "3/6/9",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "3/6/9/12/15/18",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
       "effect_text": "This passive ability increases the chance your damage over time spells will deal critical damage at each 6 second interval they are active by 3/6/9%. Requirements: Level 1."
@@ -437,12 +459,23 @@
       "name": "Double Riposte",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "3/6/9",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "3/6/9/3/?/?",
       "level_requirement": 15,
       "requirements_raw": "Requirements: Level 15.",
-      "effect_text": "This passive ability grants you a 5%/10%/15% chance to perform a double riposte. Requirements: Level 15."
+      "effect_text": "This passive ability grants you a 5%/10%/15%/?/?/? chance to perform a double riposte. Requirements: Level 15."
+    },
+    {
+      "name": "Entrap",
+      "category": "Archetype",
+      "class": null,
+      "max_rank": 1,
+      "ranks_raw": "1",
+      "cost_per_rank_raw": "",
+      "level_requirement": null,
+      "requirements_raw": null,
+      "effect_text": "Ability Timer(s): 4."
     },
     {
       "name": "Exodus",
@@ -453,62 +486,62 @@
       "cost_per_rank_raw": "6",
       "level_requirement": 10,
       "requirements_raw": "Requirements: Level 10.",
-      "effect_text": "Ability Activation ID: 43 - Refresh Time: 1:12:00 - Ability Timer(s): 3. This ability, when activated, teleports all group members within a 100 foot radius to a relatively safe location in your current zone with a 0.1 second cast time. Requirements: Level 10."
+      "effect_text": "Ability Activation ID: 43 - Refresh Time: 1:12:00 - Ability Timer(s): 106. This ability, when activated, teleports all group members within a 100 foot radius to a relatively safe location in your current zone with a 0.1 second cast time. Requirements: Level 10."
     },
     {
       "name": "Finishing Blow",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "2/4/6",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "2/4/6/8<br><small>Ranks 1–4</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability grants your critical melee attacks a 100% chance to deal 100/200/300% damage to level 50/53/55 and lower NPC targets with 10/12/15% or less health. Requirements: Level 1."
+      "effect_text": "Ranks 1–3<br>This passive ability grants your critical melee attacks a 100% chance to deal 100/200/300% damage to level 50/53/55 and lower NPC targets with 10/12/15% or less health. Requirements: Level 1."
     },
     {
       "name": "Fury of Magic",
       "category": "Archetype",
       "class": null,
-      "max_rank": 4,
-      "ranks_raw": "4",
-      "cost_per_rank_raw": "1/2/3/4",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "1/2/3/4/6<br><small>Ranks 1–5</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/7/10%. Requirements: Level 1."
+      "effect_text": "Ranks 1–4<br>This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/7/10%. Requirements: Level 1."
     },
     {
       "name": "Healing Adept",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "2/4/6",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "2/4/6/8<br><small>Ranks 1–4</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%. Requirements: Level 1."
+      "effect_text": "Ranks 1–3<br>This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%. Requirements: Level 1."
     },
     {
       "name": "Healing Boon",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "3/6/9",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "3/6/9/12/?/?",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability increased chance that your heal-over-time spells will exceptionally heal their target by 3/6/10%. An exceptional heal does double healing value of the spell for that 6 second interval. Requirements: Level 1."
+      "effect_text": "This passive ability increased chance that your heal-over-time spells will exceptionally heal their target by 3/6/10/?/?/?%. An exceptional heal does double healing value of the spell for that 6 second interval. Requirements: Level 1."
     },
     {
       "name": "Healing Gift",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "2/4/6",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "2/4/6/8<br><small>Ranks 1–4</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 1."
+      "effect_text": "Ranks 1–3<br>This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 1."
     },
     {
       "name": "Improved Bash",
@@ -530,7 +563,18 @@
       "cost_per_rank_raw": "5",
       "level_requirement": 40,
       "requirements_raw": "Requirements: Level 40.<br>",
-      "effect_text": "Ability Activation ID: 80 - Refresh Time: 0:00:07 - Ability Timer(s): 2. This ability, when activated, grants you standard invisibility for up to 20 minutes. Requirements: Level 40.<br>"
+      "effect_text": "Ability Activation ID: 80 - Refresh Time: 0:00:07 - Ability Timer(s): 103. This ability, when activated, grants you standard invisibility for up to 20 minutes. Requirements: Level 40.<br>"
+    },
+    {
+      "name": "Innate Enlightenment",
+      "category": "Archetype",
+      "class": null,
+      "max_rank": 5,
+      "ranks_raw": "5",
+      "cost_per_rank_raw": "5/?/?/?/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?/?/?/?.",
+      "effect_text": "Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect. This passive ability increases the maximum that your wisdom and intelligence can be raised to by 10 points. Requirements: Level 51/?/?/?/?."
     },
     {
       "name": "Innate Invis to Undead",
@@ -580,31 +624,31 @@
       "name": "Mastery of the Past",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "2/4/6",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "2/4/6/8/?/?",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability makes it impossible for you to fizzle level 20/40/52 or lower spells. Requirements: Level 1."
+      "effect_text": "This passive ability makes it impossible for you to fizzle level 20/40/52/?/?/? or lower spells. Requirements: Level 1."
     },
     {
       "name": "Mend Companion",
       "category": "Archetype",
       "class": null,
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "5",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "5/6/7/8",
       "level_requirement": 39,
       "requirements_raw": "Requirements: Level 39.",
-      "effect_text": "Ability Activation ID: 58 - Refresh Time: 0:10:00 - Ability Timer(s): 2. Mend Companion I, when activated, instantly heals your pet for 5000 health. Requirements: Level 39."
+      "effect_text": "Ability Activation ID: 58 - Refresh Time: 0:10:00 - Ability Timer(s): 104. Mend Companion I, when activated, instantly heals your pet for 5000 health. Requirements: Level 39."
     },
     {
       "name": "Mental Clarity",
       "category": "Archetype",
       "class": null,
-      "max_rank": 4,
-      "ranks_raw": "4",
-      "cost_per_rank_raw": "2/3/4/5",
+      "max_rank": 8,
+      "ranks_raw": "8",
+      "cost_per_rank_raw": "2/3/4/5/6/?/?/?",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
       "effect_text": "This passive ability increases your mana regeneration by 1 points per rank. Requirements: Level 1."
@@ -662,29 +706,40 @@
       "cost_per_rank_raw": "0",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1",
-      "effect_text": "This toggleable ability causes your auto attacks to prefer your ranged weapons, even in melee range. Additionally allows for double and triple attacks from ranged attacks regardless of toggle state. Requirements: Level 1"
+      "effect_text": "This toggleable ability causes your auto attacks to prefer your ranged weapons, even in melee range. Additionally allows for double and triple attacks from ranged attacks regardless of toggle state. Rangers, Rogues, Monks and Berserkers get it automatically. Requirements: Level 1"
     },
     {
       "name": "Quick Damage",
       "category": "Archetype",
       "class": null,
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "3/6/9",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "3/6/9/12",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "This passive ability reduces the base cast time of direct damage spells that have an initial cast time of 3 seconds or more by 2/5/10%. Requirements: Level 1."
+      "effect_text": "This passive ability reduces the base cast time of direct damage spells that have an initial cast time of 3 seconds or more by 2/5/10/?%. Requirements: Level 1."
+    },
+    {
+      "name": "Radiant Cure",
+      "category": "Archetype",
+      "class": null,
+      "max_rank": 3,
+      "ranks_raw": "3",
+      "cost_per_rank_raw": "2/?/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?/?.",
+      "effect_text": "Ability Activation ID: 153 - Refresh Time: 0:03:00 - Ability Timer(s): 8. This ability, when activated, cures all group members within a 100 foot radius of 9 poison, disease, and curse counters and has a 95% chance to remove 1 detrimental effect. Requirements: Level 51/?/?."
     },
     {
       "name": "Rampage",
       "category": "Archetype",
       "class": null,
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "5",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "5/4/5/?",
       "level_requirement": 30,
-      "requirements_raw": "Requirements: Level 30.",
-      "effect_text": "Ability Activation ID: 109 - Refresh Time: 0:10:00 - Ability Timer(s): 81. This ability, when activated, performs a single primary slot combat round on all creatures within a 40 foot radius. The cooldown for this ability is reduced by 1 minute each time Frenzy or Cleave is used. The reduction is only 40 seconds if the player is in Berserker Stance. Requirements: Level 30."
+      "requirements_raw": "Requirements: Level 30.<br><br>Rank 2<br>Available at level 40 to Warriors and Berserkers. [https://www.everquestlegends.com/patch-notes/eql-update-notes-10-22-2026 October 22, 2026 patch notes]",
+      "effect_text": "Ability Activation ID: 109 - Refresh Time: 0:10:00 - Ability Timer(s): 81. This ability, when activated, performs a single primary slot combat round on all creatures within a 40 foot radius. The cooldown for this ability is reduced by 1 minute each time Frenzy or Cleave is used. The reduction is only 40 seconds if the player is in Berserker Stance.<br>Rank 2: two primary slot combat rounds, refresh 0:09:00.<br>Rank 3: Level 50, refresh 0:08:30.<br>Rank 4: Level 55, refresh 0:08:00.<br>Requirements: Level 30.<br><br>Rank 2<br>Available at level 40 to Warriors and Berserkers. [https://www.everquestlegends.com/patch-notes/eql-update-notes-10-22-2026 October 22, 2026 patch notes]"
     },
     {
       "name": "Spell Casting Deftness",
@@ -731,6 +786,17 @@
       "effect_text": "Ability Activation ID: 25 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability reduces the amount of hate generated by your attacks and spells by 5/10/20%. Requirements: Level 1."
     },
     {
+      "name": "Strikethrough",
+      "category": "Archetype",
+      "class": null,
+      "max_rank": 3,
+      "ranks_raw": "3",
+      "cost_per_rank_raw": "2/3/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/53/?.",
+      "effect_text": "This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 10/15/?%. Requirements: Level 51/53/?."
+    },
+    {
       "name": "Thief's Intuition",
       "category": "Archetype",
       "class": null,
@@ -767,12 +833,12 @@
       "name": "Reaching Notes",
       "category": "Class",
       "class": "Bard",
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "2/4/6",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "2/4/6<br><small>Ranks 1–3</small>",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1.",
-      "effect_text": "Ability Activation ID: 227 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability extends the radius of your beneficial area songs by 10/15/25%. Requirements: Level 1."
+      "effect_text": "Ranks 1–3<br>Ability Activation ID: 227 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability extends the radius of your beneficial area songs by 10/15/25%. Requirements: Level 1."
     },
     {
       "name": "Scribble Notes",
@@ -800,23 +866,23 @@
       "name": "Symphonic Aura",
       "category": "Class",
       "class": "Bard",
-      "max_rank": 5,
-      "ranks_raw": "5",
-      "cost_per_rank_raw": "0/3/3/3/3",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "0/3/3/3/3/3",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1. Rank 1 is auto-granted.",
-      "effect_text": "Ability Activation ID: 152 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability allows one/two/three/four/five Bard songs to auto pulse. In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song. Any song that meets these criteria cannot be played manually while the ability is turned on. This ability chooses the first eligible song, starting from your final spell gem, and working backwards. Requirements: Level 1. Rank 1 is auto-granted."
+      "effect_text": "Ability Activation ID: 152 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability allows one/two/three/four/five/six Bard songs to auto pulse. In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song. Any song that meets these criteria cannot be played manually while the ability is turned on. This ability chooses the first eligible song, starting from your final spell gem, and working backwards. Requirements: Level 1. Rank 1 is auto-granted."
     },
     {
       "name": "Unbound Versatility",
       "category": "Class",
       "class": "Bard",
-      "max_rank": 3,
-      "ranks_raw": "3",
+      "max_rank": 4,
+      "ranks_raw": "4",
       "cost_per_rank_raw": "0",
       "level_requirement": 12,
-      "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "Gives a passive 5/10/15% chance for you to continue casting through a stun. Requirements: Level 12/30/50."
+      "requirements_raw": "Requirements: Level 12/30/50.<br><br>Rank 4<br>Granted at level 55 for 0 AA points.",
+      "effect_text": "Ranks 1–3<br>Gives a passive 5/10/15% chance for you to continue casting through a stun. Requirements: Level 12/30/50.<br><br>Rank 4<br>Granted at level 55 for 0 AA points."
     },
     {
       "name": "Frenzy of Spirit",
@@ -861,6 +927,17 @@
       "level_requirement": 46,
       "requirements_raw": "Requirements: Level 46.",
       "effect_text": "Ability Activation ID: 11073 - Refresh Time: 0:00:30 - Ability Timer(s): 53. This ability, when activated, allows you to instantly Feign Death with an 80% chance of success. Requirements: Level 46."
+    },
+    {
+      "name": "Strike As One",
+      "category": "Class",
+      "class": "Beastlord",
+      "max_rank": 1,
+      "ranks_raw": "1",
+      "cost_per_rank_raw": "6",
+      "level_requirement": 35,
+      "requirements_raw": "Requirements: Level 35.",
+      "effect_text": "This passive ability grants the Beastlord a chance on hit to increase their Warder's chance to flurry by 30% for 12 seconds. Requirements: Level 35."
     },
     {
       "name": "Unbound Ferocity",
@@ -921,23 +998,23 @@
       "name": "Bestow Divine Aura",
       "category": "Class",
       "class": "Cleric",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "3",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "3<br><small>Rank 1</small>",
       "level_requirement": 50,
       "requirements_raw": "Requirements: Level 50, Divine Aura at Level 1.",
-      "effect_text": "Ability Activation ID: 1061 - Refresh Time: 0:10:00 - Ability Timer(s): 60. Bestowed Divine Aura I, when activated, instantly renders your target invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50, Divine Aura at Level 1."
+      "effect_text": "Rank 1<br>Ability Activation ID: 1061 - Refresh Time: 0:10:00 - Ability Timer(s): 60. Bestowed Divine Aura I, when activated, instantly renders your target invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50, Divine Aura at Level 1."
     },
     {
       "name": "Divine Aura",
       "category": "Class",
       "class": "Cleric",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "6",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "6<br><small>Rank 1</small>",
       "level_requirement": 50,
       "requirements_raw": "Requirements: Level 50.",
-      "effect_text": "Ability Activation ID: 39 - Refresh Time: 0:10:00 - Ability Timer(s): 4. Divine Aura I, when activated, instantly renders you invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50."
+      "effect_text": "Rank 1<br>Ability Activation ID: 39 - Refresh Time: 0:10:00 - Ability Timer(s): 4. Divine Aura I, when activated, instantly renders you invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50."
     },
     {
       "name": "Innate Divine Healing",
@@ -954,34 +1031,34 @@
       "name": "Purify Soul",
       "category": "Class",
       "class": "Cleric",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "5",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "5<br><small>Rank 1</small>",
       "level_requirement": 15,
       "requirements_raw": "Requirements: Level 15, Healing Gift Level 3.",
-      "effect_text": "Ability Activation ID: 41 - Refresh Time: 0:30:00 - Ability Timer(s): 7. This ability, when activated, cures a target up to 100 feet away of 72 poison, disease, and curse counters and has a 95% chance to remove up to 6 detrimental effects. Requirements: Level 15, Healing Gift Level 3."
+      "effect_text": "Rank 1<br>Ability Activation ID: 41 - Refresh Time: 0:30:00 - Ability Timer(s): 116. This ability, when activated, cures a target up to 100 feet away of 72 poison, disease, and curse counters and has a 95% chance to remove up to 6 detrimental effects. Requirements: Level 15, Healing Gift Level 3."
     },
     {
       "name": "Turn Undead",
       "category": "Class",
       "class": "Cleric",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "3",
+      "max_rank": 2,
+      "ranks_raw": "2",
+      "cost_per_rank_raw": "3<br><small>Rank 1</small>",
       "level_requirement": 40,
       "requirements_raw": "Requirements: Level 40.",
-      "effect_text": "Ability Activation ID:558 - Refresh Time: 0:02:00 - Ability Timer(s): 6. Turn Undead I, when activated, infuses your undead target with holy energy which deals 200 damage every 6 seconds for 0:00:24 and has a 10% chance to trigger Infusion of Holy Light I which critically deals 1000 damage. Requirements: Level 40."
+      "effect_text": "Rank 1<br>Ability Activation ID:558 - Refresh Time: 0:02:00 - Ability Timer(s): 113. Turn Undead I, when activated, infuses your undead target with holy energy which deals 200 damage every 6 seconds for 0:00:24 and has a 10% chance to trigger Infusion of Holy Light I which critically deals 1000 damage. Requirements: Level 40."
     },
     {
       "name": "Unbound Boon",
       "category": "Class",
       "class": "Cleric",
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "0",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "0<br><small>Ranks 1–3</small>",
       "level_requirement": 12,
       "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "This passive ability grants your healing spells a 2/4/6% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 12/30/50."
+      "effect_text": "Ranks 1–3<br>This passive ability grants your healing spells a 2/4/6% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 12/30/50."
     },
     {
       "name": "Enhanced Root",
@@ -1080,18 +1157,29 @@
       "cost_per_rank_raw": "3/6/?",
       "level_requirement": 45,
       "requirements_raw": "Requirements: Level 45. Rank 2 requires level 59 so not reachable for now.",
-      "effect_text": "Ability Activation ID: 559 - Refresh Time: 0:05:00 - Ability Timer(s): 5. Turn Summoned I, when activated, deals 400/800/? damage to your elemental target and has a 5% chance to trigger Infusion of Elemental Light I which critically deals 32000 damage. Requirements: Level 45. Rank 2 requires level 59 so not reachable for now."
+      "effect_text": "Ability Activation ID: 559 - Refresh Time: 0:05:00 - Ability Timer(s): 112. Turn Summoned I, when activated, deals 400/800/? damage to your elemental target and has a 5% chance to trigger Infusion of Elemental Light I which critically deals 32000 damage. Requirements: Level 45. Rank 2 requires level 59 so not reachable for now."
     },
     {
       "name": "Unbound Companion",
       "category": "Class",
       "class": "Magician",
-      "max_rank": 3,
-      "ranks_raw": "3",
+      "max_rank": 4,
+      "ranks_raw": "4",
       "cost_per_rank_raw": "0",
       "level_requirement": 12,
-      "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "This passive ability increases the chance that your pet will land a critical hit by 2/?/?%. Requirements: Level 12/30/50."
+      "requirements_raw": "Requirements: Level 12/30/50/?.",
+      "effect_text": "This passive ability increases the chance that your pet will land a critical hit by 2/4/?/?%. Requirements: Level 12/30/50/?."
+    },
+    {
+      "name": "Distant Strike",
+      "category": "Class",
+      "class": "Monk",
+      "max_rank": 1,
+      "ranks_raw": "1",
+      "cost_per_rank_raw": "2",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51.",
+      "effect_text": "This ability, when activated, strikes a target up to 300 feet away with a phantom shuriken that deals 1 damage. Ability Timer(s): 47. Requirements: Level 51."
     },
     {
       "name": "Dragon Force",
@@ -1108,20 +1196,20 @@
       "name": "Improved Mend",
       "category": "Class",
       "class": "Monk",
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "3/6/9",
+      "max_rank": 6,
+      "ranks_raw": "6",
+      "cost_per_rank_raw": "3/6/9/9/?/?",
       "level_requirement": 1,
       "requirements_raw": "Requirements: Level 1, First Aid at Level 3.",
-      "effect_text": "This passive ability gives you a 10/20/30% chance to perform a superior mend, doubling the healing of your mend skill. Requirements: Level 1, First Aid at Level 3."
+      "effect_text": "This passive ability gives you a 10/20/30/68/?/?% chance to perform a superior mend, doubling the healing of your mend skill. Requirements: Level 1, First Aid at Level 3."
     },
     {
       "name": "Purify Body",
       "category": "Class",
       "class": "Monk",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "9",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "9/9/?/?",
       "level_requirement": 15,
       "requirements_raw": "Requirements: Level 15.",
       "effect_text": "Ability Activation ID: 98 - Refresh Time: 0:30:00 - Ability Timer(s): 87. Purification I, when activated, instantly cures you of up to 20 detrimental effects (excluding charm, fear, resurrection, and revival sickness). Requirements: Level 15."
@@ -1136,6 +1224,17 @@
       "level_requirement": 17,
       "requirements_raw": "Requirements: Level 17.",
       "effect_text": "This passive ability reduces the reuse time of your Feign Death skill by 1/3/5 second(s). Requirements: Level 17."
+    },
+    {
+      "name": "Technique of Master Wu",
+      "category": "Class",
+      "class": "Monk",
+      "max_rank": 5,
+      "ranks_raw": "5",
+      "cost_per_rank_raw": "2/?/?/?/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?/?/?/?.",
+      "effect_text": "This passive ability lets you channel the spirit of Master Wu, granting your special attack skills up to 3 additional strikes starting at a 20% chance to hit and ending at a 1% chance to hit. Requirements: Level 51/?/?/?/?."
     },
     {
       "name": "Unbound Alacrity",
@@ -1193,15 +1292,26 @@
       "effect_text": "Ability Activation ID: 68 - Refresh Time: 2:24:00 - Ability Timer(s): 4. Life Burn I, when activated, consumes 75% of your current health and deals 100% of that health as direct damage then deals 250 damage every 6 seconds for 0:00:36 and blesses you with Lifeburn Recourse I which heals 250 health every 6 seconds for 0:00:36. Requirements: Level 45."
     },
     {
-      "name": "Unbound Affliction",
+      "name": "Theft of Life",
       "category": "Class",
       "class": "Necromancer",
       "max_rank": 3,
       "ranks_raw": "3",
+      "cost_per_rank_raw": "3/6/9",
+      "level_requirement": null,
+      "requirements_raw": "Requirements: Level ?/53/55.",
+      "effect_text": "This passive ability increases the amount of damage of lifetaps cast by ?/6/10%. Requirements: Level ?/53/55."
+    },
+    {
+      "name": "Unbound Affliction",
+      "category": "Class",
+      "class": "Necromancer",
+      "max_rank": 4,
+      "ranks_raw": "4",
       "cost_per_rank_raw": "0",
       "level_requirement": 12,
-      "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "This passive ability increases the chance your damage over time spells will deal critical damage at each 6 second interval they are active by 2/4/6%. Requirements: Level 12/30/50."
+      "requirements_raw": "Requirements: Level 12/30/50/55.",
+      "effect_text": "This passive ability increases the chance your damage over time spells will deal critical damage at each 6 second interval they are active by 2/4/6/8%. Requirements: Level 12/30/50/55."
     },
     {
       "name": "Act of Valor",
@@ -1303,15 +1413,15 @@
       "effect_text": "Grants the Ranger the ability to unleash a double bow shot on stationary targets. Requirements: Level 1."
     },
     {
-      "name": "Unbounded Strikethrough",
+      "name": "Unbound Strikethrough",
       "category": "Class",
       "class": "Ranger",
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "0",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "0<br><small>Ranks 1–3</small>",
       "level_requirement": 12,
       "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte, by 10/20/30%. Requirements: Level 12/30/50."
+      "effect_text": "Ranks 1–3<br>This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte, by 10/20/30%. Requirements: Level 12/30/50."
     },
     {
       "name": "Weapon Mastery of the Scout",
@@ -1339,12 +1449,12 @@
       "name": "Escape",
       "category": "Class",
       "class": "Rogue",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "9",
+      "max_rank": 5,
+      "ranks_raw": "5",
+      "cost_per_rank_raw": "9<br><small>Rank 1</small>",
       "level_requirement": 10,
       "requirements_raw": "Requirements: Level 10.",
-      "effect_text": "Ability Activation ID: 102 - Refresh Time: 0:05:00 - Ability Timer(s): 89. This ability, when activated, allows you to escape combat from NPCs that are 20 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers Evader's Invisibility which grants permanent invisibility. This ability consumes 2% of your endurance to activate. Requirements: Level 10."
+      "effect_text": "Rank 1<br>Ability Activation ID: 102 - Refresh Time: 0:05:00 - Ability Timer(s): 89. This ability, when activated, allows you to escape combat from NPCs that are 20 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers Evader's Invisibility which grants permanent invisibility. This ability consumes 2% of your endurance to activate. Requirements: Level 10."
     },
     {
       "name": "Innate Sneakiness",
@@ -1361,12 +1471,12 @@
       "name": "Purge Poison",
       "category": "Class",
       "class": "Rogue",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "5",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "5<br><small>Rank 1</small>",
       "level_requirement": 15,
       "requirements_raw": "Requirements: Level 15.",
-      "effect_text": "Ability Activation ID: 107 - Refresh Time: 1:12:00 - Ability Timer(s): 12. This ability, when activated, cures you of 1200 poison counters. Requirements: Level 15."
+      "effect_text": "Rank 1<br>Ability Activation ID: 107 - Refresh Time: 1:12:00 - Ability Timer(s): 12. This ability, when activated, cures you of 1200 poison counters. Requirements: Level 15."
     },
     {
       "name": "Shroud of Stealth",
@@ -1383,12 +1493,12 @@
       "name": "Unbound Lethality",
       "category": "Class",
       "class": "Rogue",
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "0",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "0<br><small>Ranks 1–3</small>",
       "level_requirement": 12,
       "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "Gives a passive 10/15/20% bonus to the duration of all poisons. Additionally lowers the resist value of all poisons by 25/50/75. Requirements: Level 12/30/50."
+      "effect_text": "Ranks 1–3<br>Gives a passive 10/15/20% bonus to the duration of all poisons. Additionally lowers the resist value of all poisons by 25/50/75. Requirements: Level 12/30/50."
     },
     {
       "name": "<s>Abyssal Steed</s>",
@@ -1438,12 +1548,12 @@
       "name": "Unbound Drain",
       "category": "Class",
       "class": "Shadow Knight",
-      "max_rank": 3,
-      "ranks_raw": "3",
+      "max_rank": 4,
+      "ranks_raw": "4",
       "cost_per_rank_raw": "0",
       "level_requirement": 12,
-      "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "Gives a passive 2/4/6% increase in damage for lifetap spells. Requirements: Level 12/30/50."
+      "requirements_raw": "Requirements: Level 12/30/50/55.",
+      "effect_text": "Gives a passive 2/4/6/8% increase in damage for lifetap spells. Requirements: Level 12/30/50/55."
     },
     {
       "name": "Unholy Steed",
@@ -1465,29 +1575,51 @@
       "cost_per_rank_raw": "5",
       "level_requirement": 40,
       "requirements_raw": "Requirements: Level 40, Mental Clarity at Level 3.",
-      "effect_text": "Ability Activation ID: 47 - Refresh Time: 0:03:00 - Ability Timer(s): 2. Cannibalization I, when activated, consumes 1924 health to restore 1066 mana. Requirements: Level 40, Mental Clarity at Level 3."
+      "effect_text": "Ability Activation ID: 47 - Refresh Time: 0:03:00 - Ability Timer(s): 101. Cannibalization I, when activated, consumes 1924 health to restore 1066 mana. Requirements: Level 40, Mental Clarity at Level 3."
+    },
+    {
+      "name": "Rabid Bear",
+      "category": "Class",
+      "class": "Shaman",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "5/?/?/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?/?/?.",
+      "effect_text": "Rabid Bear I, when activated, blesses you with Rabid Bear Form, transforming you into a Rabid Bear, grants your melee attacks a chance (with a 25% bonus) to trigger Feral Bite I, increases melee speed by 99%, attack power by 200 points, chance to double attack by 100%, cold and disease resistance by 50 points, and your current and maximum strength and dexterity by 100 points for 0:05:00. Feral Bite I deals 285 damage. Ability Timer(s): 3. Requirements: Level 51/?/?/?."
     },
     {
       "name": "Unbound Cascade",
       "category": "Class",
       "class": "Shaman",
-      "max_rank": 3,
-      "ranks_raw": "3",
+      "max_rank": 4,
+      "ranks_raw": "4",
       "cost_per_rank_raw": "0",
       "level_requirement": 12,
-      "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "This passive ability increases the damage dealt by your critical damage over time spells by 10/20/30%. Requirements: Level 12/30/50."
+      "requirements_raw": "Requirements: Level 12/30/50/55.",
+      "effect_text": "This passive ability increases the damage dealt by your critical damage over time spells by 10/20/30/40%. Requirements: Level 12/30/50/55."
+    },
+    {
+      "name": "Virulent Paralysis",
+      "category": "Class",
+      "class": "Shaman",
+      "max_rank": 3,
+      "ranks_raw": "3",
+      "cost_per_rank_raw": "3/?/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?/?.",
+      "effect_text": "This ability, when activated, pushes your target backwards then roots them in place for up to 1 minute 12 seconds with a 10 point resist modifier and a 2 second cast time. Ability Timer(s): 124. Requirements: Level 51/?/?."
     },
     {
       "name": "Area Taunt",
       "category": "Class",
       "class": "Warrior",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "5",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "5/5<br><small>Ranks 1–2</small>",
       "level_requirement": 25,
       "requirements_raw": "Requirements: Level 25.",
-      "effect_text": "Ability Activation ID: 110 - Refresh Time: 0:05:00 - Ability Timer(s): 2. Area Taunt I, when activated, taunts all creatures within a 40 foot radius, placing you 100 points of hate higher than your opponents' previously most hated target. Requirements: Level 25."
+      "effect_text": "Rank 1<br>Ability Activation ID: 110 - Refresh Time: 0:05:00 - Ability Timer(s): 100. Area Taunt I, when activated, taunts all creatures within a 40 foot radius, placing you 100 points of hate higher than your opponents' previously most hated target. Requirements: Level 25."
     },
     {
       "name": "Heroic Leap",
@@ -1512,15 +1644,26 @@
       "effect_text": "Grants the Warrior the ability to go into a frenzy at low health, increasing critical strike chance, and also permanently mitigate 5% of all incoming melee damage. Below 35% health, the warrior goes into a berserker frenzy, gaining increased chance to hit, and turns their critical attacks into crippling blows, which deal increased damage, and can stun the target. The warrior will remain in this state until their health reaches 45%. Requirements: Level 1."
     },
     {
+      "name": "Living Shield",
+      "category": "Class",
+      "class": "Warrior",
+      "max_rank": 2,
+      "ranks_raw": "2",
+      "cost_per_rank_raw": "2/?",
+      "level_requirement": 51,
+      "requirements_raw": "Requirements: Level 51/?.",
+      "effect_text": "This passive ability extends the duration of your /shield ability by 12 seconds. Requirements: Level 51/?."
+    },
+    {
       "name": "Unbound Wrath",
       "category": "Class",
       "class": "Warrior",
-      "max_rank": 3,
-      "ranks_raw": "3",
+      "max_rank": 4,
+      "ranks_raw": "4",
       "cost_per_rank_raw": "0",
       "level_requirement": 12,
-      "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "This passive ability increases your melee critical hit damage by 10/20/30%. Requirements: Level 12/30/50."
+      "requirements_raw": "Requirements: Level 12/30/50/55. Rank 4 Granted at level 55 for 0 AA points.",
+      "effect_text": "This passive ability increases your melee critical hit damage by 10/20/30/40%. Requirements: Level 12/30/50/55. Rank 4 Granted at level 55 for 0 AA points."
     },
     {
       "name": "War Cry",
@@ -1531,10 +1674,10 @@
       "cost_per_rank_raw": "3",
       "level_requirement": 25,
       "requirements_raw": "Requirements: Level 25, Fear Resistance at Level 3.",
-      "effect_text": "Ability Activation ID: 111 - Refresh Time: 0:36:00 - Ability Timer(s): 3. War Cry I, when activated, grants all group members within a 100 foot radius immunity to fear spells for 10 seconds. Requirements: Level 25, Fear Resistance at Level 3."
+      "effect_text": "Ability Activation ID: 111 - Refresh Time: 0:36:00 - Ability Timer(s): 108. War Cry I, when activated, grants all group members within a 100 foot radius immunity to fear spells for 10 seconds. Requirements: Level 25, Fear Resistance at Level 3."
     },
     {
-      "name": "Warrior's Endurance",
+      "name": "Warriors Endurance",
       "category": "Class",
       "class": "Warrior",
       "max_rank": 1,
@@ -1548,9 +1691,9 @@
       "name": "Improved Familiar",
       "category": "Class",
       "class": "Wizard",
-      "max_rank": 1,
-      "ranks_raw": "1",
-      "cost_per_rank_raw": "6",
+      "max_rank": 2,
+      "ranks_raw": "2",
+      "cost_per_rank_raw": "6/8",
       "level_requirement": 45,
       "requirements_raw": "Requirements: Level 45.",
       "effect_text": "Ability Activation ID: 52 - Refresh Time: 0:01:00 - Ability Timer(s): 8. Improved Familiar I, which when activated, triggers Summon Improved Familiar I, the physical manifestation of your familiar, increases the damage dealt by your critical direct damage spells by 3%, the casting levels of your spells by 9, your cold, disease, fire, magic, and poison resistances by 25 points, your mana regeneration by 6 points, your maximum mana by 200 points, and allows you to see invisible creatures. Requirements: Level 45."
@@ -1564,7 +1707,7 @@
       "cost_per_rank_raw": "5",
       "level_requirement": 45,
       "requirements_raw": "Requirements: Level 45, Mental Clarity at Level 3.",
-      "effect_text": "Ability Activation ID: 565 - Refresh Time: 1:12:00 - Ability Timer(s): 7. Mana Burn I, when activated, consumes up to 3000 mana to deal 4x of the consumed mana as direct damage and prevents additional Mana Burn spells from landing on that target for 0:01:00. Requirements: Level 45, Mental Clarity at Level 3."
+      "effect_text": "Ability Activation ID: 565 - Refresh Time: 1:12:00 - Ability Timer(s): 115. Mana Burn I, when activated, consumes up to 3000 mana to deal 4x of the consumed mana as direct damage and prevents additional Mana Burn spells from landing on that target for 0:01:00. Requirements: Level 45, Mental Clarity at Level 3."
     },
     {
       "name": "Quick Evacuation",
@@ -1586,18 +1729,18 @@
       "cost_per_rank_raw": "5",
       "level_requirement": 35,
       "requirements_raw": "Requirements: Level 35.",
-      "effect_text": "Ability Activation ID: 117 - Refresh Time: 1:12:00 - Ability Timer(s): 2. This ability, when activated, roots your target in place for up to 48 seconds with a 300 point resist modifier and a 2 second cast time. Requirements: Level 35."
+      "effect_text": "Ability Activation ID: 117 - Refresh Time: 1:12:00 - Ability Timer(s): 105. This ability, when activated, roots your target in place for up to 48 seconds with a 300 point resist modifier and a 2 second cast time. Requirements: Level 35."
     },
     {
       "name": "Unbound Destruction",
       "category": "Class",
       "class": "Wizard",
-      "max_rank": 3,
-      "ranks_raw": "3",
-      "cost_per_rank_raw": "0",
+      "max_rank": 4,
+      "ranks_raw": "4",
+      "cost_per_rank_raw": "0/0/0/0",
       "level_requirement": 12,
-      "requirements_raw": "Requirements: Level 12/30/50.",
-      "effect_text": "This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/6%. Requirements: Level 12/30/50."
+      "requirements_raw": "Requirements: Level 12/30/50/55.",
+      "effect_text": "This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/6/?%. Requirements: Level 12/30/50/55."
     }
   ],
   "unparseable": [
@@ -1950,11 +2093,21 @@
     {
       "section": "Special AAs",
       "cells": [
-        "Reincarnation: Completionist",
+        "Reincarnation: Class Completionist",
         "1",
         "2",
         "3",
         "This passive ability increases the damage of your melee by 1%. You can raise your rank in this ability by completing all Class Reincarnations."
+      ]
+    },
+    {
+      "section": "Special AAs",
+      "cells": [
+        "Reincarnation: Race Completionist",
+        "1",
+        "?",
+        "?",
+        "This passive ability increases your maximum hitpoints by 1%. You can raise your rank in this ability by completing all Race Reincarnations. Requirements: Level 1."
       ]
     }
   ]

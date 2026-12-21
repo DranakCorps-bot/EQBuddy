@@ -16,7 +16,7 @@
 
 | mana = 375
 | range = 200
-| casting_time = 5.90
+| casting_time = 3.20
 | fizzle_time = 2.50
 | recast_time = 900.00
 | duration = Instant

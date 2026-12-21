@@ -41,7 +41,7 @@ The Skyfire Mountains are named for the reddish glow that lights the skies at ni
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_skyfiremtns.jpg|right|border]]
 '''Skyfire Mountains
 

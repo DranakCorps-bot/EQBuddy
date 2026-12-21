@@ -67,19 +67,20 @@
 * ''' Fist of Water'''
 :* '''OPTIONAL''' Find dark elf named [[Deep]] in underwater caverns of [[Lake Rathetear]] and turn in the Head. She will give it back then despawn. 
 :* Go to [[Overthere]] and locate a monk named [[Astral Projection (Overthere)]]. Hand him [[Trunt's Head]] and receive [[Eye of Kaiaren]].
-:* In [[Lake of Ill Omen]] (It's not on the platform, but on the shore, loc neg 1900 neg 950), give an [[Astral Projection (LOIO)]] the [[Eye of Kaiaren]] to spawn [[Vorash]] and [[Deep]]. Once [[Vorash]] dies, [[Xenevorash]] will spawn. Kill [[Xenevorash]] and loot '''[[Demon Fangs]]'''.
+:* In [[Lake of Ill Omen]] (It's on the platform), give an [[Astral Projection (LOIO)]] the [[Eye of Kaiaren]] to spawn [[Vorash]] and [[Deep]]. Once [[Vorash]] dies, [[Xenevorash]] will spawn. Kill [[Xenevorash]] and loot '''[[Demon Fangs]]'''.
 
 * ''' Book Conversion (Dealing with Kaiaren): '''
 :* SUPER DUPER IMPORTANT: If you are doing/receiving an MQ or you do not have your Demon Fangs in hand and ready, do NOT turn in [[Celestial Fists (book)]] to Sane Kaiaran and receive [[Book of Celestial Fists]] because Sane Kaiaren will despawn within 30 minutes. If you lose [[Celestial Fists (book)]] you can no longer spawn Sane Kaiaren for the final epic turn in and will have to either 1) wait for another monk to spawn Sane Kaiaren or 2) petition for reimbursement and wait a month or more for Sirken's response.
-:* Give [[Celestial Fists (book)]] to <b><u>mad</u></b> [[Kaiaren]] at the ruins near Sebilis in [[Trakanon's Teeth]] and he hands you back the book, then he punches you in the face - you can either kill him or feign off the aggro.
-:* Go to <b><u>sane</u></b> [[Kaiaren]], who spawns over by the lake in TT (p305, p2470 in an empty hut) <b><u>after</u></b> you hand in [[Celestial Fists (book)]] to mad [[Kaiaren]].
-:* Hand [[Celestial Fists (book)]] to <b><u>sane</u></b> [[Kaiaren]] and he hands you back a ''slightly different'' book called [[Book of Celestial Fists]].
+:* Give [[Celestial Fists (book)]] to [[Kaiaren|<b><u>mad</u></b> Kaiaren]] (undead ruins near Sebilis, Loc -1609, -2679) in [[Trakanon's Teeth]] and he hands you back the book, then he punches you in the face - you can either kill him or feign off the aggro.
+:* Go to [[Kaiaren|<b><u>sane</u></b> Kaiaren]] (lake hut, Loc 305, 2470), who spawns over by the lake in TT (p305, p2470 in an empty hut) <b><u>after</u></b> you hand in [[Celestial Fists (book)]] to [[Kaiaren|<b><u>mad</u></b> Kaiaren]].
+:* Hand [[Celestial Fists (book)]] to [[Kaiaren|<b><u>sane</u></b> Kaiaren]] (lake hut, Loc 305, 2470) and he hands you back a ''slightly different'' book called [[Book of Celestial Fists]].
+::* IMPORTANT: The book you handed in was called [[Celestial Fists (book)]]. The book you get back is called [[Book of Celestial Fists]]. Do NOT hand this book in yet, as he will also be expecting an item you have not yet obtained.
 
 * ''' Final Turn-in'''
-:* Turn in the modified [[Book of Celestial Fists]] and [[Demon Fangs]] to <b><u>sane</u></b> [[Kaiaren]] to receive the monk epic, [[Celestial Fists]].
+:* '''IMPORTANT: Turning your final pieces in to <u>mad</u> [[Kaiaren]] instead of <u>sane</u> Kaiaren will cause your items to be lost.'''
+:* Turn in the modified [[Book of Celestial Fists]] and [[Demon Fangs]] to [[Kaiaren|<b><u>sane</u></b> Kaiaren]] (lake hut, Loc 305, 2470) to receive the monk epic, [[Celestial Fists]].
 {{End}}
 
-'''IMPORTANT: Turning your final pieces in to <u>mad</u> [[Kaiaren]] instead of <u>sane</u> Kaiaren will cause your items to be lost.'''
 ''' Summary Version of Final Turnin '''
 Go to Kaiaren near Seb, turn in book, feign death.
 Run to Hut by the lake where new Kaiaren spawns.
@@ -153,7 +154,7 @@ You say, 'What Celestial Fists?'
 
 : Kaiaren says 'Eh? What's that? Bah! That was destroyed long ago. Don't waste my time with fairy taAAAAAGGHHH GET IT AWAY!!!! HELP!!! They're all over MEHEHEHEHEEEEEEee!! 
 
-'''Hand [[Celestial Fists (book)]] to [[Kaiaren]], you will get the [[Celestial Fists (book)]] back and get this response:''' 
+'''Hand [[Celestial Fists (book)]] to [[Kaiaren|<u>mad</u> Kaiaren]], you will get the [[Celestial Fists (book)]] back and get this response:''' 
 
 : Kaiaren's eyes open wide and he attacks you! 
 
@@ -165,7 +166,7 @@ You say, 'What Celestial Fists?'
 
 '''Now go out and find Kaiaren's true form, which spawned when you gave the book to the angry form. This version is also called Kaiaren, and spawns at approximately +300, +2400 in a building next to the lake. He is indifferent to all. '''
 
-'''Hand Kaiaren the book. (NOTE: The book you handed in was called [[Celestial Fists (book)]]. The book you get back is called [[Book of Celestial Fists]]. Do NOT hand this book in yet, as he will also be expecting an item you have not yet obtained).''' 
+'''Hand [[Celestial Fists (book)]] to [[Kaiaren|<u>sane</u> Kaiaren]].'''
 
 '''When you hand him the book, he says the following:'''
 

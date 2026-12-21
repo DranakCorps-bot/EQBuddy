@@ -1,0 +1,51 @@
+{{Classic Era}}
+[[File:npc_my_pic_here.png|thumb|note about picture]]
+{| class="questTopTable"
+! ''' Starts In: '''
+| [[Cabilis]]
+|-
+! ''' Quest Giver: '''
+| [[Treatise on the Triumvirate Arte]]
+|-
+! ''' Minimum Level: '''
+| None
+|-
+! ''' Classes: '''
+| ALL
+|-
+! ''' Related Zones: '''
+| [[Field of Bone]], [[The Crypt of Dalnir]], [[Temple of Droga]], [[Karnor's Castle]], [[The City of Mist]], [[The Ruins of Sebilis]]
+|-
+! ''' Related NPCs: '''
+| [[a forbidden scribe]], [[Kerosh Blackhand]], [[Kly Overseer]], [[a goblin bodyguard]], [[a drolvarg pawbuster]], [[Tzirathk]], [[Myconid Spore King]]
+|}
+
+= Treatise on the Triumvirate Arte Text =
+The book can be bought from [[a forbidden scribe]]. Reading the book starts the quest, adding it to your quest log.
+
+: The book contains several indicators of creatures, people and rulers that are knowledgeable about a long lost Arte. Challenging them will allow you to study their techniques.
+
+= Reward =
+
+* [[Artes|Triumvirate Arte]]
+
+= Summary =
+{{CheckboxList}}
+* Slay [[Kerosh Blackhand]], who is skilled in the ways of the Triumvirate Arte. ([[Field of Bone]])
+* Slay the [[Kly Overseer]], who is skilled in the ways of the Triumvirate Arte. ([[The Crypt of Dalnir]])
+* Slay [[a goblin bodyguard]], who is skilled in the ways of the Triumvirate Arte. ([[Temple of Droga]])
+* Slay [[a drolvarg pawbuster]], who is skilled in the ways of the Triumvirate Arte. ([[Karnor's Castle]])
+* Slay [[Tzirathk]], who is skilled in the ways of the Triumvirate Arte. ([[The City of Mist]])
+* Slay the [[Myconid Spore King]], who is skilled in the ways of the Triumvirate Arte. ([[The Ruins of Sebilis]])
+{{End}}
+
+
+= Walkthrough =
+
+= Related Quests =
+
+* [[Summoner Arte Quest]]
+* [[Unyielding Arte Quest]]
+
+[[Category:Quests]]
+[[Category:Cabilis]]

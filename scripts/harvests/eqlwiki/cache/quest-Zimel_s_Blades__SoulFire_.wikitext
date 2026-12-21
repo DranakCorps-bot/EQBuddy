@@ -30,12 +30,12 @@ __NOTOC__
 ==Checklist==
 
 {{CheckboxList}}
-* [[A Sealed Note]]
+* [[Sealed Note]]
 ** Brew/obtain [[Bog Juice]]
 ** Bake/obtain [[Edible Goo]]
 ** Turn in 4x [[Drom's Champagne]] to [[Tykar Renlin]] in Seafarer's Roost bar in East Freeport (to receive [[Bunker Cell #1]])
 ** Turn in Juice, Goo, and Bunker Cell #1 to [[a prisoner]] in West Freeport Arena prison (to receive [[H. K. 102]])
-** Turn in [[H. K. 102]] to [[Assistant Kiolna]] in Highpass Keep bank (to receive [[A Sealed Note]])
+** Turn in [[H. K. 102]] to [[Assistant Kiolna]] in Highpass Keep bank (to receive [[Sealed Note]])
 
 * The [[Testimony]]
 ** Obtain [[A Spider Venom Sac]]
@@ -55,7 +55,7 @@ __NOTOC__
 ** Turn in [[Testimony of Truth]] to [[Valeron Dushire]] in the North Freeport Hall of Truth (to receive [[Brilliant Sword of Faith]])
 * Note
 ** Obtain '''warmly''' faction with [[Priests of Life]] (see [[Bone Chips Qeynos]] or [[Werewolf Hunters]])
-** Turn in A Sealed Note to [[Brother Hayle]] in Splitpaw (to receive [[Note]])
+** Turn in [[Sealed Note]] to [[Brother Hayle]] in Splitpaw (to receive [[Note]])
 
 * Final Turn-ins
 ** Turn in [[Note]], [[Testimony]], [[Glowing Sword Hilt]], [[Brilliant Sword of Faith]] to [[Brother Hayle]] (to receive [[Soulfire]])
@@ -73,7 +73,7 @@ Your final turn-in will be a note, your own Paladin Testimony, the [[Glowing Swo
 **[[Edible Goo]] - Doable at 0 [[Cooking]] skill (trivial at 21): 1 [[Fire Beetle Eye]] (drop), 1 [[Rat Ears]] (drop/vendor). Note: Don't eat it! (Tip: Keeping the edible goo on cursor will prevent you from eating it, or just put it behind your food).
 *Go to the Freeport docks ([[East Freeport]]). Across the docks in the Seafarer's Roost. Buy 4 [[Drom's Champagne]]s from the bartender, and wait for [[Tykar Renlin]] to spawn. His character model is the same as a desert madman, and he spawns next to the bar in the room on your left. When he spawns, hand him the 4 droms (stacked is fine) and receive [[Bunker Cell #1]], which identifies as "Zimel's Blanket."
 *Go to the arena in West Freeport. Exit through the door and find a small prison. In one of the cells is a prisoner merely named [[a prisoner]]. Give him the bog juice, edible goo, and Bunker Cell #1. He will give you a key called [[H. K. 102]].
-*Take the key to [[Highpass Keep]]. Hand in the key [[H. K. 102]] from the last step to [[Assistant Kiolna]]. You will receive [[A Sealed Note]]. (Works at Indifferently)
+*Take the key to [[Highpass Keep]]. Hand in the key [[H. K. 102]] from the last step to [[Assistant Kiolna]]. You will receive [[Sealed Note]]. (Works at Indifferently)
 
 ;Your Paladin Testimony
 *Acquire [[A Spider Venom Sac]]. This can be achieved by killing any run-of-the-mill giant spider.
@@ -168,7 +168,7 @@ When Tykar spawns, he will ask for the four Drom Champagnes when you mention Zim
 
 In the arena, you find "a prisoner" in one of the cells. The prisoner will respond to the mention of "Ariska Zimel," indicating that this is who you're looking for. If you hand him the blanket, he'll say "Bog n Goo.. Blanket too!!" The "Bog n Goo" refers to the bog juice and edible goo mentioned in the short walkthrough. So it would be smart to bring those with you as well to do the turn-in all at once, instead of risking something messing you up while you go out and get the bog n goo.
 
-When you give him the 3 items, he will give you a key. You can either deduce that his reference to "Tunaria's corridor" means Highpass, or casting identify on it reveals it as a Highkeep strongbox key. When you hand it in to the highkeep banker, you receive ''A Sealed Note''. Whether finding Zimel proved your connection to the Hall of Truth, or if he had just simply gone insane and handed the letter to someone who brought him his blankey... is unclear.
+When you give him the 3 items, he will give you a key. You can either deduce that his reference to "Tunaria's corridor" means Highpass, or casting identify on it reveals it as a Highkeep strongbox key. When you hand it in to the highkeep banker, you receive ''Sealed Note''. Whether finding Zimel proved your connection to the Hall of Truth, or if he had just simply gone insane and handed the letter to someone who brought him his blankey... is unclear.
 
 At this point, you are supposed to go to Brother Hayle and hand in the note, but you should get the rest of the items first so you don't have to make this trip twice. To find Brother Hayle, you can go around asking Priests of Life in Qeynos. Eventually, someone responds and points you to Split Paw. Upon turning in the letter, Hayle sends you to prove your nobility by giving him your testimony, a Sword of Faith, and the hilt of SoulFire. The hilt of SoulFire was lost when a troll named Xicotl attempted to steal the sword from the Temple of Life and tore off the hilt.
 

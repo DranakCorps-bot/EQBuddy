@@ -10,7 +10,7 @@
 
 | classes = 
 
-* [[Druid]] - Level 39
+* [[Druid]] - Level 37
 
 | slots = 
 

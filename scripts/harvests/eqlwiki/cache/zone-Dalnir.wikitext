@@ -41,7 +41,7 @@
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_dalnir1.jpg|right|border]]
 '''First Level'''
 * 1. Entry Room
@@ -51,7 +51,7 @@
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_dalnir2.jpg|right|border]]
 '''Second Level'''
 <ul><li>  1. Teleporter to [[Warsliks Woods]] at Dalnir Entrance
@@ -70,7 +70,7 @@
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_dalnir3.jpg|right|border]]
 '''Third Level'''
 <ul><li>  1. "BBQ Room"

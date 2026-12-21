@@ -30,12 +30,12 @@
 {{CheckboxList}}
 * '''Obtain [[Stanos' Pouch]]'''
 :* (OPTIONAL) Acquire level 50 (will need assistance from a 50+ rogue if you are not high enough)
-:* (OPTIONAL) Go to the Qeynos Aqueducts and find [[Malka Rale]] at +380, -210 (spawns at 8PM game time), tell her 'I can help' to receive [[Stanos' Pouch]].
+:* (OPTIONAL) Go to the Qeynos Aqueducts and find [[Malka Rale]] at +380, -210 (spawns at 10PM game time), tell her 'I can help' to receive [[Stanos' Pouch]].
 
 * '''Pickpocketing and Travel'''
 :* Pickpocket [[Stained Parchment Top]] from [[Founy Jestands]] in [[North Kaladim]].
 :* Pickpocket [[Stained Parchment Bottom]] from [[Tani N`Mar]] in [[Neriak Third Gate]].
-:* Hand [[Stanos' Pouch]] to [[Anson Mcbale]] and say "I need to see Stanos" to spawn [[Stanos Herkanor]] and then turn both parchment pieces into Stanos in [[Highpass Hold]] to receive [[Combined Parchment]].
+:* Hand [[Stanos' Pouch]] to [[Anson Mcbale]] and say "I need to see Stanos" to spawn [[Stanos Herkanor]] and then turn both parchment pieces into [[Stanos Herkanor|Stanos]] in [[Highpass Hold]] to receive [[Combined Parchment]].
 :* Give '''Combined Parchment''', '''100pp''', and '''2 unstacked [[Bottle of Milk]]''' to [[Eldreth]] in [[Lake Rathetear]]. Receive [[Scribbled Parchment]].
 :* Take Scribbled Parchment to [[Yendar Starpyre]] in [[Steamfont Mountains]]. Receive [[Tattered Parchment]].
 
@@ -46,7 +46,7 @@
 :* Give [[Tattered Parchment]] and [[Book of Souls]] to [[Yendar Starpyre]]  to spawn Renux. <b>Kill [[Renux Herkanor]]</b>, loot [[Translated Parchment]] and, if it drops, [[Jagged Diamond Dagger]]*.
 
 * '''General V`Ghera'''
-:* Return Translated Parchment to Stanos. Receive a [[Sealed Box]] from Stanos.
+:* Return Translated Parchment to [[Stanos Herkanor|Stanos]]. Receive a [[Sealed Box]] from [[Stanos Herkanor|Stanos]].
 :* Travel to Kithicor Forest, hand in a [[Sealed Box]] to any of the Dark Elves to spawn [[General V`ghera]].<br/><b style="color: red">IMPORTANT: Do not use hide or invisibility / IVU while turning in the box, but <i>do</i> use sneak. Verify that you are sneaking but not hidden and that the mob cons indifferent <i>before</i> turning-in or you may lose your progress!</b>
 :* Kill [[General V`ghera]]. Loot [[General's Pouch]] and, if it drops, [[Cazic Quill]]*.
 
@@ -76,23 +76,23 @@
 
 ===The Jagged Diamond Dagger===
 
-The quest starts out in the '''Qeynos Aqueducts'''. You must find '''Malka Rale''' at +380, -210 (In the 'Smuggler' area of the sewer). If she is not there, her placeholder is 'a courier'. This courier does not need to be killed. It will despawn at 8 pm and then Malka will spawn at 10pm, game time. Talk to her and say "I can help". She will get you '''Stanos' Pack'''. '''LEVEL 50 required!'''
+The quest starts out in the '''Qeynos Aqueducts'''. You must find '''Malka Rale''' at +380, -210 (In the 'Smuggler' area of the sewer). If she is not there, her placeholder is 'a courier'. This courier does not need to be killed. It will despawn at 8 pm and then Malka will spawn at 10pm, game time. Talk to her and say "I can help". She will get you '''[[Stanos' Pouch]]'''. Level 50 is optional: a rogue under 50 needs help from a level 50+ rogue (see the Checklist).
 
 Now travel to '''North Kaladim''' and find '''Founy Jestands''' at about +520, +307. He is a Rogue guildmaster at the bank (or close to). If he is not there wait until 10 am for him to respawn. Then pickpocket from him stained parchment top. He does not always have the piece so just wait another full day for him to despawn and then respawn again. If you are caught and he attacks you just run to the zone.
 
 Now you need to get the bottom of the stained parchment. This is pickpocketed from Tani N'Mar in Neriak 3rd Gate at +650, -1300. Like Founy, he does not always have the piece.  He depops at 7pm and respawns at 8pm, 3 minutes after despawning.
 
-Now go to Highpass Hold. Go to the secret smugglers cave. To get there, jump into the water close to the inn with the deck. swim to +10, +325 and walk up the narrow passage. Find Stanos in the camp. If he is not there then you must make him spawn. You can do this two ways.
+Now go to Highpass Hold. Go to the secret smugglers cave. To get there, jump into the water close to the inn with the deck. swim to +10, +325 and walk up the narrow passage. Find [[Stanos Herkanor|Stanos]] in the camp. If he is not there then you must make him spawn. You can do this two ways.
 
-Give Anson McBale Stanos' Pack. Stand behind Anson so that you will not be standing on Stanos' spawn point. This is the easiest way to do it.
+Give Anson McBale [[Stanos' Pouch]]. Stand behind Anson so that you will not be standing on Stanos' spawn point. This is the easiest way to do it.
 
 If you have high faction with Anson then you can tell him "I need to see Stanos." If you are able to do this then you do not need to find Malka Rale in the Qeynos Aqueducts.
 
-If Anson isn't in the camp, then you must kill his placeholder which is a smuggler. Get a group of level 50+ and kill all the smugglers. They are fairly high and backstab very hard. This should cause Anson to spawn. Once Stanos has spawned, give him the two pieces of parchment and he will give you the combined parchment. If you have screwed up your faction with Stanos, you ''can'' sneak to turn in. Just be careful because Anson and Stanos are facing slightly different directions.
+If Anson isn't in the camp, then you must kill his placeholder which is a smuggler. Get a group of level 50+ and kill all the smugglers. They are fairly high and backstab very hard. This should cause Anson to spawn. Once [[Stanos Herkanor|Stanos]] has spawned, give him the two pieces of parchment and he will give you the combined parchment. If you have screwed up your faction with Stanos, you ''can'' sneak to turn in. Just be careful because Anson and [[Stanos Herkanor|Stanos]] are facing slightly different directions.
 
 Travel to Lake Rathe and locate Eldreth at +2600, -550. He is a random spawn. He may be there, it may take a couple hours, or it may take a couple real life days. Once you have found him. Turn in the Combined Parchment, 100 platinum, and 2 un-stacked bottles of milk. He will reward you with a scribbled note. You must have atleast indifferent faction when turning in the items. If your faction is lower than that then use the sneak technique when turning in the items.
 
-This next part is very tedious and somewhat difficult. You have to go to Plane of Hate and find the Book of Souls. This books spawn time is 10 hours and is located -60, +320. This is on the night stand on the top floor of Maestro of Rancor's house. There are wandering mobs. You will want to do this with a bunch of friends because there are wandering mobs. If the book spawns and no one picks it up, wandering creatures will. To get people to come along and wait with you for 10 hours, try having a Maestro of Rancor raid or a Hate Raid. This way there will be people around you for a long time and you won't get killed by wandering NPCs.
+This next part is very tedious and somewhat difficult. You have to go to Plane of Hate and find the Book of Souls. This books spawn time is 10 hours and is located -60, +325, 56. This is on the night stand on the top floor of Maestro of Rancor's house. There are wandering mobs. You will want to do this with a bunch of friends because there are wandering mobs. If the book spawns and no one picks it up, wandering creatures will. To get people to come along and wait with you for 10 hours, try having a Maestro of Rancor raid or a Hate Raid. This way there will be people around you for a long time and you won't get killed by wandering NPCs.
 
 Next, go to Steamfont Mountains and find Yendar Starpyre (respawn time is a few hours). He runs across the zone and is easily spotted because he is wearing an SMR. Yendar's path is a shortish loop that goes north from the druid ring, past the kobold tents, east around that little stub of mountain, southeast down the road towards Watchman Halv, then down the road east a short ways before turning around and following his his path back towards the druid ring. To stop him from running say "book". Give him the Scribbled Parchment and he will despawn. Wait for him to respawn again and then give him the Tattered Parchment and the Book of Souls.
 
@@ -100,7 +100,7 @@ He will despawn and in his place will be Renux, a level 50 human rogue. She quad
 
 Loot from her the Jagged Diamond Dagger and Translated Parchment.
 
-Go back to Highpass Hold and find Stanos. If he is not there use the method above. Give Stanos the Translated Parchment for a sealed box.
+Go back to Highpass Hold and find [[Stanos Herkanor|Stanos]]. If he is not there use the method above. Give [[Stanos Herkanor|Stanos]] the Translated Parchment for a sealed box.
 
 Go to Kithicor, which is one zone off of Highpass. Find the Dark Elf House at +800, +2400. Ensure that you are <i>not</i> hiding or invisible (including invisibility to undead or animals), but that you are sneaking, and give the box to any of the night spawns causing General V'Ghera to spawn. Take him to a safe spot in the zone, preferably a zone and kill him. He is a very hard level 60 being. He is equal or better than any god. He quad attacks for 275 quite quickly, has a 1500pt harm touch and casts soul devour. He can also summon mobs from the zone to assist him. He is weak to Wizard Lure Line, Poison Spells, Scent Line, and Fire Based Spells. He is extremely strong against magic based spells so do not use it, it will just waste mana.
 
@@ -120,7 +120,7 @@ Find [[Vilnius the Small]]. He can be located in Western Karanas in the bandit c
 
 ===Obtaining Ragebringer===
 
-Go back to Stanos in Highpass Hold and turn in the Jagged Diamond Dagger, Cazic's Quill, and the General's Pouch for the Ragebringer.
+Go back to [[Stanos Herkanor|Stanos]] in Highpass Hold and turn in the Jagged Diamond Dagger, Cazic's Quill, and the General's Pouch for the Ragebringer.
 
 <span>Congratulations on your {{:Ragebringer}}!</span>
 
@@ -134,8 +134,7 @@ You say, 'Hail, Malka Rale'
 
 You say, 'Who is Hanns?'
 
-: Malka Rale says 'Hanns runs the Circle of Unseen Hands. They had an item someone hired me to.. reacquire. I managed to get the item, stealing it right from the heart of the guild hall. The problem is, I had to carve a
-way out, and left a few extra holes in several of Hanns' people. I have been trapped down here in these stinking catacombs and sewers for too long now, and I do not think I can get out of here without some help.'
+: Malka Rale says 'Hanns runs the Circle of Unseen Hands. They had an item someone hired me to.. reacquire. I managed to get the item, stealing it right from the heart of the guild hall. The problem is, I had to carve a way out, and left a few extra holes in several of Hanns' people. I have been trapped down here in these stinking catacombs and sewers for too long now, and I do not think I can get out of here without some help.'
 
 You say, 'I can help'
 
@@ -205,14 +204,14 @@ You say, 'I want the job'
 
 '''You receive [[Cazic Quill]].'''
 
-Note that he mispronounces the rogue's name -- he says Malta, but her name is Malka. '''This time, you need:'''
+Note that he mispronounces the rogue's name -- he says Malta, but her name is Malka. '''OPTIONAL: these rapiers are not required to spawn Stanos''' (see the Checklist). Vilnius asks for:
 
 *[[Burning Rapier]] (obtained from a fairly lenthy and irritating quest)
 *[[Martune Rapier]] (from the "Mistress of Scorn" in the Plane of Hate)
 *[[Eyerazzia]] (from "a scareling" in the Plane of Fear)
 *Well-Balanced Rapier (purchased from various merchants, including the "Shady Swashbuckler" in East Commonlands tunnel, for 221pp)
 
-'''Hand him the four rapiers he asked for.'''
+'''(Optional) Hand him the four rapiers he asked for.'''
 
 : Vilnius the Small says 'You never cease to amaze me! I never thought you Vah Shir types could be so good at this sort of work. I have been stuck here and haven't any more trinkets to give you, but perhaps you could take this pouch to its new owner, since I do not have the time to deliver it myself. He will pay you in full, and you can just keep what he gives you, how does that sound? The owner is a man named Stanos Herkanor, and he or his friend Anson are supposed to meet me in Highpass this evening. Do not waste too much time getting there, he is a secretive man, and I can not guarantee he will be around long. Good luck, and maybe we will meet again. It is always a pleasure working with another professional such as
 yourself!'
@@ -423,10 +422,10 @@ very busy here and have no time to shop, so bring me back a couple bottles of mi
 : Eldreth says 'Hmm, interesting. This document is not only encoded, but written in a very obscure language. From what I can gather, it's a variant of elder Teir'dal, but not one I've encountered. I can not fully translate this, but I know one who can. Find Yendar and give him this'
 
 <div class='facblock'>
-* Your faction standing with [[Order of Three]] got better.
-* Your faction standing with [[Bloodsabers]] got worse.
+* Your faction standing with [[Order of Three]] has been adjusted by 400.
+* Your faction standing with [[Bloodsabers]] has been adjusted by -100.
 * Your faction standing with [[Guards of Qeynos]] got better.
-* Your faction standing with [[Opal Dark Briar]] got worse.
+* Your faction standing with [[Opal Dark Briar]] has been adjusted by -60.
 </div>
 {{YouGainExperience}}
 
@@ -460,7 +459,7 @@ You say, 'What book of souls?'
 
 : Yendar Starpyre says 'The Book of Souls chronicles all the lives Innoruuk has tainted over the years. It is in the care of the Maestro of Rancor. I can use this tome as a basis for my translation, if you return it and the note to me. An experienced practitioner in the art of non-detection should be able to snatch it from its resting place, don't you think, _____? (grin)'
 
-'''Obtain the [[Book of Souls]]; it is a ground spawn in the Plane of Hate. The loc is approximately +178, -320, on the top of a dresser. It looks like an open faced book. The undead in the Plane of Hate will see through sneak/hide and normal invis, but other than that, you should be able to reach the book without too much trouble.'''
+'''Obtain the [[Book of Souls]]; it is a ground spawn in the Plane of Hate. The loc is approximately -60, +325, on the top of a dresser. It looks like an open faced book. The undead in the Plane of Hate will see through sneak/hide and normal invis, but other than that, you should be able to reach the book without too much trouble.'''
 
 '''Return to Yendar and hand both him the Book of Souls and the Tattered Parchment he gave you.'''
 
@@ -486,11 +485,11 @@ You say, 'Stanos is in Highpass Hold'
 You have slain Renux Herkanor!
 
 <div class='facblock'>
-*Your faction standing with [[Circle Of Unseen Hands]] got worse.
+*Your faction standing with [[Circle Of Unseen Hands]] has been adjusted by -50.
 *Your faction standing with [[Merchants of Qeynos]] got better.
-*Your faction standing with [[Corrupt Qeynos Guards]] got worse.
+*Your faction standing with [[Corrupt Qeynos Guards]] has been adjusted by -7.
 *Your faction standing with [[Guards of Qeynos]] got better.
-*Your faction standing with [[Kane Bayle]] got worse.
+*Your faction standing with [[Kane Bayle]] has been adjusted by -5.
 </div>
 
 : Renux Herkanor's corpse says '(gasp) Tell Hanns I tried, and will love him always. Tell Father I will save a seat in Hell for him!'

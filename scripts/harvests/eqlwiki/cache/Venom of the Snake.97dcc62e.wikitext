@@ -7,8 +7,9 @@
 
 | classes = 
 
-* [[Shaman]] - Level 37
 * [[Necromancer]] - Level 34
+* [[Shaman]] - Level 37
+* [[Beastlord]] - Level 52
 
 | slots = 
 

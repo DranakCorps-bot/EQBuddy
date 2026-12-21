@@ -12,6 +12,9 @@
 
 | items_with_effect =
 
+<ul><li> {{:Tolan's Darkwood Bracer}}
+</li></ul>
+
 | slots =
 
 {{SpellSlotRowSmart | 1 | Decrease Hitpoints by 155 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}

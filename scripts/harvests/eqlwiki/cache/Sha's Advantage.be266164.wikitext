@@ -1,0 +1,40 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Sha's Advantage
+| spellicon = 17
+| description = Causes your target to fall into a lethargic state, slowing their attack speed for 3 Min 30 Sec.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Beastlord]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Attack Speed by 50% | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Increase Disease Counter by 16 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 125
+| range = 200
+| casting_time = 5.00
+| fizzle_time =
+| recast_time = 5.00
+| duration = 3 Min 30 Sec
+| target_type = Single
+| spell_type = Detrimental
+| resist = Magic
+
+| msg_cast_on_you = You lose your fighting edge.
+| msg_cast_on_other =  loses their fighting edge.
+| msg_wears_off = You regain your fighting edge.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

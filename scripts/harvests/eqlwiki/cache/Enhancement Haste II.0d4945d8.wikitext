@@ -16,6 +16,7 @@ No eligible class
 <ul>
 <li>{{:Golden Efreeti Boots}}</li>
 <li>{{:Platinum Tiara}}</li>
+<li>{{:Sarnak Arcane Fetish}}</li>
 </ul>
 
 | slots = 

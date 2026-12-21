@@ -27,7 +27,7 @@ Casting this spell will cause your spell gems to grey out for 30 seconds but a s
 | range =  
 | casting_time = 1.00
 | fizzle_time = 30.00
-| recast_time = 2.25
+| recast_time = 30.00
 | duration = 18.7 minutes @L59 to 20.5 minutes @L65
 | target_type = Self
 | spell_type = Beneficial

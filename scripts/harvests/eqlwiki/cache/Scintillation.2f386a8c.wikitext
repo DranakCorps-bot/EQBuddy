@@ -13,6 +13,7 @@
 | slots = 
 
 {{SpellSlotRowSmart | 1 | Decrease Hitpoints by 597 (L51) to 608 (L54)| simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Hits up to 8 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Evocation | Evocation]]
 
@@ -31,9 +32,7 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* Obtained with the quests: [[Magician Spells (Good)]] and [[Magician Spells (Evil)]].
-
-| TableLocations = [[Magician Spells (Evil)]] or [[Magician Spells (Good)]]
-| TableEra = {{{TableEra|Kunark}}}
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 }}

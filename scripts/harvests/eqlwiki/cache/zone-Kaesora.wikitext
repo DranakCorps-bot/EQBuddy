@@ -38,7 +38,7 @@ The history behind the ruins of Kaesora is lost, however most believe that the s
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_kaesora1.jpg|frame|Map of Kaesora - Main Level]]
 ''' Kaesora - Main Level: '''
 
@@ -65,7 +65,7 @@ Note: Safe spot in dead end tunnel south of area 6.
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_kaesora23.jpg|frame|Map of Kaesora - Five Towers]]
 ''' Kaesora - Five Towers: '''
 

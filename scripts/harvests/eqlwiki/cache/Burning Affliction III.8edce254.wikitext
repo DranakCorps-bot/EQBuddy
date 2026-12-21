@@ -18,6 +18,7 @@ No eligible class
 <li>{{:Bone-Clasped Girdle}}</li>
 <li>{{:Cryosilk Cap}}</li>
 <li>{{:Summoned: Rallican's Iron Bracelet}}</li>
+<li>{{:Waistguard of Withering}}</li>
 </ul>
 
 | slots = 

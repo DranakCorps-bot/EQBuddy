@@ -8,7 +8,7 @@ You must have a minimum level of 41 to receive this.
 
 | classes = 
 
-* [[Enchanter]] - Level 54
+* [[Enchanter]] - Level 52
 
 | slots = 
 
@@ -31,7 +31,8 @@ You must have a minimum level of 41 to receive this.
 | msg_wears_off = The soft breeze fades.
 
 | where_to_obtain = 
-
-* This spell is obtained via a quest - [[Enchanter Spells (Good)]] or [[Enchanter Spells (Evil)]].
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

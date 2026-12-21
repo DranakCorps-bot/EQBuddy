@@ -33,12 +33,7 @@
 | msg_wears_off = The aura fades.
 
 | where_to_obtain = 
-
-* Kunark Level 50+ Mob Drop
-
-==Related Quests==
-
-* [[Cleric Spells (Good)]]
-* [[Cleric Spells (Evil)]]
-
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 }}

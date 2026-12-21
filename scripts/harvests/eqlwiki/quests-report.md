@@ -1,12 +1,12 @@
 # Quest harvest report
 
-- Quest Items category members: 4074
-- Pages enumerated: 938
-- Parsed: 1181 (empty pages: 0)
-- With turn-in items: 861
-- Unique turn-in item names: 2443
+- Quest Items category members: 4204
+- Pages enumerated: 941
+- Parsed: 1185 (empty pages: 0)
+- With turn-in items: 867
+- Unique turn-in item names: 2466
 - Missing quest giver: 27
-- Collection pages split: 56 (243 step quests)
+- Collection pages split: 56 (244 step quests)
 - Backoff events: 0
 
 ## Collection page splits
@@ -55,10 +55,10 @@
   - Templar's Bracer (2 items)
   - Templar's Gauntlets (2 items)
   - Templar's Vambraces (2 items)
-- **Cleric Skyshrine Armor Quests** -> 2 steps
+- **Cleric Skyshrine Armor Quests** -> 3 steps
   - Akkirus' Boots of the Risen (1 items)
   - Akkirus' Gauntlets of the Risen (1 items)
-  - note: 'Akkirus' Greaves of the Risen': no turn-in items parsed
+  - Akkirus' Greaves of the Risen (1 items)
 - **Cleric Thurgadin Armor Quests** -> 5 steps
   - Boots of Forbidden Rites (2 items)
   - Bracers of Forbidden Rites (2 items)
@@ -316,6 +316,9 @@
   - Trooper's Pike (#4) (1 items)
   - Legionnaire's Mancatcher (#5) (3 items)
   - note: 'Partisan's Pike': no turn-in items parsed
+  - note: 'Champion's Mancatcher': no turn-in items parsed
+  - note: 'Warlord Mancatcher': no turn-in items parsed
+  - note: 'Pride of the Legion': no turn-in items parsed
 - **Warrior Skyshrine Armor Quests** -> 5 steps
   - Boots of the Myrmidon (1 items)
   - Bracer of the Myrmidon (1 items)
@@ -347,7 +350,6 @@
 - Acquire a Mark of Karana
 - Aenia and Behroe
 - Air Tight Box Quest
-- Alchemical Solution
 - Ancient Dragon Tome
 - Armor Size
 - Bandit Spectacles
@@ -499,8 +501,6 @@
 - Healing Quest
 - Herb Shop
 - Heretic Battle
-- Heretic Toy
-- Heretic's Toy
 - High Guard Battlestaff
 - Holy Armor Buff Quest
 - Hopeless Love, Part 1
@@ -561,7 +561,6 @@
 - Orc Belt Quests
 - Orc Picks
 - Ortallius' Cutthroat Rings
-- Phosphorous Powder for Zok Zribb
 - Pirate Earrings
 - Plane of Mischief Faction Quest
 - Popular Quests by Level
@@ -597,9 +596,9 @@
 - Soil of Underfoot
 - Soldier's Brooch Quest
 - Solusek's Flower
-- Something Fishy
 - Steel Warrior Initiation
 - Strife to the Coldain
+- Summoner Arte Quest
 - Supplies for the New Sebilisian Expedition
 - Talym Shoontar's Head
 - Taxes
@@ -646,9 +645,11 @@
 - Tormax's Head - Dwarves
 - Toxdil's Poison
 - Tribunal Healing
+- Triumvirate Arte Quest
 - Trumpy's Head
 - Ulthork Tusks Quest
 - Unkempt Druids (Quest)
+- Unyielding Arte Quest
 - Vambraces of Avoidance Quest
 - Velious Class Armor
 - Velious Class Armor Comparisons

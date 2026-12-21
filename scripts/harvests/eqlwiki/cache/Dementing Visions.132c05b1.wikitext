@@ -14,11 +14,11 @@
 {{SpellSlotRow | 1 | Decrease Hitpoints by 775 }}
 
 | skill = [[Skill Evocation | Evocation]]
-| mana = 250
+| mana = 239
 | range = 200
-| casting_time = 6.00
+| casting_time = 5.50
 | fizzle_time = 2.50
-| recast_time = 8.00
+| recast_time = 1.50
 | duration = Instant
 | target_type = Single
 | spell_type = Detrimental

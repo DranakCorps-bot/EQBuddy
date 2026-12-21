@@ -2,22 +2,22 @@
 
 Auto-written by `guides-transform.py`. Nothing here is curated; `GuideCatalog.json` is, and wins on `questName`.
 
-- Catalog quests: 1181
-- Guides written: 1166
-- Objectives: 11225
-- Distinct eqlwiki pages cited: 923
-- Wikitext verified current as of: 2026-12-07 (last completed refresh)
+- Catalog quests: 1185
+- Guides written: 1170
+- Objectives: 11312
+- Distinct eqlwiki pages cited: 926
+- Wikitext verified current as of: 2026-12-21 (last completed refresh)
 
 ## Per shape
 
 | Shape | Guides |
 |---|---|
-| checklist | 108 |
+| checklist | 109 |
 | checklist-yielded-nothing | 6 |
 | no-guide | 15 |
-| no-section | 48 |
-| split-step | 243 |
-| summary | 9 |
+| no-section | 47 |
+| split-step | 244 |
+| summary | 12 |
 | walkthrough | 669 |
 | walkthrough-yielded-nothing | 83 |
 
@@ -35,16 +35,16 @@ have. The rule picks by presence, not by yield — see `prose_stages`.
 
 ## Authoring states
 
-- `Authored`: 1195
-- `Stub`: 4094
-- `Transcribed`: 5936
+- `Authored`: 1201
+- `Stub`: 4133
+- `Transcribed`: 5978
 
 ## Objective types
 
-- `Collect`: 4069
-- `Custom`: 5936
+- `Collect`: 4108
+- `Custom`: 5978
 - `TalkToNpc`: 359
-- `TurnIn`: 861
+- `TurnIn`: 867
 
 ## Transcribed rows per guide
 
@@ -54,7 +54,7 @@ have. The rule picks by presence, not by yield — see `prose_stages`.
 - 3 rows: 117 guides
 - 4 rows: 103 guides
 - 5 rows: 69 guides
-- 6 rows: 56 guides
+- 6 rows: 59 guides
 - 7 rows: 51 guides
 - 8 rows: 23 guides
 - 9 rows: 24 guides
@@ -66,28 +66,28 @@ have. The rule picks by presence, not by yield — see `prose_stages`.
 - 15 rows: 9 guides
 - 16 rows: 8 guides
 - 17 rows: 3 guides
-- 18 rows: 3 guides
-- 19 rows: 6 guides
-- 20 rows: 2 guides
+- 18 rows: 2 guides
+- 19 rows: 7 guides
+- 20 rows: 3 guides
 - 21 rows: 46 guides
 - 22 rows: 2 guides
 - 23 rows: 2 guides
-- 24 rows: 4 guides
+- 24 rows: 3 guides
 - 25 rows: 1 guides
 - 27 rows: 2 guides
-- 28 rows: 1 guides
-- 30 rows: 1 guides
-- 31 rows: 1 guides
+- 28 rows: 2 guides
+- 30 rows: 2 guides
 - 32 rows: 2 guides
 - 33 rows: 1 guides
 - 34 rows: 1 guides
-- 35 rows: 2 guides
+- 35 rows: 1 guides
 - 36 rows: 2 guides
+- 40 rows: 1 guides
 - 42 rows: 1 guides
 - 46 rows: 1 guides
 - 49 rows: 1 guides
 - 53 rows: 1 guides
-- 66 rows: 1 guides
+- 61 rows: 1 guides
 - 83 rows: 1 guides
 
 ## Skeleton-only guides (380)
@@ -101,6 +101,7 @@ whose page is their parent's, plus the pages that carry neither section.
 - Aegis of Life Quest
 - Akkirus' Boots of the Risen
 - Akkirus' Gauntlets of the Risen
+- Akkirus' Greaves of the Risen
 - All Positive Faction Quests
 - Animal Skin Armor
 - Arch Mage's Gloves
@@ -462,7 +463,6 @@ whose page is their parent's, plus the pages that carry neither section.
 - Warrior Plane of Sky Tests
 - White Headband
 - White Training Sash
-- Wizard Epic Quest
 - Wizard Plane of Sky Tests
 - Wolf Caller's Boots
 - Wolf Caller's Bracer

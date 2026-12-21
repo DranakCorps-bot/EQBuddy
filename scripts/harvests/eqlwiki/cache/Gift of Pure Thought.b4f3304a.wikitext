@@ -10,7 +10,7 @@ Extra Cool Move: By Default, F7 targets the nearest player. When casting a GROUP
 
 | classes = 
 
-* [[Enchanter]] - Level 59
+* [[Enchanter]] - Level 56
 
 | slots = 
 

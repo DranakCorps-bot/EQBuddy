@@ -3,7 +3,7 @@ The Alternate Advancement system (AA for short) was introduced to EverQuest in t
 
 EverQuest Legends provides this feature right from the start at level 1 and provides a completely overhauled list of available AAs for all classes. These are divided up into 4 categories - General, Archetype, Class, and Special.  The AAs that are available to your character depend on your class choices.  The General AAs are available to all classes, while Archetype and Class AAs are made available depending on which classes you take. More detail is provided for each of these below.
 
-The maximum cumulative number of AAs currently available is 1178 (plus 50 unallocated on top).
+Before Rulers of Kunark, players could spend up to 1,178 AA points. The current maximum has yet to be confirmed. Players can bank up to 50 unspent AA points. The number of ranks available for an ability can vary by class combination.
 
 == UI ==
 AAs are available through the AA window, which you can open in-game by pressing V (the default hotkey).  
@@ -23,19 +23,22 @@ General AAs are available to all classes, regardless of level or selection. Thes
 |-
 | Brewing Mastery || 3 || 2/4/6 || This passive ability reduces the chance of failing Brewing recipes by 10/25/50%. Requirements: Level 1.
 |-
-| Circular Breathing || 4 || 2/3/4/5 || This passive ability increases your endurance regeneration by 1/2/3/4 point(s). Requirements: Level 1.
+| Circular Breathing || 8 || 2/3/4/5/6<br><small>Ranks 1–5</small> || ''Ranks 1–4''<br>This passive ability increases your endurance regeneration by 1/2/3/4 point(s). Requirements: Level 1.
 |-
-| Combat Agility || 3 || 2/4/6 || This passive ability increases your melee avoidance by 2/5/10%. Melee avoidance is the component of armor class that allows you to avoid incoming attacks and is derived from agility, item avoidance, and your defense skill. Requirements: Level 1.
+| Combat Agility || 8 || 2/4/6/8/10/12<br><small>Ranks 1–6</small> || ''Ranks 1–3''<br>This passive ability increases your melee avoidance by 2/5/10%. Melee avoidance is the component of armor class that allows you to avoid incoming attacks and is derived from agility, item avoidance, and your defense skill. Requirements: Level 1.
 |-
-| Combat Fury || 4 || 1/2/3/4 || This passive ability increases your chance of performing a critical melee hit with all skills by 1/2/3/5%. Requirements: Level 1.
+| Combat Fury || 6 || 1/2/3/4/6<br><small>Ranks 1–5</small> || ''Ranks 1–4''<br>This passive ability increases your chance of performing a critical melee hit with all skills by 1/2/3/5%. Requirements: Level 1.
 |-
-| Combat Stability || 3 || 2/4/6 || This passive ability increases the armor class soft cap of your class by 2/5/10%. The armor class soft cap is the amount of armor class that functions at 100% effectiveness. Armor class gains in excess of this cap are reduced in effectiveness by a percentage based on your class and level. Requirements: Level 1.
+| Combat Stability || 8 || 2/4/6/8/10/12/14/16 || ''Ranks 1–3''<br>This passive ability increases the armor class soft cap of your class by 2/5/10%. The armor class soft cap is the amount of armor class that functions at 100% effectiveness. Armor class gains in excess of this cap are reduced in effectiveness by a percentage based on your class and level. Requirements: Level 1.
 |-
 | Crafting Mastery || 6 || 3/3/3/3/3/3 || Training with the sages and merchants of Norrath gives adventurers the chance to hone their crafting skills. This passive ability allows you to raise 1/2/3/4/5/6 additional standard tradeskill (Baking, Blacksmithing, Brewing, Fletching, Jewelcraft, Pottery, or Tailoring) from its initial Specialization cap of 200 up to 300. Requirements: Level 1.
 |-
+|-
+| Energetic Attunement || 10 || 5/?/?/?/?/?/?/?/?/? || This passive ability increases the maximum that your health regeneration can be increased with items by 2 point. Requirements: Level 51/?/?/?/?/?/?/?/?/?.
+|-
 | Fear Resistance || 4 || 2/4/6/9 || This passive ability grants you an additional 25/50/75/100% chance to resist most fear spells and increases the chance of breaking fear earlier. Requirements: Level 1.
 |-
-| First Aid || 6 || 1/1/1/3/6/9 || This passive ability increases the maximum health you can bind wound to 80/90/100/100/100/100% and increases the amount of healing provided by a single bandage by 0/0/0/10/25/50%. Requirements: Level 1.
+| First Aid || 8 || 1/1/1/3/6/9/12/? || This passive ability increases the maximum health you can bind wound to 80/90/100/100/100/100/?/?% and increases the amount of healing provided by a single bandage by 0/0/0/10/25/50/?/?%. Requirements: Level 1.
 |-
 | Fletching Mastery || 3 || 2/4/6 || This passive ability reduces the chance of failing Fletching recipes by 10/25/50%. Requirements: Level 1.
 |-
@@ -48,7 +51,7 @@ General AAs are available to all classes, regardless of level or selection. Thes
 |-
 | Gather Party || 1 || 0 || Ability Activation ID: 5 - Refresh Time: 6:00:00 - Ability Timer(s): 99. This ability, when activated, will give everyone in your party the option of teleporting directly to your location. Requirements: Level 1.
 |-
-| Innate Eminence || 5 || 3/3/3/3/3 || This passive ability increases your strength, stamina, agility, dexterity, wisdom, intelligence, and charisma by 2/4/6/8/10 points. Requirements: Level 1.
+| Innate Eminence || 15 || 3/3/3/3/3/3/3<br><small>Ranks 1–7</small> || ''Ranks 1–5''<br>This passive ability increases your strength, stamina, agility, dexterity, wisdom, intelligence, and charisma by 2/4/6/8/10 points. Requirements: Level 1.<br>''Rank 7''<br>Requires level 51 and increases each of the seven attributes by 14 points.
 |-
 | Innate Lung Capacity || 3 || 1/1/1 || This passive ability increases the amount of air you can hold in your lungs by 10/25/50%. Requirements: Level 1.
 |-
@@ -56,11 +59,11 @@ General AAs are available to all classes, regardless of level or selection. Thes
 |-
 | Innate Regeneration || 7 || 1/1/1/2/3/5/5 || This passive ability increases your health regeneration by 1/2/3/4/5/6/7 point(s). Requirements: Level 1.
 |-
-| Innate Spell Resistance || 5 || 2/2/2/2/2 || This passive ability improves your cold, disease, fire, magic, and poison resistances by 2/4/6/8/10 points. Requirements: Level 1.
+| Innate Spell Resistance || 15 || 2/2/2/2/2/2<br><small>Ranks 1–6</small> || ''Ranks 1–5''<br>This passive ability improves your cold, disease, fire, magic, and poison resistances by 2/4/6/8/10 points. Requirements: Level 1.
 |-
 | Jewel Craft Mastery || 3 || 2/4/6 || This passive ability reduces the chance of failing Jewelcrafting recipes by 10/25/50%. Requirements: Level 1.
 |-
-| Natural Durability || 4 || 2/4/6/2 || This passive ability increases your maximum base health (derived from your stamina) by 2/5/10/12%. Requirements: Level 1.
+| Natural Durability || 7 || 2/4/6/2/4/6/8 || ''Ranks 1–4''<br>This passive ability increases your maximum base health (derived from your stamina) by 2/5/10/12%. Requirements: Level 1.
 |-
 | Origin || 1 || 0 || Ability Activation ID: 331 - Refresh Time: 0:18:00 - Ability Timer(s): 20. This ability, when activated, transports you back to your starting city. You can check your origin location using the command /charinfo. Requirements: Level 1.
 |-
@@ -68,9 +71,11 @@ General AAs are available to all classes, regardless of level or selection. Thes
 |-
 | Permanent Illusion || 1 || 5 || This passive ability extends the duration of your beneficial illusion spells to 16.6 hours and allows them to persist when zoning. Requirements: Level 1.
 |-
+| Planar Power || 5 || 2/2/2/2/2 || This passive ability increases the maximum that your strength, stamina, agility, dexterity, wisdom, intelligence, and charisma can be raised to by 5/10/15/20/? points. Requirements: Level 51/?/?/?/?.
+|-
 | Pottery Mastery || 3 || 2/4/6 || This passive ability reduces the chance of failing Pottery recipes by 10/25/50%. Requirements: Level 1.
 |-
-| Quick Buff || 1 || 5 || Ability Activation ID: 4 - Refresh Time: 0:10:00 - Ability Timer(s): 98. This ability, when activated, will cast all currently memorized beneficial spells on all valid group and raid targets in range, for full mana and reagent cost. NOTE: This ability will continue casting spells even if you have no mana left. Requirements: Level 1.
+| Quick Buff || 1 || 5 || Ability Activation ID: 4 - Refresh Time: 0:10:00 - Ability Timer(s): 98. This ability, when activated, will cast all currently memorized beneficial spells on all valid group and raid targets in range, for full mana and reagent cost. NOTE: This ability will continue casting spells even if you have no mana left. It cannot be used in combat. It turns off any invocation and restores it after. It does not cast lull or pacify spells. Its timer resets on death. Requirements: Level 1.
 |-
 | Steadfast Will || 8 || 2/2/3/3/3/3/6/12 || This passive ability grants you a 15/30/50/60/70/80/90/100% chance to endure what would otherwise be a stunning melee attack, from any angle, without being stunned. Requirements: level 1. Only tanks (WAR/PAL/SHD) can train the full 8/8, Rangers and Monks can reach 7/8 and all other classes are capped at 6/8. Requirements: Level 1.
 |-
@@ -93,36 +98,41 @@ Every class in EQL has Archetype AAs, some classes have more than others. The Ar
 |-
 | Acrobatics || 3 || 3/6/9 || This passive ability reduces the damage that you take from falling by increasing the effectiveness of your safe fall skill by 10/20/30%. Requirements: Level 1.
 |-
-| Ambidexterity || 1 || 9 || This passive ability increases your chance to successfully dual wield by 32%. Requirements: Level 1.
+| Ambidexterity || 2 || 9/12 || This passive ability increases your chance to successfully dual wield by 32%.<br>Rank 2: Allows your offhand weapon to utilize 20% of its minimum damage bonus.<br>Requirements: Level 1/51.
 |-
-| Burst of Power || 3 || 3/6/9 || This passive ability increases your flurry chance (up to two extra attacks after a primary slot triple attack) by 7/11/15%. Requirements: Level 46.
+| Burst of Power || 12 || 3/6/9/11/13<br><small>Ranks 1–5</small> || ''Ranks 1–3''<br>This passive ability increases your flurry chance (up to two extra attacks after a primary slot triple attack) by 7/11/15%. Requirements: Level 46.
 |-
 | Companion's Discipline || 1 || 2 || This passive ability allows you to give your pet advanced commands. Hotkeys for these commands can be created using the pet control window. Hold and Greater Hold - /pet hold -or- /pet ghold. When your pet is in the hold state, your pet will only attack something when you tell it to, and your pet will continue to attack anything on its hate list after that point. Once the encounter is finished, your pet will automatically go back to a held state. If your pet is never told to exclusively attack anything, your pet will never attack anything, even if something is attacking it. The greater hold state forces your pet to not add anything to its hatelist unless specifically added by you. You can add a target to your pet's hatelist with either /pet attack or /pet qattack. Requirements: Level 1.
 |-
-| Critical Affliction || 3 || 3/6/9 || This passive ability increases the chance your damage over time spells will deal critical damage at each 6 second interval they are active by 3/6/9%. Requirements: Level 1.
+| Critical Affliction || 6 || 3/6/9/12/15/18 || This passive ability increases the chance your damage over time spells will deal critical damage at each 6 second interval they are active by 3/6/9%. Requirements: Level 1.
 |-
 | Destructive Cascade || 3 || 2/4/6 || This passive ability increases the damage dealt by your critical damage over time spells by 125/150/175%. Requires Critical Affliction rank 1/2/3. Requirements: Level 1.
 |-
 | Destructive Fury || 3 || 2/4/6 || This passive ability increases the damage dealt by your critical direct damage spells by 30/60/100%. Requirements: Level 1, Fury of Magic at Level 1.
 |-
-| Double Riposte || 3 || 3/6/9 || This passive ability grants you a 5%/10%/15% chance to perform a double riposte. Requirements: Level 15.
+| Double Riposte || 6 || 3/6/9/3/?/? || This passive ability grants you a 5%/10%/15%/?/?/? chance to perform a double riposte. Requirements: Level 15.
 |-
-| Exodus || 1 || 6 || Ability Activation ID: 43 - Refresh Time: 1:12:00 - Ability Timer(s): 3. This ability, when activated, teleports all group members within a 100 foot radius to a relatively safe location in your current zone with a 0.1 second cast time. Requirements: Level 10.
+| Entrap || 1 ||  || Ability Timer(s): 4.
 |-
-| Finishing Blow || 3 || 2/4/6 || This passive ability grants your critical melee attacks a 100% chance to deal 100/200/300% damage to level 50/53/55 and lower NPC targets with 10/12/15% or less health. Requirements: Level 1.
+| Exodus || 1 || 6 || Ability Activation ID: 43 - Refresh Time: 1:12:00 - Ability Timer(s): 106. This ability, when activated, teleports all group members within a 100 foot radius to a relatively safe location in your current zone with a 0.1 second cast time. Requirements: Level 10.
 |-
-| Fury of Magic || 4 || 1/2/3/4 || This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/7/10%. Requirements: Level 1.
+| Finishing Blow || 6 || 2/4/6/8<br><small>Ranks 1–4</small> || ''Ranks 1–3''<br>This passive ability grants your critical melee attacks a 100% chance to deal 100/200/300% damage to level 50/53/55 and lower NPC targets with 10/12/15% or less health. Requirements: Level 1.
 |-
-| Healing Adept || 3 || 2/4/6 || This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%. Requirements: Level 1.
+| Fury of Magic || 6 || 1/2/3/4/6<br><small>Ranks 1–5</small> || ''Ranks 1–4''<br>This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/7/10%. Requirements: Level 1.
 |-
-| Healing Boon || 3 || 3/6/9 || This passive ability increased chance that your heal-over-time spells will exceptionally heal their target by 3/6/10%. An exceptional heal does double healing value of the spell for that 6 second interval. Requirements: Level 1.
+| Healing Adept || 6 || 2/4/6/8<br><small>Ranks 1–4</small> || ''Ranks 1–3''<br>This passive ability increases the effectiveness of your instant-duration healing spells by 2/5/10%. Requirements: Level 1.
 |-
-| Healing Gift || 3 || 2/4/6 || This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 1.
+| Healing Boon || 6 || 3/6/9/12/?/? || This passive ability increased chance that your heal-over-time spells will exceptionally heal their target by 3/6/10/?/?/?%. An exceptional heal does double healing value of the spell for that 6 second interval. Requirements: Level 1.
+|-
+| Healing Gift || 6 || 2/4/6/8<br><small>Ranks 1–4</small> || ''Ranks 1–3''<br>This passive ability grants your instant-duration healing spells a 3%/6%/10% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 1.
 |-
 | Improved Bash || 1 || 6 || This passive ability allows you to use your bash skill to be used without a shield, and will always use the base AC from among equipped weapons or shields. The Improved Bash AA can now utilize the best item (weapon or shield) from the primary, secondary, or Any slots. Requirements: Level 1.
 |-
-| Innate Camouflage || 1 || 5 || Ability Activation ID: 80 - Refresh Time: 0:00:07 - Ability Timer(s): 2. This ability, when activated, grants you standard invisibility for up to 20 minutes. Requirements: Level 40.<br>
+| Innate Camouflage || 1 || 5 || Ability Activation ID: 80 - Refresh Time: 0:00:07 - Ability Timer(s): 103. This ability, when activated, grants you standard invisibility for up to 20 minutes. Requirements: Level 40.<br>
 Can wear off in under 20 minutes, but is instant-cast and has only a 7-second cooldown.
+|-
+|-
+| Innate Enlightenment || 5 || 5/?/?/?/? || Those who have meditated extensively find themselves able to expand their capacity of both Insight and Intellect. This passive ability increases the maximum that your wisdom and intelligence can be raised to by 10 points. Requirements: Level 51/?/?/?/?.
 |-
 | Innate Invis to Undead || 1 || 3 || Ability Activation ID: 37 - Refresh Time: 0:00:07 - Ability Timer(s): 53. This ability, when activated, renders you invisible to most undead creatures for up to 27 minutes. Requirements: Level 40.
 |-
@@ -132,11 +142,11 @@ Can wear off in under 20 minutes, but is instant-cast and has only a 7-second co
 |-
 | Master of All || 1 || 10 || This passive ability allows you to increase all your specializations. Specialized schools of magic benefit from a reduction in mana cost and fizzle chance. Requirements: Level 20.
 |-
-| Mastery of the Past || 3 || 2/4/6 || This passive ability makes it impossible for you to fizzle level 20/40/52 or lower spells. Requirements: Level 1.
+| Mastery of the Past || 6 || 2/4/6/8/?/? || This passive ability makes it impossible for you to fizzle level 20/40/52/?/?/? or lower spells. Requirements: Level 1.
 |-
-| Mend Companion || 1 || 5 || Ability Activation ID: 58 - Refresh Time: 0:10:00 - Ability Timer(s): 2. Mend Companion I, when activated, instantly heals your pet for 5000 health. Requirements: Level 39.
+| Mend Companion || 4 || 5/6/7/8 || Ability Activation ID: 58 - Refresh Time: 0:10:00 - Ability Timer(s): 104. Mend Companion I, when activated, instantly heals your pet for 5000 health. Requirements: Level 39.
 |-
-| Mental Clarity || 4 || 2/3/4/5 || This passive ability increases your mana regeneration by 1 points per rank. Requirements: Level 1.
+| Mental Clarity || 8 || 2/3/4/5/6/?/?/? || This passive ability increases your mana regeneration by 1 points per rank. Requirements: Level 1.
 |-
 | Mnemonic Retention || 6 || 1/1/2/2/3/3 || This passive ability increases the capacity of your spell casting window allowing you to memorize 1/2/3/4/5/6 additional spell. Requirements: Level 1.
 |-
@@ -146,14 +156,13 @@ Can wear off in under 20 minutes, but is instant-cast and has only a 7-second co
 |-
 | Physical Enhancement || 1 || 3 || This passive ability increases your melee avoidance by 2% and your armor class soft cap by 2%. Requirements: Level 1.
 |-
-|Point Blank Fire
-|1
-|0
-|This toggleable ability causes your auto attacks to prefer your ranged weapons, even in melee range. Additionally allows for double and triple attacks from ranged attacks regardless of toggle state. Requirements: Level 1
+| Point Blank Fire || 1 || 0 || This toggleable ability causes your auto attacks to prefer your ranged weapons, even in melee range. Additionally allows for double and triple attacks from ranged attacks regardless of toggle state. Rangers, Rogues, Monks and Berserkers get it automatically. Requirements: Level 1
 |-
-| Quick Damage || 3 || 3/6/9 || This passive ability reduces the base cast time of direct damage spells that have an initial cast time of 3 seconds or more by 2/5/10%. Requirements: Level 1.
+| Quick Damage || 4 || 3/6/9/12 || This passive ability reduces the base cast time of direct damage spells that have an initial cast time of 3 seconds or more by 2/5/10/?%. Requirements: Level 1.
 |-
-| Rampage || 1 || 5 || Ability Activation ID: 109 - Refresh Time: 0:10:00 - Ability Timer(s): 81. This ability, when activated, performs a single primary slot combat round on all creatures within a 40 foot radius. The cooldown for this ability is reduced by 1 minute each time Frenzy or Cleave is used. The reduction is only 40 seconds if the player is in Berserker Stance. Requirements: Level 30.
+| Radiant Cure || 3 || 2/?/? || Ability Activation ID: 153 - Refresh Time: 0:03:00 - Ability Timer(s): 8. This ability, when activated, cures all group members within a 100 foot radius of 9 poison, disease, and curse counters and has a 95% chance to remove 1 detrimental effect. Requirements: Level 51/?/?.
+|-
+| Rampage || 4 || 5/4/5/? || Ability Activation ID: 109 - Refresh Time: 0:10:00 - Ability Timer(s): 81. This ability, when activated, performs a single primary slot combat round on all creatures within a 40 foot radius. The cooldown for this ability is reduced by 1 minute each time Frenzy or Cleave is used. The reduction is only 40 seconds if the player is in Berserker Stance.<br>Rank 2: two primary slot combat rounds, refresh 0:09:00.<br>Rank 3: Level 50, refresh 0:08:30.<br>Rank 4: Level 55, refresh 0:08:00.<br>Requirements: Level 30.<br><br>''Rank 2''<br>Available at level 40 to Warriors and Berserkers. [https://www.everquestlegends.com/patch-notes/eql-update-notes-10-22-2026 October 22, 2026 patch notes]
 |-
 | Spell Casting Deftness || 3 || 2/4/6 || This passive ability reduces the cast time of beneficial spells that have a duration and an initial cast time of at least 3 seconds by 10/25/50%. Requirements: level 1. Requirements: Level 1.
 |-
@@ -162,6 +171,8 @@ Can wear off in under 20 minutes, but is instant-cast and has only a 7-second co
 | Spell Casting Reinforcement || 4 || 2/4/6/8 || This passive ability increases the duration of beneficial spells that you cast by 5/15/30/50%. Spells that grant invulnerability and combat abilities are exempt from this extension. Requirements: Level 1.
 |-
 | Spell Casting Subtlety || 3 || 2/4/6 || Ability Activation ID: 25 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability reduces the amount of hate generated by your attacks and spells by 5/10/20%. Requirements: Level 1.
+|-
+| Strikethrough || 3 || 2/3/? || This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte by 10/15/?%. Requirements: Level 51/53/?.
 |-
 | Thief's Intuition || 4 || 3/6/9/15 || This passive ability reduces the reuse time of your Sense Traps and Disarm Traps skills by 1/3/5/5 seconds.<br><br>Final rank: grants a chance to innately sense traps when near them. This passive chance is only half as effective as your active Sense Trap skill. Requirements: Level 1.
 |}
@@ -179,15 +190,15 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 | Jam Fest || 3 || 3/6/9 || This passive ability increases the effective casting level of your songs by 1/3/5 levels. This bonus improves: Songs that get stronger or last longer based on your level, song stacking priority on targets, the likelihood that songs that dispel effects will succeed, the likelihood that songs that cure blindness will succeed, the likelihood that songs that sense, disarm, or pick locked traps will succeed. Requirements: Level 1.
 |-
-| Reaching Notes || 3 || 2/4/6 || Ability Activation ID: 227 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability extends the radius of your beneficial area songs by 10/15/25%. Requirements: Level 1.
+| Reaching Notes || 6 || 2/4/6<br><small>Ranks 1–3</small> || ''Ranks 1–3''<br>Ability Activation ID: 227 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability extends the radius of your beneficial area songs by 10/15/25%. Requirements: Level 1.
 |-
 | Scribble Notes || 1 || 3 || This passive ability reduces the amount of time that it takes you to memorize a song by 50%. Requirements: Level 1.
 |-
 | Singing Mastery || 3 || 3/6/9 || This passive ability further improves the singing bonus of your songs by 20/40/60%. This ability impacts songs that use the Singing skill. Requirements: Level 1.
 |-
-| Symphonic Aura || 5 || 0/3/3/3/3 || Ability Activation ID: 152 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability allows one/two/three/four/five Bard songs to auto pulse. In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song. Any song that meets these criteria cannot be played manually while the ability is turned on. This ability chooses the first eligible song, starting from your final spell gem, and working backwards. Requirements: Level 1. Rank 1 is auto-granted.
+| Symphonic Aura || 6 || 0/3/3/3/3/3 || Ability Activation ID: 152 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This toggleable ability allows one/two/three/four/five/six Bard songs to auto pulse. In order for a song to be eligible, it must have no mana cost, have no cooldown, and be a non-targeted area of effect song. Any song that meets these criteria cannot be played manually while the ability is turned on. This ability chooses the first eligible song, starting from your final spell gem, and working backwards. Requirements: Level 1. Rank 1 is auto-granted.
 |-
-| Unbound Versatility || 3 || 0 || Gives a passive 5/10/15% chance for you to continue casting through a stun. Requirements: Level 12/30/50.
+| Unbound Versatility || 4 || 0 || ''Ranks 1–3''<br>Gives a passive 5/10/15% chance for you to continue casting through a stun. Requirements: Level 12/30/50.<br><br>''Rank 4''<br>Granted at level 55 for 0 AA points.
 |}
 
 === Beastlord Class AAs ===
@@ -203,6 +214,8 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 | Paragon of Spirit || 1 || 6 || Ability Activation ID: 128 - Refresh Time: 0:15:00 - Ability Timer(s): 5. Paragon of Spirit I, when activated, shares your natural attunement with all group members within a 200 foot radius, increasing health regeneration by 200 points and mana regeneration by 80 points for 0:00:36. Requirements: Level 50.
 |-
 | Playing Possum || 1 || 6 || Ability Activation ID: 11073 - Refresh Time: 0:00:30 - Ability Timer(s): 53. This ability, when activated, allows you to instantly Feign Death with an 80% chance of success. Requirements: Level 46.
+|-
+| Strike As One || 1 || 6 || This passive ability grants the Beastlord a chance on hit to increase their Warder's chance to flurry by 30% for 12 seconds. Requirements: Level 35.
 |-
 | Unbound Ferocity || 3 || 0 || Gives a passive 3/6/9% chance for your pet to flurry. Requirements: Level 12/30/50.
 |}
@@ -228,17 +241,17 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 ! Name !! Ranks !! Cost !! Description
 |-
-| Bestow Divine Aura || 1 || 3 || Ability Activation ID: 1061 - Refresh Time: 0:10:00 - Ability Timer(s): 60. Bestowed Divine Aura I, when activated, instantly renders your target invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50, Divine Aura at Level 1.
+| Bestow Divine Aura || 4 || 3<br><small>Rank 1</small> || ''Rank 1''<br>Ability Activation ID: 1061 - Refresh Time: 0:10:00 - Ability Timer(s): 60. Bestowed Divine Aura I, when activated, instantly renders your target invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50, Divine Aura at Level 1.
 |-
-| Divine Aura || 1 || 6 || Ability Activation ID: 39 - Refresh Time: 0:10:00 - Ability Timer(s): 4. Divine Aura I, when activated, instantly renders you invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50.
+| Divine Aura || 4 || 6<br><small>Rank 1</small> || ''Rank 1''<br>Ability Activation ID: 39 - Refresh Time: 0:10:00 - Ability Timer(s): 4. Divine Aura I, when activated, instantly renders you invulnerable to most attacks but also unable to attack and heals 5000 health every 6 seconds for 0:00:18. Requirements: Level 50.
 |-
 | Innate Divine Healing || 1 || 0 || Grants the Cleric a 5% bonus to most direct healing spells. Requirements: Level 1.
 |-
-| Purify Soul || 1 || 5 || Ability Activation ID: 41 - Refresh Time: 0:30:00 - Ability Timer(s): 7. This ability, when activated, cures a target up to 100 feet away of 72 poison, disease, and curse counters and has a 95% chance to remove up to 6 detrimental effects. Requirements: Level 15, Healing Gift Level 3.
+| Purify Soul || 4 || 5<br><small>Rank 1</small> || ''Rank 1''<br>Ability Activation ID: 41 - Refresh Time: 0:30:00 - Ability Timer(s): 116. This ability, when activated, cures a target up to 100 feet away of 72 poison, disease, and curse counters and has a 95% chance to remove up to 6 detrimental effects. Requirements: Level 15, Healing Gift Level 3.
 |-
-| Turn Undead || 1 || 3 || Ability Activation ID:558 - Refresh Time: 0:02:00 - Ability Timer(s): 6. Turn Undead I, when activated, infuses your undead target with holy energy which deals 200 damage every 6 seconds for 0:00:24 and has a 10% chance to trigger Infusion of Holy Light I which critically deals 1000 damage. Requirements: Level 40.
+| Turn Undead || 2 || 3<br><small>Rank 1</small> || ''Rank 1''<br>Ability Activation ID:558 - Refresh Time: 0:02:00 - Ability Timer(s): 113. Turn Undead I, when activated, infuses your undead target with holy energy which deals 200 damage every 6 seconds for 0:00:24 and has a 10% chance to trigger Infusion of Holy Light I which critically deals 1000 damage. Requirements: Level 40.
 |-
-| Unbound Boon || 3 || 0 || This passive ability grants your healing spells a 2/4/6% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 12/30/50.
+| Unbound Boon || 4 || 0<br><small>Ranks 1–3</small> || ''Ranks 1–3''<br>This passive ability grants your healing spells a 2/4/6% chance to score an exceptional heal. An exceptional heal doubles the healing value of the spell. Requirements: Level 12/30/50.
 |}
 
 === Druid Class AAs ===
@@ -277,9 +290,9 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 | Elemental Form || 1 || 3 || Ability Activation ID: 61 - Refresh Time: 0:00:01 - Ability Timer(s): 0. Elemental Form I, when activated, transforms you into either an Air, Earth, Fire, or Water Elemental. Increases the maximum that your strength, stamina, agility, dexterity, wisdom, intelligence, and charisma can be raised to by 5 points. Increases the casting level of your spells by 1. Grants a 10 point damage shield. Requirements: Level 40.
 |-
-| Turn Summoned || 3 || 3/6/? || Ability Activation ID: 559 - Refresh Time: 0:05:00 - Ability Timer(s): 5. Turn Summoned I, when activated, deals 400/800/? damage to your elemental target and has a 5% chance to trigger Infusion of Elemental Light I which critically deals 32000 damage. Requirements: Level 45. Rank 2 requires level 59 so not reachable for now.
+| Turn Summoned || 3 || 3/6/? || Ability Activation ID: 559 - Refresh Time: 0:05:00 - Ability Timer(s): 112. Turn Summoned I, when activated, deals 400/800/? damage to your elemental target and has a 5% chance to trigger Infusion of Elemental Light I which critically deals 32000 damage. Requirements: Level 45. Rank 2 requires level 59 so not reachable for now.
 |-
-| Unbound Companion || 3 || 0 || This passive ability increases the chance that your pet will land a critical hit by 2/?/?%. Requirements: Level 12/30/50.
+| Unbound Companion || 4 || 0 || This passive ability increases the chance that your pet will land a critical hit by 2/4/?/?%. Requirements: Level 12/30/50/?.
 |}
 
 === Monk Class AAs ===
@@ -288,13 +301,17 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 ! Name !! Ranks !! Cost !! Description
 |-
+| Distant Strike || 1 || 2 || This ability, when activated, strikes a target up to 300 feet away with a phantom shuriken that deals 1 damage. Ability Timer(s): 47. Requirements: Level 51.
+|-
 | Dragon Force || 1 || 5 || Ability Activation ID: 116 - Refresh Time: 0:00:06 - Ability Timer(s): 7. This ability, when activated, pushes your target backwards and deals 10 damage. Requirements: Level 15.
 |-
-| Improved Mend || 3 || 3/6/9 || This passive ability gives you a 10/20/30% chance to perform a superior mend, doubling the healing of your mend skill. Requirements: Level 1, First Aid at Level 3.
+| Improved Mend || 6 || 3/6/9/9/?/? || This passive ability gives you a 10/20/30/68/?/?% chance to perform a superior mend, doubling the healing of your mend skill. Requirements: Level 1, First Aid at Level 3.
 |-
-| Purify Body || 1 || 9 || Ability Activation ID: 98 - Refresh Time: 0:30:00 - Ability Timer(s): 87. Purification I, when activated, instantly cures you of up to 20 detrimental effects (excluding charm, fear, resurrection, and revival sickness). Requirements: Level 15.
+| Purify Body || 4 || 9/9/?/? || Ability Activation ID: 98 - Refresh Time: 0:30:00 - Ability Timer(s): 87. Purification I, when activated, instantly cures you of up to 20 detrimental effects (excluding charm, fear, resurrection, and revival sickness). Requirements: Level 15.
 |-
 | Rapid Feign || 3 || 3/6/9 || This passive ability reduces the reuse time of your Feign Death skill by 1/3/5 second(s). Requirements: Level 17.
+|-
+| Technique of Master Wu || 5 || 2/?/?/?/? || This passive ability lets you channel the spirit of Master Wu, granting your special attack skills up to 3 additional strikes starting at a 20% chance to hit and ending at a 1% chance to hit. Requirements: Level 51/?/?/?/?.
 |-
 | Unbound Alacrity || 3 || 0 || Gives a passive 3/6/10% increase in your current and maximum haste value. Requirements: Level 12/30/50.
 |}
@@ -313,7 +330,9 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 | Life Burn || 1 || 9 || Ability Activation ID: 68 - Refresh Time: 2:24:00 - Ability Timer(s): 4. Life Burn I, when activated, consumes 75% of your current health and deals 100% of that health as direct damage then deals 250 damage every 6 seconds for 0:00:36 and blesses you with Lifeburn Recourse I which heals 250 health every 6 seconds for 0:00:36. Requirements: Level 45.
 |-
-| Unbound Affliction || 3 || 0 || This passive ability increases the chance your damage over time spells will deal critical damage at each 6 second interval they are active by 2/4/6%. Requirements: Level 12/30/50.
+| Theft of Life || 3 || 3/6/9 || This passive ability increases the amount of damage of lifetaps cast by ?/6/10%. Requirements: Level ?/53/55.
+|-
+| Unbound Affliction || 4 || 0 || This passive ability increases the chance your damage over time spells will deal critical damage at each 6 second interval they are active by 2/4/6/8%. Requirements: Level 12/30/50/55.
 |}
 
 === Paladin Class AAs ===
@@ -347,7 +366,7 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 | Innate Called Shot || 1 || 0 || Grants the Ranger the ability to unleash a double bow shot on stationary targets. Requirements: Level 1.
 |-
-| Unbounded Strikethrough || 3 || 0 || This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte, by 10/20/30%. Requirements: Level 12/30/50.
+| Unbound Strikethrough || 4 || 0<br><small>Ranks 1–3</small> || ''Ranks 1–3''<br>This passive ability increases the chance you will strike through your opponent's active defenses, such as dodge, block, parry, and riposte, by 10/20/30%. Requirements: Level 12/30/50.
 |-
 | Weapon Mastery of the Scout || 3 || 3/6/9 || Increases the base damage of your archery attacks by 20/40/60%. Requirements: Level 1.
 |}
@@ -360,15 +379,15 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 | Chaotic Stab || 1 || 0 || This passive ability allows your backstab attacks to deal minimal backstab damage if you are not behind your target. Requirements: Level 1.
 |-
-| Escape || 1 || 9 || Ability Activation ID: 102 - Refresh Time: 0:05:00 - Ability Timer(s): 89. This ability, when activated, allows you to escape combat from NPCs that are 20 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers Evader's Invisibility which grants permanent invisibility. This ability consumes 2% of your endurance to activate. Requirements: Level 10.
+| Escape || 5 || 9<br><small>Rank 1</small> || ''Rank 1''<br>Ability Activation ID: 102 - Refresh Time: 0:05:00 - Ability Timer(s): 89. This ability, when activated, allows you to escape combat from NPCs that are 20 or fewer levels higher than you, causes you to be the last possible target of rampage attacks from any current attacker, and triggers Evader's Invisibility which grants permanent invisibility. This ability consumes 2% of your endurance to activate. Requirements: Level 10.
 |-
 | Innate Sneakiness || 1 || 0 || Grants the Rogue the ability to move while using Hide, provided that the sneak ability is also active. This allows them to move around unseen by most creatures. Requirements: Level 1.
 |-
-| Purge Poison || 1 || 5 || Ability Activation ID: 107 - Refresh Time: 1:12:00 - Ability Timer(s): 12. This ability, when activated, cures you of 1200 poison counters. Requirements: Level 15.
+| Purge Poison || 4 || 5<br><small>Rank 1</small> || ''Rank 1''<br>Ability Activation ID: 107 - Refresh Time: 1:12:00 - Ability Timer(s): 12. This ability, when activated, cures you of 1200 poison counters. Requirements: Level 15.
 |-
 | Shroud of Stealth || 1 || 5 || This passive ability provides you a previously unheard of level of stealth that increases the invisibility offered by your Hide skill to tier 2, shadowing you from creatures that normally see through standard invisibility. Requirements: Level 35.
 |-
-| Unbound Lethality || 3 || 0 || Gives a passive 10/15/20% bonus to the duration of all poisons. Additionally lowers the resist value of all poisons by 25/50/75. Requirements: Level 12/30/50.
+| Unbound Lethality || 4 || 0<br><small>Ranks 1–3</small> || ''Ranks 1–3''<br>Gives a passive 10/15/20% bonus to the duration of all poisons. Additionally lowers the resist value of all poisons by 25/50/75. Requirements: Level 12/30/50.
 |}
 
 === Shadow Knight Class AAs ===
@@ -385,7 +404,7 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 | Soul Abrasion || 3 || 3/6/9 || This passive ability increases the base damage of lifetaps triggered by Vampiric Embrace and Scream of Death by 50/100/200%. Requirements: Level 15.
 |-
-| Unbound Drain || 3 || 0 || Gives a passive 2/4/6% increase in damage for lifetap spells. Requirements: Level 12/30/50.
+| Unbound Drain || 4 || 0 || Gives a passive 2/4/6/8% increase in damage for lifetap spells. Requirements: Level 12/30/50/55.
 |-
 | Unholy Steed || 1 || 5 || Ability Activation ID: 85 - Refresh Time: 0:00:01 - Ability Timer(s): 0. This ability, when activated, summons the bridle of a very fast Unholy Steed. Requirements: Level 20.
 |}
@@ -396,9 +415,13 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 ! Name !! Ranks !! Cost !! Description
 |-
-| Cannibalization || 1 || 5 || Ability Activation ID: 47 - Refresh Time: 0:03:00 - Ability Timer(s): 2. Cannibalization I, when activated, consumes 1924 health to restore 1066 mana. Requirements: Level 40, Mental Clarity at Level 3.
+| Cannibalization || 1 || 5 || Ability Activation ID: 47 - Refresh Time: 0:03:00 - Ability Timer(s): 101. Cannibalization I, when activated, consumes 1924 health to restore 1066 mana. Requirements: Level 40, Mental Clarity at Level 3.
 |-
-| Unbound Cascade || 3 || 0 || This passive ability increases the damage dealt by your critical damage over time spells by 10/20/30%. Requirements: Level 12/30/50.
+| Rabid Bear || 4 || 5/?/?/? || Rabid Bear I, when activated, blesses you with Rabid Bear Form, transforming you into a Rabid Bear, grants your melee attacks a chance (with a 25% bonus) to trigger Feral Bite I, increases melee speed by 99%, attack power by 200 points, chance to double attack by 100%, cold and disease resistance by 50 points, and your current and maximum strength and dexterity by 100 points for 0:05:00. Feral Bite I deals 285 damage. Ability Timer(s): 3. Requirements: Level 51/?/?/?.
+|-
+| Unbound Cascade || 4 || 0 || This passive ability increases the damage dealt by your critical damage over time spells by 10/20/30/40%. Requirements: Level 12/30/50/55.
+|-
+| Virulent Paralysis || 3 || 3/?/? || This ability, when activated, pushes your target backwards then roots them in place for up to 1 minute 12 seconds with a 10 point resist modifier and a 2 second cast time. Ability Timer(s): 124. Requirements: Level 51/?/?.
 |}
 
 === Warrior Class AAs ===
@@ -407,17 +430,19 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 ! Name !! Ranks !! Cost !! Description
 |-
-| Area Taunt || 1 || 5 || Ability Activation ID: 110 - Refresh Time: 0:05:00 - Ability Timer(s): 2. Area Taunt I, when activated, taunts all creatures within a 40 foot radius, placing you 100 points of hate higher than your opponents' previously most hated target. Requirements: Level 25.
+| Area Taunt || 4 || 5/5<br><small>Ranks 1–2</small> || ''Rank 1''<br>Ability Activation ID: 110 - Refresh Time: 0:05:00 - Ability Timer(s): 100. Area Taunt I, when activated, taunts all creatures within a 40 foot radius, placing you 100 points of hate higher than your opponents' previously most hated target. Requirements: Level 25.
 |-
 | Heroic Leap || 1 || 0 || Ability Activation ID: 2016 - Refresh Time: 0:00:30 - Ability Timer(s): 9. Heroic Leap I, when activated, causes you to leap approximately 10 feet in front of your target, attracting the attention of up to 8 opponents within a 40 foot radius of your target, increasing their hatred for you by 1250 points. Requirements: Level 12.
 |-
 | Innate Fighters Tenacity || 1 || 0 || Grants the Warrior the ability to go into a frenzy at low health, increasing critical strike chance, and also permanently mitigate 5% of all incoming melee damage. Below 35% health, the warrior goes into a berserker frenzy, gaining increased chance to hit, and turns their critical attacks into crippling blows, which deal increased damage, and can stun the target. The warrior will remain in this state until their health reaches 45%. Requirements: Level 1.
 |-
-| Unbound Wrath || 3 || 0 || This passive ability increases your melee critical hit damage by 10/20/30%. Requirements: Level 12/30/50.
+| Living Shield || 2 || 2/? || This passive ability extends the duration of your /shield ability by 12 seconds. Requirements: Level 51/?.
 |-
-| War Cry || 1 || 3 || Ability Activation ID: 111 - Refresh Time: 0:36:00 - Ability Timer(s): 3. War Cry I, when activated, grants all group members within a 100 foot radius immunity to fear spells for 10 seconds. Requirements: Level 25, Fear Resistance at Level 3.
+| Unbound Wrath || 4 || 0 || This passive ability increases your melee critical hit damage by 10/20/30/40%. Requirements: Level 12/30/50/55. Rank 4 Granted at level 55 for 0 AA points.
 |-
-| Warrior's Endurance || 1 || 6 || This passive ability increases your hit point regeneration rate by 1% of your maximum health per 6 seconds. Requirements: Level 30.
+| War Cry || 1 || 3 || Ability Activation ID: 111 - Refresh Time: 0:36:00 - Ability Timer(s): 108. War Cry I, when activated, grants all group members within a 100 foot radius immunity to fear spells for 10 seconds. Requirements: Level 25, Fear Resistance at Level 3.
+|-
+| Warriors Endurance || 1 || 6 || This passive ability increases your hit point regeneration rate by 1% of your maximum health per 6 seconds. Requirements: Level 30.
 |}
 
 === Wizard Class AAs ===
@@ -426,24 +451,24 @@ Every class gets access to a unique Class AA list. The full set of Class AAs ava
 |-
 ! Name !! Ranks !! Cost !! Description
 |-
-| Improved Familiar || 1 || 6 || Ability Activation ID: 52 - Refresh Time: 0:01:00 - Ability Timer(s): 8. Improved Familiar I, which when activated, triggers Summon Improved Familiar I, the physical manifestation of your familiar, increases the damage dealt by your critical direct damage spells by 3%, the casting levels of your spells by 9, your cold, disease, fire, magic, and poison resistances by 25 points, your mana regeneration by 6 points, your maximum mana by 200 points, and allows you to see invisible creatures. Requirements: Level 45.
+| Improved Familiar || 2 || 6/8 || Ability Activation ID: 52 - Refresh Time: 0:01:00 - Ability Timer(s): 8. Improved Familiar I, which when activated, triggers Summon Improved Familiar I, the physical manifestation of your familiar, increases the damage dealt by your critical direct damage spells by 3%, the casting levels of your spells by 9, your cold, disease, fire, magic, and poison resistances by 25 points, your mana regeneration by 6 points, your maximum mana by 200 points, and allows you to see invisible creatures. Requirements: Level 45.
 |-
-| Mana Burn || 1 || 5 || Ability Activation ID: 565 - Refresh Time: 1:12:00 - Ability Timer(s): 7. Mana Burn I, when activated, consumes up to 3000 mana to deal 4x of the consumed mana as direct damage and prevents additional Mana Burn spells from landing on that target for 0:01:00. Requirements: Level 45, Mental Clarity at Level 3.
+| Mana Burn || 1 || 5 || Ability Activation ID: 565 - Refresh Time: 1:12:00 - Ability Timer(s): 115. Mana Burn I, when activated, consumes up to 3000 mana to deal 4x of the consumed mana as direct damage and prevents additional Mana Burn spells from landing on that target for 0:01:00. Requirements: Level 45, Mental Clarity at Level 3.
 |-
 | Quick Evacuation || 3 || 3/6/9 || This passive ability reduces the cast time of your evacuation and succor spells and abilities by 10/25/50%. Requirements: Level 1.
 |-
-| Strong Root || 1 || 5 || Ability Activation ID: 117 - Refresh Time: 1:12:00 - Ability Timer(s): 2. This ability, when activated, roots your target in place for up to 48 seconds with a 300 point resist modifier and a 2 second cast time. Requirements: Level 35.
+| Strong Root || 1 || 5 || Ability Activation ID: 117 - Refresh Time: 1:12:00 - Ability Timer(s): 105. This ability, when activated, roots your target in place for up to 48 seconds with a 300 point resist modifier and a 2 second cast time. Requirements: Level 35.
 |-
-| Unbound Destruction || 3 || 0 || This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/6%. Requirements: Level 12/30/50.
+| Unbound Destruction || 4 || 0/0/0/0 || This passive ability increases your chance to land a critical hit with your direct damage spells by 2/4/6/?%. Requirements: Level 12/30/50/55.
 |}
 
 == Special AAs ==
-Special AAs require either an achievement to unlock or using the [[Reincarnation System]]. Sharing Same Cooldown. for all HK
+Special AAs require either an achievement to unlock or using the [[Reincarnation System]]. Sharing Same Cooldown for all Hotkeys.
 
 {| class="wikitable sortable"
 ! colspan="4" | Special AAs
 |-
-! Name !! Ranks I !! Rank II !! Rank III !! Description !! HK Share CoolDown on 90sec timer
+! Name !! Ranks I !! Rank II !! Rank III !! Description !! HK (shared ability timer 90, refresh 2:00)
 |-
 | Banestrike || 2 || 4 || 7% & rankIV-10% || This passive ability improves the base damage of your melee attacks and the power of your damaging and healing abilities by 2/4/7/10%. Complete Slayer achievements to progress this ability. Requirements: Level 1.
 |-
@@ -511,7 +536,10 @@ Special AAs require either an achievement to unlock or using the [[Reincarnation
 |-
 | Race Reincarnation: Wood Elf || 10 || 20 || 30 || This passive ability will increase the range of your spells and ranged attacks by 10 units. 
 |-
-| Reincarnation: Completionist || 1 || 2 || 3 || This passive ability increases the damage of your melee by 1%. You can raise your rank in this ability by completing all Class Reincarnations. 
+| Reincarnation: Class Completionist || 1 || 2 || 3 || This passive ability increases the damage of your melee by 1%. You can raise your rank in this ability by completing all Class Reincarnations.
+|-
+| Reincarnation: Race Completionist || 1 || ? || ? || This passive ability increases your maximum hitpoints by 1%. You can raise your rank in this ability by completing all Race Reincarnations. Requirements: Level 1.
+|-
 |}
 
 [[Category:Character]]

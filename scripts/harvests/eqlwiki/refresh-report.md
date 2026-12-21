@@ -1,674 +1,9147 @@
 # Knowledge refresh report
 
-- Window: `2026-11-02T17:26:49Z` → `2026-12-07T22:25:48Z`
-- Changed wiki pages: 637
-- Changed templates: 2
-- Cache evictions: 43
+- Window: `2026-12-07T22:24:03Z` → `2026-12-21T18:33:34Z`
+- Changed wiki pages: 9106
+- Changed templates: 3
+- Cache evictions: 368
 
 ## Promoted catalogs
 
-- `FadeMessages.json`: unchanged
-- `SlowSpells.json`: unchanged
-- `BuffDurations.json`: unchanged
+- `FadeMessages.json`: UPDATED
+- `SlowSpells.json`: UPDATED
+- `BuffDurations.json`: UPDATED
 - `DebuffLandings.json`: UPDATED
-- `CharmSpells.json`: unchanged
+- `CharmSpells.json`: UPDATED
 - `QuestCatalog.json`: UPDATED
-- `ZoneGraph.json`: unchanged
+- `ZoneGraph.json`: UPDATED
 - `ItemCatalog.json.gz`: UPDATED
-- `SpellLevels.json`: unchanged
+- `SpellLevels.json`: UPDATED
 - `HarvestedGuides.json.gz`: UPDATED
-- `ZoneLevelBands.json`: unchanged
+- `ZoneLevelBands.json`: UPDATED
 - `ZoneMerchants.json`: UPDATED
-- `ZoneEras.json`: unchanged
+- `ZoneEras.json`: UPDATED
 - `FactionRoutes.json`: UPDATED
 
 ## Curated catalogs (never auto-written — review these)
 
-- `SpawnCatalog.json` mentions changed pages: Akksstaff, Baron Telyx V`Zher, Bazzt Zzzt, Cyndreela, Dread, Fippy Darkpaw, Frostbite, Groflah Steadirt, Initiate Sirlis, Keeper of Souls, Knight V`Tal, Lord Nagafen …
-- `AaCatalog.json` mentions changed pages: Beastlord, Magician, Rogue, Shadow Knight, (the Alternate Advancement page itself)
-- `GuideCatalog.json` mentions changed pages: Bazzt Zzzt, Beastlord, Book of Souls, Keeper of Souls, Magician, Magician Epic Quest, Rogue, Shadow Knight, Words of Magi'Kot
+- `SpawnCatalog.json` mentions changed pages: A Paebala Spirit Talker, A Security Advisor, A Sleeping Ogre, A Veteran Overseer, A Vitrified Skeleton, A Wizened Herb Collector, A construct, A human skeleton, Aaryonar, Abomination of Ro, Akksstaff, An Iksar Trustee …
+- `AaCatalog.json` mentions changed pages: Bard, Beastlord, Cleric, Druid, Enchanter, Magician, Necromancer, Paladin, Ranger, Shadow Knight, Shaman, Wizard …
+- `MezSpells.json` mentions changed pages: Entrancing Lights, Fascination, Glamour of Kintaz, Mesmerization, Rapture
+- `CcSpells.json` mentions changed pages: Air Elemental Attack, Boltran's Agacerie, Boon of the Clear Mind, Breath of Karana, Call of Karana, Color Flux, Color Shift, Color Skew, Color Slant, Conglaciation of Bone, Dementia, Denon's Bereavement …
+- `RegenSpells.json` mentions changed pages: Shadowbond
+- `GuideCatalog.json` mentions changed pages: Al`Kabor's Cap of Binding, Amulet of the Fae, Amulet of the Fang, Amulet of the Sphinx Eye, Augmentor's Mask, Azarack Blood, Back Straps of Mastery, Band of Wailing Winds, Bard, Bard Epic Quest, Baton of the Sky, Bazzt Zzzt …
 
 ## Changed templates (parser shapes may have moved)
 
-- Template:Item Lore Missing
+- Template:Itembox
 - Template:Itempage
+- Template:PageEra
 
 ## Changed pages
 
-- A Cracked Skeleton
-- A Crypt Mummy
-- A Curt Dismissal
-- A Deathfist warrior
-- A Dervish Cutthroat
-- A Faerie Guard (Lesser Faydark)
-- A Fairy Guard
-- A Froglok Gaz Warrior
-- A Froglok Guard
-- A Froglok Urd Shaman
-- A Giant Rattlesnake
-- A Grikbar Kobold
-- A Grikbar Shaman
+- 10 Dose Adrenaline Tap
+- 10 Dose Potion of Antiweight
+- 10 Dose Potion of Graveyard Dust
+- 10 Dose Serpent's Conviction
+- 10 Doses of Greater Rejuvenation
+- 100' of Waterproofed Rope
+- 2nd Piece of Staff
+- 4th Piece of Staff
+- 5 Dose Adrenaline Tap
+- A Alchemist`s Acolyte
+- A Bardic Letter (Kelethin)
+- A Black Crown
+- A Black Knight
+- A Black Squire
+- A Black Throne
+- A Black Wolf
+- A Blizzard Hunter
+- A Block Foreman
+- A Blue Crown
+- A Blue Knight
+- A Blue Squire
+- A Blue Throne
+- A Bone Key
+- A Bone Necklace
+- A Boogeyman
+- A Box of Cat Bones
+- A Bronze Key
+- A Broom
+- A Burly Kobold
+- A Burnt Sash
+- A Canine
+- A Champion of Innoruuk
+- A Chant Rock
+- A Chetari Dominator
+- A Chetari Guard
+- A Chetari Hoarder
+- A Chetari Master
+- A Chetari Worker
+- A Chetari dustshaper
+- A Chetari neophyte
+- A Chetari runemage
+- A Chokidai Herbsniffer
+- A Chokidai Lasher
+- A Chokidai Pitfighter
+- A Chokidai Terror
+- A Chokidai Wardog
+- A Coldspine Seahorse
+- A Copper Key
+- A Cracked Femur
+- A Cracked Stein
+- A Crazy Cleric Doll
+- A Crude Stein
+- A Crystal Crawler
+- A Desert Tarantula
+- A Di'Zok Captain
+- A Di'Zok Cryptmaster
+- A Di'Zok Dragoon
+- A Di'zok Herbalist
+- A Di'zok Librarian
+- A Di'zok Recruit
+- A Di'zok Underling
+- A Di'zok recruit
+- A Di`Zok Captain
+- A Di`zok Aruspex
+- A Di`zok Channeler
+- A Di`zok Evoker
+- A Di`zok Gravebinder
+- A Di`zok Guardian
+- A Di`zok Herbalist
+- A Di`zok Invoker
+- A Di`zok Jannisary
+- A Di`zok Librarian
+- A Di`zok Myrmidon
+- A Di`zok Observer
+- A Di`zok Recruit
+- A Di`zok Revealer
+- A Di`zok Seer
+- A Di`zok Sergeant
+- A Di`zok Underling
+- A Di`zok recruit
+- A Disciple of Innoruuk
+- A Doll
+- A Drachnid Silklurker
+- A Drachnid Silkspinner
+- A Drachnid Silkstrander
+- A Drachnid Weblurker
+- A Drachnid Webspinner
+- A Drachnid Webstrander
+- A Drolvarg Growler
+- A Drolvarg Pawbuster
+- A Drolvarg Rager
+- A Drolvarg Savage
+- A Drolvarg Sentry
+- A Drolvarg Snarler
+- A Drolvarg warlord
+- A Dusty Sealed Canopic
+- A Faded Salil's Writ Page
+- A Failed Phylactery
+- A Farsight Crystal
+- A Festering Hag
+- A Forest Giant Greenwood
+- A Forest Giant Verdant
+- A Forsaken Revenant
+- A Froglok Bounder
+- A Froglok Hex Doll
+- A Froglok Tuk Warrior
+- A Frost Giant Elite
+- A Frost Giant Scout
+- A Frost Spike
+- A Gargoyle Guardian
+- A Gelatinous Cube (Qeynos Aqueducts)
+- A Ghoul's Heart
+- A Giant Blood Sac
+- A Giant Spider
+- A Giant's Broom
+- A Gigantic Kromzek Pick
+- A Glare Lord
+- A Glowing Cliff Golem
+- A Glowing Skull
+- A Glyphed Sentry
+- A Glyphed Warder
+- A Gnoll
+- A Gnoll Brewer
+- A Gnoll Guardsman
+- A Gnoll High Shaman
+- A Goblin Magician
+- A Goblin Warlord
+- A Goblin Watcher
+- A Goblin Witchdoctor
+- A Gossamer Wing
+- A Greater Guardian
+- A Greater Kobold Shaman
+- A Greater Skeleton
+- A Gypsy Medallion
+- A Jar of Liquid
+- A King Cod Card
+- A Kiraikuei
+- A Kly Imprecator
+- A Kly Invoker
+- A Knight of Innoruuk
+- A Koada'Dal Blood Doll
+- A Kobold Caster
+- A Kobold Shaman
+- A Leaflet
+- A Lesser Ebon Drake
+- A Lesser Guardian
+- A Library Card
 - A Lizardman Robber
-- A Madman
-- A Pickclaw Mindripper
-- A Sand Scarab
-- A Shriveled Mummy
+- A Locked Chest
+- A Locket
+- A Lteth Mas Gnoll
+- A Lteth Val Gnoll
+- A Maleficent Necromancer Doll
+- A Mancatcher Crown
+- A Mandible
+- A Marsh Leech
+- A Mature Chromadrac
+- A Metal Pipe
+- A Mischievous Dazzler Doll
+- A Mortiferous Golem
+- A Mountain Brownie
+- A Mountain Lion
+- A Necromancer
+- A Neriad Maiden
+- A Neriad Mistress
+- A Nicked Coin
+- A Nickel Key
+- A Nightmare
+- A Noble's Crest
+- A Paebala Rebel
+- A Paebala Spirit Talker
+- A Paebala Warrior
+- A Page of A Poem
+- A Pendant
+- A Pickclaw Destroyer
+- A Pickclaw Fleshburner
+- A Pickclaw Foeseeker
+- A Pickclaw Slayspell
+- A Pickclaw Thoughtshaper
+- A Pickclaw Visionary
+- A Pickclaw Zekspeaker
+- A Pickclaw veteran
+- A Pilgrim
+- A Pox Scarab
+- A Putrid Skeleton
+- A Rabbit Foot
+- A Raw Pike Head
+- A Reanimated Champion
+- A Reanimated Dragoon
+- A Red Crown
+- A Red Knight
+- A Red Squire
+- A Red Throne
+- A Rolled Up Note
+- A Royal Library Guard
+- A Ruby
+- A Runaway Clockwork
+- A Sad Ratman Slave
+- A Sage of Innoruuk
+- A Sandwich of Foul Smelling Herbs
+- A Sapphire
+- A Sarnak Caedosaur
+- A Sarnak Dog Handler
+- A Sarnak Extremist
+- A Sarnak Flunkie
+- A Sarnak Foreman
+- A Sarnak Hatchling
+- A Sarnak Herb Collector
+- A Sarnak Manager
+- A Sarnak Physician
+- A Sarnak Pitboss
+- A Sarnak Slavemaster
+- A Sarnak Spy
+- A Sarnak Underboss
+- A Sarnak Vindicator
+- A Sarnak War Braid
+- A Sarnak Whipcracker
+- A Sarnak broodling
+- A Sarnak myrmidon
+- A Sarnak pitboss
+- A Sarnak youth
+- A Scarlet Stone
+- A Scarred Overseer
+- A Scorpion Telson
+- A Scroll
+- A Sealed Letter
+- A Sealed Letter (Thex Dagger Quest)
+- A Sebilite Golem
+- A Security Advisor
+- A Seeker
+- A Sepsis Scarab
+- A Servant's Blade
+- A Shai'din Soultrapper
+- A Shai`din Bonecollector
+- A Shai`din Conscript
+- A Shai`din Follower
+- A Shai`din Hemlock
+- A Shai`din Jannisary
+- A Shai`din Nightfear
+- A Shai`din Partisan
+- A Shai`din Savant
+- A Shai`din Soldier
+- A Shambling Cube
+- A Shimmering Orb
+- A Shin Ghoul Warrior
+- A Shovel
+- A Singed Scroll
+- A Siren Beguiler
+- A Siren Enticer
+- A Siren Myrmidon
+- A Siren Templar
+- A Skeleton Fist
+- A Skull Chest
+- A Slaveblock Guard
+- A Sleeping Ogre
+- A Slip of Parchment
+- A Smelly Sealed Bag
+- A Soul Carrier
+- A Sparkling Sapphire
+- A Spectre
+- A Spiderling
+- A Spinechiller Spider
+- A Spite Golem
+- A Spore Mushroom
+- A Steel Key
+- A Strategic Map of Kithicor
+- A Swamp Leech
+- A Tar Goo
+- A Tattered Book
+- A Tattered Note
+- A Tattered Note (Shaman Skull Quest 2)
+- A Teir`Dal Spellbinder
 - A Teir`Dal priest
-- A Teir`Dal shadowknight
-- A Young Plains Cat
-- A batling spiritchanneler
-- A black mamba
-- A bleeder pupa
-- A brown asp
-- A burnt scalebone
-- A coyote
-- A crab spiderling
-- A desert spiderling
-- A domesticated bleeder
-- A domesticated hatchling
-- A dune spiderling
-- A faceless throatcutter
-- A fading spectre
-- A faerie guard
+- A Tesch Mas Gnoll
+- A Tesch Val Guard
+- A Torch
+- A Tortured Iksar Miner
+- A Troll Marauder
+- A Tump Stump
+- A Tundra Yeti
+- A Very Large Pelt
+- A Veteran Drillmaster
+- A Vile Substance
+- A Vitrified Skeleton
+- A Weighted Axe
+- A White Crown
+- A White Knight
+- A White Squire
+- A White Throne
+- A Wily Warlock Doll
+- A Wizened Herb Collector
+- A Wolf Scale
+- A Worn Candle
+- A Worn Rune
+- A Wurm
+- A Yellow Whip
+- A Zombie Sailor
+- A black reaver
+- A bloody protector of Zek's Head
+- A broken golem
+- A burynai miner
+- A burynai slave
+- A captured message
+- A carrion beetle hatchling
+- A carrion ghoul
+- A chardoki golem
+- A chipped fang
+- A chokidai mangler
+- A chokidai sunderfiend
+- A coerced penkeeper
+- A construct
+- A corrupt spiritualist
+- A crazed goblin (Butcherblock)
+- A crystal shard golem
+- A crystal webmaster
+- A crystaline shardwurm
+- A crystalline cloud
+- A cursed hand
+- A dangerous lava drake
+- A dark ass`t librarian
+- A deathly usher
+- A deepwater barracuda
+- A domesticated direwolf
+- A dracoliche
+- A drolvarg protector
+- A drolvarg scavenger
+- A drolvarg soldier
+- A droopy slave
+- A dwarven slave
+- A dwarven smith
 - A failed experiment
-- A feral bleeder
-- A filthy rat
-- A froglok guardsman
-- A fungus sporeling
-- A giant briar snake
-- A giant fire beetle
-- A giant thistle snake
-- A giant yellow recluse
-- A gila monster
-- A gila monster hatchling
-- A gnoll guard
-- A gnoll pup
-- A goblin janitor
-- A gypsy dancer
-- A highland graniteback
-- A king snake
+- A fatestealer drake
+- A feral racnar
+- A fetid fiend
+- A forbidden scribe
+- A froglok exile
+- A froglok ton warrior (Kunark)
+- A froglok ton warrior (Upper Guk)
+- A froglok traitor
+- A froglok tuk warrior
+- A froglok tuk warrior (Kunark)
+- A froglok tuk warrior (Swamp of No Hope)
+- A froglok tuk warrior (Upper Guk)
+- A fungus spore
+- A ghostly student
+- A ghoul assassin
+- A giant myotis bat
+- A giant scorpion
+- A giant swamp leech
+- A giant wasp warrior
+- A glade stalker
+- A glowing cliff golem
+- A gnoll shaman (Blackburrow)
+- A gnoll shaman (Lake Rathetear)
+- A goblin bonecharmer
+- A goblin boneslaver
+- A goblin cavehunter
+- A goblin depredator
+- A goblin dirtcaller
+- A goblin dirtscriber
+- A goblin herbcollector
+- A goblin hunter
+- A goblin penkeeper
+- A goblin penmaster
+- A goblin pit fighter
+- A goblin plaguebringer
+- A goblin slavedriver
+- A goblin slinker
+- A goblin soothsayer (Temple of Droga)
+- A goblin stonechanter
+- A goblin taskmaster
+- A goblin traitor
+- A goblin whipcracker
+- A gorgalask
+- A greater ice bones
+- A greater sphinx
+- A greater spirit
+- A greater war boned skeleton
+- A gust of wind
+- A haze golem
+- A helot skeleton
+- A highland kobold
+- A highland kobold shaman
+- A human skeleton
+- A jungle spider
+- A kerran puma
+- A kly believer
+- A kly cohort
+- A kly evoker
+- A kly follower
 - A kobold (Rathe Mountains)
-- A kobold champion
-- A kobold master blacksmith
-- A kobold noble
-- A kobold priest
-- A krag warrior
-- A lantern beetle
-- A large briar snake
-- A large field rat
-- A large fire beetle
-- A large rattlesnake
+- A kobold wanderer
 - A large thistle snake
-- A large yellow recluse
-- A larval bleeder
-- A leaf scarab
-- A lizard man warrior
-- A lizard page
-- A lizard probationer
-- A lizardman broodling
-- A lizardman healer
-- A lizardman scout
-- A mimic
-- A mischievous batling
-- A mortuary fungus
-- A mutilated attendant
-- A noxious spider
-- A rattlesnake
-- A reanimated chaplain
-- A reanimated scholar
-- A reanimated servant
-- A rebel clockwork
-- A rotting servant
-- A sarnak ghost
-- A scrawny gnoll guard
-- A skeletal excavator
-- A small coyote
-- A steam elemental
-- A stone spider
-- A terrorantuling
-- A thistle snake
-- A tomb spiderling
-- A tormented dead
-- A vivisected centurion
-- A withering skeleton
-- A woodland lioness
-- A young gila monster
-- A young puma
+- A large whiskered bat
+- A lava drake
+- A lava walker
+- A lead explorer
+- A lesser kobold shaman
+- A lizard broodling
+- A lizard fanatic
+- A lizard protector
+- A lizard sentinel
+- A lizard warder
+- A loyal follower
+- A mature graniteback
+- A miserable slave
+- A mortician
+- A mountain giant patriarch
+- A neriad weaver
+- A pixie
+- A raging highland kobold
+- A reflective soul
+- A revenant
+- A revultant rat
+- A rock golem
+- A rogue marauder
+- A rogue shaman
+- A rotting flesh hunter
+- A sad slave
+- A sandwich of foul smelling herbs
+- A sanguine kodiak
+- A sarnak berzerker
+- A sarnak courier
+- A sarnak flunkie
+- A sarnak myrmidon
+- A sarnak pitboss
+- A sarnak recruit
+- A sarnak revenant
+- A sarnak slavedriver
+- A sarnak spy
+- A sarnak vindicator
+- A sarnak youth
+- A scaled prowler
+- A scourgewing mosquito
+- A seahorse matriarch
+- A sepulcher skeleton
+- A shadow
+- A shadow beast
+- A shadow beast guard
+- A shadowed knife
+- A shadowknight (Dark Elf Female)
+- A shadowknight (Human)
+- A shimmering meteor
+- A siren coercer
+- A siren sorceress
+- A skeletal cook
+- A skeletal finger
+- A skeletal toe
+- A skinny slave
+- A small mountain lion
+- A smashed protector of Zek's Head
+- A smelly slave
+- A snow bunny
+- A soul tamer
+- A spectral courier
+- A spirit flux wolf
+- A spiroc banisher
+- A spiroc expulser
+- A spiroc revolter
+- A spiroc walker
+- A sprited harpie
+- A steel golem
+- A strategic map of Kithicor
+- A sullen slave
+- A tentacle tormentor
+- A terror carver
+- A tormented tradesman
+- A tough skinned larvae
+- A tree snake
+- A troll invader
+- A troll scout
+- A very unpleasant hand
+- A veteran overseer
+- A warbone spearman
+- A watchful guard
+- A werewolf gypsy
+- A windrider drake
+- A wraith
+- A young ebon drake
+- A young ronin
 - API Documentation
-- Aanya's Animation Summon
-- Agnostic
-- Airborne Spores
+- Aaryonar
+- Abandoned Orc Shovel
+- Abashi`s Rod of Disempowerment
+- Abe the Abandoned
+- Abjurer's Earring
+- Abomination of Ro
+- Abram's Axe of the Stoic
+- Abscond
+- Acidic Venom
+- Acolyte's Anklet
+- Acumen Mask
+- Adamantite Armband
+- Adamantite Bo Stick
+- Adamantite Chain Jointing
+- Adamantite Club
+- Adamantite Rings
+- Adamantium Bands
+- Adamantium Coldain Insignia Ring
+- Adarra's Bow of the Unseen
+- Adarra's bow of the Unseen
+- Adrenaline Tap
+- Adumbrate Globe
+- Advisor C`Zatl
+- Advisor Robe
+- Aegis of Bathezid
+- Aegis of Ice
+- Aegis of Life
+- Aegis of bathezid
+- Aerated Mineral Water
+- Aerated Pauldrons
+- Affliction Haste II
+- Affliction Haste III
+- Aged Nectar
+- Aged Velium Claidhmore
+- Agilmente's Flute of Flight
+- Aglthin's Fishing Pole
+- Aid of Khurenz
+- Air Elemental Attack
+- Air Tight Box
 - Ak`Anon's Portrait
+- Akkirus' Boots of the Risen
+- Akkirus' Bracelet of the Risen
+- Akkirus' Chestplate of the Risen
+- Akkirus' Crown of the Risen
+- Akkirus' Custom Crown of the Risen
+- Akkirus' Gauntlets of the Risen
+- Akkirus' Greaves of the Risen
+- Akkirus' Vambraces of the Risen
+- Akkirus` Mask of Warfare
 - Akksstaff
-- Alchemical Solution
-- Alexa's Robe
+- Al`Kabor's Cap of Binding
+- Alacrity
+- Albino Rattlesnake Eggs
+- Alchemist Granika
+- Ale
+- Alexa Everling
+- Alladria Skyetcher
+- Alligator Eggs
+- Alligator Tooth
+- Alligator Tooth Earring
+- Allize Volew Medicine Bag
+- Alluring Horn
 - Alternate Advancement
+- Amber
+- Amcilla's Talisman
+- Amethyst Bracelet
+- Amstaf's Scroll
+- Amulet of Insight
+- Amulet of Planar Transference
+- Amulet of the Dreadgazer
+- Amulet of the Fae
+- Amulet of the Fang
+- Amulet of the Sphinx Eye
+- Amulet of the Storm
+- Amygdalan knight
+- An Agent of Innoruuk
+- An Alchemist`s Acolyte
+- An Ancient Guardian
+- An Apprentice Herbalist
+- An Aqua Goblin
 - An Armadillo
+- An Armored Shadow
+- An Elemental Crusader
+- An Elite Dragoon
+- An Elven Charm Necklace
+- An Elven Priest
+- An Emerald
+- An Enthralled Bulthar
+- An Enthralled Ulthork
+- An Evangelist of Hate
+- An Evil Eye (Beholder's Maze)
+- An Evil Eye Pet
+- An Evil Eye prisoner
+- An Explorer
+- An Iksar Bandit
+- An Iksar Trustee
+- An Iksar crusader
+- An Iksar hermit
+- An Illegible Note
+- An Imperial Courier
+- An Imperial Gravemaster
+- An Imperial Inspector
+- An Imperial Interrogator
+- An Imperial Officer
+- An Imperial Wardog
+- An Iron Key
+- An Ishva Lteth gnoll
+- An Off Duty Accountant
+- An Orc Cleric
+- An Outlander's Head
+- An Ulthork Man O War
+- An Undead Bridesmaid
+- An adult bleeder
+- An angered spirit
+- An angry goblin
+- An apparition
+- An apprentice kennelmaster
+- An arena spectator
+- An army behemoth
+- An avenging gazer
+- An aviak quetzel
+- An aviak turaco
 - An ebon drakeling
-- An iksar ghost
+- An elder holgresh
+- An elven slave
+- An enraged slave
+- An enraged vampire
+- An enslaved iksar
+- An essence harvester
+- An ice burrower
+- An ice shade
+- An iksar betrayer
+- An iksar brigand
+- An iksar collaborator
+- An iksar marauder
+- An iksar tomb raider
+- An imperial construct
+- An injured traveller
+- An insane slave
 - An obsidian drake
-- An orc raider
-- An undead servant
+- An off duty Accountant
+- An off duty Overseer
+- An off duty Pitboss
+- An off duty Researcher
+- An off duty Scribe
+- An off duty Slavemaster
+- An ogre guard (Karana)
+- An undead jester
+- An undead marine
+- An undertaker skeleton
+- An undine spirit
+- An unhappy slave
+- Ancient Blade
+- Ancient Coin
+- Ancient Fire Etched Flamberge
+- Ancient Fishing Pole
+- Ancient Guardian
+- Ancient Iksar Bone Inkwell
+- Ancient Leather Boots
+- Ancient Leather Bracelet
+- Ancient Leather Cap
+- Ancient Leather Gloves
+- Ancient Leather Leggings
+- Ancient Leather Sleeves
+- Ancient Leather Tunic
+- Ancient Longsword
+- Ancient Pirate's Eyepatch
+- Ancient Rusted Key
+- Ancient Seahorse Hide Cloak
+- Ancient Shissar Gauntlet
 - Ancient Signet Ring of House Everling
-- Angler's Finery
-- Animate Dead Summon
-- Anthemion Armor
+- Ancient Silk Boots
+- Ancient Silk Gloves
+- Ancient Silk Pantaloons
+- Ancient Silk Robe
+- Ancient Silk Sleeves
+- Ancient Silk Turban
+- Ancient Silk Wristband
+- Ancient Snake Fang
+- Ancient Snake Skin
+- Ancient Spurned Ferraiolo
+- Ancient Spurned Waistcoat
+- Ancient Sword Blade
+- Ancient Tarnished Breastplate
+- Ancient Tarnished Chain Boots
+- Ancient Tarnished Chain Bracer
+- Ancient Tarnished Chain Coif
+- Ancient Tarnished Chain Gauntlets
+- Ancient Tarnished Chain Leggings
+- Ancient Tarnished Chain Sleeves
+- Ancient Tarnished Chain Tunic
+- Ancient Tarnished Greaves
+- Ancient Tarnished Plate Boots
+- Ancient Tarnished Plate Bracelet
+- Ancient Tarnished Plate Gauntlets
+- Ancient Tarnished Plate Helmet
+- Ancient Tarnished Vambraces
+- Ancient Thin Flute
+- Ancient Venom Sack
+- Ancient War Commendation
+- Ancient Warsword
+- Ancient Wurm Hide Greaves
+- Ancient Wurm Hide Robe
+- Ancient Wyvern Hide Boots
+- Ancient Wyvern Hide Leggings
+- Ancient Wyvern Hide Sleeves
+- Ancient Wyvern Hide Tunic
+- Angstlich's Appalling Screech
+- Angstlich's Assonance
+- Animal Figurine
+- Animal Shaped Cookie Cutter
+- Animated Bait
+- Animated Shield
+- Animated Sword2
+- Animated Sword3
+- Animated Sword4
+- Anklesmasher
+- Anti-Poison Amulet
+- Antiqued Silver Band
+- Antonian Javelin
 - Appeal of Neriak
+- Apprentice Ring
+- Apprentice Skullcap - 1st Rank
+- Apprentice Skullcap - 2nd Rank
+- Apprentice Skullcap - 3rd Rank
+- Aqua Goblin Backbone
+- Aqua Goblin Blood Vial
+- Aqua Goblin Foot
+- Aqua Goblin Head
+- Aqua Goblin Headdress
+- Aqua Goblin Tongue
+- Aqualung
+- Aquamarine
+- Arantir's Ring
+- Arbitor's Combine Greatsword
+- Arcanum of Rosh
+- Arch Inspector Nibi'zi
+- Arch Inspector Nibi`zi
+- Arch Mage's Boots
+- Arch Mage's Crown
+- Arch Mage's Gloves
+- Arch Mage's Pantaloons
+- Arch Mage's Robe
+- Arch Mage's Sleeves
+- Arch Mage's Warband
 - Archaeologist Pack
-- Archeologist Pack
-- Arnis McLish
-- Artes
-- Arthikus
-- Ashwood Bowstave
-- Assistant T`os
-- Atheki Norkhitter
-- Aviak Beak
+- Arctic King Crab
+- Arctic Mussels
+- Arctic Scallop
+- Argent Defender
+- Argent Protector
+- Aria of Innocence
+- Armadillo Carapace
+- Armadillo Simmer Ale
+- Armband of Serrated Teeth
+- Armor of Zek
+- Arrow
+- Arrow of Acknowledgment
+- Arrow of Bravery
+- Arrow of Defiance
+- Arrow of Fortitude
+- Arrow of Gallantry
+- Arrow of Recognition
+- Art of Idol Sculpting
+- Ashenbone Abbasi
+- Ashenbone Axe
+- Ashenbone Shield
+- Ashenbone Warhammer
+- Ashenwood Short Spear
+- Ashroot
+- Asp Poison Sac
+- Assassin's Boots
+- Assassin's Bracer
+- Assassin's Chain Leggings
+- Assassin's Chain Sleeves
+- Assassin's Chestguard
+- Assassin's Coif
+- Assassin's Gauntlets
+- Assembled Naginata
+- Assiduous Vision
+- Astral Cloak of the Titans
+- Astral Leggings of the Titans
+- Astral Projection (LOIO)
+- Astral Projection (Overthere)
+- Atheling Plague
+- Atol's Spectral Shackles
+- Atpaev's Talisman
+- Atramentous Shield
+- Atrox Protector
+- Auburn Tessera
+- Augment Death
+- Augmentor's Gem
+- Augmentor's Mask
+- Aura of Elemental Mastery
+- Aurillias' Winter Broth
+- Autopsy Apron
+- Avenger Battle Axe
+- Aviak Charm
+- Aviak Chick Talon
+- Aviak Talon
+- Avian Key
+- Axe of Lost Souls
+- Axe of Resistance
+- Axe of the Frost
+- Axe of the Iron Back
+- Axe of the Kromzek Kings
+- Axe of the Slayers
+- Ayill's Aged Stone Shield
+- Ayillish's Talisman
+- Azarack Blood
+- Azdalin
+- Azure Sleeves
+- Azure Tessera
+- Azurite Focus
+- Azzar's Dreadful Hat
+- Baby Shark Remains
+- Back Straps of Mastery
+- Backpack
+- Bag for Cutthroat Rings
 - Bag of Bread Loaves
-- Ball of Pulpy Fungus
-- Banaf Norkhitter
-- Baron Telyx V`Zher
+- Bag of Crushed Herbs
+- Bag of Eyes n Bones
+- Bag of Ice Necklaces
+- Bag of Iksar Skull Dust
+- Bag of Provisions
+- Bag of Seeds
+- Bag of Shark Remains
+- Bag of Snake Parts
+- Bag of Sulfur
+- Balanced Fer`Esh
+- Balanced Rat Tooth
+- Balanced Shan`Tok
+- Balanced Sheer Blade
+- Balanced Velium Warsword
+- Ball of Burlap Yarn
+- Ball of Kelp
+- Ball of Velium
+- Bamboo Bokken
+- Bamboo Shoot
+- Bamboo Splint Bracelet
+- Bamboo Splint Coif
+- Bamboo Splint Mantle
+- Bamboo Splint Pants
+- Bamboo Tanto Bo
+- Bamboo Wakizashi Bo
+- Band of Discipline
+- Band of Eternal Flame
+- Band of Flesh
+- Band of Rodcet Nife
+- Band of Screaming Winds
+- Band of Tunare
+- Band of Wailing Winds
+- Bandages
+- Banded Belt
+- Banded Boots
+- Banded Bracer
+- Banded Cloak
+- Banded Gauntlets
+- Banded Helm
+- Banded Leggings
+- Banded Mail
+- Banded Mantle
+- Banded Mask
+- Banded Sleeves
+- Bandit Sash
+- Bandolier of Luclin
+- Bandolier of Teeth
+- Bane of Nife
+- Bangle of the Invoker
+- Banishment
+- Barbarian Femur
+- Barbarian Head
+- Barbarian Head (Talym's Head)
+- Barbarian Hunting Spear
+- Barbarian Jaw
+- Barbarian Rib
+- Barbarian Shaped Cookie Cutter
+- Barbarian Skull
+- Barbed Dragonscale Boots
+- Barbed Dragonscale Pauldrons
+- Barbed Scale Whip
+- Barbed Velium Spear
+- Bard
+- Bard Epic Quest
+- Bargynn's Digger
+- Bargynn's Torch
+- Barma Dunfire
+- Barma's Tongue
+- Barnacle Breastplate
+- Barnacle-covered Pauldron
+- Barracuda Liver
+- Barracuda Tooth
+- Barrier of Sound
+- Basalt Carapace
+- Basalt Drake Scales
+- Basilisk Bracer
+- Basilisk Egg
+- Basilisk Eggs
+- Basilisk Eye Stalk
+- Basoon Haste Gauntlets
+- Bat Blood
+- Bat Fur
+- Bat Fur Belt
+- Bat Meat
+- Bat Wing
+- Bat Wings
+- Batfang Headband
+- Bathezid's Carnage
+- Batling Eye
+- Baton of Faith
+- Baton of Flame
+- Baton of Royal Stature
+- Baton of the Sky
+- Batskull Earring
+- Battle Master Ska'tu
+- Battle Master Ska`tu
+- Battle Plans
+- Battle Staff
+- Battle Worn Halberd
+- Battlecry of the Vah Shir
+- Battlelord Paluk
+- Battlewizard Unak
+- Bayle List I
 - Bayle List II
+- Bayle List III
 - Bazzt Zzzt
-- Beacon Mount
+- Bazzzazzt
+- Bead Necklace
+- Beaded Slime Necklace
+- Bear Meat
+- Bear Parts
+- Bear Skins of Rage
+- Bear-hide Belt
+- Bear-hide Boots
+- Bear-hide Cape
+- Bear-hide Jerkin
+- Bearskin Gloves
+- Beartooth Necklace
 - Beastlord
-- Beastlord Enchanter Magician Guide
-- Benzoin
+- Beastlord Epic Quest
+- Beastlord Patriarch Tests
+- Beckon
+- Beer Stained Coldain Tunic
+- Beetle Eye Chest
+- Beetle Stinger
+- Before Green
+- Beguiler's Crown
+- Beguiler's Gloves
+- Beguiler's Robe
+- Beguiler's Sleeves
+- Beguiler's Slippers
+- Beguiler's Trousers
+- Beguiler's Wristguard
+- Beguiling Visage
+- Behemoth's Fangs
+- Beholder Optic Fluid
+- Beldron's Vambraces of Impiety
+- Belt Pouch
+- Belt of Dwarf Slaying
+- Belt of Dwarfskulls
+- Belt of Fire
+- Belt of Inconsistency
+- Belt of the Cenobite
+- Belt of the Destroyer
+- Belt of the Great Turtle
+- Belt of the River
+- Bent Metallic Crystal
+- Berinsans Shirt
+- Berradin's head
+- Berries
+- Berserker Epic Quest
+- Berserker's Axe
+- Berserker's Boots
+- Berserker's Bracer
+- Berserker's Breastplate
+- Berserker's Gauntlets
+- Berserker's Greaves
+- Berserker's Helm
+- Berserker's Vambraces
+- Berserkers Ring
+- Bile Etched Obsidian Choker
+- Bindings of the Scribe
+- Binelen's Succulence
+- Bioluminescent Orb
+- Bird Whistle
+- Bitter Blade of the Icepaw
+- Bitter Honey
+- Bixie Berry Pie
+- Bixie Stinger
+- Bixie Stinger (Bixie God's Stinger)
+- Bixie Sword Blade
+- Bixie Wing
+- Bizzzzt
+- Bjek's Head
+- Black Alloy Girdle
+- Black Alloy Medallion
+- Black Bear Pelt Cloak
 - Black Chain Bridle
+- Black Chitin Leggings
+- Black Cod Card
+- Black Dire Pelt
+- Black Drum
+- Black Face Paint
+- Black Flower of Functionality
+- Black Fur Boots
+- Black Gift Box
+- Black Griffon Feather
+- Black Headband
+- Black Heart
+- Black Ice Boots
+- Black Ice Leggings
+- Black Ice Sleeves
+- Black Iron Medallion
+- Black Lace Sash
 - Black Leather Bridle
+- Black Lizard Talon
+- Black Marble
+- Black Nebulous Sapphire
+- Black Panther Skin
+- Black Pearl
+- Black Pearl Electrum Choker
+- Black Pearl Platinum Ring
+- Black Pearl Velium Ring
+- Black Rock Maul of Crushing
 - Black Rope Bridle
+- Black Sapphire
+- Black Sapphire Electrum Earring
+- Black Sapphire Platinum Necklace
+- Black Sapphire Silvered Necklace
+- Black Sapphire Velium Necklace
+- Black Silk Gloves
 - Black Silken Bridle
-- Blackened Fungus
-- Blazing Elemental
-- Blessing of the Betrayer
-- Blighted Armor
-- Bloodmoon
+- Black Sky Diamond
+- Black Steel Wrap
+- Black Stone Candlestick
+- Black Symbol
+- Black Tear
+- Black Training Tunic*
+- Black Wolf Skin
+- Black Wolf Tooth
+- Black Wood Chip
+- Black and Green Tunic*
+- Blackbone
+- Blackbox Fragment
+- Blackbox XIIC
+- Blackbox XIVD
+- Blackbox XVIIC
+- Blackbox XXVIC
+- Blackbox XXVIIC
+- Blackburrow Braids
+- Blackburrow Gnoll Skin
+- Blackened Alloy Armplates
+- Blackened Alloy Bastard Sword
+- Blackened Alloy Boots
+- Blackened Alloy Bracers
+- Blackened Alloy Coif
+- Blackened Alloy Collar
+- Blackened Alloy Gloves
+- Blackened Alloy Legplates
+- Blackened Alloy Longsword
+- Blackened Alloy Mail
+- Blackened Alloy Spaulder
+- Blackened Alloy Waistband
+- Blackened Crystal Heart
+- Blackened Crystalline Robe
+- Blackened Diamond
+- Blackened Iron Bastard Sword
+- Blackened Iron Boots
+- Blackened Iron Bracers
+- Blackened Iron Collar
+- Blackened Iron Crown
+- Blackened Iron Legplates
+- Blackened Iron Spaulder
+- Blackened Iron Waistband
+- Blackened Mithril Boots
+- Blackened Pearl Silver Ring
+- Blackened Wand
+- Blackjack
+- Blackrock Lichen
+- Blackstar, Mace of Night
+- Blackstone Maul
+- Blackwing
+- Bladder of Acidic Ooze
+- Bladder of Otter Milk
+- Bladderwrack
+- Blade core-1st fold
+- Blade core-2nd fold
+- Blade core-3rd fold
+- Blade core-4th fold
+- Blade core-5th fold
+- Blade of Carnage
+- Blade of Falling Stars
+- Blade of Fiery Lamentations
+- Blade of Nobility
+- Blade of Passage
+- Blade of Strategy
+- Blade of Tactics
+- Blade of Xalgoz
+- Blade of the Black Dragon Eye
+- Blade of the Earthcaller
+- Blade of the Green Dragon Eye
+- Blade of the Seneschal
+- Blade of the Swarm
+- Blade skin-10th fold
+- Blade skin-1st fold
+- Blade skin-2nd fold
+- Blade skin-3rd fold
+- Blade skin-4th fold
+- Blade skin-5th fold
+- Blade skin-6th fold
+- Blade skin-7th fold
+- Blade skin-8th fold
+- Blade skin-9th fold
+- BladeStorm, Katana of Steel Sleet
+- Bladed Thulian Claws
+- Bladesman's Sword
+- Bladesman`s Axe
+- Bladesman`s Sword
+- Bladestopper
+- Blank Rune
+- Blank Scroll Sheets
+- Blanket of Forgetfulness
+- Blazing Boots of Fennin Ro
+- Blazing Bracer of Fennin Ro
+- Blazing Breastplate of Fennin Ro
+- Blazing Gauntlets of Fennin Ro
+- Blazing Greaves of Fennin Ro
+- Blazing Helm of Fennin Ro
+- Blazing Vambraces
+- Blazing Wand
+- Bleeder Carapace
+- Blessed Armor of the Risen
+- Blessed Champion Arrows
+- Blessed Guardian Arrows
+- Blessed Mallet
+- Blessed Oil Flask
+- Blessed Parchment
+- Blessing of Aegolism
+- Blighted Mare Hide
+- Blizzard Blast
+- Blizzent
+- Blizzent's Fang
+- Bllizent's Fang
+- Block of Black Ore
+- Block of High Quality Ore
+- Block of Permafrost
+- Block of Velium
+- Blockcutter Gloves
+- Blood Crusted Burlap Cloak
+- Blood Crusted Dirk
+- Blood Crusted Kobold Mace
+- Blood Crusted Leather Boots
+- Blood Crusted Leather Bracer
+- Blood Crusted Whip
+- Blood Cured Wraps
+- Blood Ember Boots
+- Blood Ember Bracer
+- Blood Ember Breastplate
+- Blood Ember Gauntlets
+- Blood Ember Greaves
+- Blood Ember Helm
+- Blood Ember Vambraces
+- Blood Flecked Obsidian Shard
+- Blood Fork
+- Blood Lord's Boots
+- Blood Lord's Bracer
+- Blood Lord's Breastplate
+- Blood Lord's Crown
+- Blood Lord's Gauntlets
+- Blood Lord's Greaves
+- Blood Lord's Vambraces
+- Blood Orchid Katana
+- Blood Riven Axe
+- Blood Runed Boots
+- Blood Runed Gauntlets
+- Blood Runed Girdle
+- Blood Runed Greaves
+- Blood Runed Scimitar
+- Blood Runed Short Sword
+- Blood Sky Amethyst
+- Blood Sky Emerald
+- Blood Soaked Plasmatic Priest Robe
+- Blood Splattered Tunic*
+- Blood Splattered Veil
+- Blood Stained Note
+- Blood Stained Note (Klunga's Blood)
+- Blood Wolf Harness
+- Blood of Hate
+- Blood of Kyrenna
+- Blood of Pain
+- Blood of Velious
+- Blood of the Wolf
+- Blood soaked note
+- Bloodblack Wand
+- Bloodclaw Dagger
+- Bloodeye
+- Bloodforge Hammer
+- Bloodforge Helm
+- Bloodgill Scales
+- Bloodgorge
+- Bloodgurgler
+- Bloodied Piece of Parchment
+- Bloodneedle
+- Bloodshrine Necklace
+- Bloodsoaked Raiment
+- Bloodstained Fang
+- Bloodstained Hilt
+- Bloodstar Pendant
+- Bloodstone
+- Bloodstone Earring
+- Bloodstone Ring
+- Bloody Claw of Draazak
+- Bloody Claw of Jerigozia
+- Bloody Claw of Veredenia
+- Bloody Cougar Bone
+- Bloody Dirk
+- Bloody Mantle
+- Bloody Shank
+- Blue Cod Card
+- Blue Crystal Staff
+- Blue Diamond
+- Blue Diamond Electrum Earring
+- Blue Flower of Functionality
+- Blue Gift Box
+- Blue Headband
+- Blue Jr Apprentice Robe*
+- Blue Orc Head
+- Blue Pearl Necklace
+- Blue Resistance Stone
+- Blue Sash of Order
+- Blue Slumber Fungus
+- Blue Sr Apprentice Robe*
+- Blue Training Robe*
+- Blue Wicker Belt
+- Blue Wicker Boots
+- Blue Wicker Cloak
+- Blue Wicker Gloves
+- Blue Wicker Gorget
+- Blue Wicker Helm
+- Blue Wicker Leggings
+- Blue Wicker Mask
+- Blue Wicker Shoulderpads
+- Blue Wicker Sleeves
+- Blue Wicker Tunic
+- Blue Wicker Wristbands
+- Blued Flower Katana
+- Bluish Stone
+- Blurred Map
+- Blydreln's Bane
+- Bo Staff of Trorsmang
 - Boat Beacon
-- Bok Master Thragnog
-- Boltran's Animation Summon
-- Bone Walk Summon
+- Bog Juice
+- Boltran's Agacerie
+- Bond of the Wild
+- Bonds of Tunare
+- Bone Amulet of Blade Turning
+- Bone Armplates
+- Bone Barbs
+- Bone Bladed Claymore
+- Bone Bracelet of Condemnation
+- Bone Chips
+- Bone Chips (Golin's)
+- Bone Chips Field of Bone
+- Bone Crafted Key
+- Bone Fragment
+- Bone Granite Powder
+- Bone Legplates
+- Bone Mask of the Jarsath
+- Bone Razor
+- Bone Ring of Condemnation
+- Bone Shield
+- Bone Talisman
+- Bone Totem
+- Bone finger key
+- Bone-Covered Plate Arms
+- Bonechipped Mask
+- Bonefire
+- Boneset
+- Boneshear
+- Boneshear (Spell)
+- Bonethunder Staff
+- Boogoog
+- Book of Celestial Fists
+- Book of Darkness
+- Book of Dawn
+- Book of Frost
+- Book of Mischief
+- Book of Obulus
 - Book of Scale
 - Book of Souls
+- Book of Strategy
+- Book of Tactics
+- Book of Twilight
+- Book of the Righteous
+- Book of the Rings
+- Boon of Immolation
+- Boon of the Clear Mind
+- Boot Beer
+- Boots of Bladecalling
+- Boots of Brawn
+- Boots of Concentration
+- Boots of Conjuration
+- Boots of Dark Passage
+- Boots of Deep Thought
+- Boots of Distraction
+- Boots of Forbidden Rites
+- Boots of Ro
+- Boots of Silent Striding
+- Boots of Stability
+- Boots of Superiority
+- Boots of Twilight
+- Boots of Wrath
+- Boots of Zorash
+- Boots of the Bonecaster
+- Boots of the Dead Dream
+- Boots of the Destroyer
+- Boots of the Huntsman
+- Boots of the Invoker
+- Boots of the Myrmidon
+- Boots of the Reliant
+- Boots of the Righteous
+- Boots of the Storm
+- Boots of the Untamed
+- Boots of the Vindicator
+- Bootstrutter's Framed Pack
+- Borannin's Seal
+- Bottle Crate
+- Bottle of Kalish
+- Bottle of Karsin Acid
+- Bottle of Liquid Deklium
+- Bottle of Swirling Smoke
+- Bottled Djinni
+- Bottom of Broken Staff
+- Bow of the Destroyer
+- Bow of the Huntsman
+- Bow of the Icepaw
+- Bow of the Silver Fang
+- Bowl of Watery Protection
+- Box Full Of Tiny Bones
+- Box With Pawprints
 - Box of Abu-Kar
+- Box of Beetle Eyes
+- Box of Bones
+- Box of Nil Space
+- Box of Remains
+- Box of Undead Brownie Bones
+- Box of Winds
+- Box of the Guilty
+- Box of the Void
+- Box with Two Heads
+- Boysenberry Pie
+- Bozinite Pestle
+- Bracelet of Beetlekind
+- Bracelet of Clarification
+- Bracelet of Frostbite
+- Bracelet of Protection
+- Bracelet of Sacrifice
+- Bracelet of Swirling Smoke
+- Bracelet of Woven Grass
+- Bracelet of the Deep Sea
+- Bracelet of the Sky
+- Bracelet of the Spirits
+- Bracelet of the Twisted Mind
+- Bracer of Benevolence
+- Bracer of Hammerfal
+- Bracer of Midnight
+- Bracer of Scale
+- Bracer of Scavenging
+- Bracer of Stability
+- Bracer of Twilight
+- Bracer of Vajeen
+- Bracer of Wrath
+- Bracer of the Feeble
+- Bracer of the Forlorn
+- Bracer of the Hidden
+- Bracer of the Myrmidon
+- Bracer of the Righteous
+- Bracer of the Untamed
+- Bracer of the Witless
+- Bracers of Battle
+- Bracers of Forbidden Rites
+- Brackish Water
+- Brahhms Horn
+- Braid of Golden Hair
+- Braided Beard of the Coldain
+- Braided Grass Amulet
+- Brain of Cazic Thule
+- Brain of the Ishva Mal
+- Brandy
+- Brass Earring
+- Brass Goblin Flamberge
+- Brass Key
+- Brass Ring
+- Bratavar
+- Bratavar's Talisman
+- Brawler's Belt
+- Bread Cakes*
+- Breastplate of Afflation
+- Breastplate of Distraction
+- Breastplate of Eradication
+- Breastplate of Forbidden Rites
+- Breastplate of Ro
+- Breastplate of Superiority
+- Breastplate of Twilight
+- Breastplate of the Myrmidon
+- Breastplate of the Righteous
+- Breastplate of the Untamed
+- Breath of Gwan
+- Breath of Harmony
+- Breath of Karana
+- Breath of Ro
+- Breath of Ro (Item)
+- Breath of Solusek
+- Breezeboot's Frigid Gnasher
+- Brell's Divine Strategy
+- Brell's Keg Popper
+- Brewer's Mesh Cloak
+- Brewer's Mittens
 - Brewing Barrel
-- Broken Bow Part B
-- Bronze Claymore
+- Briarzephyr
+- Brick of Deathsteel Ore
+- Brigand's Boots
+- Brigand's Bracer
+- Brigand's Chestguard
+- Brigand's Circlet
+- Brigand's Gauntlets
+- Brigand's Greaves
+- Brigand's Vambraces
+- Brigandine Tunic
+- Brightwood Spear
+- Brilliant Sword of Faith
+- Bristle Silk Cap
+- Bristle Silk Cape
+- Bristle Silk Gloves
+- Bristle Silk Knickerbockers
+- Bristle Silk Neckerchief
+- Bristle Silk Sash
+- Bristle Silk Shawl
+- Bristle Silk Sleeves
+- Bristle Silk Stockings
+- Bristle Silk Tunic
+- Bristle Silk Veil
+- Bristle Silk Wristband
+- Bristly Boar Reins
+- Brita's Napkin
+- Brittle Bone
+- Brittle Iksar Skull
+- Broad Sword
+- Broken Axe
+- Broken Blam Stick
+- Broken Block of Ore
+- Broken Bow Part A
+- Broken Disk
+- Broken Force Module
+- Broken Heirloom Necklace
+- Broken Minotaur Lord's Horn
+- Broken Mirror
+- Broken Sacrificial Dagger
+- Broken Seal
+- Brokenskull Club
+- Bronze Bastard Sword
+- Bronze Battle Axe
+- Bronze Boots
+- Bronze Bracers
+- Bronze Brazier
+- Bronze Breastplate
+- Bronze Collar
+- Bronze Dagger
+- Bronze Disc
+- Bronze Flail
+- Bronze Gauntlets
+- Bronze Girdle
+- Bronze Greaves
+- Bronze Halberd
+- Bronze Helm
+- Bronze Knuckles
+- Bronze Long Sword
+- Bronze Mace
+- Bronze Main Gauche
+- Bronze Mask
+- Bronze Morning Star
+- Bronze Pauldron
+- Bronze Rapier
+- Bronze Scimitar
+- Bronze Short Sword
+- Bronze Shortened Spear
+- Bronze Spear
+- Bronze Statue of Bathezid
+- Bronze Tachi
+- Bronze Tanto
+- Bronze Tonfa
+- Bronze Two Handed Hammer
+- Bronze Two Handed Sword
+- Bronze Ulak
+- Bronze Vambraces
+- Bronze Wakizashi
+- Bronze Warclub
+- Bronze Warhammer
+- Bronze Yari
+- Bronzewood Staff
+- Brood Sack
+- Broom of Trilon
+- Broon's Eye
+- Brother Balatin
+- Brother Xave's Headband
+- Brother Zephyl
+- Brother's Fallen
 - Brown Chain Bridle
+- Brown Faded Tunic*
 - Brown Leather Bridle
+- Brown Leather Gloves
 - Brown Rope Bridle
 - Brown Silken Bridle
-- Brownie Brain
-- Brownie brain
-- Burning Fighters Blade
-- Byrola Bendil
-- CLASS 1 Steel Hooked Arrow
-- Cackling Bones Summon
+- Brown Tunic*
+- Brownie Parts
+- Bucket of Pure Water
+- Bucket of Water
+- Buckler
+- Buckler of Doom
+- Buckler of Insight
+- Bufa's Talisman
+- Bull Elephant Tooth
+- Bull Smasher
+- Bulthar Hide
+- Bundle of Staves
+- Bungre Crawcrusher
+- Bunker Battle Blade
+- Burin
+- Burlap Coldain Prayer Shawl
+- Burlap Satchel
+- Burned Out Lightstone
+- Burning Affliction III
+- Burning Arrow
+- Burning Embers
+- Burning Essence of Rage
+- Burning Rapier
+- Burning Soul of the Pestilent
+- Burning Soul of the Pious
+- Burning Soul of the Virtuous
+- Burning Wood
+- Burnished Wooden Stave
+- Burnt Sheer Blade
+- Burnt Wood Staff
+- Burynai Digmaster's Claw
+- Burynai Excavator
+- Burynai Forager
+- Burynai Hide Boots
+- Burynai Hide Bracelets
+- Burynai Hide Cap
+- Burynai Hide Choker
+- Burynai Hide Cloak
+- Burynai Hide Gloves
+- Burynai Hide Mask
+- Burynai Hide Pants
+- Burynai Hide Shoulder Pads
+- Burynai Hide Sleeves
+- Burynai Hide Tunic
+- Burynai Leg Ripper
+- Burynai Legion Gi
+- Burynaibane Charm
+- Burynaibane Spider Fang
+- Busted Froglok Slave Shackles
+- Busted Prayer Beads
+- Butcher Knife
+- Butler Syncall
+- Butler Syncalls Fang
+- Bzzzt
+- CLASS 1 Bone Point Arrow
+- CLASS 1 Ceramic Point Arrow
+- CLASS 1 Wood Hooked Arrow
+- CLASS 1 Wood Point Arrow
+- CLASS 1 Wood Silver Tip Arrow
+- CLASS 2 Bone Hooked Arrow
+- CLASS 2 Bone Point Arrow
+- CLASS 2 Ceramic Hooked Arrow
+- CLASS 2 Steel Silver Tip Arrow
+- CLASS 2 Wood Hooked Arrow
+- CLASS 2 Wood Point Arrow
+- CLASS 3 Steel Silver Tip Arrow
+- CLASS 3 Wood Point Arrow
+- CLASS 4 Steel Silver Tip Arrow
+- CLASS 4 Wood Point Arrow
+- CLASS 5 Steel Silver Tip Arrow
+- CLASS 5 Wood Point Arrow
+- CLASS 6 Ceramic Silver Tip Arrow
+- CLASS 6 Steel Silver Tip Arrow
+- CLASS 6 Wood Point Arrow
+- C`rate
+- Cabilis
+- Cabilis Hunter Bracer
+- Cactus Quills
+- Caduceus of Sacrament
+- Cake Round Mold
+- Call of Bones
+- Call of Karana
+- Caller of Sathir
+- Camii`s Bracer of Vigor
+- Cancel Magic
+- Candied Spider
+- Candle of Bravery
+- Candle of the Plaguebringers
+- Cane of the Tranquil
+- Canteen of Slush Water
+- Canyoneer Pike
+- Cap of Mending
+- Cap of the Arcanist
+- Cap of the Insubstantial
+- Cape of Underfoot
+- Cape of the Battle Captain
+- Capt. Nalot's Triple Strength Rum
 - Capt. Orlin's Spiced Ale
-- Carmine Armor
-- Cavorting Bones Summon
-- Celine
-- Cell Key
-- Chunk of Digested Earth
+- Captain Di'ouz
+- Captain Di`ouz
+- Captain Klunga
+- Captain Nealith
+- Captain Rohand
+- Captain Rottgrime
+- Captain of the Sea
+- Cargalia
+- Cargalia's Talisman
+- Carmine Spiroc Feather
+- Carnal Pauldrons
+- Carnelian
+- Carrion Beetle Leggings
+- Carrion Queen Liver
+- Carved Dragonbone Spear
+- Carved Ivory Mask
+- Carved Prexus Totem
+- Carved Velium Brawl Stick
+- Carved Velium Spear
+- Case of Blackburrow Stout
+- Case of Jumjum Juice
+- Case of Spirits
+- Cast Force
+- Cast Iron Stein
+- Cast Sight
+- Cast Velium Knuckledusters
+- Cast-Iron Mace
+- Cast-Iron Rapier
+- Cast-Iron Warhammer
+- Caster Beads
+- Cat Eye Platinum Necklace
+- Cat Eye Velium Necklace
+- Cat Skull Cap
+- Cat o' Nine Tails
+- Cat's Eye Agate
+- Catacomb Curls
+- Catch-A-Lot Bait
+- Cauldron Shell
+- Cauldron Trout
+- Cazic Quill
+- Cazic's Skin
+- Cazic-Thule (God)
+- Cekenar's Claw
+- Celestial Echo
+- Celestial Essence Robe
+- Celestial Fists
+- Celestial Fists (book)
+- Centurion Relgle's Head
+- Ceramic Dirk
+- Ceremonial Helm
+- Ceremonial Iksar Chestplate
+- Ceremonial Wedding Sword
+- Cerulean Greaves
+- Cerulean Vambraces
+- Cessation of Cor
+- Chalice Case
+- Chalice of Conquest
+- Chalice of Conquest Quest
+- Chalice of Kings
+- Chalp Diagram
+- Champion's Boots
+- Champion's Bracer
+- Champion's Breastplate
+- Champion's Crown
+- Champion's Gauntlets
+- Champion's Greaves
+- Champion's Vambraces
+- Chancellor of Di`Zok
+- Chapter I, The Shatter Sky
+- Chapter II, Of Bards and Bitter Winters
+- Chapter III, When Stars Forget Their Light
+- Chapter IV, Of Flame and Frost
+- Chapter P
+- Chapter V, Ashes in the Margins
+- Chapter VI, The First Frost
+- Char
+- Charasis Tome
+- Charasis Tome Copy
+- Charcoal
+- Chardok
+- Chardok (Post-Revamp)
+- Chardok (Pre-Revamp)
+- Chardoki Golem Frame
+- Charger Hoof Chips
+- Charred Black Staff
+- Charred Bone Box
+- Charred Bone Chips
+- Charred Bone Shards
+- Charred Gauntlets
+- Charred Guardian Breastplate
+- Charred Scale
+- Charred Tulwar
+- Chausses of War
+- Chelaki Tail
+- Chestplate of Fiery Might
+- Chestplate of Stability
+- Chestplate of Vindication
+- Chestplate of the Constant
+- Chetari Bonecrafted Shield
+- Chetari Wardstaff
+- Chief RokGus
+- Chief Ry`Gorr's Head
+- Chief's Tongue
+- Chieftain's Headress
+- Child of Charasis
+- Child of Charasis Remains
+- Child's Tear
+- Chilled Berries
+- Chilled Scythe
+- Chipped Black Marble
+- Chipped Bone Bracelet
+- Chipped Bone Collar
+- Chipped Bone Rod
+- Chipped Onyx Sapphire
+- Chipped Opal
+- Chipped Ruby
+- Chipped Star Ruby
+- Chipped Velium Amulet
+- Chipped Wolf's Eye Agate
+- Chitin Shell Armor
+- Chloroplast
+- Chocolate Marr Cherries
+- Chokehold
+- Choker of Majdd
+- Choker of the Wretched
+- Chokidai Hide
+- Chokidai Hide Pauldrons
+- Chokidai Hide Spaulders
+- Chokidai Jerky
+- Chokidai Scale
+- Choon
+- Chord of Vines
+- Chorus of Replenishment
+- Chromadrac Wing
+- Chromodrac Gut
+- Chronium Plate
+- Chrono Cyclone
+- Chrysanthemum Flower Katana
+- Chrysoberyl Talisman
+- Chunk of Chronium Ore
+- Chunk of Dense Fungal Padding
+- Chunk of Ice
 - Chunk of Meat
+- Chunk of Tynnonium
+- Cinctured Whip
+- Cinnamon Sticks
+- Circle of Force
+- Circle of Seasons
+- Circle of Skyfire Mountains
+- Circle of Stones
+- Circle of surefall glade
+- Circle of the Combines
+- Circle of the Emerald Jungle
+- Circlet of Cerulean Smoke
+- Circlet of Conjuration
+- Circlet of Fire
+- Circlet of Mist
+- Circlet of Shadow
+- Circlet of Shadows
+- Circlet of Silver Skies
+- Circlet of Suffering
+- Circlet of Summer
+- Circlet of Tallon
+- Circlet of Vallon
+- Circlet of the Falinkan
+- City of Mist
+- Clam Chowder
+- Clamcakes
+- Clarifying Spores
+- Clarity II
 - Class Epic Quest List
-- Cleaner VII
-- Cloak of Treason
-- Clover
+- Class Race Quest List
+- Class Race Quest List/Beastlord
+- Class Race Quest List/Berserker
+- Claw of Lightning
+- Claw of Phara Dar
+- Claw of the Apprentice
+- Claw of the Cub
+- Claw of the Mature Patriarch
+- Claw of the Savage Spirit
+- Claw of the Savage Spirit (Claw 1)
+- Claw of the Savage Spirit (Claw 2)
+- Claw of the Scout
+- Claw of the Spiritual Elder
+- Claw of the Spiritual Elder Quest
+- Claw of the Young Patriarch
+- Clawed Griffin Sword
+- Clawed Guardian Bracer
+- Clawed Knuckle-Ring
+- Clay Bracelet
+- Clay Guardian Shield
+- Clay coated blade
+- Clean Lakewater
+- Cleansed Spirit of Antonica
+- Cleansed Spirit of Faydwer
+- Cleansed Spirit of Kunark
+- Cleric
+- Cleric Epic Quest
+- Cloak of Confusion
+- Cloak of Crystalline Waters
+- Cloak of Imperception
+- Cloak of Leaves
+- Cloak of Leaves (Sky)
+- Cloak of Piety
+- Cloak of Scales
+- Cloak of Shadows
+- Cloak of Silver Eyes
+- Cloak of Thorns
+- Cloak of Venom
+- Cloak of the Assassin
+- Cloak of the Cave Bear
+- Cloak of the Falling Stars
+- Cloak of the Fearsome
+- Cloak of the Fire Storm
+- Cloak of the Forlorn
+- Cloak of the Ice Bear
+- Cloak of the Maelstrom
+- Cloak of the Ry`Gorr Oracles
+- Cloak of the Seacaller
+- Cloak of the Sky
+- Cloak of the Undead Eye
+- Cloth Cap
+- Cloth Coldain Prayer Shawl
+- Cloth Cord
+- Cloth Gloves
+- Cloth Pants
+- Cloth Sandals
+- Cloth Shawl
+- Cloth Sleeves
+- Cloth Veil
+- Club
+- Club of the Ice Ocean
+- Club*
 - Clubmoss
-- Cognoggin
-- Companion Spirit Summon
-- Conjuration: Air Summon
-- Conjuration: Earth Summon
-- Conjuration: Fire Summon
-- Conjuration: Water Summon
-- Container Base Mold
-- Container Lid Mold
-- Convoke Shadow Summon
-- Corrupted Kedgespawn
-- Crab Spider's Carapace
+- Clump of Gorilla Hair
+- Coarse Iron Needle
+- Cobalt Abalone
+- Cobalt Boots
+- Cobalt Bracer
+- Cobalt Breastplate
+- Cobalt Cod
+- Cobalt Drake Belt
+- Cobalt Drake Boots
+- Cobalt Drake Cloak
+- Cobalt Drake Gloves
+- Cobalt Drake Gorget
+- Cobalt Drake Leggings
+- Cobalt Drake Mask
+- Cobalt Drake Shoulderpads
+- Cobalt Drake Skullcap
+- Cobalt Drake Sleeves
+- Cobalt Drake Tunic
+- Cobalt Drake Wristbands
+- Cobalt Gauntlets
+- Cobalt Greaves
+- Cobalt Helm
+- Cobalt Rock Crab
+- Cobalt Scar Gate
+- Cobalt Vambraces
+- Cockatrice Egg
+- Cod Oil
+- Code of Zan Fi
+- Coercion Implant
+- Coif of Wrath
+- Coin
+- Coin Depicting Innoruuk
+- Cold Iron Boots
+- Cold Iron Greaves
+- Cold Iron Morning Star
+- Cold Iron Pauldron
+- Cold Iron Vambraces
+- Cold Plate of Beef and Bread
+- Cold Steel Gauntlets
+- Cold Steel Greaves
+- Coldain Heater
+- Coldain Hero's Insignia Ring
+- Coldain History: Volume I
+- Coldain History: Volume II
+- Coldain History: Volume III
+- Coldain History: Volume IV
+- Coldain History: Volume V
+- Coldain History: Volume VI
+- Coldain Hunting Blanket
+- Coldain Military Wristguard
+- Coldain Skin Boots
+- Coldain Skin Gloves
+- Coldain Velium Dagger
+- Coldain Velium Great Staff
+- Coldain Velium Morning Star
+- Coldain Velium Rapier
+- Coldain Velium Scimitar
+- Coldain Velium Spear
+- Coldain Velium Warhammer
+- Coldain Velium-Pick
+- Coldain War Wolf
+- Coldstone Wreath
+- Collapsible Fishing Pole
+- Collapsible Mixing Bowl
+- Collapsible Spit
+- Collar of Neshika
+- Collar of Undead Protection
+- Collar of the Storm
+- Collector's Kerran Doll
+- Collector's Kromrif Signet
+- Color Flux
+- Color Shift
+- Color Skew
+- Color Slant
+- Colorfully Patched Tunic*
+- Column of Fire
+- Column of Frost
+- Column of Lightning
+- Combine Dagger
+- Combine Great Staff
+- Combine Morning Star
+- Combined Parchment
+- Commander Grimsnarl
+- Commander Streaven
+- Complete raw blade
+- Complete shaped blade
+- Completed Map of Iceclad
+- Completed Soul Trap
+- Complex Velium Gemmed Rune
+- Component Chest
+- Component Mortar
+- Cone of the Mystics
+- Confession Document
+- Conglaciation of Bone
+- Construct of Sathir
+- Container of Infectious Reagents
+- Control Circlet
+- Copper Air Band
+- Copper Amulet
+- Copper Band
+- Copper Coldain Insignia Ring
+- Copper Disc
+- Copper Ring (Ring of Opolla)
+- Coppernickel Key
+- Copy of Notes
+- Coral Crescent
+- Coral Statue of Tarew
+- Corroded Breastplate
+- Corroded Buckler
+- Corroded Chain Boots
+- Corroded Chain Bracer
+- Corroded Chain Coif
+- Corroded Chain Gauntlets
+- Corroded Chain Leggings
+- Corroded Chain Sleeves
+- Corroded Chain Tunic
+- Corroded Plate Boots
+- Corroded Plate Bracer
+- Corroded Plate Gauntlets
+- Corroded Plate Greaves
+- Corroded Plate Helmet
+- Corroded Plate Vambraces
+- Corrupt Guard Helminth
+- Corrupted Fauns Skin
+- Corrupted Ghoulbane
+- Corrupted Panther Skin
+- Corrupted Unicorns Skin
+- Corrupted seafury cyclops
+- Corruption of Life
+- Corun Finisc
+- Cougar Claw Earring
+- Cougarskin Boots
+- Cougarskin Mask
+- Cougarskin Sleeves
+- Cough Elixir
+- Counteract Disease
+- Courier's Head
+- Courier`s Potion
+- Cowl of Mortality
 - Crab Spiderling Eye
-- Cracked Aquamarine
-- Cracked Crab Spider Leg
-- Cracked Skeleton Skull
-- Crusader Graez
-- Cryosilk Armor
-- Cryptguard
-- Crysta's Robe
-- Crystalline Spear
-- Cutthroat Rings
-- Cyndreela
-- Da Bashers
-- DaBashers
-- Dandalek Swillslammer
-- Dar Collector Reokar
-- Dar Guard Broktl
-- Dar Guard Fnabble
-- Dar Guard Gflabbiel
+- Cracked Branch
+- Cracked Claw of Zlandicar
+- Cracked Corrupt Guard Helm
+- Cracked Dragon Bone
+- Cracked Emerald
+- Cracked Flute
+- Cracked Leather Belt
+- Cracked Mirror of Self-Loathing
+- Cracked Shell
+- Cracked Staff
+- Crafted Breastplate
+- Crafted Gauntlets
+- Crafted Greaves
+- Crafted Helm
+- Crafted Pauldron
+- Crafted Plate Boots
+- Crafted Vambraces
+- Crafted Velium Battle Axe
+- Crafted Velium Brawl Stick
+- Crafted Velium Claidhmore
+- Crafted Velium Knuckledusters
+- Crafted Velium Spear
+- Crafted Velium War Lance
+- Crafted Velium Warsword
+- Craslith
+- Crate for Tonics
+- Crate full of Ore
+- Crate of Rotten Carrots
+- Crate of Tonic
+- Crate of teir'dal provisions
+- Crazy Cleric Arm Plate
+- Crazy Cleric Boots
+- Crazy Cleric Breastplate
+- Crazy Cleric Gauntlets
+- Crazy Cleric Greaves
+- Crazy Cleric Helm
+- Crazy Cleric Wrist Guard
+- Creeper Cabbage
+- Crescent Arm Wraps
+- Crescent Blades of Luclin
+- Crescent Fighting Gloves
+- Crescent Gi
+- Crescent Headband
+- Crescent Pants
+- Crescent Slippers
+- Crest of the Drixie
+- Crest of the Faerie Dragons
+- Crest of the Fauns
+- Crest of the Sifaye
+- Crest of the Unicorn
+- Crest of the Wood Nymphs
+- Crested Blood Wolf Harness
+- Crial's Talisman
+- Crier's Scroll
+- Crimson Ring of Desinence
+- Crimson Sr Apprentice Robe*
+- Crimson Tessera
+- Crimson Training Tunic*
+- Crimson training tunic*
+- Crookstinger
+- Cros Treewind's Staff
+- Crow's Special Brew
+- Crown Of Elemental Mastery
+- Crown of Distraction
+- Crown of Forbidden Rites
+- Crown of Harmony
+- Crown of Hatred
+- Crown of King Tranix
+- Crown of Leaves
+- Crown of Narandi
+- Crown of Resiliance
+- Crown of Rile
+- Crown of Stability
+- Crown of the Bonecaster
+- Crown of the Forlorn
+- Crown of the Froglok Kings
+- Crown of the Kromzek Kings
+- Crown of the Myrmidon
+- Crude Arrow
+- Crude Coal
+- Crude Wooden Flute
+- Cruel Chain Whip
+- Crusader Zixo
+- Crusader's Coffin
+- Crusader's Khukri
+- Crusader's Tests
+- Crusades of the High Scale
+- Crushbone Battle Beads
+- Crushbone Belt
+- Crushbone Shoulderpads
+- Crushed Black Marble
+- Crushed Chrysolite
+- Crushed Coral
+- Crushed Diamond Dust
+- Crushed Diamonds
+- Crushed Emerald
+- Crushed Flame Emerald
+- Crushed Flame Opal
+- Crushed Lava Ruby
+- Crushed Nephrite
+- Crushed Onyx Sapphire
+- Crushed Opal
+- Crushed Pot
+- Crushed Sea Sapphire
+- Crushed Topaz
+- Crustacean Shell Helm
+- Cryosilk Amice
+- Cryosilk Bracelet
+- Cryosilk Cap
+- Cryosilk Choker
+- Cryosilk Gloves
+- Cryosilk Lined Shoes
+- Cryosilk Pantaloons
+- Cryosilk Robe
+- Cryosilk Sash
+- Cryosilk Sleeves
+- Cryosilk Veil
+- Cryosilk Webshield
+- Crypt Caretaker
+- Crypt Guardian
+- Crypt Master's Conjuring Stone
+- Crypt Master`s Conjuring Stone
+- Cryptrobber's Knife
+- Crysknife
+- Crystal Chitin Armplates
+- Crystal Chitin Boots
+- Crystal Chitin Chestguard
+- Crystal Chitin Circlet
+- Crystal Chitin Gauntlets
+- Crystal Chitin Leggings
+- Crystal Chitin Shield
+- Crystal Covered Shroud
+- Crystal Crown of Confusion
+- Crystal Dragon Eye
+- Crystal Fiber
+- Crystal Grinder
+- Crystal Key
+- Crystal Lined Slippers
+- Crystal Mask
+- Crystal Ring
+- Crystal Rod of Confusion
+- Crystal Spider Eyes
+- Crystal Webshield
+- Crystal of Seeing
+- Crystalized Web Silk
+- Crystalline Belt
+- Crystalline Blade
+- Crystalline Claw Dagger
+- Crystalline Eye
+- Crystalline Robes
+- Crystalline Short Sword
+- Crystalline Silk Cap
+- Crystalline Silk Cloak
+- Crystalline Silk Collar
+- Crystalline Silk Fiber
+- Crystalline Silk Gloves
+- Crystalline Silk Mantle
+- Crystalline Silk Mask
+- Crystalline Silk Mask (Lore)
+- Crystalline Silk Mesh
+- Crystalline Silk Net
+- Crystalline Silk Pantaloons
+- Crystalline Silk Sash
+- Crystalline Silk Shirt
+- Crystalline Silk Sleeves
+- Crystalline Silk Slippers
+- Crystalline Silk Thread
+- Crystalline Silk Wristbands
+- Crystalline Spider Fang
+- Crystalline Torque
+- Crystallized Blade
+- Crystallized Marrow
+- Crystallized Shadow Belt
+- Crystallized Shadow Boots
+- Crystallized Shadow Bracer
+- Crystallized Shadow Dagger
+- Crystallized Shadow Gloves
+- Crystallized Shadow Helm
+- Crystallized Shadow Leggings
+- Crystallized Shadow Sleeves
+- Crystallized Shadow Star
+- Crystallized Shadow Tunic
+- Crystallized Shadow Warhammer
+- Crystallized Sulfur
+- Crystasia`s Crystal Ring
+- Crytil's Tongue
+- Culler
+- Cured Silk Cloak
+- Cured Silk Mask
+- Cured Tizmak Gloves
+- Cured Tizmak Surcoat
+- Curio of Rage
+- Curscale Belt
+- Curscale Buckler
+- Curscale Cape
+- Curscale Choker
+- Curscale Gloves
+- Curscale Skullcap
+- Curscale Sleeves
+- Cursed Wafers Quest
+- Custom Blood Lord's Crown
+- Custom Champion's Crown
+- Custom Cowl of Mortality
+- Custom Crown of Forbidden Rites
+- Custom Crown of the Kromzek Kings
+- Custom Crown of the Myrmidon
+- Custom Dark Runed Crown
+- Custom Frostreaver's Velium Crown
+- Custom Helm of Twilight
+- Custom Malevolent Crown
+- Custom Resonant Helm
+- Custom Runed Protector's Helm
+- Custom Scaled Knight's Helm
+- Custom Shining Helm
+- Custom Templar's Crown
+- Custom Troubadour's Helm
+- Custom Warlord's Crown
+- Cutlassfish Oil
+- Cutthroat Insignia Ring
+- Cutting Shells
+- Cyclops Charm
+- Cyclops Eye
+- Cyclops Skull
+- Cyclops Toes
+- Cyclops skull
+- Da Oogly Stick
+- Dabner's Staff of Recall
+- Daelione's Implant
+- Dagarn's Tail
+- Dagger
+- Dagger Hilt
+- Dagger of Marnek
+- Dagger*
+- Dai Nozok skull canopic
+- Daily Log
+- Dain Frostreaver's Head
+- Dainty Gloves
+- Dakoit Coin Purse
+- Dalnir
+- Dalshim Fe`Dhar
+- Damaged Annals
+- Damaged Goblin Crown
+- Damaged Militia Helm
+- Damask Leggings
+- Dankglow Ivy
+- Dankglow Vine Sap
+- Danl's Reference
+- Dark Animist's Bracer
+- Dark Animist's Tunic
+- Dark Binder Skullcap
+- Dark Bone Chips
+- Dark Elf Head
+- Dark Elf Parts
+- Dark Ember
+- Dark Gold Felt Robe*
+- Dark Gold Sr Apprentice Robe*
+- Dark Green Dye
 - Dark Ironbound Tome
+- Dark Metal Coin
+- Dark Oak Shillelagh
+- Dark Purple Robe*
 - Dark Reaver
-- Darkwood Bowstave
+- Dark Root Ink
+- Dark Runed Boots
+- Dark Runed Bracer
+- Dark Runed Breastplate
+- Dark Runed Crown
+- Dark Runed Gauntlets
+- Dark Runed Greaves
+- Dark Runed Vambraces
+- Dark Rust Boots
+- Dark Rust Bracer
+- Dark Scale Greaves
+- Dark Scale Sleeves
+- Dark Shield of Ebon
+- Dark Shroud
+- Dark Spear of Venom
+- Dark Spiroc Feather
+- Dark Stained Purple Robe*
+- Dark Stained Robe*
+- Dark Stained Training Robe
+- Dark Stained Training Robe*
+- Dark Truth Guild Note
+- Dark Wood
+- Darkbone Marrow
+- Darkbrood Mask
+- Darkforge Boots
+- Darkforge Breastplate
+- Darkforge Gauntlets
+- Darkforge Greaves
+- Darkforge Helm
+- Darkforge Vambraces
+- Darkmetal Falchion
+- Darksea Harpoon
+- Darksight Dagger
+- Darkstone Emerald
+- Darkwar Mask
+- Darkwood Aegis
+- Darkwood Staff
+- Dartain the Lost
+- Dawncaller, Blade of the Morning
+- Dazzling Circlet
+- Dazzling Gloves
+- Dazzling Robe
+- Dazzling Sleeves
+- Dazzling Slippers
+- Dazzling Trousers
+- Dazzling Wristguard
+- Deadbone Barley
+- Deadeye (NPC)
+- Deadeye Shortbow
+- Death Pact
+- Deathbringer's Rod
+- Deathcaller's Ring
+- Deathfang
+- Deathfist Pawn Scalp
+- Deathfist Shoulderpads
+- Deathfist Slashed Belt
+- Deathwatch Sword
+- Decayed Chainmail
+- Decayed Kylong Iksar
+- Decayed Left Boot
+- Decayed Left Bracer
+- Decayed Left Gauntlet
+- Decayed Left Legplate
+- Decayed Left Vambrace
+- Decayed Right Boot
+- Decayed Right Bracer
+- Decayed Right Gauntlet
+- Decayed Right Legplate
+- Decayed Right Vambrace
+- Decayed Soldier
+- Decayed Visor
+- Decaying Heart
+- Decaying Swordsman
+- Deceiver's Boots
+- Deceiver's Bracer
+- Deceiver's Chestguard
+- Deceiver's Crown
+- Deceiver's Gauntlets
+- Deceiver's Greaves
+- Deceiver's Vambraces
+- Decession
+- Deck of Spontaneous Generation
+- Declaration of War
+- Decrepit Sheath
+- Deep Cavern Toadstool
+- Deep Fungus Mold
+- Deep Six Cutlass
+- Deepwater Boots
+- Deepwater Bracer
+- Deepwater Breastplate
+- Deepwater Gauntlets
+- Deepwater Goblin Net
+- Deepwater Greaves
+- Deepwater Harpoon
+- Deepwater Helm
+- Deepwater Ink
+- Deepwater Vambraces
+- Defiance
+- Defiled Drape of the Brood
 - Defiled Fish Scales
-- Deirdre's Robe
+- Defiled Key to the Peak
+- Deflux
+- Deftness
+- Degenerated Guk Weed
+- Del Sapara's Talisman
+- Delar's Head
+- Delgin's Sceptre
+- Delius Thyme's Diary Pg. 74
+- Delius Thyme's Diary Pg. 75
+- Delius Thyme's Diary Pg. 76
+- Dementia
+- Dementing Visions
+- Demi Lich
+- Demi Lich Skullcap
+- Demon Fangs
+- Denon's Bereavement
+- Denon's Desperate Dirge
+- Denon's Dissension
+- Denon's Horn of Disaster
+- Dented Battleshield
+- Dented Brass Mask
+- Derakor's Head
+- Derasinel's Talisman
+- Desiccated Halfling Mask
+- Despair Needle
+- Dessicated Halfling Mask
 - Deterioriated Ancient Faydark Longbow
+- Devlas Ilkvel
+- Devouring Darkness
+- Dew of First Light
+- Dexterity
+- Di'Zok Escape Staff
+- Di'Zok Signet of Service
+- Di'Zok Signet of Service Quest
+- Di'zok Escape Staff
+- Di'zok Faithshaker
+- Di'zok Imperial Katana
+- Di'zok Signet of Service
+- Di'zok Wristsnapper
+- Di'zok wristsnapper
+- Di`Zok Signet of Service
+- Di`zok Begirding
+- Di`zok Escape Staff
+- Di`zok Insignia
+- Di`zok Oracle Shillelagh
+- Di`zok Sceptre of Authority
+- Di`zok elite guard
+- Diamond
+- Diamond Electrum Mask
+- Diamond Encrusted Staff
+- Diamond Rod
+- Diamond Vale
+- Diamond Wedding Band
 - Diaphanous Globe
-- Diggins
-- Doctrine of Wizardry
-- Donlix's Short Sword
-- Doran Glosglen
+- Dieam
+- Dillon the Drowned
+- Dimensional Pocket
+- Dire Wolf-Hide Cloak
+- Direwolf Fur Cloak
+- Direwolf Fur Hood
+- Dirk of the Dain
+- Dirk of the Traitor
+- Dirt Soiled Robe*
+- Dirt Stained Tunic*
+- Dirt of Underfoot
+- Dirty Gold Felt Robe*
+- Dirty Green Tunic*
+- Dirty Patched Fur Tunic*
+- Dirty Pot
+- Dirty Purple Robe*
+- Dirty Training Tunic*
+- Discarded Packaging
+- Disciple Symbol of Brell Serilis
+- Disciple Symbol of Cazic Thule
+- Disciple Symbol of Innoruuk
+- Disciple Symbol of Quellious
+- Disciple Symbol of Tunare
+- Disease-Ridden Gorilla
+- Diseased Bone Marrow
+- Diseased Tongue
+- Diseased Wolf Pelt
+- Disgusting Padded Shirt
+- Dispelling Device
+- Dissolving Liquid
+- Distilled Spirits
+- Divinatory concoction
+- Divine Honeycomb
+- Divine Light
+- Diviner's Bowl
+- Djarns Amethyst Ring
+- Djinni Blood
+- Djinni Finger Ring
+- Djinni Statuette
+- Do`Vassir`s Gauntlets of Might
+- Doldigun's head
+- Doljonijiarnimorinar
+- Donal's Boots of Mourning
+- Donal's Chestplate of Mourning
+- Donal's Gauntlets of Mourning
+- Donal's Helm of Mourning
+- Donal's Leggings of Mourning
+- Donal's Vambraces of Mourning
+- Doogle's Signature Souvenir Mug
+- Dooly Jonkers
+- Double Recurved Velium Bow
+- Double recurve velium bow
+- Double-Bladed Bone Axe
+- Draazak
+- Draazak's Talisman
+- Drachnid Leg Tip
+- Drachnid Thyxl
+- Dragon Blood
+- Dragon Bone Bracelet
+- Dragon Claw Main Gauche
+- Dragon Claw Sliver
+- Dragon Crafted Urn
+- Dragon Egg
+- Dragon Hero Bracer
+- Dragon Horn Ykesha
+- Dragon Meat
+- Dragon Scales
+- Dragon Scales (Item)
+- Dragon Scripture Tablet
+- Dragon Skin Bracelet
+- Dragon Spine Staff
+- Dragon Tooth Choker
+- Dragon's Eye Sage Ring
+- Dragon-hide Mantle
+- Dragonbane Herb
+- Dragonbone Dust
+- Dragonbone dust
+- Dragonhide Belt
+- Dragonrib Club
+- Dragons Blood Earring
+- Dragons Tear Earring
+- Dragonspine Rapier
+- Dragonwing Skin
+- Dragoon Dirk
+- Drake Breath
+- Drake Fang
+- Drake Fang Amulet
+- Drake Skull Helm
+- Drake Spine
+- Drake-hide Leggings
+- Drake-hide Sleeves
+- Drakescale Belt
+- Drakkel Icegrinder
+- Drakkel Icereaver
+- Drakkel Steel Morning Star
+- Drakkel Steel Warhammer
+- Drakkel Wolf Whisker
+- Drakkel Wolfhide Gloves
+- Drakkel Wolfhide Leggings
+- Drakkel Wolfhide Tunic
+- Drape of the Brood
+- Drape of the Seacasters
+- Draught of Fire
+- Draught of Ice
+- Draught of Jiva
+- Draz Nurakk
+- Draz Nurakk's Head
+- Draz Nurakk`s Image
 - Dread
-- Dungeon Crawl
-- Dungeon Crawlers Reincarnation Token
+- Dread Diamond
+- Dread Wraith
+- Dreaded wolf
+- Dreadful Cap
+- Dreadlands Resonance Crystal
+- Dreadscale Boots
+- Dreadscale Breastplate
+- Dreadscale Gauntlets
+- Dreadscale Greaves
+- Dreadscale Helm
+- Dreadscale Mask
+- Dreadscale Vambraces
+- Dreadskin Cloak
+- Dreams of Ayonae
+- Drelzna
+- Dried Grass Tunic*
+- Dried Leather
+- Dried Tongue
+- Drifting Death
+- Driftwood Pipe
+- Drill Master Dih`roul
+- Drixie Remains
+- Drogan Obsidian Dagger
+- Drogan Warlord's Insignia
+- Drolvarg Disguise
+- Drolvarg Mantle
+- Drolvarg Scoundrel
+- Drolvarg Teeth
+- Drolvarg Warbow
+- Drolvarg Warcaller
+- Drop of Grease
+- Drop of Mercury
+- Druid
+- Druid Epic Quest
+- Drums of the Beast
+- Drusella Sathir
+- Dugroz
+- Dulcet Nectar
+- Dull Black Ore
+- Dull Bladed Axe
+- Dull Bone Chips
+- Dull Bone Key
+- Dull Cutting Disk
+- Dull Diamond
+- Dull Dragon Scale
+- Dull Emerald
+- Dull Pearl Necklace
+- Dull Ruby
+- Dull Sapphire
+- Dull Stone
+- Dulled Silver Paineel Earring
+- Dust of Decay
+- Dustdevil
+- Dusted Starmetal Block
+- Dustscryer's Crystal Ball
+- Dusty Breastplate
+- Dusty Broken Shield
+- Dusty Burlap Cape
+- Dusty Burlap Collar
+- Dusty Burlap Cord
+- Dusty Burlap Gloves
+- Dusty Burlap Hood
+- Dusty Burlap Pants
+- Dusty Burlap Sandals
+- Dusty Burlap Shawl
+- Dusty Burlap Shirt
+- Dusty Burlap Sleeves
+- Dusty Burlap Veil
+- Dusty Burlap Wristband
+- Dusty Iksar Skull
+- Dusty Ransacker's Pack
+- Dusty Rusted Shackles
+- Dusty Rusted Vambraces
 - Dusty Scroll Case
-- Dwarf Pickles
-- Dwarven Plate Greaves (Enchanted Imbued)
-- Edvard Tommels
-- Elemental: Air Summon
-- Elemental: Earth Summon
-- Elemental: Fire Summon
-- Elemental: Water Summon
-- Elementaling: Air Summon
-- Elementaling: Earth Summon
-- Elementaling: Fire Summon
-- Elementaling: Water Summon
-- Elementalkin: Air Summon
-- Elementalkin: Earth Summon
-- Elementalkin: Fire Summon
-- Elementalkin: Water Summon
-- Elise's Robe
-- Elm Bowstave
-- Enameled Black Chestplate
+- Dusty Tome
+- Dusty Tunic*
+- Dwarf Bones
+- Dwarf Decapitated Head
+- Dwarf Flesh
+- Dwarf Head
+- Dwarf Meat
+- Dwarf Skull
+- Dwarven Blood
+- Dwarven Mace
+- Dwarven Pegleg
+- Dwarven Ringmail Tunic
+- Dwarven Sap
+- Dwarven Smiths Hammer
+- Dwarven Wire
+- Dwarven Work Boots
+- Dweamorvine Garland
+- Dyzil's Deafening Decoy
+- Earring of Bashing
+- Earring of Blazing Energy
+- Earring of Cleansing
+- Earring of Crackling Energy
+- Earring of Disease Reflection
+- Earring of Displacement
+- Earring of Essence
+- Earring of Everfount
+- Earring of Experimentation
+- Earring of Fire Reflection
+- Earring of Frost Reflection
+- Earring of Grachnist
+- Earring of Magic Reflection
+- Earring of Poison Reflection
+- Earring of Purity
+- Earring of Twisted Leaves
+- Earring of Woven Bark
+- Earring of blazing energy
+- Earring of cleansing
+- Earring of purity
+- Earring of the Frozen Skull
+- Earring of the Icecaster
+- Earring of the Living Flame
+- Earring of woven bark
+- Earth Stained Note
+- Earthcaller
+- Earthen Blade
+- Earthen Boots
+- Earthquake
+- Earthshaker
+- Earthshaker's Mantle
+- Ebon Dagger
+- Ebon Drake Backbone
+- Ebon Drake Bile
+- Ebon Drake Wing
+- Ebon Drakeling Bile
+- Ebon Lotus (Item)
+- Ebon Mace
+- Ebon Razor
+- Ebon Scythe
+- Ebon Shard
+- Ebon Tessera
+- Ebon War Spear
+- Ebonsting
+- Ebonwood Cudgel
+- Ebony Headband
+- Echinacea
+- Edge of Cabilis
+- Edge of the Taskmaster
+- Efreeti Belt
+- Efreeti Dirk
+- Efreeti Ice Staff
+- Efreeti Magi Staff
+- Efreeti Scimitar
+- Efreeti War Horn
+- Efreeti War Spear
+- Egress
+- Egress I
+- Ekeros
+- Elaborate Scimitar
+- Elbaite Focus
+- Elder Animist Dumu
+- Elder Patriarch Ixthal
+- Elder Shaman's Ceremonial Bracelet
+- Elder Spellist's Gauntlets
+- Elder Spiritist's Boots
+- Elder Spiritist's Bracer
+- Elder Spiritist's Breastplate
+- Elder Spiritist's Gauntlets
+- Elder Spiritist's Greaves
+- Elder Spiritist's Helm
+- Elder Spiritist's Vambraces
+- Elder's Earring
+- Eldrig the Old
+- Electrum Amber Earring
+- Electrum Bar
+- Electrum Bloodstone Necklace
+- Electrum Bracelet
+- Electrum Carnelian Wedding Ring
+- Electrum Cat Eye Bracelet
+- Electrum Fire Wedding Ring
+- Electrum Hematite Choker
+- Electrum Jasper Earring
+- Electrum Lapis Lazuli Earring
+- Electrum Malachite Bracelet
+- Electrum Onyx Pendant
+- Electrum Opal Amulet
+- Electrum Pearl Choker
+- Electrum Peridot Bracelet
+- Electrum Star Amulet
+- Electrum Star Ruby Ring
+- Electrum Turquoise Engagement Ring
+- Electrum-Bladed Wakizashi
+- Elegant Darkwood Katana
+- Element of Earth
+- Element of Fire
+- Element of Water
+- Element of Wind
+- Elemental Binder
+- Elemental Chorus
+- Elemental Cloak
+- Elemental Empathy
+- Elemental Mastery Blast
+- Elemental Mastery Strike
+- Elixir of Concentration
+- Elliptical Veil
+- Elnerick's Electrical Rending
+- Elnerick's Entombment of Ice
+- Elven Blood
+- Elven Chain Coif
+- Elven Chain Veil
+- Elven Chainmail Boots
+- Elven Chainmail Bracelet
+- Elven Chainmail Cape
+- Elven Chainmail Gloves
+- Elven Chainmail Leggings
+- Elven Chainmail Mantle
+- Elven Chainmail Neckguard
+- Elven Chainmail Skirt
+- Elven Chainmail Sleeves
+- Elven Chainmail Tunic
+- Elven Charm Necklace
+- Elven Veal
+- Embalmers Skinning Knife
+- Embalming Fluid Mixture
+- Emberberry Cluster
+- Embroidered Bag of Bone Necklaces
+- Embroidered Bag of Bronze Symbols
+- Embroidered Coldain Prayer Shawl
+- Embroidered Shawl Pattern
+- Emerald
+- Emerald Bastardsword of Purity
+- Emerald Cloak of the Faydark
+- Emerald Electrum Bracelet
+- Emerald Jungle
+- Emerald Jungle Portal
+- Emerald Shard
+- Emerald Spiroc Feather
+- Emerald Symbol
+- Emerald Tear
+- Emerald palm root
+- Emeraldberry Cyanide
+- Emissary Head
+- Emissary Mask
+- Emperor Chottal
+- Emperor Crush
+- Emperor Ganak
+- Empty Artifact Container
+- Empty Bag
+- Empty Crest Case
+- Empty Crystal Sphere
+- Empty Curskin Bag
+- Empty Fish Sack
+- Empty Fusible Ore Crate
+- Empty Infectious Vial
+- Empty Ink Vial
+- Empty Jar
+- Empty Pot of Gold
+- Empty Potion of Marr
+- Empty Pouch
+- Empty Seed Collection Bag
+- Empty Shark Bag
+- Empty Tin Box (Bronze Shackle)
+- Empty Tin Box (Tiny Skeletons)
+- Encased Velium Etched Rune
+- Encased Velium etched rune
+- Enchanted Adamantite Jointing
+- Enchanted Adamantite Rings
+- Enchanted Block of Adamantite
+- Enchanted Block of Mithril
+- Enchanted Clay
+- Enchanted Diamond
+- Enchanted Elven Chain Boots
+- Enchanted Elven Chain Cape
+- Enchanted Elven Chain Coif
+- Enchanted Elven Chain Mantle
+- Enchanted Elven Chain Neckguard
+- Enchanted Elven Chain Tunic
+- Enchanted Elven Chain Veil
+- Enchanted Elven Chainmail Bracelet
+- Enchanted Elven Chainmail Gloves
+- Enchanted Elven Chainmail Leggings
+- Enchanted Elven Chainmail Skirt
+- Enchanted Elven Chainmail Sleeves
+- Enchanted Emerald
+- Enchanted Fine Steel Great Staff
+- Enchanted Fine Steel Morning Star
+- Enchanted Folded Adamantite Sheet
+- Enchanted Folded Sheet of Mithril
+- Enchanted Gloves
+- Enchanted Kelp Gauntlets
+- Enchanted Kelp Leggings
+- Enchanted Lrg. Brick of Adamantite
+- Enchanted Lrg. Brick of Mithril
+- Enchanted Mithril Chain Jointing
+- Enchanted Mithril Rings
+- Enchanted Ruby
+- Enchanted Sapphire
+- Enchanted Seafarers Dirk
+- Enchanted Sheet Metal
+- Enchanted Sheet of Brellium
+- Enchanted Teir`Dal Great Staff
+- Enchanted Velium Mask
+- Enchanted Velium Powder
+- Enchanter
+- Enchanter Epic Quest
+- Enchanters Sack
 - Encoded Missive
-- Enduring Breath
+- Encyclopedia Necrotheurgia
+- Endure Cold
+- Endure Disease
+- Endure Poison
+- Engagement Ring
+- Engraved Bone Pauldrons
+- Engraved Di'Zok Deathbringer
+- Engraved Di`Zok Deathbringer
+- Engraved Ring
+- Engraved Sarnak Koatchet
+- Engraved Skull Amulet
+- Engraved Velium Spear
+- Engraved Velium Warsword
+- Engraved velium spear (duplicate)
+- Enhancement Haste II
+- Enhancement Haste III
+- Enraged Goblin Beads
+- Enraged Imp
+- Enraged Pawbuster
+- Enraged ravener
+- Enshrouded Veil
+- Entariz's Talisman
+- Enticement of Flame
+- Entrancing Lights
+- Entrapping Roots
+- Envelope with dust sample
+- Envenomed Runeblade
+- Envy
 - Epic 1.0 Checklist by Zones
-- Equipment By Class
-- Ethereal Mist Armor
-- Evergreen Extract
-- Exorbitant Commission
+- Epitaph of Life
+- Equestrielle's Eye
+- Eroded Leather Boots
+- Eroded Leather Bracelet
+- Eroded Leather Cap
+- Eroded Leather Gloves
+- Eroded Leather Leggings
+- Eroded Leather Sleeves
+- Eroded Leather Tunic
+- Erudehide Tunic
+- Erudite Meat
+- Ervaj's Flute of Flight
+- Ervaj's Lost Composition
+- Esorpa's Talisman
+- Essence Blade
+- Essence Lens
+- Essence Lens Quest
+- Essence Mace
+- Essence Pearl
+- Essence Ring
+- Essence of Dol
+- Essence of Fire
+- Essence of Gnome
+- Essence of Gnome (Wormwood)
+- Essence of Iksar
+- Essence of Iksar (Wormwood)
+- Essence of Moonlight
+- Essence of Nature
+- Essence of Rage
+- Essence of Rathe
+- Essence of Shadow
+- Essence of Sunlight
+- Essence of Tzirathk
+- Essence of a Ghost
+- Etched Chitin Shield
+- Etched Ivory Charm
+- Etched Rune
+- Etched Rune Pattern
+- Etched Steel Baton
+- Etched Velium Battle Axe
+- Etched Velium Battlehammer
+- Etched Velium Brawl Stick
+- Etched Velium War Lance
+- Etched Velium Warsword
+- Ethereal Amber
+- Ethereal Amethyst
+- Ethereal Bladed Naginata
+- Ethereal Elixir
+- Ethereal Light
+- Ethereal Mist Helm
+- Ethereal Opal
+- Ethereal Remedy
+- Ethereal Sapphire
+- Ethereal Topaz
+- Evacuate
+- Everburn Candle
+- Evergreen Ivy Ringband
+- Evergreen Leaf
+- Evil Eye Eyestalk
+- Evil Eye Eyestalks
+- Evil Eye Lens
+- Excavator Claws
+- Excellent Sabertooth Tiger Hide
+- Excellent Siren Scales
+- Executioner's Blade
+- Exile Summoned
+- Exile Undead
+- Exiled Iksar Head
+- Exiled Legionnaire
+- Expel Summoned
+- Explorer Survival Knife
+- Explorer Survival Knives
 - Exquisite Gem Setter
-- Eye of Stormhammer
+- Exquisite Velium Battle Axe
+- Exquisite Velium Battlehammer
+- Exquisite Velium Brawl Stick
+- Exquisite Velium Claidhmore
+- Exquisite Velium Reinforced Bow
+- Exquisite Velium Spear
+- Exquisite Velium War Lance
+- Exquisite Velium Warsword
+- Extended Enhancement III
+- Extended Range III
+- Exterminator Galub
+- Eye of Cazic Thule
+- Eye of Fright
+- Eye of Guk
+- Eye of Jin
+- Eye of Kaiaren
+- Eye of Kor
+- Eye of Melnor
+- Eye of Narandi
+- Eye of Petrifin
+- Eye of RokGus
+- Eye of Serilis
+- Eye of Shadow
+- Eye of Stormhammer (Item)
+- Eye of Urd
+- Eye of Zomm
+- Eye of Zomm (Tool)
+- Eye of the Rigtorgn
+- Eyepatch of Plunder
+- Eyepatch of the Shadows
+- Eysa's Token
+- Faceguard of Bentos the Hero
+- Facesmasher
+- Faceted Hyacinth Telesm
+- Faded Blue Robe*
+- Faded Blue Tunic*
+- Faded Brown Tunic*
+- Faded Cloak
+- Faded Crimson Tunic*
+- Faded Gold Felt Tunic
+- Faded Gold Training Tunic*
+- Faded Purple Tunic*
+- Faded Salil's Writ Page
+- Faded Silver Tunic*
+- Faded Tunic*
+- Faded Velishoul's Tome Page
+- Fading Shadow Dagger
+- Fading Shadow Staff
+- Fading Shadow Star
+- Fading Shadow Warhammer
+- Fading Soul Orb
+- Fae Amulet
+- Faelin Bloodbriar
+- Faelin`s Ring
+- Faerie
+- Faerie Princess Wing
+- Faerie Wing
+- Failed crypt raider
+- Faintly Glowing Diamond
+- Fairie
+- Falchion of the Koada'Vie
+- Falgiron Staff
+- Familiar
+- Fancy Velvet Mantle
+- Fang Amulet of Calling
+- Fang of the Garou
+- Fanged Skull Stiletto
+- Fangol
+- Farsight Crystal
+- Fascination
+- Fatecaller
+- Fatesealer
+- Faun Flute
+- Faun Meat
+- Faydedar
+- Faydwer Shaker
+- Fayguard Bladecatcher
+- Fayguard Parrying Dagger
+- Fearsome Shield
 - Feathered Leggings
+- Featherweight Pouch
+- Feeliux`s Cord of Velocity
+- Feir'Dal Champagne
+- Feir`Dal Fletching Kit
+- Felhammer
+- Fell Blade Guild Note
+- Fellspine's Tail
+- Feral Pack
+- Fern Flower Pouch
+- Fester
+- Fetid Essence
 - Fetid Lake Muck
-- Fippy Darkpaw
-- Fippy's Paw
-- Fodin Frugrin
-- Fractured Malice
-- Fragment of Ascendant Potential
-- Fragment of Grand Potential
-- Fragment of Greater Potential
-- Fragment of Infinite Potential
-- Fragment of Infinitesimal Potential
-- Fragment of Lesser Potential
-- Fragment of Major Potential
-- Fragment of Minor Potential
-- Fragment of Potential
-- Fragment of Superior Potential
-- Frenzied Spirit Summon
-- Frip Frooply
-- Froglok Skin Mask Quest
-- Frostbite
-- Fungalia Root
-- Fungus Remains
-- Furtog Ogrebane
-- Gallin Woodwind
-- Gann Dunbull
-- Gaz Commander Faltip
-- Gaz Master Shargnol
-- Giant Moccasin Fang
-- Giant Rat Tooth
-- Gnoll's Eye
-- Goblin Archeologist
-- Gold Lined Heretic Cloak
-- Gorehorn
-- Greater Conjuration: Air Summon
-- Greater Conjuration: Earth Summon
+- Fetid Skin
+- Feverblade - Bane of the Shissar
+- Field Supplies
+- Field of Bone
+- Field of Bone Port
+- Fiery Defender
+- Fiery Jewel of the Underfoot
+- Fiery Orb
+- Fiery Ore
+- Fiery Vambraces
+- Fighting Baton
+- File
+- Filled Penance Bag
+- Filled Slave Shackle Bag
+- Filth Covered Boots
+- Filthy Towel
+- Fine Gold Chain
+- Fine Silk Turban
+- Fine Steel Dagger
+- Fine Steel Jutte
+- Fine Steel Long Sword
+- Fine Steel Morning Star
+- Fine Steel Naginata
+- Fine Steel Rapier
+- Fine Steel Rapier (Gunthak Pirate Rapier)
+- Fine Steel Scimitar
+- Fine Steel Short Sword
+- Fine Steel Spear
+- Fine Steel Tanto
+- Fine Steel Tonfa
+- Fine Steel Two Handed Sword
+- Fine Steel Ulak
+- Fine Steel Warhammer
+- Fine Steel Yari
+- Fine Wool Cloak
+- Finely Crafted Dragon Head Hilt
+- Finely Crafted Fer`Esh
+- Finely Crafted Shan`Tok
+- Finely Crafted Sheer Blade
+- Finely Crafted Targ Shield
+- Finely Crafted Velium Ring
+- Finely Woven Cloth Amice
+- Finely Woven Cloth Cord
+- Finely Woven Gold Mesh
+- Fingerbone Hoop
+- Fingerbone Necklace
+- Fingered skeleton
+- Fingers of Fire
+- Finished Naginata Blade
+- Finished Tsuba
+- Fipok Glubble
+- Fipok's Head
+- Fire
+- Fire Beetle Carapace
+- Fire Beetle Eye
+- Fire Beetle Leg
+- Fire Crystal Staff
+- Fire Dragon Crystal
+- Fire Drake Scale
+- Fire Emerald
+- Fire Emerald Electrum Bracelet
+- Fire Emerald Golden Bracelet
+- Fire Emerald Platinum Ring
+- Fire Emerald Ring
+- Fire Emerald Velium Ring
+- Fire Flux
+- Fire Giant Toes
+- Fire Goblin Skin
+- Fire Opal
+- Fire Seared Gorget
+- Fire Spiral of Al'Kabor
+- Fired Velium Warsword
+- Firepride's Tax Payment
+- Firerune Brand
+- Firewalker Boots
+- Firewater
+- Firiona Vie
+- First Brood Talisman
+- First Half of Al`Tarlkal's Tome
+- First Half of Vin`Pekir's Tome
+- First Rite Pack
+- First part of an Iceclad Map
+- Fish Food
+- Fish Food Vial
+- Fish Oil Extractor
+- Fish Scales
+- Fish in a Jar
+- Fishbone Necklace
+- Fishgill Necksash
+- Fishing Bait
+- Fishing Grubs
+- Fishing Pole
+- Fishing Spear
+- Fishy Cat Tail
+- Fist of Karana
+- Fist of Lightning
+- Fist of Nature
+- Fist of Zek
+- Fist of the Golden Star
+- Fist of the Grand Master
+- Fist of the Silver Moon
+- Fist of the White Lotus
+- Fistwraps of Raw Flesh
+- Flame Agate
+- Flame Arc
+- Flame Etched Short Sword
+- Flame Flux
+- Flame Kissed Symbol
+- Flame Kissed Tear
+- Flame of Vox
+- Flameless Lantern
+- Flames of Ro
+- Flamesong
+- Flameweaver
+- Flaming Pungla
+- Flaming Sword of Xuzl
+- Flaming Wraith
+- Flarefire Seeds
+- Flawed Chrysolite
+- Flawed Emerald
+- Flawed Flame Emerald
+- Flawed Flame Opal
+- Flawed Lava Ruby
+- Flawed Opal
+- Flawed Sea Sapphire
+- Flawed Topaz
+- Flawless Aquamarine
+- Flawless Diamond
+- Flaxen Hilt
+- Flaxen Lock of Hair
+- Flayed Barbarian Hide Mask
+- Flayed Barbarian Skin Leggings
+- Flayed Coldain-Skin Leggings
+- Flayed Paebala Boots
+- Flayed Paebala Gloves
+- Flayed Paebala Leggings
+- Flayed Paebala Tunic
+- Flayed Skin Boots
+- Flayed Skin Bracers
+- Flayed Skin Cap
+- Flayed Skin Leggings
+- Flayed Skin Sleeves
+- Flayed Skin Tunic
+- Flesh Rot II
+- Fleshbound Tome
+- Fleshy Orb
+- Flowing Black Robe
+- Flowing Black Silk Sash
+- Flowing Red Silk Sash
+- Flute of the Sacred Glade
+- Fluxbladed Axe
+- Focus Death
+- Focused Ethereal Dagger
+- Focused Ethereal Great Staff
+- Focused Ethereal Greatsword
+- Focused Ethereal Long Sword
+- Focused Ethereal Morning Star
+- Focused Ethereal Rapier
+- Focused Ethereal Scimitar
+- Focused Ethereal Spear
+- Focused Ethereal Warhammer
+- Foil
+- Folded Sheet of Adamantite
+- Folded Sheet of Mithril
+- Folded Skyiron Sheet
+- Folded Velium War Lance
+- Folded Velium Warsword
+- Foliage Shield
+- Foloal Stormforest
+- Foobscale Coif
+- Fool's Gold Stein
+- Foot of Candlestick
+- Footman Head Plans
+- Footman's Pike
+- Footman's Pike Head
+- Footman's Voulge
+- Footmans Pack
+- Footpads of the Tiger
+- Forager Bag
+- Forbidden Tome
+- Force Spiral of Al'Kabor
+- Force Strike
+- Fordel Short Sword
+- Foreign Power Source
+- Foreman Ku`lul
+- Foreman Mirt'akk
+- Foreman Mirt`akk
+- Foreman's Skull Cap
+- Foreman's Tunic
+- Forest Barley
+- Forest Giant Hammer
+- Forest Green Silk Swatch
+- Forest Loop
+- Forest Stalker's Boots
+- Forest Stalker's Bracer
+- Forest Stalker's Breastplate
+- Forest Stalker's Coif
+- Forest Stalker's Gauntlets
+- Forest Stalker's Greaves
+- Forest Stalker's Vambraces
+- Forge Hammer of Dalnir
+- Forged Dagger
+- Forged Mace
+- Forged Morning Star
+- Forged Note to Courier
+- Forged Rapier
+- Forged Scimitar
+- Forged Shuriken
+- Forged Throwing Axe
+- Forged Throwing Knife
+- Forged Velium Battle Axe
+- Forged Velium Battlehammer
+- Forged Velium Claidhmore
+- Forged Velium Dagger
+- Forged Velium Morning Star
+- Forged Velium Short Sword
+- Forged Velium Shuriken
+- Forged Velium Spear
+- Forged Velium Throwing Axe
+- Forged Velium Throwing Knife
+- Forged Velium Warsword
+- Forged Warhammer
+- Forging Hammer
+- Forgotten Page 1
+- Forgotten Page 2
+- Forgotten Page 3
+- Forgotten Page 4
+- Forlorn Naginata
+- Form of the Great Wolf
+- Forpar's Note to Himself
+- Forsaken Pariah Mask
+- Fourth part of an Iceclad Map
+- Fractured Centaur Hoof
+- Fractured Femur
+- Frakadar's Talisman
+- Frayk
+- Frenzied Gnawer Tail
+- Frenzied Strathbone
+- Fresh Fish
+- Fresh Tree Sap
+- Fright
+- Fright Forged Helm
+- Frist Furtun
+- Frog Eye Necklace
+- Froglock ton warrior (Upper Guk)
+- Froglok Blood
+- Froglok Bok Shaman
+- Froglok Bonecaster's Robe
+- Froglok Bounder Javelin
+- Froglok Crusher
+- Froglok Escort Fife
+- Froglok Essence
+- Froglok Eye
+- Froglok Goo
+- Froglok Head
+- Froglok Ilis Knight
+- Froglok Ilis Wizard
+- Froglok Krup Knight
+- Froglok Leg
+- Froglok Meat
+- Froglok Nok Shaman
+- Froglok Raider
+- Froglok Reet Knight
+- Froglok Reet Shaman
+- Froglok Reet Wizard
+- Froglok Scale Chestplate
+- Froglok Skin Mask
+- Froglok Tad Tongue
+- Froglok Tadpole Flesh
+- Froglok Ton Warrior
+- Froglok Treated Planks
+- Froglok Tuk Buckler
+- Froglok hunter
+- Froglok ton warrior
+- Froglok ton warrior (Kunark)
+- Froglok ton warrior (Upper Guk)
+- Froglok tuk warrior
+- Froglok tuk warrior (Kunark)
+- Froglok tuk warrior (Upper Guk)
+- Frogskin Shield
+- Froham the Forgotten
+- Frontier Mountains
+- Frost
+- Frost Bunny Meat
+- Frost Bunny Stew
+- Frost Covered Tome Alt
+- Frost Giant Meat
+- Frost Giant Scout Beard
+- Frost Giant Toes
+- Frost Goblin Skin
+- Frost Spiral of Al'Kabor
+- Frostbitten Hide
+- Frostbringer
+- Frosted Broach
+- Frosted Gem
+- Frosted Gloves
+- Frosted Ice Spike
+- Frosted Memory Shard
+- Frostgiant Overseers Head
+- Frostmaidens Idol
+- Frostmas Baubles
+- Frostreaver
+- Frostreaver's Embroidered Cloak
+- Frostreaver's Velium Crown
+- Froststone Stein
+- Frostweavers Silken Garments
+- Frostwrath
+- Frosty Datura
+- Frosty key
+- Froszik the Impaler
+- Frozen Efreeti Boots
+- Frozen Harpoon
+- Frozen Long Sword
+- Frozen Mantle
+- Frozen Orb
+- Frozen Sea Biscuits
+- Frozen Shard
+- Frozen Turban
+- Frozen Zweihander
+- Fufil's Curtailing Chant
+- Fufil's Diminishing Dirge
+- Full C.O.B.B. Chest
+- Full C.O.R.N. Chest
+- Full Charred Bone Box
+- Full Component Mortar
+- Full Components Chest
+- Full Crate of Fusible Ore
+- Full Curskin Bag
+- Full Curskin bag
+- Full Fern Flower Pouch
+- Full First Rite Pack
+- Full Gathering Satchel
+- Full Gem Bag
+- Full Muffin Crate
+- Full Pack of Sarnak Heads
+- Full Partisan Pack
+- Full Pincer Satchel
+- Full Potion of Marr
+- Full Pouch of Leech Husks
+- Full Sack for Master
+- Full Tax Collection Box
+- Fungi Covered Great Staff
+- Fungus Covered Great Staff
+- Fungus Covered Scale Tunic
+- Fungus Eye
+- Fungus man tracker
+- Funny Money
+- Fur Lined Boots
+- Fur Lined Mask
+- Fur Lined Shoes
+- Fur-Lined Coldain Prayer Shawl
+- Furious Strength
+- Fusibility Study: Part 1
+- Fusibility Study: Part 2
+- Fusibility Study: Part 3
+- Fusible Coral Ore
+- Fusible Earthen Ore
+- Fusible Igneous Ore
+- Fusible Velium Ore
+- Gafala's Talisman
+- Galdon Vok Nir
+- Galliway's Tax Payment
+- Galvanized Pestle
+- Gangel's Talisman
+- Gangrenous Beetle Mask
+- Gangrenous Touch of Zum'uul
+- Gangrenous Touch of Zum`uul
+- Ganoric Poison
+- Gans's note to Yelesom
+- Gardash
+- Gargantuan Panda Pelt
+- Gargantuan Tarantula Heart
+- Gargantuan Tarantula Leg
+- Gargoyle Eye
+- Garou Bone Club
+- Garrison's Superior Sundering
+- Gator Meat
+- Gatorscale Leggings
+- Gatorscale Sleeves
+- Gatorsmash Maul
+- Gaudralek, Sword of the Sky
+- Gauntlets of Brute Strength
+- Gauntlets of Dragon Slaying
+- Gauntlets of Forbidden Rites
+- Gauntlets of Iron Tactics
+- Gauntlets of Mortality
+- Gauntlets of Potence
+- Gauntlets of Power
+- Gauntlets of Ro
+- Gauntlets of Stability
+- Gauntlets of Twilight
+- Gauntlets of the Ardent
+- Gauntlets of the Black
+- Gauntlets of the Myrmidon
+- Gauntlets of the Righteous
+- Gauntlets of the Untamed
+- Gavel of Justice
+- Gearheart
+- Gearheart (Quest)
+- Geeda's Scout Coin
+- Geerloks Crafty Contraptions II
+- Gem Case
+- Gem Encrusted Casket
+- Gem Encrusted Circlet
+- Gem Encrusted Ring
+- Gem Finder
+- Gem Inlaid Band
+- Gem Inlaid Gauntlets
+- Gem of Empowerment
+- Gem of Persuasion
+- Gem of Rage
+- Gem of Reflection
+- Gem of Stamina
+- Gem of Yet to Come
+- Gem of the Void
+- Gem-Encrusted Scepter
+- General's Pouch
+- Genesist of Fist and Tail
+- Geologist's Hammer
+- Geozite Tool
+- Gharn's Rock of Smashing
+- Ghostly Robes
+- Ghoul Boss' Log Book
+- Ghoulbane
+- Giant Bat Fur
+- Giant Bat Wing
+- Giant Belt Pouch
+- Giant Black Drum
+- Giant Buckler
+- Giant Fire Beetle Eye
+- Giant Fire Beetle Leg
+- Giant Foreman's Tunic
+- Giant Green Drum
+- Giant Laceless Sandal
+- Giant Lantern
+- Giant Leopard Hide
+- Giant Lord's Tunic
+- Giant Loyalist Token
+- Giant Rat Ear
+- Giant Rat Pelt
+- Giant Rat Tail
+- Giant Red Drum
+- Giant Sack
+- Giant Sack of Supplies
+- Giant Scalebound Tome
+- Giant Scalemail Cloak
+- Giant Scalemail Leggings
+- Giant Scalemail Mantle
+- Giant Scalemail Sleeves
+- Giant Scarab Egg Sac
+- Giant Scarab Eye
+- Giant Shard Wurm Tooth
+- Giant Siren Scale Cloak
+- Giant Sized Monocle
+- Giant Snake Fang
+- Giant Snake Rattle
+- Giant Snakespine Belt
+- Giant Tree Flayer
+- Giant Warrior Helmet
+- Giant White Drum
+- Giant White Sabertooth Hide
+- Giant Woven Vest
+- Giants Reminder String
+- Gift
+- Gift of Pure Thought
+- Gift to Bozlum
+- Gigantic Chipped Tusk
+- Gigantic Fetid Bass
+- Gigantic Gorilla Hide
+- Gigantic Zweihander
+- Girdle of Dark Power
+- Girdle of Flayed Iksar
+- Girdle of Living Thorns
+- Girdle of Rapidity
+- Girdle of Reflection
+- Girdle of Wurmslaying
+- Girdle of flayed iksar
+- Girdle of the Diligent
+- Gkzzallk in a Box
+- Glacier Bear Pelt
+- Gladiator's Chain Leggings
+- Gladiator's Chain Sleeves
+- Glaive of Marltek
+- Glamorous Visage
+- Glamour Stone
+- Glamour of Kintaz
+- Glamour of Tunare
+- Glanitar's Imbued Talisman
+- Glassy Gauntlets
+- Glati
+- Glati's Talisman
+- Gleaming Crested Breastplate
+- Gleaming Crested Shield
+- Gleaming Crystal Scepter
+- Gleaming Gloves
+- Gleaming Serrated Blade
+- Gleaming Short Sword
+- Gleaming Unicorn Horn
+- Glidara's Ring
+- Glimmering Axe
+- Glob of Gooey Goo
+- Globe of Darkness
+- Globe of Fear
+- Globe of Shadow
+- Globe of the Everburning Flame
+- Glohnor wrappings
+- Glosk's Sack
+- Glove of Rallos Zek
+- Gloves of Bladecalling
+- Gloves of Conjuration
+- Gloves of Distraction
+- Gloves of Earthcrafting
+- Gloves of Fire
+- Gloves of Harmony
+- Gloves of Kromzek Might
+- Gloves of Stability
+- Gloves of Watery Distraction
+- Gloves of the Bonecaster
+- Gloves of the Gatecaller
+- Gloves of the Invoker
+- Gloves of the Rock Climber
+- Glowing Bile Soaker
+- Glowing Black Pearl
+- Glowing Black Sword
+- Glowing Blade
+- Glowing Bone Collar
+- Glowing Club
+- Glowing Crystalline Silk Piece
+- Glowing Diamond
+- Glowing Drake Orb
+- Glowing Glamour Stone
+- Glowing Gloves
+- Glowing Iksar Skull
+- Glowing Kunzar Amulet
+- Glowing Mask
+- Glowing Pauldrons
+- Glowing Red Stone
+- Glowing Sapphire
+- Glowing Stone Band
+- Glowing Sword Hilt
+- Glowing Torch
+- Glowing Velium Axe
+- Glowing Wooden Crook
+- Glowing Worm Bile
+- Glubbsink
+- Gnarled Staff
+- Gnoll Fang
+- Gnoll Head
+- Gnoll Hide Lariat
+- Gnoll Hide Tome
+- Gnoll Paw
+- Gnoll Pelvis
+- Gnoll Scalp
+- Gnoll Slayer
+- Gnoll Tongue
+- Gnome Decapitated Head
+- Gnome Glow Rod
+- Gnome Meat
+- Gnome Shaped Cookie Cutter
+- Gnome Skin Belt
+- Gnome Skin Boots
+- Gnome Skin Gloves
+- Gnome Skin Gorget
+- Gnome Skin Leggings
+- Gnome Skin Mask
+- Gnome Skin Skullcap
+- Gnome Skin Sleeves
+- Gnome Skin Tunic
+- Gnome Skin Wristband
+- Gnome Take
+- Gnome Tinkered Toy
+- Gnomish Compass
+- Gnomish Environment Suit
+- Gnomish Pirate Cloak
+- Gnomish Pirate Hat
+- Gnomish Pirate Rapier
+- Gnomish Vanishing Device
+- Goblin Backstabber
+- Goblin Blood
+- Goblin Bone Dagger
+- Goblin Bracer
+- Goblin Choker
+- Goblin Eye Poker
+- Goblin Fire Totem
+- Goblin Forged Chain Coif
+- Goblin Forged Chainmail Neckguard
+- Goblin Forged Iron Boots
+- Goblin Frost Totem
+- Goblin Gazughi Ring
+- Goblin Head-Spear
+- Goblin Hunter Javelin
+- Goblin Ice Necklace
+- Goblin Iksar Slayer
+- Goblin Juntah Harvester
+- Goblin Knee Cracker
+- Goblin Meat
+- Goblin Parrying Dagger
+- Goblin Parrying Spear
+- Goblin Plaguebeads
+- Goblin Scout Beads
+- Goblin Scribblings
+- Goblin Shin Splinter
+- Goblin Skull Crusher
+- Goblin Soul Caller
+- Goblin Sparring Gloves
+- Goblin Spirit Caller
+- Goblin Spirit Catcher
+- Goblin Sticker
+- Goblin Supply Pouch
+- Goblin Trail Blazer's Knife
+- Goblin Two-Handed Sword
+- Goblin Warlord (Lake of Ill Omen)
+- Goblin Warlord Warbeads
+- Goblin runner
+- Gold Bloodstone Necklace
+- Gold Carnelian Wedding Ring
+- Gold Coldain Insignia Ring
+- Gold Disc
+- Gold Lapis Lazuli Earring
+- Gold Malachite Bracelet
+- Gold Onyx Pendant
+- Gold Ring
+- Gold Ring (Ring of Opolla)
+- Gold Tinted Diamond
+- Gold Turquoise Engagement Ring
+- Gold White Pendant
+- Golden Amber Earring
+- Golden Black Pearl Choker
+- Golden Black Sapphire Earring
+- Golden Blue Diamond Pendant
+- Golden Bracer
+- Golden Broken Key
+- Golden Cat Eye Bracelet
+- Golden Chitin Bracer
+- Golden Coffer
+- Golden Diamond Mask
+- Golden Ear Stud
+- Golden Earring
+- Golden Efreeti Boots
+- Golden Efreeti Bracers
+- Golden Efreeti Chestplate
+- Golden Efreeti Gauntlets
+- Golden Efreeti Turban
+- Golden Emerald Bracelet
+- Golden Fire Wedding Ring
+- Golden Hematite Choker
+- Golden Jacinth Wedding Ring
+- Golden Jaded Bracelet
+- Golden Leaf Boots
+- Golden Leaf Bracer
+- Golden Leaf Breastplate
+- Golden Leaf Earring
+- Golden Leaf Gauntlets
+- Golden Leaf Greaves
+- Golden Leaf Helm
+- Golden Leaf Vambraces
+- Golden Locket
+- Golden Locket (Locket of Courage)
+- Golden Opal Amulet
+- Golden Pearl Choker
+- Golden Pendant
+- Golden Peridot Bracelet
+- Golden Rod
+- Golden Ruby Ring
+- Golden Sapphire Earring
+- Golden Sash of Tranquility
+- Golden Star Amulet
+- Golden Star Arm Wraps
+- Golden Star Chest Wraps
+- Golden Star Headband
+- Golden Star Pants
+- Golden Star Ruby Ring
+- Golden Star Slippers
+- Golden Star Wrist Wraps
+- Golden Tablet of Draconic Strategy
+- Golden Topaz Earring
+- Golden dragon claw
+- Golem Metal Rod
+- Golem Metal Wand
+- Golem Sprocket
+- Golem Tear Ring
+- Golra Skin
+- Gooey Adhesive
+- Gorenaire
+- Gorgalosk
+- Gorgon Head Staff
+- Gorilla Fang
+- Gorilla Hide Leggings
+- Gorilla Hide Mask
+- Gossamer Amice
+- Gossamer Collar
+- Gossamer Gloves
+- Gossamer Robe
+- Gossamer Sash
+- Gossamer Sleeves
+- Gossamer Veil
+- Gossamer Wristbands
+- Gown of the Chamberlain
+- Grachnist the Destroyer
+- Grachnist's Head
+- Graktar's Signet Ring
+- Grand Advisor Zum`uul
+- Grand Herbalist Mak'ha
+- Grand Herbalist Mak`ha
+- Grand Lorekeeper Kino Shai`din
+- Grand Master's Arm Wraps
+- Grand Master's Chest Wraps
+- Grand Master's Headband
+- Grand Master's Leg Wraps
+- Grand Master's Slippers
+- Grand Master's Wrist Wraps
+- Grand Vizier Poolakacha`tei
+- Grandmaster R`Tal
+- Granite Bracer
+- Granite Earring
+- Granite Face Grinder
+- Grathin's Invoice
+- Grave Master Zo'lun
+- Grave Master Zo`lun
+- Grave Sandals
+- Gravebinder
+- Gravity Flux
+- Gray Colored Ice
+- Gray Sr Apprentice Robe*
+- Grayder's Cloak
+- Grayish Liquid
+- Great Divide Gate
+- Great Dragon's Head
+- Great Spear of Dawn
+- Great Staff
 - Greater Conjuration: Fire Summon
-- Greater Conjuration: Water Summon
-- Greater Kobold
-- Greater Summoning: Air Summon
-- Greater Summoning: Earth Summon
-- Greater Summoning: Fire Summon
-- Greater Summoning: Water Summon
-- Grendig
-- Grobb Cleaver
-- Grobb Merchants
+- Greater Dragon's Head
+- Greater Familiar
+- Greater Lightstone
+- Greater Mass Distill Mana
+- Greater Null Potion
+- Greater Potion of Adroitness
+- Greater Potion of Stability
+- Greater Potion of Vigor
+- Greater Scalebone
+- Greater Skeleton
+- Greater Spurbone
+- Greater plaguebone
+- Greaves of Avoidance
+- Greaves of Distraction
+- Greaves of Forbidden Rites
+- Greaves of Harmony
+- Greaves of Ro
+- Greaves of Stability
+- Greaves of Twilight
+- Greaves of the Deep Sea
+- Greaves of the Myrmidon
+- Greaves of the Penitent
+- Greaves of the Righteous
+- Greaves of the Untamed
+- Green Dragon Scales
+- Green Drum
+- Green Flower of Functionality
+- Green Froglok Skin
+- Green Gift Box
+- Green Goblin Skin
+- Green Heartwood Branch
+- Green Jade Axe
+- Green Jade Broadsword
+- Green Jade Chokidai Prod
+- Green Jade Halberd
+- Green Jade Visor
+- Green Oil
+- Green Resistance Stone
+- Green Stained Skin Tunic*
+- Green Tree Bark
+- Green Wristguard
+- Green and Tan Tunic*
+- Green river sludge
+- Greengill Salmon
+- Greenish Metal Shard
+- Greenmist
+- Greenmist (Spell)
+- Greenmist Boots
+- Greenmist Bracer
+- Greenmist Breastplate
+- Greenmist Design Pattern
+- Greenmist Greaves
+- Greenmist Helm
+- Greenmist Icon
+- Greenmist Khukri Blade
+- Greenmist Mask
+- Greenmist Vambraces
+- Greenwood Bo Stick
+- Grenk's Head
+- Grenn
+- Grennet Stormhand
+- Gretta's Baking Supplies
+- Grey Damask Cloak
+- Grey Fur Cape
+- Grey Gift Box
+- Grey Suede Boots
+- Grey Wood Fishing Pole
+- Greyish Bone Chips
+- Gridelin Globe
+- Griffenne Blood
+- Griffenne Charm
+- Griffenne Downfeather
+- Griffon Eggs
+- Griffon Eye
+- Griffon Feathers
+- Griffon Statuette
+- Griffon Talon Gloves
+- Griffon's Beak
+- Griffon-Hide Armguards
+- Grim Pauldrons
+- Grimy Lance
+- Grinning Goblin Brew
+- Grizshnok
+- Grizzleknot
+- Grizzly Bear Head
+- Grizzly Bear Skin
+- Grizzly Hide Cloak
+- Grizznot's Claws
+- Grobb Oven Mittens
+- Grocery List
 - Groflah Steadirt
-- Guard Hartt
-- Guard Rundul
-- Guardian Spirit Summon
-- HEHE Meat Quest
-- Half Dark Elf
+- Groflah's Stoutbite
+- Gromlok's Basher
+- Grotesque Girdle
+- Grotesque Mortar and Pestle
+- Gruplinort
+- Guano harvester
+- Guard Bracelet
+- Guard Captain's Mallet
+- Guard Captain`s Mallet
+- Guard Gregor
+- Guard Nash
+- Guard of Ik
+- Guard of the Marines
+- Guardian Arms
+- Guardian Boots
+- Guardian Bracer
+- Guardian Breastplate
+- Guardian Choker
+- Guardian Gauntlets
+- Guardian Girdle
+- Guardian Helmet
+- Guardian Leggings
+- Guardian Of Xalgoz
+- Guardian Pauldrons
+- Guardian Robe
+- Guardian Shield
+- Guardian Sword
+- Guardians Mace
+- Guise of the Coercer
+- Guise of the Deceiver
+- Guise of the Hunter
+- Guk Bracket Mildew
+- Gundl's Tongue
+- Gunthak Dagger
+- Gunthak Earring
+- Gunthak Harpoon
+- Gunthak Sea Shell
+- Gypsy Lute
+- Gyrating Green Slime
+- Gyrating goo
+- H. K. 102
+- H.K. 106
+- H.K. 401
+- Haggle Baron Dalnir
+- Haggle Baron Dry'dn
+- Haggle Baron Dry`dn
+- Halcyon Broadsword
+- Half Elf Head
+- Half of Potion of Marr
+- Half of a Spell
+- Halfling Head
+- Halfling Knife
+- Halfling Parts
+- Halfling Toe
+- Halo of the Enlightened
+- Hamed's Ring of Tears
+- Hammer of 1406
+- Hammer of Battle
+- Hammer of Divinity
+- Hammer of Exoneration
+- Hammer of Flattening
+- Hammer of Judgment
+- Hammer of Souls
+- Hammer of the Ancients
+- Hammer of the Dragonborn
+- Hammered Golden Hoop
+- Hammered Golden Loop
+- Hammered Velium Warsword
+- Hammerhead Helm
+- Hand With Only a Thumb
+- Hand Woven Leggings
+- Hand Woven Shoulder Guards
+- Hand of Deaen Greyforge
+- Hand of Shadow
+- Hand of the Maestro
 - Hand of the Maestro (Mob)
-- Handmaiden's Earring
-- Handmaiden's Ring
-- Handmaiden's Wristwrap
-- Happ Findlefinn
-- Harpsichord Black Key
-- Harpsichord Plectrum
-- Harpsichord String
-- Harpsichord White Key
-- Harpy Wing
-- Haste Guide
-- Hate, Betrayal, and Trust
-- Haunting Corpse Summon
-- Hector the highway bandit
-- Hector's Severed Head
-- Hickory Bowstave
-- High Seer Flogk
+- Hand of the Master
+- Hand of the Reaper
+- Hangman's Noose
+- Hangnail
+- Happy Love Bracers
+- Harbinger of Bertoxxulous
+- Harbingers of Fear Guild Note
+- Hardened Bone Spaulders
+- Hardened Clay
+- Hardened Clay Bracelet
+- Hardened Mixture
+- Hardened Velium War Lance
+- Harla Dar's Talisman
+- Harmonic Dagger
+- Harness of Control
+- Harnessed Soul Gem
+- Harpoon of the Depths
+- Harpy Statuette
+- Harpy Tongue
+- Harvest
+- Harvest Leaves
+- Harvester
+- Hate Crystal
+- Hate's Edge
+- Hauberk of Harmony
+- Haze Panther Skin
+- Head Housekeeper's Log
+- Head of Azibelle Spavin
+- Head of Blackhand
+- Head of Donally Stultz
+- Head of Ekelng Thunderstone
+- Head of Ghanex Drah
+- Head of Ghlonor
+- Head of Glohnor
+- Head of Guard Nash
+- Head of Markus Cachexia
+- Head of Morley Murrain
+- Head of Scarbrow
+- Head of Shen
+- Head of Sir Edwin Motte
+- Head of Skargus
+- Head of Staff Sergeant Drioc
+- Head of Stanos
+- Head of Troveg
+- Head of a Halfling Spy
+- Head of a Kromzek Spy
+- Head of a Prince
+- Head of the Huntsman
+- Head of the Royal Scribe
+- Head of the Serpent
+- Head of the Taskmaster
+- Head of the Valiant
+- Heady Kiola
+- Healer's Earring
+- Health
+- Heart harpie
+- Heart of Frost
+- Heart of Ice
+- Heart of Kyrenna
+- Heart of Stone
+- Heart of Zordak Ragefire
+- Heart of the Innocent
+- Heart of the Pure Druid
+- Heartblood Fern
+- Heavy Dragonhide Belt
+- Heavy Dragonhide Breastplate
+- Heavy Dragonhide Gauntlets
+- Heavy Dragonhorn Boots
+- Heavy Dragonhorn Bracers
+- Heavy Dragonleg Breeches
+- Heavy Dragonskin Mask
+- Heavy Dragonskull Helm
+- Heavy Dragonspine Vambraces
+- Heavy Dragonwing Cloak
+- Heavy Dragonwing Mantle
+- Heavy Locked Chest
+- Heavy Metallic Crystal
+- Heavy Shadowknight Helm
+- Heavy Velium Battle Axe
+- Heavy Velium Battlehammer
+- Heavy Velium Brawl Stick
+- Heavy Velium Claidhmore
+- Heavy Velium Spear
+- Heavy Velium War Lance
+- Heavy Velium Warsword
+- Hechaeva
+- Hechaeva's Talisman
+- Helical Band of the Unyielding
+- Heliotrope
+- Helm of Brute Strength
+- Helm of Hukulk
+- Helm of Ridossan
+- Helm of Rile
+- Helm of Ro
+- Helm of Twilight
+- Helm of the Deep Sea
+- Helm of the Righteous
+- Helm of the Tracker
+- Helm of the Untamed
+- Helmet of Rallos Zek
+- Helmet of the Crawler
+- Helot Skull Helm
+- Helssen's Prismatic Trinket
+- Hematite
+- Herald Telcha
+- Herbalist Pack
+- Herbalist's Spade
+- Heretic Shark Skin
+- Heretic's Report
+- Heretics Head
+- Heretics' Toy
+- Hero's Khukri
+- Hexed Kerran Doll
+- Hidden Plans
+- Hieroglyph Translations
+- Hierophant Dexl
+- Hierophant Granix
+- Hierophant Oxyn
+- Hierophant Zand
+- Hierophant's Cloak
+- Hierophant's Knife
+- High Elf Flesh
+- High Elf Parts
+- High Quality Bear Skin
+- High Quality Cat Pelt
+- High Quality Cougarskin
+- High Quality Gnoll Fur
+- High Quality Wolf Skin
+- High Scale Kirn
+- Highkeep Royal Suite
+- Hill Giant Toes
+- Hilt of the Nobleman
+- Himart Kichith
+- Hiptal Frizzleboth
+- Historic Article
 - History of Paineel
+- History of the Di'Zok
+- History of the Di'zok
+- History of the Di`Zok
+- History of the Di`zok
 - History of the Hole
-- Idol of Forsaken Ideals
-- Ilisiv Gantrau
+- Hobart`s War Helmet
+- Hog Key No 2
+- Hole Key
+- Holgresh Elder Beads
+- Holgresh Fur Cap
+- Holgresh Fur Cloak
+- Holgresh Fur Moccasins
+- Holgresh Grand Vizier Beads
+- Holiday Gift
+- Holinix Darkpaw
+- Hollow Bone Shank
+- Hollow Skull (Skull of Wun Toque)
+- Hollow Skull (Skull of the Tower Cook)
+- Holwin
+- Holy Cask
+- Holy Partisan of Underfoot
+- Holy Symbol of Zek
+- Honed Velium War Lance
+- Honed Velium Warsword
+- Honey Mead
+- Honeycomb
+- Honeyed Nectar
+- Honvar's Talisman
+- Hopper Spear
+- Horn Mouthpiece
+- Horrifying Visage
+- Hoshkar
+- Howling Cutlass
+- Howling Harpoon
+- Howling Stones
+- Howling Werewolf Claws
+- Huge Drake Wing
+- Huge Mushroom Head
+- Human Blood
+- Human Decapitated Head
+- Human Flesh
+- Human Head
+- Human Heart
+- Human Parts
+- Human Scalp
+- Humerus Handled Mace
+- Hungered Ravener
+- Hunting Bow
+- Huntlan's Tax Payment
+- Hurrieta's Bloody Dress
+- Hurrieta's Tunic
+- Hyaline Globe
+- Hydrangea
+- Ice Burrower Meat
+- Ice Burrower Silk
+- Ice Burrower Skin
+- Ice Crystal Staff
+- Ice Enchanced Bracer
+- Ice Forged Shackles
+- Ice Giant Toes
+- Ice Shard
+- Ice Shock
+- Ice Silk Swatch
+- Ice Spear of Solist
+- Ice Strike
+- Ice Weave
+- Ice Wyvern Stinger
+- Ice of Velious
+- Iceball
+- Iced Bone Chips
+- Iceflame
+- Icehackle's Pelt
+- Icepaw War Claw
+- Iceshaper's Staff
+- Icetooth's Claws
+- Icetooth's Pelt
+- Icetooth`s Pelt
+- Ichor
+- Icicle Boots
+- Icicle Bracelet
+- Icicle Circlet
+- Icicle Gloves
+- Icicle Pantaloons
+- Icicle Sleeves
+- Icicle Tunic
+- Icicle Wristband
+- Icon of the Ardent
+- Icon of the Constant
+- Icon of the Fervent
+- Icon of the High Scale
+- Icon of the Penitent
+- Icon of the Reliant
+- Icon of the Reverent
+- Icy Blade
+- Icy Greaves
+- Icy Skull
+- Icy Totem of Protection
+- Idiot Savant's Cap
+- Idol of Corruption
+- Idol of Decay
+- Idol of Disease
+- Idol of Erosion
+- Idol of Fear
+- Idol of Innoruuk
+- Idol of Karana
+- Idol of Mithaniel Marr
+- Idol of Solusek Ro (Quest Version)
+- Idol of Tunare
+- Idol of Woven Grass
+- Idol of the Thorned
+- Ikatiar's Stinger
+- Iksar Bandit Mask
+- Iksar Berserker Club
+- Iksar Blood
+- Iksar Dakoit Head
+- Iksar Head
+- Iksar Hide Boots
+- Iksar Hide Cap
+- Iksar Hide Cape
+- Iksar Hide Manual
+- Iksar Hide Mask
+- Iksar Meat
+- Iksar Penance
+- Iksar Scale
+- Iksar Scaled Gloves
+- Iksar Skin Gloves
+- Iksar Skull
+- Iksar Skull Helm
+- Iksar Skull with an 'X' (Leader)
+- Iksar Skull with punctured cranium
+- Iksar Stave
+- Iksar Targ Shield
+- Iksar Witch Doll
+- Ill-Fitting Robes
+- Ill-Fitting Slippers
+- Illegible Cantrip
+- Illegible Note: Boots
+- Illegible Note: Bracer
+- Illegible Note: Breastplate
+- Illegible Note: Gauntlets
+- Illegible Note: Greaves
+- Illegible Note: Helm
+- Illegible Note: Pauldron
+- Illegible Note: Vambraces
+- Illegible Scroll
+- Illusion: Air Elemental
+- Illusion: Frost Bone
+- Illusion: Half Dark Elf
+- Illusion: Imp
+- Illusion: Kerran
+- Illusion: Orc
+- Illusion: Water Elemental
+- Illusionist's Gloves
+- Illusionist's Headband
+- Illusionist's Pantaloons
+- Illusionist's Robe
+- Illusionist's Sleeves
+- Illusionist's Slippers
+- Illusionist's Wristguard
+- Illusionists Stone
+- Imbued Black Pearl
+- Imbued Black Pearl Electrum Choker
+- Imbued Black Pearl Platinum Ring
+- Imbued Black Sapphire Electrum Earring
+- Imbued Black Sapphire Platinum Necklace
+- Imbued Black Sapphire Silvered Necklace
+- Imbued Blackened Pearl Silver Ring
+- Imbued Diamond Electrum Mask
+- Imbued Electrum Amber Earring
+- Imbued Electrum Opal Amulet
+- Imbued Electrum Peridot Bracelet
+- Imbued Electrum Plains Earring
+- Imbued Electrum Rose Amulet
+- Imbued Elven Chain Cape
+- Imbued Elven Chain Coif
+- Imbued Elven Chain Mantle
+- Imbued Elven Chain Neckguard
+- Imbued Elven Chain Tunic
+- Imbued Elven Chain Veil
+- Imbued Elven Chainmail Boots
+- Imbued Elven Chainmail Bracelet
+- Imbued Elven Chainmail Gloves
+- Imbued Elven Chainmail Leggings
+- Imbued Elven Chainmail Skirt
+- Imbued Elven Chainmail Sleeves
+- Imbued Emerald Electrum Bracelet
+- Imbued Fighters Staff
+- Imbued Fire Opal
+- Imbued Golden Amber Earring
+- Imbued Golden Black Pearl Choker
+- Imbued Golden Black Sapphire Earring
+- Imbued Golden Diamond Mask
+- Imbued Golden Emerald Bracelet
+- Imbued Golden Ivory Earring
+- Imbued Golden Jaded Bracelet
+- Imbued Golden Opal Amulet
+- Imbued Golden Peridot Bracelet
+- Imbued Golden Plains Earring
+- Imbued Golden Rose Amulet
+- Imbued Golden Ruby Ring
+- Imbued Golden Sapphire Earring
+- Imbued Golden Topaz Earring
+- Imbued Ivory Electrum Earring
+- Imbued Ivory Silver Necklace
+- Imbued Jaded Electrum Bracelet
+- Imbued Jaded Platinum Ring
+- Imbued Jaded Silver Ring
+- Imbued Ogre War Boots (Cazic Thule)
+- Imbued Platinum Amber Ring
+- Imbued Platinum Diamond Ring
+- Imbued Platinum Emerald Ring
+- Imbued Platinum Ivory Necklace
+- Imbued Platinum Opal Ring
+- Imbued Platinum Peridot Ring
+- Imbued Platinum Plains Ring
+- Imbued Platinum Ruby Veil
+- Imbued Platinum Topaz Necklace
+- Imbued Rose Platinum Ring
+- Imbued Ruby Electrum Ring
+- Imbued Sapphire Electrum Earring
+- Imbued Sapphire Platinum Necklace
+- Imbued Shield of Paineel
+- Imbued Silver Amber Ring
+- Imbued Silver Diamond Ring
+- Imbued Silver Emerald Ring
+- Imbued Silver Opal Ring
+- Imbued Silver Plains Ring
+- Imbued Silver Rose Ring
+- Imbued Silver Ruby Veil
+- Imbued Silvered Peridot Ring
+- Imbued Silvered Sapphire Necklace
+- Imbued Steelsilk Bracers (Cazic Thule)
+- Imbued Steelsilk Breastplate (Cazic Thule)
+- Imbued Steelsilk Cloak (Cazic Thule)
+- Imbued Steelsilk Collar (Cazic Thule)
+- Imbued Steelsilk Gauntlets (Cazic Thule)
+- Imbued Steelsilk Greaves (Cazic Thule)
+- Imbued Steelsilk Helm (Cazic Thule)
+- Imbued Steelsilk Mask (Cazic Thule)
+- Imbued Steelsilk Pauldron (Cazic Thule)
+- Imbued Steelsilk Vambraces (Cazic Thule)
+- Imbued Steelsilk Waistband (Cazic Thule)
+- Imbued Topaz Electrum Earring
+- Imbued Topaz Silver Necklace
+- Immaculate Shell Horn
+- Immortals
+- Imp Blood
+- Imp Protector
+- Imp Statuette
+- Imperfect Diamond
+- Imperial Wardog Collar
+- Impervious Bloodbeast
+- Improved Damage III
+- Improved Healing II
+- Improved Healing III
 - Improved Invis vs Undead
-- Indicolite Armor
-- Initiate Sirlis
-- Innoruuk Recommendation
-- Inquisitor of Ulkorruuk
-- Invoke Death Summon
-- Invoke Shadow Summon
-- Irum Halazaloski
-- Jail Clerk Maryl
+- Improved Invisibility to Undead
+- Impskin Gloves
+- Incandescent Bracer
+- Incandescent Gloves
+- Incandescent Mask
+- Incapacitate
+- Incarnadine Boots
+- Incarnadine Breastplate
+- Incarnadine Gauntlets
+- Incarnadine Greaves
+- Incarnadine Helm
+- Incarnadine Legplates
+- Incarnadine Vambraces
+- Incomplete Blackbox
+- Incomplete Tool Kit
+- Indigo Sabre
+- Infected Rat Livers
+- Infectious Cloud
+- Inferno Shock
+- Infestation
+- Ingot of Sacrament
+- Ingot of the Ardent
+- Ingot of the Constant
+- Ingot of the Devout
+- Ingot of the Penitent
+- Ingot of the Reliant
+- Ingot of the Reverent
+- Initiate Symbol of Bertoxxulous
+- Initiate Symbol of Brell Serilis
+- Initiate Symbol of Cazic Thule
+- Initiate Symbol of Innoruuk
+- Initiate Symbol of Quellious
+- Initiate Symbol of Rallos Zek
+- Initiate Symbol of Tunare
+- Initiate Symbol of the Tribunal
+- Ink of the Dark
+- Inlaid Jade Hoop
+- Innoruuk (God)
+- Innoruuk's Chosen
+- Innoruuk's Curse
+- Innoruuk's Word
+- Innothule Mushroom
+- Inscribable Words
+- Inscribed Velium Tablet
+- Insidious Decay
+- Insignia Protector
+- Intact Brutling Choppers
+- Intact Kobold Pelt
+- Intact Pygmy Brute Choppers
+- Interrogator Gi'mok
+- Interrogator Gi`mok
+- Interrogator's Badge
+- Interrogator's Briefing
+- Intestine Necklace
+- Intricate Silver Rapier
+- Investigator's Badge
+- Investigator's Briefing
+- Invigor
+- Invigorating Spores
+- Invoke Lightning
+- Ionat's Talisman
+- Iony's Absorber
+- Ireblind Imp
+- Iron Bound Tome
+- Iron Cudgel of the Channeler
+- Iron Cudgel of the Clairvoyant
+- Iron Cudgel of the Hierophant
+- Iron Cudgel of the Mystic
+- Iron Cudgel of the Petitioner
+- Iron Cudgel of the Prophet
+- Iron Cudgel of the Seer
+- Iron Disc
+- Iron Oxide
+- Iron Pellet
+- Iron Ration
+- Iron Rod
+- Iron Scroll of War
+- Iron Shackles
+- Iron Sulphide
+- Iron Torque
+- Iron Visor
+- Irslak the Wretched
+- Ishva Mas Leggings
+- Issued Water
+- Ivory
+- Ivory Bracelet
+- Ivory Handled Dagger
+- Ivory Handled Falchion
+- Ivory Handled Long Sword
+- Ivory Handled Short Sword
+- Ivory Imbued Collar
+- Ivory Inlaid Great Staff
+- Ivory Mask
+- Ivory Pendant
+- Ivory Shafted Spear
+- Ivory Spiked Club
+- Ivory Tessera
+- Ivy Etched Boots
+- Ivy Etched Gauntlets
+- Ivy Etched Helm
+- Ivy Etched Leggings
+- Ivy Etched Sleeves
+- Ivy Etched Tunic
+- Ixpacan
+- Ixpacan's Tome
+- Ixpacan's Tome-Full
+- Izarod Fristan
+- Jacinth
+- Jacinth Electrum Wedding Ring
+- Jade
+- Jade Chokidai Prod (Pre-Nerf)
+- Jade Chokidai Prod (nerfed)
+- Jade Earring
+- Jade Inlaid Crescent Axe
+- Jade Inlaid Spaulders
+- Jade Mace
+- Jade Magma
+- Jade Meditation Hoop
+- Jade Reaver
+- Jade Ring
+- Jade Shard
+- Jaded Electrum Bracelet
+- Jaded Platinum Ring
+- Jaded Silver Ring
+- Jaded Velium Ring
+- Jaelen's Katana
+- Jaelk
+- Jagged Blade of Mourning
+- Jagged Blade of War
+- Jagged Chokidai Spine
+- Jagged Diamond Dagger
+- Jagged Ice Shard
+- Jagged Long Sword
+- Jagged Metal Shard
+- Jagged Shard of Bone
+- Jaggedpine Crook
+- Jahsohn Ak`sot
+- Jahsohn Aksot
+- Jahson Ak`sot
+- Jaled Dar's Tomb Key
+- Jambiya
+- Jar of Fungus
+- Jar of Honey
+- Jar`Nal Long Sword
 - Jark
+- Jarsath Battle Sword
+- Jarsath Scale Boots
+- Jarsath Scale Chestplate
+- Jarsath Scale Gauntlets
+- Jarsath Scale Helm
+- Jarsath Scale Leggings
+- Jarsath Scale Vambraces
+- Jarsath Scale Wrist Guards
+- Jarsath Trident
+- Jarsath's Frenzy
+- Jasper
+- Jasper Gold Earring
 - Jatamasi
-- Jenni's Robe
-- Jerald the highway bandit
-- Jerald's Severed Head
-- Jibble's Stiletto
-- Jimble Woodentoe
-- Joogl Honeybugger
-- Journal of Greater Enchantment
-- Juli's Animation Summon
-- Kaladim
-- Kalamin Norkhitter
-- Karana's Tear
-- Keeper of Souls
-- Kejek Village
+- Jaundice Gem
+- Jaundiced Bone Boots
+- Jaundiced Bone Breastplate
+- Jaundiced Bone Gauntlets
+- Jaundiced Bone Greaves
+- Jaundiced Bone Helm
+- Jaundiced Bone Vambraces
+- Jawless Skull
+- Jeb's Seal
+- Jeldorin
+- Jelek Icepaw
+- Jen Sapara
+- Jen Sapara's Talisman
+- Jennus Lyklobar
+- Jester
+- Jester (PoM)
+- Jewel of Ganak
+- Jeweled Dragon Head Hilt
+- Jhassad Oceanson
+- Jinalis Andir
+- Joined Ethereal Cape
+- Jondin
+- Jonthan's Inspiration
+- Journal
+- Journal Entry
+- Journeyman's Boots
+- Journeyman's Walking Stick
+- Jualicn
+- Jualicn's Token
+- Judgment
+- Juggernaut's Trinket
+- Juliah's Head
+- Jumjum Sack Tunic
+- Jumjum Stalk
+- Jungle Spider Poison Sac
+- Jungle Spiritling Stone
+- Junth McMannus
+- Jyll's Static Pulse
+- Jyll's Zephyr of Ice
+- Kaesora
+- Kaggy Krup
+- Kaglari Mana Doll
+- Kalacs Fe`Dhar
+- Kalameky Darkfoam
+- Kallis' Head
+- Kar Sapara's Talisman
+- Karana Clover Shipment
+- Karg IceBear
+- Karkona's Talisman
+- Karnor's Castle
+- Karran's Head
+- Katana of Endurance
+- Katana of Enduring Stone
+- Katana of Flowing Water
+- Katana of Pain
+- Kavruul`s Mystic Pouch
+- Kedge Backbone
+- Kedge Cave Crystals
+- Kedgemail Gauntlets
+- Keeper Rott
+- Keeper Rott's Pages
+- Keg of Beer
+- Keg of Brells Blessed Stout
+- Keg of Vox Tail Ale
+- Kejaar Totem
+- Kejek Spirit Powder
+- Kejekan Smithy Hammer
+- Kejekan Tribal Headband
+- Keldyn's Tongue
 - Kelin`s Seven Stringed Lute
-- Key Compendium
-- Kilan's Animation Summon
+- Kelsiferous' Armband of Artistry
+- Kennel Master Al'ele
+- Kennel Master Al`ele
+- Keras McArik
+- Kerasian Axe of Ire
+- Kerra Isle Beetle eye
+- Kerran Fishing Pole
+- Kerran Fishing Spear
+- Kerran Fishingpole
+- Kerran Headband
+- Kerran Toy
+- Kerran Tribal Headband
+- Kerran tiger spahi
+- Ketchata Koro Mis
+- Key
+- Key of Beasts
+- Key of Misfortune
+- Key of Scale
+- Key of Swords
+- Key of Veeshan
+- Key of the Misplaced
+- Key to Charasis
+- Key to Charasis Quest
+- Khelkar Icepaw
+- Kihun Solstin
 - Kilij Plans
-- Kilva's Blistering Flesh
-- Kilva's Skin of Flame
-- Kintaz's Animation Summon
-- Klok Sasz
-- Knight Card Quest
-- Knight V`Tal
-- Kobold Killing
-- Kobold Molars (Good)
+- Kiln
+- Kin Lore Necklace
+- Kin Magi Earring
+- Kindle
+- King Tormax's Head
+- Kirran Mirrah
+- Kite Shield
+- Kizdean Gix
+- Klandicar
+- Klandicar's Talisman
+- Klezendian Crystal
+- Klok Greenscale
+- Klok's Seal
+- Klraggek the Slayer
+- Klunga's Bracelet
+- Knave's Khukri
+- Knight's Blessing
+- Knight's Khukri
+- Knobbed Warclub
+- Knotted Turtlebone Ring
+- Koada'Dal Blood Doll
+- Koajin
+- Koalindl Fish
+- Kobold Foot Bones
+- Kobold Head
+- Kobold Hide
+- Kobold History Collection
+- Kobold Jester's Crown
+- Kobold Molars (Evil)
+- Kobold Shaman's Pouch
 - Kobold Talisman
-- Kobold Talon
-- Kor Master Ralg
-- Lantern Casing Mold
-- Large Fungal Spore
+- Kobold-Hide Boots
+- Kodiak Claws
+- Kodiak Pelt
+- Konem Matse
+- Korocust
+- Korucust's Courier
+- Korucust's Report on Vrasyk
+- Korucust's note to Venril
+- Korucust`s Courier
+- Korzanz Kit`ioukl
+- Kreizenn's Flame
+- Krode's Shawl
+- Krofer's Requisition
+- Kromdul bracelet
+- Kromrif Battle Totem
+- Kromrif Bones
+- Kromrif Military Leggings
+- Kromzek Architect Blueprints
+- Kromzek Mercenary Brooch
+- Kromzek Surveyor Scope
+- Kromzek Warriors Head
+- Krup Ghoul Knight
+- Krup Warrior Guard
+- Kunark Spells Quests
+- Kunzar Cloak
+- Kunzar Hex Amulet
+- Kunzar Ku'juch
+- Kunzar Mantle
+- Kurn's Tower
+- Kurron Ni
+- Kylong Arm Guards
+- Kylong Boots
+- Kylong Chestplate
+- Kylong Gauntlets
+- Kylong Greaves
+- Kylong Hunting Knife
+- Kylong War Dagger
+- Kylong War Helm
+- Kylong Wrist Guards
+- L.S. Pouch
+- Label of Erud's Tonic
+- Labyrinth Talisman
+- Laced Veil
+- Lady's Mantle
+- Lake Pebble
+- Lake of Ill Omen
+- Lambent Boots
+- Lambent Fire Opal
+- Lambent Gauntlets
+- Lambent Greaves
+- Lambent Helm
+- Lambent Ruby
+- Lambent Sapphire
+- Lambent Star Ruby
+- Lambent Stone
+- Lambent Vambraces
+- Lamentation
+- Lance of Thunder
+- Lancer Swordfish Fin
+- Langseax of the Wolves
+- Laoch Combat Gauntlets
+- Laoch Meditation Beads
+- Laoch Warhammer
+- Lapis Lazuli
+- Lararith
+- Laren's Scout Coin
+- Large Bag
+- Large Ball of Twine
+- Large Barrel
+- Large Black Drum
+- Large Block of Clay
+- Large Block of Magic Clay
+- Large Brick of High Quality Ore
+- Large Brick of Unrefined Ore
+- Large Brick of Velium
+- Large Buckler
+- Large Cloth Cap
+- Large Cloth Cape
+- Large Cloth Choker
+- Large Cloth Cord
+- Large Cloth Gloves
+- Large Cloth Pants
+- Large Cloth Sandals
+- Large Cloth Shawl
+- Large Cloth Shirt
+- Large Cloth Sleeves
+- Large Cloth Veil
+- Large Cloth Wristband
+- Large Coin Purse
+- Large Diamond
+- Large Dragonbone Shard
+- Large Empty Crate
+- Large Green Drum
+- Large Kite Shield
+- Large Lantern
+- Large Leather Belt
+- Large Leather Boots
+- Large Leather Cloak
+- Large Leather Gloves
+- Large Leather Gorget
+- Large Leather Kilt
+- Large Leather Leggings
+- Large Leather Mask
+- Large Leather Shoulderpads
+- Large Leather Skullcap
+- Large Leather Sleeves
+- Large Leather Tunic
+- Large Leather Wristbands
+- Large Locked Crate
+- Large Muddy Sandals
+- Large Note
 - Large Patchwork Boots
+- Large Patchwork Cloak
+- Large Patchwork Pants
+- Large Patchwork Sleeves
+- Large Patchwork Tunic
+- Large Red Drum
+- Large Reinforced Belt
+- Large Reinforced Boots
+- Large Reinforced Cloak
+- Large Reinforced Gloves
+- Large Reinforced Gorget
+- Large Reinforced Leggings
+- Large Reinforced Mask
+- Large Reinforced Shoulderpads
+- Large Reinforced Skullcap
+- Large Reinforced Sleeves
+- Large Reinforced Tunic
+- Large Reinforced Wristbands
+- Large Ringmail Belt
+- Large Ruby (Eye of Toque)
+- Large Ruby (Glass Ruby)
+- Large Scorpion Pincer
+- Large Scroll Case
+- Large Section of Kobold Bone
+- Large Sky Pearl
+- Large Sky Sapphire
+- Large Sky Sapphire (Enchanter)
+- Large Snake Skin
+- Large Splinted Bronze Cloak
+- Large Steel Plate Boots
+- Large Steel Torque
+- Large Targ Shield
+- Large Tassel Bookmark
+- Large Tattered Belt
+- Large Tattered Gloves
+- Large Tattered Gorget
+- Large Tattered Mask
+- Large Tattered Shoulderpads
+- Large Tattered Skullcap
+- Large Tattered Wristbands
+- Large Tower Shield
+- Large Velium Candy Jar
+- Large White Drum
+- Large Wooden Kite Shield
+- Large Wooden Shield
+- Large metal key
+- Largo's Melodic Binding
+- Larik Z`Vole's Head
+- Larkin Tolmans Head
+- Larrikan's Mask
 - Lashun Novashine
-- Lava elemental
-- Layered Guards
-- Leering Corpse Summon
-- Lesser Conjuration: Air Summon
-- Lesser Conjuration: Earth Summon
-- Lesser Conjuration: Fire Summon
-- Lesser Conjuration: Water Summon
-- Lesser Summoning: Air Summon
-- Lesser Summoning: Earth Summon
-- Lesser Summoning: Fire Summon
-- Lesser Summoning: Water Summon
-- Liquid Fungus
-- Lizard Meat No 2
+- Lasnik's Staff
+- Last of Potion of Marr
+- Lath Drinor
+- Lativ
+- Lativ's Remains
+- Lava Breath
+- Lava Diamond
+- Lava Rock
+- Leather Belt
+- Leather Boots
+- Leather Cloak
+- Leather Gloves
+- Leather Gorget
+- Leather Leggings
+- Leather Mask
+- Leather Shoulderpads
+- Leather Skullcap
+- Leather Sleeves
+- Leather Tunic
+- Leather Whip
+- Leather Wristbands
+- Leatherfoot Raider Orders
+- Leatherfoot Raider Skullcap
+- Leatherfoot Skullcap
+- Leatherhide
+- Leech Husk
+- Leech Husk Boots
+- Leech Husk Gloves
+- Leech Husk Pouch
+- Leering Mask
+- Left Eye of Xygoz
+- Leg-Chopper
+- Leggings of Ridossan
+- Legion Lager
+- Legion Order
+- Legionnaire Crown Plans
+- Legionnaire Scale Boots
+- Legionnaire Scale Bracers
+- Legionnaire Scale Breastplate
+- Legionnaire Scale Gauntlets
+- Legionnaire Scale Greaves
+- Legionnaire Scale Helm
+- Legionnaire Scale Pauldron
+- Legionnaire Scale Vambraces
+- Legionnaire's Bracer
+- Legionnaire's Mancatcher
+- Legionnaire's Mancatcher Crown
+- Legs of Deaen Greyforge
+- Leif's Napkin
+- Lendiniara's Talisman
+- Lenka Stoutheart
+- Lens of Lord Soptyvr
+- Lesser Charbone Skeleton
+- Lesser Familiar
+- Lesser Icebone Skeleton
+- Letter to Doldigun
+- Letter to Duriek
+- Letter to Peffin
+- Lexicon Excerpts
+- Lexicon of Relinar
+- Lhranc
+- Lianna's Flute
+- Librarian Zimor
+- Librarian assistant
+- Library of Erudin
+- Lich
+- Lichenclover
+- Lieutenant Dagarok
+- Lieutenant's Helm
+- Life's Guard
+- Lifespike
+- Light Velium Battle Axe
+- Light Velium Battlehammer
+- Light Velium Bow
+- Light Velium Brawl Stick
+- Light Velium Claidhmore
+- Light Velium Spear
+- Light Velium War Lance
+- Light Velium Warsword
+- Lightning Blast
+- Lightning Rod
+- Lightning Strike
+- Lightstone
+- Limestone Ring
+- Linbrak's Talisman
+- Lingering Axefall
+- Lion Delight
+- Lion Meat
+- Lion Meat Shipment
+- Lion-Skin Leggings
+- Lion-skin Leggings
+- Lionskin Gloves
+- Liquid Velium
+- List of Qeynos Most Wanted
+- Lithiniaths Horn
+- Live Enchanted Rat: Jar 1
+- Live Enchanted Rat: Jar 2
+- Live Enchanted Rat: Jar 3
+- Living Thunder Earring
+- Lizard Meat
+- Lizard Tail
+- Lizardscale Belt
+- Lizardscale Mantle
+- Lizardskin Tribal Mask
 - Loaf of Bread
-- Loaf of bread
-- Lord Nagafen
+- Loam Encrusted Amice
+- Loam Encrusted Cap
+- Loam Encrusted Choker
+- Loam Encrusted Cloak
+- Loam Encrusted Gloves
+- Loam Encrusted Lined Shoes
+- Loam Encrusted Pantaloons
+- Loam Encrusted Sash
+- Loam Encrusted Veil
+- Lock of Blessed Unicorn Hair
+- Lock of Dwarven Hair
+- Lock of Hair
+- Lock of Zombie Hair
+- Locked Book
+- Locked Chest
+- Locked Rum Box
+- Locket of Escape
+- Lockjaw Hide Vest
+- Lockpick Mold
+- Locustlure
+- Lodizal Shell Boots
+- Lodizal Shell Shield
+- Logrin Skull
+- Lokar To`Biath
+- Lokta Elder Nywlek
+- Lon's Head
+- Long Iron Rod
+- Long Sword
+- Loose Scale
+- Lord Bergurgle's Crown
+- Lord Darish
+- Lord Gikzic
+- Lord Gimblox's Signet Ring
 - Lord Ollix Everling
+- Lord Pickclaw
+- Lord Qyzar
 - Lord Rikantus Everling
-- Lustrous Russet Armor
+- Lord of Pain's Khukri
+- Lore of the Evocationist
+- Loremaster Piza'Tak
+- Loremaster Piza'tak
+- Loremaster Piza`tak
+- Lost Gift Box
+- Lost Marble
+- Lost Scroll
+- Lost Staff of the Scorned
+- Lost rabbit's foot
+- Louie's Thick 'n Hearty
+- Love Letter (Sealed)
+- Low Quality Bear Skin
+- Low Quality Cat Pelt
+- Low Quality Cougarskin
+- Low Quality Dire Wolf Fur
+- Low Quality Wolf Skin
+- Lucky Skunk Foot
+- Lumberjack's Cap
+- Luminary Two Handed Sword
+- Luminescent Staff
+- Lupine Claw Gauntlets
+- Lupine Dagger
+- Lupine Locks
+- Lupine Runed Armband
+- Lure of Frost
+- Lure of Ice
+- Lure of Lightning
+- Lush Nectar
+- Lute of the Gypsy Princess
+- Lycanthropic Staff
+- Lyendlln's Lute
+- Lynce Renardo
+- Lynuga
+- Lyran's Mystical Lute
+- Lyssa`s Darkwood Piccolo
+- Mace
+- Mace of the Shadowed Soul
+- Maclaer`s Boots of Silence
+- Maelstrom
+- Maestro of Rancor
+- Maestro's Symphony Page 24 Bottom
+- Maestro's Symphony Page 24 Top
+- Maestro's Symphony Page 24 bottom
+- Maestro's Symphony Page 24 top
+- Maestro's Symphony Page 25
+- Maggot Ridden Flesh
+- Magi Rune (Azia)
+- Magi Rune (Beza)
+- Magi Ward
+- Magical Suspension Fluid
+- Magically Locked Tome
 - Magician
 - Magician Epic Quest
-- Malignant Dead Summon
+- Magician Spells
+- Magician Spells (Good)
+- Magnetic Dirk of Distraction
+- Magnifying Glass
+- Mahlin's Mystical Bongos
+- Maid Issis
+- Maid Issis Fang
+- Main Gauche
+- Makala's Talisman
+- Malachite
+- Maleficent Boots
+- Maleficent Bracer
+- Maleficent Crown
+- Maleficent Gloves
+- Maleficent Leggings
+- Maleficent Robe
+- Maleficent Sleeves
+- Malevolent Boots
+- Malevolent Bracer
+- Malevolent Breastplate
+- Malevolent Crown
+- Malevolent Gauntlets
+- Malevolent Greaves
+- Malevolent Runeblade
+- Malevolent Vambraces
+- Maligar's Head
 - Malka Rale
-- Malloy the Songbird
+- Mallet Head
+- Mallet Hilt
+- Mallet Stem
 - Mammoth
+- Mammoth Calf Hide
+- Mammoth Hide Cloak
+- Mammoth Hide Leggings
+- Mammoth Hide Parchment
+- Mammoth Rib Bone
+- Mammoth Tusks
+- Man eating creeper
+- Mana Preservation II
+- Mana Preservation III
+- Mana Robe
+- Manastone
+- Mandala sketch
+- Mandible
+- Mandolin
 - Mane Attraction
+- Maneater Plant Salve
+- Manifest Elements
+- Manifest Elements Summon
+- Manisi Herb
+- Manna Nectar
+- Manna Robe
+- Manticore Mane
+- Mantle of Absorption
+- Mantle of Fire
+- Mantle of Inoculation
+- Mantle of Mirth
+- Mantle of Souls
+- Mantle of Study
+- Mantle of the Elder Serpent
+- Mantle of the Songweaver
+- Mantrap Root
+- Map Binding
+- Maple Leaf Mask
+- Marauder Snout Ring
+- Marauder Snout Ring 'MM'
+- Marching Orders
+- Margyl's Tongue
+- Marinda Flockwings
+- Mark of Atonement
+- Mark of Retribution
+- Mark of the Sword
+- Marr's Promise
 - Marrowbane
+- Martar IceBear
+- Martune Rapier
+- Marzin's Mark
+- Mask of Deception
+- Mask of Draconic Enhancement
+- Mask of Efficiency
+- Mask of Empowerment
+- Mask of Fall
+- Mask of Malediction
+- Mask of Melodies
+- Mask of Obtenebration
+- Mask of Secrets
+- Mask of Shadow
+- Mask of Superiority
+- Mask of Swirling Water
+- Mask of Terror
+- Mask of Tinkering
+- Mask of Venom
+- Mask of War
+- Mask of Wurms
+- Mask of the Dragon Slayer
+- Mask of the Eight Eyes
+- Mask of the Silver Eyes
+- Mask of the Sky
+- Mask of the Songbird
+- Mask of the Tundra Walker
+- Mass Imbue Ivory
+- Mass Imbue Jade
+- Mass Mystical Transvergence
+- Massive Dragonclaw Shard
+- Massive Heartwood Thorn
+- Massive Velium Battle Axe
+- Massive Velium Battlehammer
+- Massive Velium Brawl Stick
+- Massive Velium Claidhmore
+- Massive Velium Knuckledusters
+- Master Brewer
+- Master Crushbone Cell Key
+- Master Xydoz
+- Master Yael
+- Master of Elements
+- Master of Spite
+- Matchless Dragonhide Belt
+- Matchless Dragonhide Breastplate
+- Matchless Dragonhide Gauntlets
+- Matchless Dragonhorn Boots
+- Matchless Dragonleg Breeches
+- Matchless Dragonskin Mask
+- Matchless Dragonskull Helm
+- Matchless Dragonspine Vambraces
+- Matchless Dragonwing Cloak
+- Matchless Dragonwing Mantle
+- Material Pack
+- Mav Sapara's Talisman
+- Mazi's Talisman
+- McMannus Clan Dagger
+- McVaxius` Horn of War
+- Mead
+- Meat Pie
+- Mechanical Doll
+- Mechanical Iksar Tail
 - Mechanical Light Emitter
-- Melanie's Robe
-- Merchant Legweien
-- Message Intercept
+- Mechanical Net
+- Mechanical Pen
+- Mechanized Lockpicks
+- Medal of Deep Thought
+- Medallion of the Jarsath
+- Medallion of the Kunzar
+- Medallion of the Kylong
+- Medallion of the Nathsar
+- Medallion of the Obulus
+- Medicine Totem
+- Meditative Blanket
+- Medium Coin Purse
+- Medium Quality Bear Skin
+- Medium Quality Cat Pelt
+- Medium Quality Cougarskin
+- Medium Quality Folded Sheet Metal
+- Medium Quality Wolf Skin
+- Meljeldin, Bane of Giants
+- Melodic Boots
+- Melodic Bracer
+- Melodic Breastplate
+- Melodic Charm
+- Melodic Gauntlets
+- Melodic Greaves
+- Melodic Helm
+- Melodic Vambraces
+- Melodious Truncheon
+- Memento Box
+- Mended Tapestry
+- Mercenary Assignments
+- Mercenary Assingment
+- Merchant's Letter
+- Mesh Armbands
+- Mesh Bracers
+- Mesh Cape
+- Mesh Gauntlets
+- Mesh Girth
+- Mesh Gorget
+- Mesh Helm
+- Mesh Leggings
+- Mesh Mantle
+- Mesh Mask
+- Mesh Tunic
+- Mesmerization
+- Message in Thieves Cant
+- Message to Herald
+- Message to Konem
+- Message to Natasha
+- Message to Rebby
+- Message to Wenglawks
+- Messenger of the Queen
+- Metal Disk
+- Metal Pipe
+- Metal Tempering Chemicals
+- Metal pipe
 - Metallurgist Mirakzin
-- Midnight Clad Armor
-- Minor Conjuration: Air Summon
-- Minor Conjuration: Earth Summon
-- Minor Conjuration: Fire Summon
-- Minor Conjuration: Water Summon
-- Minor Summoning: Air Summon
-- Minor Summoning: Earth Summon
-- Minor Summoning: Fire Summon
-- Minor Summoning: Water Summon
-- Minotaur Hero
-- Mip Sprocket
-- Mircyl's Animation Summon
-- Mithril Arrow Heads
-- Mithril Bundled Arrow Shafts
-- Moccasin Scales
-- Mojo the Tainted
-- Monster Summoning I Summon
-- Monster Summoning II
-- Monster Summoning II Summon
-- More Help for Innoruuk
+- Methysticum
+- Micah
+- Middle of a Fractured Rune
+- Midnight Sea Mail Coat
+- Midnight Sea Mail Leggings
+- Midnight Sea Mail Sleeves
+- Mighty Golem
+- Militia Armory Token
+- Militia Captain Tunic
+- Militia's Pike
+- Miners Cap 628
+- Miners Guild 628
+- Mines of Nurga
+- Miniature Sword
+- Mining Pick
+- Mining Pick 628
+- Minion of Shadows
+- Minion of Xalgoz
+- Minor Familiar
+- Minor Improved Damage I
+- Minor Null Potion
+- Minotaur Battle Axe
+- Minotaur Blood
+- Minotaur Horn
+- Minotaur Ribcage
+- Miragul's Head
+- Miragul's Robe
+- Mirror of Self-loathing
+- Mischievous Dazzler Bracer
+- Mischievous Dazzler Crown
+- Mischievous Dazzler Gloves
+- Mischievous Dazzler Leggings
+- Mischievous Dazzler Robe
+- Mischievous Dazzler Shoes
+- Mischievous Dazzler Sleeves
+- Misscribed Gate
+- Misscribed Lifetap
+- Missing Teir`Dal Crate
+- Mission Report
+- Mist Wolf Pelt
+- Mistletoe Powder
+- Mistmoore Battle Drums
+- Mistmoore Granite
+- Misty Acorn
+- Mithril Air Ring
+- Mithril Amulet
+- Mithril Boning
+- Mithril Breastplate
+- Mithril Chain Jointing
+- Mithril Champion Arrows
+- Mithril Coldain Insignia Ring
+- Mithril Disc
+- Mithril Earring
+- Mithril Greaves
+- Mithril Rings
+- Mithril Staff
+- Mithril Studs
+- Mithril Two-Handed Sword
+- Mithril Vambraces
+- Mithril-Runed Tunic
+- Mixing Bowl
+- Mizr N`Mar
+- Moccasin Poison
+- Moggok's Right Eye
+- Mold of Ro Boots
+- Mold of Ro Bracer
+- Mold of Ro Breastplate
+- Mold of Ro Gauntlets
+- Mold of Ro Greaves
+- Mold of Ro Helm
+- Mold of Ro Vambrace
+- Molten Cloak
+- Monk Epic Quest
+- Monk Headband Quests
+- Monk Shackle Quests
+- Monk Training Bag
+- Monkey Hide Arm Plate
+- Monkey Hide Boots
+- Monkey Hide Breastplate
+- Monkey Hide Greaves
+- Monkey Hide Helm
+- Monkey Hide Wrist Guard
+- Monks of The Whistling Fist
+- Monogrammed Cloth
+- Monstrous Zombie Heart
+- Moonfire
+- Moonstone Ring
+- Moosh
+- Morgl Skull
+- Morning Star
+- Mortificator Staff
+- Mortificator Syythrak
+- Mosquito Eye
+- Moss Mask
+- Mosscovered Branch
+- Mosscovered Twig
 - Mote Guide
-- Mote corpse rows
-- Mote of Ascendant Potential
-- Mote of Grand Potential
-- Mote of Greater Potential
-- Mote of Infinite Potential
-- Mote of Infinitesimal Potential
-- Mote of Lesser Potential
-- Mote of Major Potential
-- Mote of Minor Potential
-- Mote of Potential
-- Mote of Superior Potential
-- Mounts
-- Muffin Quests
-- Narra Tanith
-- Nektropos Castle
-- Nektropos Great Room Key
-- Nektropos Library Key
-- Nerbilik
-- New Sebilisian Expedition
+- Mottled Spiroc Feather
+- Mountain Death Belt
+- Mountain Lion Cape
+- Mountain Spiritling Stone
+- Mrylokar's Boots
+- Mrylokar's Bracer
+- Mrylokar's Breastplate
+- Mrylokar's Dagger of Blood
+- Mrylokar's Gauntlets
+- Mrylokar's Gift
+- Mrylokar's Greaves
+- Mrylokar's Helm
+- Mrylokar's Vambraces
+- Mrylokar`s Dagger of Vengeance
+- Mt. Death Mineral Salts
+- Mucilaginous Girdle
+- Muck Covered Boots
+- Muck Stained Tunic*
+- Mud Covered Tunic
+- Mud Covered Tunic*
+- Mud Stained Skin Tunic*
+- Mud Stained Tunic*
+- Muddied Yellow Shawl
+- Muffin
+- Mug of Sea Foam
+- Mummy of Glohnor
+- Mundane Helm
+- Mundane Mask
+- Murdrick's Plan
+- Murdrick's head
+- Mushroom Bracelet
+- Music Box
+- Muxin's Sword
+- Myconid Adept
+- Myconid Reaver
+- Myconid Spore King
+- Myconid Warrior
+- Myconid priest
+- Myga's Talisman
+- Mystic Cloak
+- Mystic Doll
+- Mystical Back Straps
+- Mystical Claws of Jojo
+- Mystical Laig Staff
+- Mystical Lute
+- Mystical Lute Body
+- Mystical Lute Head
+- Mythril Edged Skull Splitter
+- Nadia Starfeast
+- Najena (NPC)
+- Nalginor Fe`Dhar
+- Naltron's Mark
+- Narandi the Wretched
+- Narandi's Lance
+- Narandi's head
+- Nargon's Staff
+- Nathsar Armor
+- Nathsar Bracer
+- Nathsar Breastplate
+- Nathsar Gauntlets
+- Nathsar Greatsword
+- Nathsar Helm
+- Nathsar Leggings
+- Nathsar Vambraces
+- Nature Walker's Boots
+- Nature Walker's Bracer
+- Nature Walker's Chestguard
+- Nature Walker's Circlet
+- Nature Walker's Gauntlets
+- Nature Walker's Greaves
+- Nature Walker's Mantle
+- Nature Walker's Sky Emerald
+- Nature Walker's Vambraces
+- Nature Walkers Scimitar
+- Nature's Melody
+- Nature's Recovery
+- Nature's Wrath
+- Natures Defender
+- Natureskin
+- Neb
+- Neb's Warbone
+- Neb's head
+- Nebulous Emerald
+- Nebulous Ruby
+- Necklace of Defiance
+- Necklace of Nightstalking
+- Necklace of Refuge
+- Necklace of Superiority
+- Necromancer
+- Necromancer Blood
+- Necromancer Epic Quest
+- Necromancer Meat
+- Necromancer Skullcap
+- Necromancer Skullcap Quests
+- Nectar of Isolation
+- Needle of the Void
+- Neh`Ashiir
+- Neh`Ashiir's Diary
+- Neordla's Talisman
+- Nephrite
+- Neriad Shawl
+- Net of the Deep Sea
+- Netted Cap
+- Netted Cape
+- Netted Choker
+- Netted Girth
+- Netted Gloves
+- Netted Kelp Amice
+- Netted Kelp Bracelet
+- Netted Kelp Cap
+- Netted Kelp Choker
+- Netted Kelp Cloak
+- Netted Kelp Gloves
+- Netted Kelp Lined Shoes
+- Netted Kelp Pantaloons
+- Netted Kelp Sash
+- Netted Kelp Sleeves
+- Netted Kelp Tunic
+- Netted Kelp Veil
+- Netted Mantle
+- Netted Mask
+- Netted Pants
+- Netted Shirt
+- Netted Sleeves
+- Netted Wristband
+- Nevederia's Claw
+- Nevederia's Horn
+- Nevederia's Left Eye
+- Nevederia's Right Eye
+- Never Stop Chopping
+- New Sebilisian Bindings
 - News
+- Nexona
+- Nezekezena
+- Nicholas
+- Nightfall
+- Nightfall Giant's Head
+- Nightfear
+- Nightgrowth Blade
+- Nightmare Hide
+- Nilitim's Grimoire Pg. 115
+- Nilitim's Grimoire Pg. 116
+- Nilitim's Grimoire Pg. 300
+- Nilitim's Grimoire Pg. 301
+- Nilitim's Grimoire Pg. 35
+- Nilitim's Grimoire Pg. 351
+- Nilitim's Grimoire Pg. 352
+- Nilitim's Grimoire Pg. 36
+- Nilitim's Grimoire Pg. 378
+- Nilitim's Grimoire Pg. 379
+- Nilitim's Grimoire Pg. 400
+- Nilitim's Grimoire Pg. 401
+- Nilitim's Grimoire Pg. 415
+- Nilitim's Grimoire Pg. 416
+- Nilitim's Grimoire Pg. 449
+- Nilitim's Grimoire Pg. 450
 - Niltoth the Unholy
-- Niola Impholder
-- Oak Bowstave
+- Nintal
+- Nisch Mas Ilkvel
+- Niv's Harmonic
+- Noble Dojorn
+- Noble's Robes
+- Noble's Seal
+- Noble's Walking Staff
+- Nobleman's Bag
+- Noclin's Femur
+- Noctivagant Blade
+- Noctivagant Boots
+- Noctivagant Bracer
+- Noctivagant Breastplate
+- Noctivagant Crown
+- Noctivagant Gauntlets
+- Noctivagant Greaves
+- Noctivagant Vambraces
+- Nodding Blue Lily
+- Nohope Moss
+- Noise Maker
+- Nok Shaman Powder
+- Noodles
+- Normon's axe
+- Northman Long Dagger
+- Northman Mace
+- Nosja
+- Nostrolo Tambourine
+- Note
+- Note for Kanthuk
+- Note from Arantir
+- Note from Corbin
+- Note from Eichvul
+- Note from Kromrif
+- Note from Prince Selrach
+- Note of Credit
+- Note to Arantir
+- Note to Forpar Fizfla
+- Note to Harkin
+- Note to Janam
+- Note to Kanthuk
+- Note to Librarian Zimor
+- Note to Marl
+- Note to Neclo
+- Note to Niclaus
+- Note to Oxyn
+- Note to Ruathey
+- Note to Taldrik
+- Note to Tunare's Court
+- Note to Wenglawks
+- Notes from the Greenmist Tome
+- Noxious spider
+- Nullify Magic
+- Numbing Cold
+- Nyrod's Guide to Thurgadin Gate Pots
+- Oakleaf Girdle
+- Oakleaf Scimitar
+- Oakmoss
+- Oakwynd
+- Observer Aq'touz
+- Observer Aq`touz
+- Obsidian Amulet
+- Obsidian Coldain Insignia Ring
+- Obsidian Drake Wing
+- Obsidian Flamberge
+- Obsidian Ring
+- Obsidian Ring of Quintessence
+- Obsidian Shard
+- Obsidian Shard (Sky)
+- Obtenebrate Claymore
+- Obtenebrate Short Sword
+- Obulus Death Shroud
+- Obulus Mantle
+- Occultist Skullcap
+- Ochre Tessera
+- Oculys Ogrefiend
+- Odd Bronze Necklace
+- Odd Kobold Paw
+- Of Pike and Mancatcher
+- Officer Grush
+- Official Seal of the Khati Sha
+- Oggok Cleaver
+- Oglard
+- Ogre Arm
+- Ogre Head
+- Ogre War Mace
+- Ogre War Maul
+- Ogreskin Chamois
+- Oil of Fennin Ro
+- Oiled Greaves
+- Oily Goo Secretion
+- Oily goo secretions
+- Old Black Tunic*
+- Old Blue Tunic*
+- Old Gray Tunic*
+- Old Green Tunic*
 - Old Paineel
-- Orc Picks
-- Ordination of Might
-- Palatos Kynarn
+- Old Patched Robe*
+- Old Sebilis
+- Old Silver Coin
+- Old Stained Robe*
+- Old Torn Robe*
+- Old Training Tunic*
+- Old Used Robe*
+- Old Violet Robe*
+- Old Worn Gray Tunic*
+- Old Worn Talisman
+- Omakin's Alacrity
+- Onava's Talisman
+- One Hand Pick
+- Onyx
+- Onyx Chain Leggings
+- Onyx Chain Sleeves
+- Onyx Drake Gut
+- Onyx Drakescale Cloak
+- Onyx Earring
+- Onyx Gauntlets
+- Onyx Ring
+- Onyx Wristbands
+- Onyxbrand
+- Opal
+- Opal Bracelet
+- Opalescent Hide
+- Opaque Gem
+- Opoline Helm
+- Oracle Bloodstorm
+- Oracle Vauris
+- Orange Headband
+- Orange Sash of Order
+- Orb of Clear Water
+- Orb of Draconic Energy
+- Orb of Frozen Water
+- Orb of Mastery
+- Orb of Tishan
+- Orb of the Crimson Bull
+- Orb of the Deep Sea
+- Orb of the Infinite Void
+- Orc Centurion (Crushbone)
+- Orc Fang Earring
+- Orc Fang Necklace
+- Orc Impaler
+- Orc Pawn Pick
+- Orc Scalp
+- Orc Slaver
+- Orc Taskmaster
+- Orc Warlord
+- Orc runner
+- Orchid Bloom Katana
+- Orcish Arsonist's Torch
+- Order of Three
+- Order of Thunder
+- Order of Thunder (Drosco)
+- Orders for Bryn
+- Orders of engagement
+- Ordinance
+- Ornate Chain Boots
+- Ornate Chain Bracelet
+- Ornate Chain Cloak
+- Ornate Chain Coif
+- Ornate Chain Gloves
+- Ornate Chain Gorget
+- Ornate Chain Leggings
+- Ornate Chain Mail
+- Ornate Chain Mantle
+- Ornate Chain Skirt
+- Ornate Chain Sleeves
+- Ornate Chain Veil
+- Ornate Dagger
+- Ornate Reagent Box
+- Ornate Rune Blade
+- Ornate Rune Falchion
+- Ornate Rune Shield
+- Ornate Sea Shell
+- Ornate Tin Box
+- Ornate Velium Pendant
+- Ornately Runed Shell Necklace
+- Othmir Algae Ale
+- Othmir Fur
+- Othmir Fur Cap
+- Othmir Fur Cloak
+- Othmir Fur Moccasins
+- Othmir Hide Belt
+- Othmir Hide Boots
+- Othmir Hide Cloak
+- Othmir Hide Gloves
+- Othmir Hide Gorget
+- Othmir Hide Leggings
+- Othmir Hide Mask
+- Othmir Hide Shoulderpads
+- Othmir Hide Skullcap
+- Othmir Hide Sleeves
+- Othmir Hide Tunic
+- Othmir Hide Wristbands
+- Othmir Prexus Totem
+- Othmir Short Beer
+- Othmir Tooth Necklace
+- Otterhide Bracers
+- Otterhide Gloves
+- Otterhide Leggings
+- Otterhide Sleeves
+- Outrider's Taming Whip
+- Overking Bathezid
+- Overseer Dal'guur
+- Overseer Dal`guur
+- Overseer's Signet
+- Overseer`s Signet
+- Pack Chloroplast
+- Pack for Shark
+- Pack of Materials
+- Pack of Meat
+- Packet of Kiola Sap
+- Packleader Tomar
+- Paebala Fetish
+- Paebala Warbone
+- Page 30 of a Book
+- Page 34 of a Book
+- Painbringer
+- Paineel Plate Gauntlets
+- Paineel Plate Girdle
+- Paineel Platemail Helm
+- Pair of Bent Spectacles
+- Paladin
+- Paladin Epic Quest
+- Palladium Axe
+- Palladius` Axe of Slaughter
+- Pantaloons of Conjuration
+- Pantaloons of the Bonecaster
+- Panther Meat
+- Pantrilla's Talisman
+- Pants of the Invoker
+- Parrying Dagger
+- Parrying Pick
+- Parrying Pick 628
+- Parrying Pick Quest
+- Part of Potion of Marr
+- Part of Tasarin's Grimoire Pg. 23 (Left)
+- Part of Tasarin's Grimoire Pg. 23 (Right)
+- Part of Tasarin's Grimoire Pg. 24 (Left)
+- Part of Tasarin's Grimoire Pg. 24 (Right)
+- Part of Tasarin's Grimoire Pg. 26 (Left)
+- Part of Tasarin's Grimoire Pg. 26 (Right)
+- Part of Tasarin's Grimoire Pg. 30 (Left)
+- Part of Tasarin's Grimoire Pg. 30 (Right)
+- Part of Tasarin's Grimoire Pg. 312 (Left)
+- Part of Tasarin's Grimoire Pg. 312 (Right)
+- Part of Tasarin's Grimoire Pg. 375 (Left)
+- Part of Tasarin's Grimoire Pg. 375 (Right)
+- Part of Tasarin's Grimoire Pg. 390 (Left)
+- Part of Tasarin's Grimoire Pg. 390 (Right)
+- Part of a Large Key
+- Partisan Pack
+- Partisan's Pike
 - Patch Notes
-- Peace Keepers
+- Patch of Gnoll Fur
+- Patch of Shadow
+- Patched Fur Tunic*
+- Patched Gnoll Fur Bundle
+- Patchwork Boots
+- Patchwork Cloak
+- Patchwork Pants
+- Patchwork Sleeves
+- Patchwork Tunic
+- Patriarch Armor Quest
+- Patriarch's Bracer
+- Patriarch's Cap
+- Patriarch's Claw
+- Patriarch's Leather
+- Patriarch's Leggings
+- Pauldrons of Blight
+- Pauldrons of Ferocity
+- Pauldrons of Piety
+- Pauldrons of the Blue Sky
+- Pauldrons of the Deep Flame
+- Paw of Opolla
+- Pawbuster Bandana
+- Pawbuster Sabatons
+- Pawbusting Gloves
+- Pawn's Khukri
+- Peacebringer
+- Peacekeeper Staff
+- Pearl
+- Pearl Earring
+- Pearl Kedge Totem
+- Pearl Necklace
+- Pearl Ring
+- Pearl Shard
+- Pearl of Odus
+- Pearlescent Fragment
+- Pearlescent Globe
+- Pearly Sarnak Bangle
+- Pearly Sarnak Bauble
+- Pebble Filled Box
+- Peculiar Tiger Pelt
+- Peerless Dragonhide Belt
+- Peerless Dragonhide Breastplate
+- Peerless Dragonhide Gauntlets
+- Peerless Dragonhorn Boots
+- Peerless Dragonleg Breeches
+- Peerless Dragonskin Mask
+- Peerless Dragonskull Helm
+- Peerless Dragonspine Vambraces
+- Peerless Dragonwing Cloak
+- Peerless Dragonwing Mantle
 - Peerless Sapphire
+- Peffin's head
 - Pegasus Feather Cloak
-- Pendril's Animation Summon
-- Peron ThreadSpinner
+- Pegasus Statuette
+- Penance Bag
+- Pendant of Salvation
+- Pendle Dashinger
+- Penicillin Spores
+- Perfect Self
+- Peridot
+- Permafrost Crystals
+- Permafrost Resonance Crystal
+- Permafrost Snowball
+- Permanent Duration Spells
+- Personal Diary Page
+- Pestilence Scythe
+- Pestilence Scythe (droppable)
 - Pet Guide
-- Phoboplasm
-- Picnic Basket
-- Pishtian F`Lok
+- Petrified Charred Branch
+- Petrified Heartwood Flamberge
+- Petrified Werewolf Skull
+- Petrified Wood
+- Phaeril Nightshire's Head
+- Phara Dar
+- Phase Spider Blood
+- Phase Spider Carapace
+- Phenocryst's Focus
+- Phinigel Autropos
+- Phosphoric Globe
+- Phosphorous Powder
+- Phurzikon
+- Pick
+- Pie Tin
+- Piece of Rat Fur
+- Piece of Totem
+- Piece of a medallion
+- Pieces of the Iceclad Map
+- Pile of Rubble
+- Pillar of Fire
+- Pincer Satchel
+- Piranha Bag
+- Piranha Tooth
+- Pirate Grammar Manual
+- Pirate's Earring
+- Pitted Iron Ring
+- Pixie Wing
+- Plague Bearer's Boots
+- Plague Bearer's Circlet
+- Plague Bearer's Gloves
+- Plague Bearer's Robe
+- Plague Bearer's Sleeves
+- Plague Bearer's Trousers
+- Plague Bearer's Wristguard
+- Plague Caller of Sathir
+- Plague Mites
+- Plague Rat Tail
+- Plaguebone Warlord
+- Plaguebone skeleton
+- Plains Roots
+- Plasmatic Priest Robe
+- Platemail Helm
+- Platinum Amber Ring
+- Platinum Bloodstone Earring
+- Platinum Blue Diamond Tiara
+- Platinum Carnelian Wedding Ring
+- Platinum Coldain Insignia Ring
+- Platinum Diamond Wedding Ring
+- Platinum Disc
+- Platinum Dragon Scale
+- Platinum Emerald Ring
+- Platinum Fire Wedding Ring
+- Platinum Hematite Ring
+- Platinum Jacinth Wedding Ring
+- Platinum Jasper Ring
+- Platinum Lapis Lazuli Necklace
+- Platinum Malachite Ring
+- Platinum Onyx Bracelet
+- Platinum Opal Engagement Ring
+- Platinum Pearl Ring
+- Platinum Peridot Ring
+- Platinum Ring
+- Platinum Ruby Veil
+- Platinum Skull Ring
+- Platinum Speckled Powder
+- Platinum Star Ruby Veil
+- Platinum Symbol
+- Platinum Tear
+- Platinum Tiara
+- Platinum Topaz Necklace
+- Platinum Turquoise Bracelet
+- Platinum speckled powder
 - Plea to Freeport
-- Poacher's Head Quest (Surefall Glade)
-- Polished Brass Key
+- Pliable Goo
+- Poacher's Head
+- Poalgin Fe`Dhar
+- Pod of Seawater
+- Pod of Water
+- Poison Etched Wristband
+- Poison Soaked Tunic
+- Poison Symbol
+- Poison Tear
+- Poison Wind Censer
+- Poisoned Mantle
+- Poisoned Soul
+- Poisoned Whip
+- Polar Bear Cloak
+- Polished Bone Bracelet
+- Polished Bone Hoop
+- Polished Granite Tomahawk
+- Polished Mithril Mask
+- Polished Mithril Torque
+- Polished Obsidian Great Axe
+- Polished Shai`din Naginata
+- Polished Steel Dirk
+- Polished Stone Anklet
+- Polished Velium Battlehammer
+- Polished Velium Warsword
+- Polyphenomenal Axe
+- Pondfish Spine
+- Poorly Balanced Mace
+- Portion of Starmetal
+- Potion of Cohesion
+- Potion of Cold
+- Potion of Insight
+- Potion of Lesser Stability
+- Potion of Lesser Vigor
+- Potion of Serious Healing
+- Potion of Sorrow
+- Potion of Stinging Wort
+- Potion of Vigor
+- Potion of the Bone Field
+- Pottery Wheel
+- Pouch of Dust
+- Pouch of Evidence
+- Pouch of Pixie Dust
+- Powder of Nok
+- Powder of Unanimation
+- Powdered Bone
 - Power of Earth
 - Power of Fire
-- Power of Wind
-- Primordial Malice
-- Puntar Sandfisher`s corpse
-- Pyrosilk Amice
-- Pyrosilk Armor
-- Pyrosilk Bracelet
-- Pyrosilk Choker
-- Pyrosilk Cloak
-- Pyrosilk Gloves
-- Pyrosilk Headband
-- Pyrosilk Leggings
-- Pyrosilk Lined Shoes
+- Power of Water
+- Power of the Elements
+- Power of the Orb
+- Powered Gloves
+- Pox of Bertoxxulous
+- Practice Rune (Azia)
+- Prayer Beads
+- Prayer Cloth of Tunare
+- Prayer to Brell
+- PrayerBeads
+- Preservationists Box
+- Preserved Chokidai Vocal Cords
+- Preserved Eye (Left)
+- Preserved Eye (Right)
+- Preserved Kromrif Heads
+- Preserved Split Paw Eye
+- Prestidigitator's Boots
+- Prestidigitator's Gloves
+- Prestidigitator's Headband
+- Prestidigitator's Robe
+- Prestidigitator's Sleeves
+- Prestidigitator's Trousers
+- Prestidigitator's Wristband
+- Priceless Velium Battle Axe
+- Priceless Velium Battlehammer
+- Priceless Velium Brawl Stick
+- Priceless Velium Claidhmore
+- Priceless Velium Fist Wraps
+- Priceless Velium Knight's Sword
+- Priceless Velium Knuckledusters
+- Priceless Velium Reinforced Bow
+- Priceless Velium Spear
+- Priceless Velium War Lance
+- Priceless Velium Warsword
+- Pride of the Legion
+- Priest's Diary Page
+- Primal Velium Battle Axe
+- Primal Velium Battlehammer
+- Primal Velium Brawl Stick
+- Primal Velium Claidhmore
+- Primal Velium Fist Wraps
+- Primal Velium Knight's Sword
+- Primal Velium Reinforced Bow
+- Primal Velium Spear
+- Primal Velium War Lance
+- Primal Velium Warsword
+- Prime Healer Potion
+- Prime Patriarch Vuzx
+- Prince Selrach Di`zok
+- Prismatic Dragon Scale
+- Prismatic Shield
+- Prismatic Sphere
+- Pristine Emerald
+- Pristine Giant Scarab Carapace
+- Pristine Lizard Talon
+- Pristine Spider Silk
+- Project Lightning
+- Proof of Speed
+- Prophecy Scroll
+- Protection of Alendar
+- Protection of Vie
+- Protection of the Dain
+- Protector of Sky
+- Prowling Leopard Leggings
+- Puab's Token
+- Pulsating Gem
+- Pulsating Hyacinth Telesm
+- Pulsating Ruby
+- Pulsating Sapphire
+- Pulsing Goo
+- Pulsing Green Stone
+- Punchline
+- Pure Crystal
+- Pure Essence
+- Pure Lakewater
+- Purification Tablet
+- Purified Crystal Claymore
+- Purified Crystal Dagger
+- Purified Crystal Long Sword
+- Purified Crystal Short Sword
+- Purified Crystal Star
+- Purified Dagger
+- Purified Rapier
+- Purified Scimitar
+- Purified Spirit Belt
+- Purified Spirit Boots
+- Purified Spirit Bracer
+- Purified Spirit Gloves
+- Purified Spirit Helm
+- Purified Spirit Leggings
+- Purified Spirit Sleeves
+- Purified Spirit Tunic
+- Purified Staff
+- Purified Star
+- Purified Warhammer
+- Purifying Chorus
+- Purity Belt
+- Purple Gift Box
+- Purple Headband
+- Purple Sash of Order
+- Purple Sr Apprentice Robe*
+- Putrid Bear Hide
+- Putrid Rib Bone
+- Putrid substance
+- Pyrocruor
 - Pyrosilk Robe
-- Pyrosilk Sash
-- Pyrosilk Sleeves
-- Pyrosilk Veil
-- Pyroweave Band
-- Quillmane
-- Rain of Karana
-- Reckless efreeti
+- Qeynos Badge of Honor
+- Qeynos Kite Shield
+- Quartermaster Grik
+- Quartz Crystal
+- Qued's Tongue
+- Queen Velazul Di'zok
+- Queen's Carapace
+- Quiver of Kithicor - open
+- Quoza's Talisman
+- Rabbit Meat
+- Rabbit Stew
+- Rabid Chokidai Fang
+- Rabid Kodiak Skin
+- Rabid snow cougar
+- Radiant Gloves
+- Radiant Meteorite
+- Rage War Maul
+- Rage of Zomm
+- Ragebringer
+- Ragged Book
+- Raids
+- Raiment of the Chosen
+- Rain Caller Quest
+- Rain Water
+- Rak Sapara's Talisman
+- Ralgyn
+- Ran Walker
+- Ranamer's Tax Payment
+- Ranger
+- Ranger Epic Quest
+- Rapier of Oriin
+- Rapture
+- Rare Robe Pattern
+- Rat Ears
+- Rat Foot
+- Rat Fur Cap
+- Rat Head
+- Rat Meat
+- Rat Pelt Cape
+- Rat Shaped Ring
+- Rat Tooth
+- Rat Whiskers
+- Rat's Foot Necklace
+- Rathe Mountains Spiders
+- Rathe Muskie
+- Ration
+- Ratskin Gloves
+- Ravener
+- Ravener Tail Whip
+- Ravenous War Bone Skeleton
+- Ravenscale Armguards
+- Ravenscale Belt
+- Ravenscale Boots
+- Ravenscale Chestguard
+- Ravenscale Cloak
+- Ravenscale Coif
+- Ravenscale Gloves
+- Ravenscale Leggings
+- Ravenscale Mask
+- Ravenscale Neckguard
+- Ravenscale Shoulderpads
+- Raw Darkwater Piranha
+- Raw Short Sword 1
+- Raw Short Sword 2
+- Raw Short Sword 3
+- Raw Silk Cloak
+- Raw Silk Collar
+- Raw Silk Gloves
+- Raw Silk Headband
+- Raw Silk Leggings
+- Raw Silk Mantle
+- Raw Silk Mask
+- Raw Silk Robe
+- Raw Silk Sandals
+- Raw Silk Sash
+- Raw Silk Sleeves
+- Raw Silk Wristbands
+- Raw-hide Belt
+- Raw-hide Boots
+- Raw-hide Cloak
+- Raw-hide Gloves
+- Raw-hide Gorget
+- Raw-hide Leggings
+- Raw-hide Mask
+- Raw-hide Shoulderpads
+- Raw-hide Skullcap
+- Raw-hide Sleeves
+- Raw-hide Tunic
+- Raw-hide Wristbands
+- Razing Sword of Skarlon
+- Razor Fang of Xygoz
+- Razor Sharp Short Sword
+- Razor Tooth
+- Reanimation Haste III
+- Reaper's Ring
+- Reaver
+- Rebreather
+- Recant Magic
+- Receipt
+- Receipt for Provisions Crate
+- Reckoning
 - Recommended Levels and ZEM List
-- Recovered Loot
+- Recurved Velium Bow
+- Red Cockatrice Feather
+- Red Cod Card
+- Red Drum
+- Red Face Paint
+- Red Flower of Functionality
+- Red Gift Box
+- Red Headband
+- Red Headband (Kunark)
+- Red Knight
+- Red Resistance Stone
+- Red Sash of Order
+- Red Scabbard
+- Red Wine
+- Red Wood Wand
+- Red Wurm Gut
 - Reddish Crystal
-- Refugee Splitpaw
-- Remnant of the Betrayer
-- Renaldo the highway bandit
-- Renaldo's Severed Head
-- Resist Gear
-- Restless Bones Summon
-- Ring of the Eldest
+- Reed Belt
+- Reed Ring
+- Reeking Skunk
+- Reet Froglok Crown
+- Refined Ancient Sword
+- Refined Mithril Blade
+- Refugee Shroud
+- Regal Band of Bathezid
+- Regal Band of Bathezid Quest
+- Regent Symbol of Innoruuk
+- Regent Symbol of Quellious
+- Registration Letter
+- Reincarnation System
+- Reinforced Bamboo Bokken
+- Reinforced Bamboo Tanto Bo
+- Reinforced Bamboo Wakizashi Bo
+- Reinforced Belt
+- Reinforced Boots
+- Reinforced Cloak
+- Reinforced Dragonhide Belt
+- Reinforced Dragonhide Breastplate
+- Reinforced Dragonhide Gauntlets
+- Reinforced Dragonhorn Boots
+- Reinforced Dragonhorn Bracers
+- Reinforced Dragonleg Breeches
+- Reinforced Dragonskin Mask
+- Reinforced Dragonskull Helm
+- Reinforced Dragonspine Vambraces
+- Reinforced Dragonwing Cloak
+- Reinforced Dragonwing Mantle
+- Reinforced Gloves
+- Reinforced Gorget
+- Reinforced Leggings
+- Reinforced Mask
+- Reinforced Rhino Boots
+- Reinforced Rhino Gloves
+- Reinforced Shoulderpads
+- Reinforced Skullcap
+- Reinforced Sleeves
+- Reinforced Tunic
+- Reinforced Wristbands
+- Rejesiam Ore
+- Rekeklo's War Sword
+- Remaining Bone dust
+- Remedy
+- Renard's Belt of Quickness
+- Renewing Echo
+- Renux Herkanor
+- Renux's Translations
+- Rephas
+- Replica of the Wyrm Queen
+- Report of Failure
+- Report to Skargus
+- Research Briefing
+- Research Notes - Part 2
+- Research Notes - Part 4
+- Research Notes - Part 5
+- Researcher's Badge
+- Reserve Militia Tunic
+- Resist Poison
+- Resonant Boots
+- Resonant Bracer
+- Resonant Breastplate
+- Resonant Gauntlets
+- Resonant Greaves
+- Resonant Helm
+- Resonant Vambraces
+- Resplendent Crown
+- Resplendent Gloves
+- Resplendent Robe
+- Resplendent Sleeves
+- Resplendent Slippers
+- Resplendent Trousers
+- Resplendent Wristguard
+- Retainer Ozval
+- Revenant Skullcap
+- Reviviscence
+- Revultant Whip
+- Rharzar
+- Rheumguls
+- Rhino Hide Arm Guards
+- Rhino Hide Boots
+- Rhino Hide Cape
+- Rhino Hide Chest Guard
+- Rhino Hide Gloves
+- Rhino Hide Leggings
+- Rhino Hide Shoulderpads
+- Rhino Hide Skullcap
+- Rhino Hide Waistband
+- Rhino Hide Wrist Guard
+- Rhino Hoof
+- Ribcage Chest Armor
+- Rickety Fishing Pole
+- Rijoely's Bracelet
+- Rijoely's Dancing Rapier
+- Rijoely's Earring
+- Rile's Shattered Blade
+- Riley's Confession
+- Rineval Talyas' Robe
+- Ring of Cobalt Scar
+- Ring of Dain Frostreaver IV
+- Ring of Destruction
+- Ring of Di`Zok
+- Ring of Di`zok
+- Ring of Dominance
+- Ring of Evoluoy
+- Ring of Frost
+- Ring of Goblin Lords
+- Ring of Great Divide
+- Ring of Lightning
+- Ring of Pine
+- Ring of Relkententinar
+- Ring of Shadows
+- Ring of Slime
+- Ring of Stealthy Travel
+- Ring of Superiority
+- Ring of Unholy Conquest
+- Ring of Wakening Lands
+- Ring of Winter
+- Ring of Xorbb
+- Ring of the Ancients
+- Ring of the Chameleon
+- Ring of the Coldain Council
+- Ring of the Combines
+- Ring of the Construct
+- Ring of the Dead
+- Ring of the Frost Spiders
+- Ring of the Frozen Flame
+- Ring of the Rockchanters
+- Ring of the Sky
+- Ring of the Stonechanters
+- Ringed Mace of the Ykesha
+- Ringmail Boots
+- Ringmail Bracelet
+- Ringmail Cape
+- Ringmail Coat
+- Ringmail Coif
+- Ringmail Gloves
+- Ringmail Mantle
+- Ringmail Neckguard
+- Ringmail Pants
+- Ringmail Skirt
+- Ringmail Sleeves
+- Ripped Qeynos Bards Guild Flyer
+- Ripped Tapestry
+- Riptide Spear
+- Rites of Exoneration
+- Rivervale Trout
+- Rizlona's Fire
 - Ro's Breath
-- Robe of the Elements Quest
-- Rogue
+- Ro's Fiery Sundering
+- Ro's Smoldering Disjunction
+- Roasted Walrus with Plum Sauce
+- Robe of Adversity
+- Robe of Asphyxiation
+- Robe of Benevolence
+- Robe of Burning Rage
+- Robe of Conjuration
+- Robe of Dalnir
+- Robe of Decay
+- Robe of Discord
+- Robe of Distraction
+- Robe of Enshroudment
+- Robe of Icicles
+- Robe of Icy Undeath
+- Robe of Inspiration
+- Robe of Living Fungus
+- Robe of Melding Auras
+- Robe of Smothering
+- Robe of the Azure Sky
+- Robe of the Bonecaster
+- Robe of the Elements
+- Robe of the Evoker
+- Robe of the Foci
+- Robe of the Great Panda
+- Robe of the Grove
+- Robe of the Invoker
+- Robe of the Ishva
+- Robe of the Kedge
+- Robe of the Keeper
+- Robe of the Lost Circle
+- Robe of the Oracle
+- Robe of the Whistling Fists
+- Rocksmasher
+- Rod
+- Rod Segment 'I'
+- Rod Segment 'II'
+- Rod of Annihilation
+- Rod of Battle
+- Rod of Bone
+- Rod of Drones
+- Rod of Faith
+- Rod of Health
+- Rod of Identification
+- Rod of Insidious Glamour
+- Rod of Lamentation
+- Rod of Malisement
+- Rod of Mourning
+- Rod of Mystical Transvergence
+- Rod of Oblations
+- Rod of Unbound Thought
+- Rod of Warding Winds
+- Rodrick's Head
+- Rognarog the Infuriated
+- Rogue Epic Quest
+- Rogue Marauder's Head
+- Rohand's Tax Payment
+- Rokyls Channelling Crystal
+- Rolled up Note
+- Rolling Stone Moss
+- Romiak Jusathorn
+- Rondo Dunfire
+- Rondo's Tongue
+- Roots
+- Ropy Tendril
+- Rose Platinum Engagement Ring
+- Rose Velium Engagement Ring
+- Rotbone Sleeves
+- Rotted Griffon-Hide Wrist Guard
+- Rotted Illegible Scroll
+- Rotting Boots
+- Rotting Crown
+- Rotting Dragon Scale
+- Rotting Faydark Mask
+- Rotting Femur
+- Rotting Gloves
+- Rotting Robe
+- Rotting Sleeves
+- Rotting Trousers
+- Rotting Wristguard
+- Rotwood Club
+- Rough Darkwood 1-Cam Bow (Hemp)
+- Rough Darkwood 1-Cam Bow (Linen)
+- Rough Darkwood 1-Cam Bow (Silk)
+- Rough Elm Recurve Bow
+- Rough Oak Recurve Bow (Hemp)
+- Rough Oak Recurve Bow (Linen)
+- Rough Oak Recurve Bow (Silk)
+- Rough Silver Chain
+- Roule
+- Round Shield
+- Rowyl's Boots of Nature
+- Rowyl's Bracer of Nature
+- Rowyl's Chestguard of Nature
+- Rowyl's Circlet of Nature
+- Rowyl's Gauntlets of Nature
+- Rowyl's Greaves of Nature
+- Rowyl's Metal Armguards
+- Rowyl's Vambraces of Nature
+- Royal Amulet of Thex
+- Royal Archer
+- Royal Kromrif blood
+- Royal Sarnak Herbalist
+- Royal Velium Frosted Boots
+- Royal Velium Frosted Bracer
+- Royal Velium Frosted Gauntlets
+- Royal Velium Frosted Greaves
+- Royal Velium Frosted Helmet
+- Royal Velium Frosted Plate
+- Royal Velium Frosted Vambraces
+- Rubicite Boots
+- Rubicite Bracers
 - Rubicite Breastplate
-- Ruby Crown
-- Rusty Dagger
-- Rylin Coil
-- Sagar's Animation Summon
-- Scar
-- Scribe Biddlegorb
-- Scribe Flogglebig
-- Scribe Noglleg
-- Scribe Ooglebeg
-- Scribe Vordangl
-- Scruffy
+- Rubicite Cloak
+- Rubicite Collar
+- Rubicite Gauntlets
+- Rubicite Greaves
+- Rubicite Helm
+- Rubicite Mask
+- Rubicite Pauldron
+- Rubicite Vambraces
+- Rubicite Waistband
+- Ruby
+- Ruby Electrum Ring
+- Ruby Symbol
+- Ruby Tear
+- Rugous Globe
+- Ruined Backpack
+- Ruined Battleworn Morning Star
+- Ruined Bear Pelt
+- Ruined Blackburrow Gnoll Pelt
+- Ruined Cat Pelt
+- Ruined Gnoll Chain Boots
+- Ruined Gnoll Chain Bracelet
+- Ruined Gnoll Chain Coat
+- Ruined Gnoll Chain Coif
+- Ruined Gnoll Chain Gloves
+- Ruined Gnoll Chain Pants
+- Ruined Gnoll Chain Sleeves
+- Ruined Gnoll Leather Boots
+- Ruined Gnoll Leather Gloves
+- Ruined Gnoll Leather Leggings
+- Ruined Gnoll Leather Skullcap
+- Ruined Gnoll Leather Sleeves
+- Ruined Gnoll Leather Tunic
+- Ruined Gnoll Leather Wristbands
+- Ruined Lion Skin
+- Ruined Miner's Tunic*
+- Ruined Robe
+- Ruined Scaled Cape
+- Ruined Scaled Coat
+- Ruined Scaled Coif
+- Ruined Scaled Mantle
+- Ruined Scaled Neckguard
+- Ruined Scaled Skirt
+- Ruined Steel Bastard Sword
+- Ruined Sword Hilt
+- Ruined Teir`Dal Great Staff
+- Ruined Teir`Dal Long Sword
+- Ruined Teir`Dal Rapier
+- Ruined Training Tunic*
+- Ruined Walrus Hide
+- Ruined Wolf Pelt
+- RukGus' Sticker
+- Rum Box Key
+- Runaway Clockwork
+- Rune Casing
+- Rune Casing Pattern
+- Rune Crafter's Boots
+- Rune Crafter's Bracer
+- Rune Crafter's Breastplate
+- Rune Crafter's Gauntlets
+- Rune Crafter's Greaves
+- Rune Crafter's Helm
+- Rune Crafter's Vambraces
+- Rune Etched Icewurm Fang
+- Rune Etched Wedding Band
+- Rune Shafted Harpoon
+- Rune casing
+- Rune of Al'Kabor
+- Rune of Ap`Sagor
+- Rune of Arrest
+- Rune of Attraction
+- Rune of Banding
+- Rune of Bleve
+- Rune of Clay
+- Rune of Concentration
+- Rune of Conception
+- Rune of Concussion
+- Rune of Consumption
+- Rune of Contortion
+- Rune of Coruscation
+- Rune of Crippling
+- Rune of Disassociation
+- Rune of Dismemberment
+- Rune of Embrace
+- Rune of Eradication
+- Rune of Expulsion
+- Rune of Falhalem
+- Rune of Flash
+- Rune of Fortune
+- Rune of Frost
+- Rune of Fulguration
+- Rune of Gale
+- Rune of Howling
+- Rune of Impetus
+- Rune of Infraction
+- Rune of Karana
+- Rune of Nagafen
+- Rune of Neglect
+- Rune of Oppression
+- Rune of Paralysis
+- Rune of Periphery
+- Rune of Petrification
+- Rune of Presence
+- Rune of Proximity
+- Rune of Rallos Zek
+- Rune of Rathe
+- Rune of Regeneration
+- Rune of Revenge
+- Rune of Scale
+- Rune of Solusek Ro
+- Rune of Sorcery
+- Rune of Substance
+- Rune of The Astral
+- Rune of The Combine
+- Rune of The Inverse
+- Rune of Trauma
+- Rune of Tyranny
+- Rune of Velious
+- Rune of Xegony
+- Rune of the Astral
+- Rune of the Catalyst
+- Rune of the Combine
+- Rune of the Cyclone
+- Rune of the Helix
+- Rune of the One Eye
+- Rune of the One Eye (middle)
+- Rune of the One Eye (top)
+- Runebranded Girdle
+- Runebranded Stone Buckler
+- Runecrested Bowl
+- Runed Blade
+- Runed Bolster Belt
+- Runed Bone Fork
+- Runed Branding Iron
+- Runed Brass Disk
+- Runed Circlet
+- Runed Coldain Prayer Shawl
+- Runed Elder Staff
+- Runed Falchion
+- Runed Fang Necklace
+- Runed Fighters Staff
+- Runed Frost Blade
+- Runed Lava Pendant
+- Runed Mithril Bracer
+- Runed Morning Star
+- Runed Othmir Spear
+- Runed Prayer Shawl Pattern
+- Runed Prayer Shawl pattern
+- Runed Protector's Boots
+- Runed Protector's Bracer
+- Runed Protector's Breastplate
+- Runed Protector's Gauntlets
+- Runed Protector's Greaves
+- Runed Protector's Helm
+- Runed Protector's Vambraces
+- Runed Scout's Boots
+- Runed Scout's Bracer
+- Runed Scout's Breastplate
+- Runed Scout's Gauntlets
+- Runed Scout's Greaves
+- Runed Scout's Helm
+- Runed Scout's Vambraces
+- Runed Sea Shell (Cloud)
+- Runed Shell Necklace
+- Runed Symbol
+- Runed Tear
+- Runed Velium Battlehammer
+- Runed Velium Claidhmore
+- Runed Walrus Fang Ring
+- Runed Walrus Hide Cloak
+- Runed Wind Amulet
+- Runed Writ
+- Runescale Cloak
+- Runestone Maul
+- Runewood Great Staff
+- Runic Carver
+- Runic Golem Core
+- Runner Pouch
+- Runners Ring
+- RunnyEye Warbeads
+- Russet Oxide
+- Rusted Pauldrons
+- Rusted Throneblade
+- Rusty Bastard Sword
+- Rusty Fer'Esh
+- Rusty Fer`Esh
+- Rusty Flail
+- Rusty Halberd
+- Rusty Knuckles
+- Rusty Mace
+- Rusty Mining Pick
+- Rusty Morning Star
+- Rusty Scythe
+- Rusty Shan`Tok
+- Rusty Short Sword
+- Rusty Two Handed Battle Axe
+- Rusty Two Handed Hammer
+- Rusty Ulak
+- Ry`Gorr Battle Mail
+- Ry`Gorr Chain Coif
+- Ry`Gorr Chain Collar
+- Ry`Gorr Chain Gloves
+- Ry`Gorr Chain Leggings
+- Ry`Gorr Iron Armguards
+- Ry`Gorr Mining Pick
+- Ry`Gorr Oracle Shield
+- Rykas
+- SWC
+- Sabertooth Amulet
+- Sabertooth Cub Canine
+- Sabertooth Dagger
+- Sabertooth Kitten Canine
+- Sabertooth Tiger Mane
+- Sack of Cursed Hay
+- Sack of Hay
+- Sack of Piranha
+- Sack of Sharkskins
+- Sack of Writhing Hay
+- Sacred Figurine
+- Sacred Velium Ink
+- Sacred Word
+- Sacrifice
+- Sacrifice (item)
+- Sacrifice (spell)
+- Sacrificial Dagger
+- Sacrificial Robe Clasp
+- Saffron Spiroc Feather
+- Sage's Battle Staff
+- Sage's Boots
+- Sage's Bracelet
+- Sage's Crown
+- Sage's Gloves
+- Sage's Pantaloons
+- Sage's Robe
+- Sage's Sleeves
+- Sainy's Claw
+- Sainy's Singing Dagger
+- Sal`Varae`s Robe of Darkness
+- Saldaren Spear
+- Salil's Writ Pg. 153 (Left)
+- Salil's Writ Pg. 153 (Right)
+- Salil's Writ Pg. 174 (Left)
+- Salil's Writ Pg. 174 (Right)
+- Salil's Writ Pg. 282 (Left)
+- Salil's Writ Pg. 282 (Right)
+- Salil's Writ Pg. 288 (Left)
+- Salil's Writ Pg. 288 (Right)
+- Salil's Writ Pg. 60 (Left)
+- Salil's Writ Pg. 60 (Right)
+- Salil's Writ Pg. 64 (Left)
+- Salil's Writ Pg. 64 (Right)
+- Salil's Writ Pg. 90 (Left)
+- Salil's Writ Pg. 90 (Right)
+- Salindrite Dagger
+- Saliz Fe`Dhar
+- Saltpeter
+- Salty Whitefish
+- Salvaged Golem Plating (Exaltation)
+- Samak Battle Shield
+- Samak Knight's Sword
+- Samak Summoner's Dagger
+- Samitha Lightheart
+- Sanctified bone dust
+- Sanctum Guardian's Earring
+- Sand of Ro
+- Sandals of Harmony
+- Sands of the Mystics
+- Sandwich of Foul Smelling Herbs
+- Sap Encrusted Branch
+- Sap Sheen Staff
+- Sap of Piety
+- Sapphire
+- Sapphire Electrum Earring
+- Sapphire Necklace
+- Sapphire Platinum Necklace
+- Sapphire Velium Necklace
+- Sarcoscypha Fungus
+- Sarialiyn's Lute
+- Sarik the Fang
+- Sarnak Arcane Fetish
+- Sarnak Backstabber
+- Sarnak Battle Shield
+- Sarnak Berserker Head
+- Sarnak Blood
+- Sarnak Bracer of Honor
+- Sarnak Broodling Fang
+- Sarnak Ceremonial Dagger
+- Sarnak Ceremonial Sword
+- Sarnak Channeler Staff
+- Sarnak Collective Auditor
+- Sarnak Devastator
+- Sarnak Dragoon Helm
+- Sarnak Earring of Station
+- Sarnak Eitchatka
+- Sarnak Emblazened Tabard
+- Sarnak Flesh Harvester
+- Sarnak Great Cleaver
+- Sarnak Hatchling Brain
+- Sarnak Head Pack
+- Sarnak Headguard
+- Sarnak Hide Boots
+- Sarnak Hide Girdle
+- Sarnak Knight's Sword
+- Sarnak Liberator
+- Sarnak Lightning Caller
+- Sarnak Parrying Blade
+- Sarnak Pitchatka
+- Sarnak Prayer Beads
+- Sarnak Raider Brain
+- Sarnak Recruitment Letter
+- Sarnak Skullsplitter
+- Sarnak Staff of Glyphs
+- Sarnak Summoner`s Dagger
+- Sarnak Summoners Staff
+- Sarnak Travel Canteen
+- Sarnak War Bow
+- Sarnak War Braid
+- Sarnak Warhammer
+- Sarnak Whelp Head
+- Sarnak bracer of honor
+- Sarnak crypt raider
+- Sarnak summoner's dagger
+- Sarnak-Hide Mask
+- Sarnak-hide Leggings
+- Sash of Infinite Blows
+- Sash of the Dragonborn
+- Sathir's Wand
+- Saucy Bearmeat
+- Saucy Bunnymeat
+- Savagery
+- Sayer's Tax Payment
+- Sbs
+- Scalded Rat Skin
+- Scale Hide Whip
+- Scale Skin
+- Scale Wolf Hide Boots
+- Scale of Hsagra
+- Scalebone skeleton
+- Scaled Hierophant Boots
+- Scaled Hierophant Bracers
+- Scaled Hierophant Breastplate
+- Scaled Hierophant Cloak
+- Scaled Hierophant Gauntlets
+- Scaled Hierophant Greaves
+- Scaled Hierophant Helm
+- Scaled Hierophant Vambraces
+- Scaled Knight's Boots
+- Scaled Knight's Bracer
+- Scaled Knight's Breastplate
+- Scaled Knight's Gauntlets
+- Scaled Knight's Greaves
+- Scaled Knight's Helm
+- Scaled Knight's Vambraces
+- Scaled Mystic Boots
+- Scaled Mystic Breastplate
+- Scaled Mystic Cloak
+- Scaled Mystic Gauntlets
+- Scaled Mystic Greaves
+- Scaled Mystic Helm
+- Scaled Mystic Vambraces
+- Scaled Prowler Belt
+- Scaled Prowler Cloak
+- Scaled Robe of the Elder Serpent
+- Scaled Symbol of the Serpent
+- Scaled Wolf Hide
+- Scaled Wolf Hide Belt
+- Scaled Wolf Hide Cap
+- Scaled Wolf Hide Cloak
+- Scaled Wolf Hide Gloves
+- Scaled Wolf Hide Leggings
+- Scarab Carapace
+- Scarab Ring
+- Scaredy Cap
+- Scars of Sigil
+- Scent of Marr
+- Scent of Terris
+- Scepter of Flame
+- Scepter of Mastery
+- Scepter of Rahotep
+- Scepter of the Forlorn
+- Sceptre of Emperor Vekin
+- Sceptre of Ixiblat Fer
+- Sceptre of the Coldain Ancients
+- Schemer's Guise
+- Scimitar of the Emerald Dawn
+- Scimitar of the Ykesha
+- Scintillation
+- Scorched Pauldrons
+- Scoriae
+- Scorpikis Claw Impaler
+- Scorpikis Venom
+- Scorpion Chitin
+- Scourgetail Bracer
+- Scout Noglak
+- Scout ODyer
+- Scout Rauntiq
+- Scout Report
+- Scout Saoirse
+- Scout Shmoj
+- Scout Skogsra
+- Scout Tools
+- Scout Vyrak
+- Scout Zydox
+- Scrap Metal
+- Screaming Mace
+- Scribbled Note
+- Scribbled Parchment
+- Scribblings
+- Scribe Traxiss
+- Scroll in a Bottle
+- Scroll of Enlightenment
+- Scroll of Flayed Goblin Skin
+- Scroll of Insight
+- Scroll of Knowledge
+- Scroll of Power
+- Scroll of Scaled Tactics
+- Scroll of the Dark
+- Scryer's Trespass
+- Scuffed Silver Key
+- Scuffed Tunic*
+- Scythe
+- Scythe of the Shadowed Soul
+- Sea Dragon Meat
+- Seafarers Buckler Shield
+- Seafarers Dirk
+- Seahorse Scale Cloak
+- Seahorse Scales
+- Seahorse Spine Bracelet
+- Seal of Choatl
+- Seal of Kastane
+- Seal of Thoridain
+- Seal of Vegalys
+- Sealed Box
+- Sealed Ghoul Boss' Log Book
+- Sealed Jar
+- Sealed Letter
+- Sealed List
+- Sealed Note
+- Sealed Parchment
+- Sealed Reagent Box
 - Sealed Sack
-- Sergeant's Leather Belt
+- Seaworthy Planking
+- Seax
+- Sebilis and Veeshan's Peak Key Quest
+- Sebilite Croaking Dirk
+- Sebilite Scale Belt
+- Sebilite Scale Boots
+- Sebilite Scale Cap
+- Sebilite Scale Cape
+- Sebilite Scale Coat
+- Sebilite Scale Gloves
+- Sebilite Scale Leggings
+- Sebilite Scale Mantle
+- Sebilite Scale Neckguard
+- Second Half of Al`Tarlkal's Tome
+- Second Half of Vin`Pekir's Tome
+- Second Hand Tunic*
+- Second part of an Iceclad Map
+- Section of a Draconic Tome
+- Sedder's Tax Payment
+- Seeking Flame of Seukor
+- Seer Lore Book
+- Sejah Ghulam Bracer
+- Selo's Assonant Strain
+- Selo's Song of Travel
+- Selo`s Drums of the March
+- Semhart's Tax Payment
+- Senior Apprentice Robe*
+- Sentient Two-Handed Axe
+- Sentinel Creot's Head
+- Sentry Boots
+- Sentry Breastplate
+- Sentry Choker
+- Sentry Emil
+- Sentry Gauntlets
+- Sentry Girdle
+- Sentry Helmet
+- Sentry Leggings
+- Sentry Maul
+- Sentry Pauldrons
+- Sentry Robe
+- Sentry Shield
+- Serenica Greenfinger
+- Sergeant's Claymore
+- Serpent Insignia Collar
+- Serpent Sight
+- Serpentine Bracer
+- Serpentskin Eyepatch
+- Serrated Dragon Tooth
+- Serrated Symbol
+- Serrated Tear
+- Serrated Wire
+- Servant's Blade
+- Servant's Staff
+- Set of Vials
+- Severed Paw
+- Severely Damaged Dragon Head Hilt
+- Severilous
+- Sewer Catfish
+- Sha's Advantage
+- Sha's Ferocity
+- Sha's Restoration
+- Sha's Vengeance
+- Shackle Key 15
+- Shackle Key 16
+- Shackle Key 17
+- Shackle Key 18
+- Shackle Key 19
+- Shackle Key 20
+- Shackle Key 21
+- Shackle Key 22
+- Shackle Key 23
+- Shackle Key 24
+- Shackle key
+- Shackle of Bronze
+- Shackle of Clay
+- Shackle of Copper
+- Shackle of Dust
+- Shackle of Rock
+- Shackle of Steel
+- Shackle of Stone
+- Shackle of Tynnonium
+- Shadow Boots
+- Shadow Bracer
+- Shadow Chestguard
+- Shadow Crown
+- Shadow Fang Necklace
+- Shadow Gauntlets
+- Shadow Greaves
 - Shadow Knight
-- Shadow Rage Armor
-- Shalee's Animation Summon
-- Shark Meat Quest
-- Sharkjaw Cutlass
-- Sheila's Robe
-- Shiverback-Hide Armor
-- Shovel Of Ponz Quest
-- Signet Ring of Lord Everling
-- Sir Lucan Dlere
-- Sir Mollin
-- Sisna's Animation Summon
+- Shadow Knight Epic Quest
+- Shadow Rage Boots
+- Shadow Rage Leggings
+- Shadow Rager
+- Shadow Vambraces
+- Shadow Wolf Pelt
+- ShadowBound Boots
+- ShadowBound Gloves
+- Shadowbond
+- Shadowbone Bracers
+- Shadowbone Dagger
+- Shadowbone Earring
+- Shadowbone Staff
+- Shadowed Ball
+- Shadowed Battle Axe
+- Shadowed Book
+- Shadowed Halberd
+- Shadowed Long Sword
+- Shadowed Mace
+- Shadowed Morning Star
+- Shadowed Rapier
+- Shadowed Scimitar
+- Shadowed Scythe
+- Shadowed Spear
+- Shadowed Two Handed Hammer
+- Shadowed Two Handed Sword
+- Shai'din Revenant Bauble
+- Shai`din Revenant Bauble
+- Shaman
+- Shaman Epic Quest
+- Shaman Skull Quests
+- Shamanistic Shenanigan Gauntlets
+- Shamanistic Shenannigan Arm Guard
+- Shamanistic Shenannigan Boots
+- Shamanistic Shenannigan Bracer
+- Shamanistic Shenannigan Chestplate
+- Shamanistic Shenannigan Doll
+- Shamanistic Shenannigan Greaves
+- Shamanistic Shenannigan Helm
+- Shaped blade core
+- Shard Wurm Fang
+- Shard of Darkness
+- Shard of Night
+- Shard of Skyiron
+- Shardtooth's Flayed Skin
+- Shardwurm Claw
+- Shardwurm Eye
+- Shardwurm Skin
+- Share Form of the Great Wolf
+- Shared Purity
+- Shark Bones
+- Shark Meat
+- Shark Skin
+- Shark Tooth
+- Sharkskin Shield
+- Sharp Cutting Disk
+- Sharp Metal Shard
+- Sharp Tooth
+- Sharpened Finger
+- Sharpened Velium Spear
+- Shattered Caster Beads
+- Shattered Choppers
+- Shattered Crusader Khukri
+- Shattered Fading Soul Orb
+- Shattered Soul Orb
+- Shattered Warbeads
+- Shawl of Perception
+- Shawl of Protection
+- Shazda Turban
+- Sheer Bone Mask
+- Sheet of Adamantite
+- Sheet of Velium
+- Shellcracker's Seaside Salad
+- Shestar's Scaled Coif
+- Shestar's Unfinished Coif
+- Shield of Battle
+- Shield of Dragonkind
+- Shield of Elders
+- Shield of Falsehood
+- Shield of Fury
+- Shield of Hatred
+- Shield of Kurn
+- Shield of Midnight
+- Shield of Nife
+- Shield of Shadows
+- Shield of Spectral Essence
+- Shield of the Clawed Guardian
+- Shield of the Dawn
+- Shield of the Devout
+- Shield of the Forlorn
+- Shield of the Freezing Winds
+- Shield of the Green Dragon
+- Shield of the Immaculate
+- Shield of the Protector
+- Shield of the Red Dragon
+- Shield of the Seneschal
+- Shield of the Slain Unicorn
+- Shield of the Tsunami
+- Shield of the Water Dragon
+- Shield of the White Dragon
+- Shield of the Wurms
+- Shieldstorm
+- Shifting Shield
+- Shillelagh
+- Shimmering Amber
+- Shimmering Diamond
+- Shimmering Opal
+- Shimmering Partisan
+- Shimmering Pearl*
+- Shimmering Sapphire Ring
+- Shimmering Terror Hide Cloak
+- Shimmering Topaz
+- Shimmering Velium Ruby
+- Shimmering Wristguard
+- Shin Gauntlets
+- Shin Greaves
+- Shining Boots
+- Shining Bracer
+- Shining Breastplate
+- Shining Gauntlets
+- Shining Greaves
+- Shining Helm
+- Shining Metallic Pantaloons
+- Shining Star of Light
+- Shining Stone
+- Shining Vambraces
+- Shining Velium Battlehammer
+- Shintl Lowbrew
+- Shiny Brass Halberd
+- Shiny Brass Idol
+- Shiny Brass Shield
+- Shiny Card
+- Shiny Emerald
+- Shiny Golden Coin
+- Shiny Hunk of Metal
+- Shiny Metallic Gloves
+- Shiny Metallic Sleeves
+- Shiny Pauldrons
+- Shiny Robe of the Underfoot
+- Shiny Silk Gloves
+- Shiny Tin Bowl
+- Shiny tin bowl
+- Ship Manifesto
+- Ship in a Bottle
+- Shipment of Velium Ore
+- Shissar Apothic Staff
+- Shissar Deathspeaker Staff
+- Shissar Elementalist's Staff
+- Shissar Elementalist`s Cane
+- Shissar Fangs
+- Shissar Focus Staff
+- Shissar Guardian Staff
+- Shissar Nullifier Staff
+- Shissar Protection Staff
+- Shissar Seance Staff
+- Shock Spiral of Al'Kabor
+- Shock of Fiery Blades
+- Shock of Steel
+- Shorn Head of Narandi
+- Short Ale
+- Short Beer
+- Short Sword
+- Short Sword of Morin
+- Short Sword*
+- Shovel
+- Shovel of Ponz
+- Shovel of the Harvest
+- Shrine Key
+- Shroud of Longevity
+- Shroud of Nature
+- Shroud of Undeath
+- Shroud of Veeshan
+- Shroud of the Dar Brood
+- Shroud of the Spirits
+- Shrub Lettuce
+- Shrubbery
+- Shrunken Goblin Skull Earring
+- Shrunken Iksar Skull Necklace
+- Shuriken
+- Shuriken of the Tranquil
+- Siblisian Berserker Cloak
+- Sickly Glowing Orb
+- Sickly Maiden's Hair
+- Sifaye Head
+- Sifaye Parts
+- Sifaye messenger's report
+- Sigil of the Calendar
+- Signed Requisition
+- Signet Ring
+- Signet Ring of the Lost Crusader
+- Siladdarae N`Riese
+- Silent Fang Necklace
+- Silent Watch Shield
+- Silk Coldain Prayer Shawl
+- Silk Cord
+- Silk Evening Tunic
+- Silken Cat-fur Girdle
+- Silken Whip of Ensnaring
+- Silken Wrap
+- Silver Amber Ring
+- Silver Amulet
+- Silver Bloodstone Earring
+- Silver Blue Diamond Ring
+- Silver Bracelet of Rage
+- Silver Bracelet of Speed
+- Silver Carnelian Wedding Ring
+- Silver Cat Eye Necklace
+- Silver Chained Locket
+- Silver Chains
+- Silver Charm of Tranquility
+- Silver Chitin Hand Wraps
+- Silver Coldain Insignia Ring
+- Silver Cylinder
+- Silver Dagger of Destruction
+- Silver Diamond Wedding Ring
+- Silver Disc
+- Silver Disk
+- Silver Dragon Tattoo
+- Silver Earring
+- Silver Emerald Ring
+- Silver Etched Warhammer
+- Silver Fire Wedding Ring
+- Silver Gift Box
+- Silver Girdle of Stability
+- Silver Griffon Feathers
+- Silver Hematite Ring
+- Silver Jacinth Wedding Ring
+- Silver Jasper Ring
+- Silver Lapis Lazuli Necklace
+- Silver Malachite Ring
+- Silver Mask of the Slayer
+- Silver Mesh
+- Silver Moon Arm Wraps
+- Silver Moon Chest Wraps
+- Silver Moon Headband
+- Silver Moon Pants
+- Silver Moon Slippers
+- Silver Moon Wrist Wraps
+- Silver Onyx Bracelet
+- Silver Opal Engagement Ring
+- Silver Plated War Sword
+- Silver Ring
+- Silver Ring (Ring of Opolla)
+- Silver Rose Engagement Ring
+- Silver Ruby Veil
+- Silver Steel Gauntlets
+- Silver Stud
+- Silver Swiftblade
+- Silver Symbol
+- Silver Tear
+- Silver Turquoise Bracelet
+- Silver Whip of Rage
+- Silver Wolf's Eye Necklace
+- Silver Wristguards
+- Silvered Dagger
+- Silvered Fire Emerald Ring
+- Silvered Mace
+- Silvered Pearl Ring
+- Silvered Peridot Ring
+- Silvered Sapphire Necklace
+- Silvered Shuriken
+- Silvered Spiroc Necklace
+- Silvered Star Ruby Veil
+- Silvered Throwing Axe
+- Silvered Throwing Knife
+- Silvered Warhammer
+- Silverleaf Belt
+- Silverleaf Girdle
+- Silvery Belt of Contention
+- Silvery Girdle
+- Silvery Mask
+- Silvery Two Handed Axe
+- Silvery War Axe
+- Singed Scroll
+- Singing Short Sword
+- Singing Steel Boots
+- Singing Steel Breastplate
+- Singing Steel Gauntlets
+- Singing Steel Greaves
+- Singing Steel Helm
+- Singing Steel Vambraces
+- Sionachie's Partisan
+- Sir Arlindo's Head
+- Sir Edwin Motte
+- Sir Gerwin's Head
+- Sir Gregon's Head
+- Sir Lucan D`Lere
+- Sir Telian's Head
+- Siren Hair
+- Siren Hair Earring
+- Siren Hair Locket
+- Siren Parts
+- Siren Pickles
+- Siren Scale Robe
+- Siren Song, Dagger of the Sea
+- Sironans Head
+- Sirran`s Boots of Insanity
+- Siryn Hair Hood
+- Sivar
+- Sivar's Talisman
+- Six Note Blade
+- Skargus
+- Skeletal Captain
+- Skeletal Caretaker
+- Skeletal Feet
+- Skeletal Guardian
+- Skeletal Hand
+- Skeletal Iksar Talons
+- Skeletal Leg
+- Skeletal Minion
+- Skeletal Rod
+- Skeletal baron
+- Skeletal champion
+- Skeletal duke
+- Skeletal harbinger
+- Skeletal warlord
+- Skeleton Fist
+- Skeleton Infantry
+- Skeleton Trooper
 - Skill Alchemy
 - Skill Baking
-- Skill Blacksmithing
-- Skill Pick Lock
-- Skill Tailoring
-- Slayer: Conquest
-- Slayer: Special
-- Slaythe
+- Skin of Milk
+- Skin of the Garou
+- Skinner's Belt
+- Skinning Knife
+- Skinning Rock
+- Skipping Stone
+- Skull Ale
+- Skull of Hermina
+- Skull of Jhen`Tra
+- Skull with I
+- Skull with II
+- Skull-engraved Coin
+- Skull-topped Runestaff
+- Skullcap of Rodcet Nife
+- Skullchip Bracelet
+- Skullcrusher of Kragg
+- Skullhelm of Krenlek
+- Sky Emerald
+- Sky Pearl
+- Sky Topaz
+- Sky Watcher's Monocle
+- SkyIron Cudgel of the Arisen
+- Skyash Bile
+- Skycleaver
+- Skydarkener
+- Skyfire Mountains
+- Skyfire Mountains Portal
+- Skyfury Scimitar
+- Skyiron Shard
+- Skylron Cudgel of the Arisen
+- Slashed Militia Tunic
+- Slave Shackle Bag
+- Slave Trammels
+- Sledge of Smashing
+- Sleek Black Cape
+- Sleeper's Key
+- Sleeves of Conjuration
+- Sleeves of the Ancients
+- Sleeves of the Bonecaster
+- Sleeves of the Invoker
+- Sleeves of the Kelpmaidens
+- Slick Leather Courier`s Cape
+- Slime Coated Harpoon
+- Slime Crystal Staff
+- Slippers of the Silent Stalker
+- Slithinis's Shield
+- Slixin Klex
+- Sloth's Healing
+- Sloths Healing
+- Slowstone Amber
+- Sludged Girdle
+- Slug's Healing
+- Sly Summoner Doll
+- Sly Summoners Boots
+- Sly Summoners Crown
+- Sly Summoners Gloves
+- Sly Summoners Pants
+- Sly Summoners Robe
+- Sly Summoners Sleeves
+- Sly Summoners Wristguard
+- Small Bag
+- Small Black Boots
+- Small Black Drum
+- Small Black Gloves
+- Small Black Sleeves
+- Small Black Trousers
+- Small Black Tunic
+- Small Black Wristbands
+- Small Box
+- Small Brick of High Quality Ore
+- Small Brick of Skyiron
+- Small Brick of Unrefined Ore
+- Small Brick of Velium
+- Small Chunk of Velium
+- Small Clam
+- Small Cloth Cap
+- Small Cloth Cape
+- Small Cloth Choker
+- Small Cloth Cord
+- Small Cloth Gloves
+- Small Cloth Pants
+- Small Cloth Sandals
+- Small Cloth Shawl
+- Small Cloth Shirt
+- Small Cloth Sleeves
+- Small Cloth Veil
+- Small Cloth Wristband
+- Small Coin Purse
+- Small Dragonbone Shard
+- Small Embroidered Sack
+- Small Froglok Bone Vial
+- Small Gem
+- Small Green Drum
+- Small Lantern
+- Small Leather Belt
+- Small Leather Boots
+- Small Leather Cloak
+- Small Leather Gloves
+- Small Leather Gorget
+- Small Leather Leggings
+- Small Leather Mask
+- Small Leather Shoulderpads
+- Small Leather Skullcap
+- Small Leather Sleeves
+- Small Leather Tunic
+- Small Leather Wristbands
+- Small Magical Artifact
+- Small Manisi Plant
 - Small Mosquito Wing
-- Smith Numden
+- Small Patchwork Boots
+- Small Patchwork Cloak
+- Small Patchwork Pants
+- Small Patchwork Sleeves
+- Small Patchwork Tunic
+- Small Pick
+- Small Piece of High Quality Ore
+- Small Piece of Velium
+- Small Portal Fragments
+- Small Protection Deity
+- Small Red Drum
+- Small Reinforced Belt
+- Small Reinforced Boots
+- Small Reinforced Cloak
+- Small Reinforced Coak
+- Small Reinforced Gloves
+- Small Reinforced Gorget
+- Small Reinforced Leggings
+- Small Reinforced Mask
+- Small Reinforced Shoulderpads
+- Small Reinforced Skullcap
+- Small Reinforced Sleeves
+- Small Reinforced Tunic
+- Small Reinforced Wristbands
+- Small Resisting Deity
+- Small Ringmail Belt
+- Small Ringmail Bracelet
+- Small Round Shield
+- Small Ruby
+- Small Sapphire
+- Small Scarab Breastplate
+- Small Scarab Helm
+- Small Sealable Bag
+- Small Sealed Bag
+- Small Splinted Bronze Cloak
+- Small Steel Torque
+- Small Tattered Belt
+- Small Tattered Dress
+- Small Tattered Gloves
+- Small Tattered Gorget
+- Small Tattered Mask
+- Small Tattered Shoulderpads
+- Small Tattered Skullcap
+- Small Tattered Wristbands
+- Small Velium Bracers
+- Small Velium Breastplate
+- Small Velium Collar
+- Small Velium Gauntlets
+- Small Velium Girdle
+- Small Velium Helm
+- Small Velium Mask
+- Small Velium Pauldron
+- Small Velium Plate Boots
+- Small Velium Splint Cloak
+- Small Velium Vambraces
+- Small White Drum
+- Small Wisdom Deity
+- Small Wooden Kite Shield
+- Small Wooden Shield
+- Small bit of Mithril Ore
+- Small crafted pauldron
+- Small rusty key
+- Smithing Chisel
+- Smokey Quartz Dagger
+- Smolder
 - Smoldering Brand
-- Snake Bile
-- Snake Rattle Pieces
-- Soldier of V`Zher
+- Smoldering Cudgel
+- Smoldering Robe
+- Snail's Healing
+- Snake Egg
+- Snake Egg Oil
+- Snake Fang
+- Snake Fang Necklace
+- Snake Meat
+- Snake Scales
+- Snake Venom Sac
+- Snakes Head Iris
+- Snakeskin Gloves
+- Snakeskin Jerkin
+- Snakeskin Mask
+- Snaorf's Medallion
+- Snapped Pole
+- Snow Bunny Meat
+- Snow Bunny Stew
+- Snow Griffin Egg
+- Snow Griffin Feather
+- Snow Griffin Souffle
+- Snow Griffin Talon
+- Snow Storm Mask
+- Soblohg
+- Sode of Empowerment
+- Soft Leather Boots
+- Soft Leather Shoes
+- Soft Wicker Belt
+- Soft Wicker Boots
+- Soft Wicker Gloves
+- Soft Wicker Gorget
+- Soft Wicker Helm
+- Soft Wicker Leggings
+- Soft Wicker Mask
+- Soft Wicker Shoulderpads
+- Soft Wicker Wristbands
+- Softly glowing stone
+- Soiled Boots
+- Soiled Evoker's Robe
+- Sol Cauldron
+- Soldier Head Plans
+- Soldier's Brooch of the Arcane
+- Soldier's Brooch of the Corrupt
 - Soldier's Brooch of the Darkened
+- Soldier's Brooch of the Robust
+- Soldier's Brooch of the Spirited
+- Soldier's Brooch of the Stalwart
+- Soldier's Brooch of the Stealthy
+- Soldier's Brooch of the Virtuous
+- Soldier's Pike
+- Soldier's Pike Head
+- Solist's Icy Wand
+- Solist's Robe of Abrogation
+- Solist's Robe of Invocation
+- Solist`s Earring of Insight
+- Solomen
+- Solon's Charismatic Concord
+- Solusek Mage
+- Solusek Mining Company Invoice
 - Solusek Petition
-- Something Fishy
-- Soulbinder Rakahs
-- Specter Lifetap
+- Solvedi Scimitar
+- Solvent Gangrene
+- Song of Midnight
+- Songbird Statuette
+- Songshawl
+- Songweaver's Mantle
+- Sontalak
+- Sontalak's Talisman
+- Soothsayer Dregzak
+- Sorcerer Skullcap
+- Sorcerer's Boots
+- Sorcerer's Circlet
+- Sorcerer's Gloves
+- Sorcerer's Pantaloons
+- Sorcerer's Robe
+- Sorcerer's Sleeves
+- Sorcerer's Wristband
+- Sorcerous Bowl
+- Soul Binder
+- Soul Defiler
+- Soul Leech, Dark Sword of Blood
+- Soul Orb
+- Soul Trap
+- SoulFire
+- Soulbinder Kyta
+- Soulbound Hammer
+- Soulcase
+- Soulfiend Lance
+- Soulforge Hammer
+- Sparkling Soul Necklace
+- Spear
+- Spear of Constriction
+- Spear of Fate
+- Spear of Mortification
+- Spear of Winter
+- Speckled Granite Pebble
+- Speckled Toadstool
+- Spectacle
+- Spectral Bow
+- Spectral Champion
+- Spectral Commander
+- Spectral Duke
+- Spectral Pestle
+- Spectral Shroud
+- Spectral Turnkey
+- Spectral keeper
+- Spectral librarian
+- Spectral revenant
+- Speed of the Shissar
+- Spell Haste II
 - Spell Upgrade System
-- Spellblade
-- Spiderling Flesh
-- Spiderling Meat
-- Spirit of Herikol Summon
-- Spirit of Kashek Summon
-- Spirit of Keshuval Summon
-- Spirit of Khaliz Summon
-- Spirit of Sharik Summon
-- Spirit of Yekan Summon
-- Spore Buds
-- Spore Fungus
-- Stable Hand V`Shal
+- Spell: Aegolism
+- Spell: Boon of the Garou
+- Spell: Bristlebane's Bundle
+- Spell: Call of the Hero
+- Spell: Cannibalize III
+- Spell: Cannibalize IV
+- Spell: Corporeal Empathy
+- Spell: Cripple
+- Spell: Death Peace
+- Spell: Elemental Maelstrom
+- Spell: Enticement of Flame
+- Spell: Focus of Spirit
+- Spell: Form of the Great Bear
+- Spell: Gangrenous Touch of Zum`uul
+- Spell: Greater Vocaration: Water
+- Spell: Ice Comet
+- Spell: Incinerate Bones
+- Spell: Shroud of Undeath
+- Spell: Spirit of Scale
+- Spell: Talisman of Jasinth
+- Spell: Thrall of Bones
+- Spell: Upheaval
+- Spellshield
+- Sphere of Unrest
+- Sphinx Crown
+- Sphinx Eye Amulet
+- Sphinx Eye Opal
+- Sphinx Hair Cord
+- Sphinx Heart Amulet
+- Sphinx Hide
+- Sphinx Tallow
+- Sphinxian Ring
+- Spicy Ulthork Meat
+- Spider Fang
+- Spider Fang Choker
+- Spider Fur Belt
+- Spider Fur Cloak
+- Spider Fur Collar
+- Spider Fur Gloves
+- Spider Fur-Lined Boots
+- Spider Legs
+- Spider Silk
+- Spider Venom
+- Spider Venom Sac
+- Spiderling Eye
+- Spiderling Legs
+- Spiderling Silk
+- Spiderling Silks
+- Spiked Collar
+- Spiked Goblin Ring
+- Spiked Seahorse Hide Belt
+- Spiked Steel Wrap
+- Spine Chill Spear
+- Spine Piercer
+- Spine Poison Extract
+- Spined Dragon Claws
+- Spined Seahorse Hide Breastplate
+- Spinning Orb of Confusion
+- Spirit Caller Beads
+- Spirit Caller's Boots
+- Spirit Caller's Bracer
+- Spirit Caller's Breastplate
+- Spirit Caller's Gauntlets
+- Spirit Caller's Greaves
+- Spirit Caller's Helm
+- Spirit Caller's Vambraces
+- Spirit Reaver
+- Spirit Strength
+- Spirit Talker's Headdress
+- Spirit Talker's War Lance
+- Spirit Tap
+- Spirit Tome
+- Spirit Weaver's Boots
+- Spirit Weaver's Bracer
+- Spirit Weaver's Breastplate
+- Spirit Weaver's Coif
+- Spirit Weaver's Gauntlets
+- Spirit Weaver's Greaves
+- Spirit Weaver's Vambraces
+- Spirit Wracked Cord
+- Spirit Wracked Cord Quest
+- Spirit Wracked Urn
+- Spirit of Dessication
+- Spirit of Flame
+- Spirit of Khati Sha
+- Spirit of Khurenz
+- Spirit of Omakin
+- Spirit of Snow
+- Spirit of Wind
+- Spirit of Zehkes
+- Spirit of the Howler
+- Spirit of the Storm
+- Spiritguard
+- Spiritual Purity
+- Spiritual Radiance
+- Spiritual Strength
+- Spiritual Tome
+- Spiritualist`s Ring
+- Spiroc Banisher Focus
+- Spiroc Bone Dust
+- Spiroc Elder's Totem
+- Spiroc Feathers
+- Spiroc Healer's Cloak
+- Spiroc Healing Totem
+- Spiroc Peace Totem
+- Spiroc Statuette
+- Spiroc Talon
+- Spiroc Thunder Totem
+- Spiroc Warhammer
+- Spiroc Wind Totem
+- Spit
+- Spitestone Shield
+- Splinted Bronze Cloak
+- Splinter of Frozen Shadow
+- Splintering Club
+- Split Paw
+- Split Paw Hide Tunic
+- Splurt
+- Spool of Sacred Coldain Thread
+- Spoon
+- Sporali Defender's Blade
+- Sporali Gloves
+- Spores of Forgetfulness
+- Sporestrand Shield
+- Sprig of Wormwood
+- Springwood Club
+- Springwood Stave
+- Sprinkler of Suffering
+- Sprinkler of the Spirits
+- Spurbone skeleton
+- Spy Report
+- Squad Ring
+- Squad Ring (dropped)
+- Square Helm
+- Squire's Khukri
+- Srafen the Soaked
+- Ssra`s Bloodstone Eyepatch
+- Ssynthi
+- Staff
+- Staff Segment
+- Staff of Battle
+- Staff of Cancellation
+- Staff of Dark Reflections
+- Staff of Discord
+- Staff of Elemental Mastery: Air
+- Staff of Elemental Mastery: Earth
+- Staff of Elemental Mastery: Fire
+- Staff of Elemental Mastery: Water
+- Staff of Endless Adventure
+- Staff of Forbidden Rites
+- Staff of Gabstik
+- Staff of Null
+- Staff of Temperate Flux
+- Staff of The Magister
+- Staff of Writhing
+- Staff of the Abattoir Initiate
+- Staff of the Chamberlain
+- Staff of the Dreaded Gaze
+- Staff of the Elder Claws
+- Staff of the Four
+- Staff of the Morning Dew
+- Staff of the Observers
+- Staff of the Plaguecaller
+- Staff of the Serpent
+- Staff of the Silent Star
+- Staff of the Spiritcharmer
+- Staff of the Waterwalker
+- Staff of the Wheel
+- Stained Cloth Mask
+- Stained Parchment Bottom
+- Stained Parchment Top
+- Stained Purple Robe*
+- Stained Red Robe*
+- Stalagterror Spine Spear
+- Stald's Badge
+- Stalking Probe
+- Stamina
 - Stances & Invocations
 - Stanos' Pouch
-- Summon Dead Summon
-- Summoned: Orb of Exploration
-- Summoning: Air Summon
-- Summoning: Earth Summon
-- Summoning: Fire Summon
-- Summoning: Water Summon
-- Swiftfingers
-- Tame Spirit Summon
+- Star Rose Quartz
+- Star Ruby
+- Star Ruby Earring
+- Star of Odus
+- Star of the Guardian
+- Starmetal Ore
+- Stave of shielding
+- Steel Guardian Arrows
+- Steel Hilted Flint Dagger
+- Steel Knuckles
+- Steel Lined Gloves
+- Steel Rod
+- Steel Torque
+- Steel Warrior Bracer
+- Steel Wire
+- Steel Wristband of Strategy
+- Stein
+- Stein (of Water)
+- Stein of Bitter Cold
+- Stein of Moggok
+- Stein of Tears
+- Stein of Ulissa
+- Stem of Candlestick
+- Stiletto of the Bloodclaw
+- Stone Bracelet
+- Stone Circlet
+- Stone Collar
+- Stone Marker
+- Stone Silk
+- Stone Thunder
+- Stone Totem
+- Stone of Gnoming
+- Stone of Morid
+- Stoneglint Lime Plume
+- Stonegrinder
+- Stoneleer Emerald Plume
+- Stonemelder's Band
+- Stonewood Mail
+- Stormfeather Talons
+- Stormguard Root Beer
+- Stormwood Battle Staff
+- Straeven's Head
+- Strange Dark Fungus
+- Strange Ochre Clay
+- Strange Tiger Pelt
+- Strange Writing on a Bookmark
+- Straps of Savagery
+- Strategic Map of Kithicor
+- Strathbone Anti-Venom
+- Strathbone Runelord
+- Strathbone Shell Shield
+- Strathbone Silk
+- Straw Spun Belt
+- Streaven's Head
+- Strength of the Elements
+- Strong Raptor Gut
+- Strong Wooden Branch
+- Stronghorn's Horn
+- Studded Belt
+- Studded Boots
+- Studded Cloak
+- Studded Coin Purse
+- Studded Gloves
+- Studded Gorget
+- Studded Leather Collar
+- Studded Leather Wolf Collar
+- Studded Leggings
+- Studded Mask
+- Studded Shoulderpads
+- Studded Skullcap
+- Studded Sleeves
+- Studded Tunic
+- Studded Wristbands
+- Student's Log
+- Study of Ethereal Suspension
+- Stupendous Tome
+- Sturdy Healer
+- Sturdy Heater
+- Succor
+- Succulent Sap
+- Sumbul
+- Summon Arrows
+- Summon Brilliant Bauble
+- Summon Companion
+- Summon Iron Bracelet
+- Summon Ruby Bracelet
+- Summoned: Coldlight
+- Summoned: Coldstone
+- Summoned: Dagger
+- Summoned: Dagger of Symbols
+- Summoned: Firefly Globe
+- Summoned: Gallenite's Jade Bracelet
+- Summoned: Gallenite's Opal Bracelet
+- Summoned: Gallenite's Ruby Bracelet
+- Summoned: Gallenite's Sapphire Bracelet
+- Summoned: Globe of Stars
+- Summoned: Halo of Light
+- Summoned: Hammer of Requital
+- Summoned: Hammer of Striking
+- Summoned: Hammer of Wrath
+- Summoned: Heatstone
+- Summoned: Jedah's Brass Choker
+- Summoned: Jedah's Golden Choker
+- Summoned: Jedah's Platinum Choker
+- Summoned: Jedah's Silver Choker
+- Summoned: Jolum's Brilliant Bauble
+- Summoned: Jolum's Glowing Bauble
+- Summoned: Jolum's Shiny Bauble
+- Summoned: Jolum's Tarnished Bauble
+- Summoned: Knife of Luclin
+- Summoned: Light Globe
+- Summoned: Modulating Rod
+- Summoned: Naki's Spiked Ring
+- Summoned: Naki's Studded Ring
+- Summoned: Naki's Tiny Ring
+- Summoned: Naki's Twisted Ring
+- Summoned: Phantom Leather Boots
+- Summoned: Phantom Leather Bracer
+- Summoned: Phantom Leather Gloves
+- Summoned: Phantom Leather Leggings
+- Summoned: Phantom Leather Skullcap
+- Summoned: Phantom Leather Sleeves
+- Summoned: Phantom Leather Tunic
+- Summoned: Rallican's Iron Bracelet
+- Summoned: Rallican's Steel Bracelet
+- Summoned: Rallican's Stone Bracelet
+- Summoned: Rallican's Wooden Bracelet
+- Summoned: Ring of Flight
+- Summoned: Ring of Levitation
+- Summoned: Shard of the Core
+- Summoned: Snake Fang
+- Summoned: Staff of Runes
+- Summoned: Staff of Symbols
+- Summoned: Staff of Tracing
+- Summoned: Staff of Warding
+- Summoned: Tavee's Leather Mantle
+- Summoned: Tavee's Linen Mantle
+- Summoned: Tavee's Runed Mantle
+- Summoned: Tavee's Silken Mantle
+- Summoned: Throwing Dagger
+- Summoned: Wisp Stone
+- Summoner Arte Quest
+- Summoner's Boots
+- Summoner's Circlet
+- Summoner's Gloves
+- Summoner's Pantaloons
+- Summoner's Robe
+- Summoner's Sleeves
+- Summoner's Warband
+- Summoning Haste I
+- Sun Alemaker
+- Sunbeam
+- Sunderfury
+- Super Sweet Fishing Grubs
+- Supernova
+- Supple Black Cloak
+- Supple Scale Armband
+- Supplier's Head
+- Surge of Enfeeblement
+- Swamp Leather Belt
+- Swamp Leather Boots
+- Swamp Leather Cloak
+- Swamp Leather Gloves
+- Swamp Leather Gorget
+- Swamp Leather Leggings
+- Swamp Leather Mask
+- Swamp Leather Shoulderpads
+- Swamp Leather Skullcap
+- Swamp Leather Sleeves
+- Swamp Leather Tunic
+- Swamp Leather Wristbands
+- Swamp Vegetables
+- Swamp of No Hope
+- Swarmcaller
+- Swarmer Pincers
+- Sweet Nectar
+- Swiftblade of Zek
+- Swiftclaw Sash
+- Swiftmoon's Head
+- Swiftwind
+- Swirling Mist
+- Swirling Sphere of Color
+- Sword Breaker
+- Sword of Blessings
+- Sword of Pain
+- Sword of Rile
+- Sword of Skyfire
+- Sword of the Morning
+- Sword of the Shissar
+- Swordfish Bill
+- Swordfish tooth
+- Sylvan Berries
+- Sylvani Leaf
+- Symbol of Achievement
+- Symbol of Insanity
+- Symbol of Lativ
+- Symbol of Marr
+- Symbol of Tunarian Worship
+- Symphonic Saber
+- Sythrax Building Plans
+- T.O.L. 2020
+- Table Flip
+- Tackle Box
+- Taegria Fe`Dhar
+- Tailbone Staff
+- Tainted Aquagoblin
+- Tainted Avalanche Ale
+- Tainted Battleworn Morning Star
+- Tainted Darksteel Breastplate
+- Tainted Darksteel Shield
+- Tainted Darksteel Sword
+- Tainted Shield of Blessed Faith
+- Tainted Steel Bastard Sword
+- Tainted gorilla
+- Talendor
+- Talisen, Bow of the Trailblazer
+- Talisman of Altuna
+- Talisman of Benevolence
+- Talisman of Kejaar Kerrath
+- Talisman of Kragg
+- Talisman of Rising Darkness
+- Talisman of Shadoo
+- Talisman of Tnarg
+- Talisman of Vhal Sera
+- Tallaherd's Tax Payment
+- Tallow-marked Candle
+- Talon Southpaw
+- Talym Shoontar
 - Tan Chain Bridle
 - Tan Leather Bridle
 - Tan Rope Bridle
 - Tan Silken Bridle
-- Tarbul Earthstrider
-- Tattered Codex
-- Tattered Flier
-- Tattered Recipe
-- Terror Lifetap
-- Tesch Val Scrolls
-- The Bayle List
-- The Everling Dynasty
-- The Game Master
-- The Painting
-- Thex Mallet Quest
-- Thorny Vine Armor
-- Tiny Brass Tonto
-- Token of Reincarnation
-- Torturer's Signature
-- Translocator Fithop
-- Translocator Narrik
-- Translocator Setikan
+- Tanglewood Shield
+- Tanik's Note
+- Tanik's note
+- Tanned Iksar Hide Leggings
+- Tantor
+- Tantor's Tusk
+- Targ Shield
+- Targishin's Bone Mask
+- Tarnished Ancient Tiara
+- Tarnished Bastard Sword
+- Tarnished Battle Axe
+- Tarnished Broad Sword
+- Tarnished Bronze Key
+- Tarnished Dagger
+- Tarnished Fer`Esh
+- Tarnished Flail
+- Tarnished Long Sword
+- Tarnished Mace
+- Tarnished Mining Pick
+- Tarnished Morning Star
+- Tarnished Scimitar
+- Tarnished Scythe
+- Tarnished Shan`Tok
+- Tarnished Sheer Blade
+- Tarnished Warhammer
+- Tarton's Wheel
+- Tassen's Tax Payment
+- Tattered Arm Wrappings
+- Tattered Belt
+- Tattered Cloth Note
+- Tattered Flesh Veil
+- Tattered Gloves
+- Tattered Gnomish Cloak
+- Tattered Gorget
+- Tattered Leg Wrappings
+- Tattered Mantle
+- Tattered Mask
+- Tattered Memo
+- Tattered Parchment
+- Tattered Sack from Rinmark
+- Tattered Scroll
+- Tattered Shoulderpads
+- Tattered Silk Boots
+- Tattered Silk Gloves
+- Tattered Silk Pantaloons
+- Tattered Silk Robe
+- Tattered Silk Sleeves
+- Tattered Silk Turban
+- Tattered Silk Wristband
+- Tattered Skullcap
+- Tattered Tomb Shroud
+- Tattered Wristbands
+- Tattooed Sarnak Head
+- Tax Collection Box
+- Teacher's Syllabus
+- Teachings of Gkrean
+- Teachings of Relinar
+- Tears of Druzzil
+- Tears of Erollisi
+- Tears of Prexus
+- Tears of Solusek
+- Teir`Dal Arcane Insignia
+- Teir`Dal Blood Pact
+- Teir`Dal Courier's Head
+- Teir`Dal Crate
+- Teir`Dal Head
+- Teir`Dal Priest Insignia
+- Teir`Dal Robe Red
+- Teir`Dal Sai
+- Teir`Dal Scimitar
+- Teir`Dal Sooth Doll
+- Tektite
+- Tektite (Item)
+- Telescopic Eyepatch
+- Telin Darkforest
+- Tempered Velium Battle Axe
+- Tempered Velium Claidhmore
+- Tempered Velium Knuckledusters
+- Tempered Velium War Lance
+- Tempered Velium Warsword
+- Templar's Boots
+- Templar's Bracer
+- Templar's Chestplate
+- Templar's Crown
+- Templar's Gauntlets
+- Templar's Leggings
+- Templar's Vambraces
+- Temple Blankets
+- Temple of Droga
+- Tenal Redblade
+- Tenal`s note to Kargek
+- Tentacle Whip
+- Tergon's Spellbook
+- Tergon's Spellbook Quest
+- Terror
+- Terror Forged Mask
+- Terror Spines
+- Terror Wraith
+- Terrorantula Silk
+- Tesch Val Compilation
+- Tesch Val Sinisch
+- Testament of Vanear
+- Testimony
+- Testimony of Truth
+- Thaumaturgist's Sash
+- The Artist's Brush
+- The Baker
+- The Baron's Blade
+- The Blade
+- The Book of Knowledge
+- The Bridge Keeper
+- The Broken Glacier Souvenir Mug
+- The Butcher
+- The Butcherblock Hammer
+- The Captain
+- The Code of Combat
+- The Crusade of 1312 A.G.
+- The End of an Age
+- The Gardens of Sebilis
+- The Ghost of Kindle
+- The Goblin King
+- The Goblin Sage
+- The Green Fog
+- The History of the Greenmist
+- The Horn of Hsagra
+- The Icebound Spirit
+- The Icy Mug Souvenir
+- The Idol
+- The Jagged Scimitar of Slaying
+- The Lost Circle
+- The Minstrel
+- The Mystic Cloak
+- The Oblong Bottle
+- The One Key
+- The Overthere
+- The Penance
+- The Pools of Sebilis
+- The Ruins of Sebilis
+- The Scent of Marr
+- The Scimitar of Lifestealing
+- The Skull of Torture
+- The Spirit of Decay
+- The Spirit of Malevolence
+- The Spirit of Rage
+- The Spirit of Sorrow
+- The Spirit of Torment
+- The Spiroc Guardian
+- The Thornless Rose
+- The Tome Raider
+- The Unspoken Word
+- The Velium Keg Collectors Mug
+- The Visceral Dagger
+- The Wizard's Canon
+- The gnoll high shaman
+- The guard captain
+- Theodore's Confession
+- Thermal Cloak
+- Theurgist
+- Theurgist's Star
+- Thex Dagger
+- Thex Mallet
+- Thick Amber Potion
+- Thick Black Cape
+- Thick Bladed Naginata
+- Thick Caustic Fluid
+- Thick Glass Jar
+- Thick Grizzly Bear Skin
+- Thick Iksar Skull
+- Thick boned skeleton
+- Thickened Nectar
+- Thin Banded Belt
+- Thin Boned Wand
+- Thin Strands of Silver Silk
+- Third part of an Iceclad Map
+- Thoridain's Napkin
+- Thornstinger
+- Thought destroyer
+- Thrackin Griften
+- Three Toothed Key
+- Throneblade of the Ykesha
+- Throw Pool Ball
+- Throwing Axe
+- Throwing Knife
+- Thulian Wand
+- Thunder Etched Gauntlets
+- Thunder Etched Pauldrons
+- Thunder Runed Dagger
+- Thunder Runed Great Sword
+- Thunder Staff
+- Thunderbold
+- Thunderbolt
+- Thunderclap
+- Thunderstone
+- Thurgadin Resonance Crystal
+- Thurible of Efficacy
+- Thuuga Dengible
+- Tiblner Milnik
+- Ticket Stub
+- Tier'Dal Chainmail Tunic
+- Tiger Hide Gloves
+- Tiger Skin
+- Tigeraptor Hide
+- Tijoely's Bracelet
+- Tijoely's Dancing Rapier
+- Tijoely's Earring
+- Timbur the Tiny
+- Timorous Deep
+- Tin Box
+- Tin Patched Tunic*
+- Tink N' Babble Stein
+- Tinker Wrench
+- Tinkered Rope
+- Tinmizer's Stupendous Contraption
+- Tiny Brass Shuriken
+- Tiny Coin Purse
+- Tiny Collar
+- Tiny Gem
+- Tiny Key
+- Tiny Lute
+- Tiny Ruby
+- Tiny Velium Gargoyle
+- Tiny collar
+- Tishan's Kilt
+- Tishan`s Discord
+- Titan Blessed Bokken
+- Titan Blessed Tanto
+- Titanium Rod
+- Titans Fist
+- Tizmak Leggings
+- Tizmak Sleeves
+- Tizmak Tunic
+- Toala's Box for heads
+- Togahn Sorast
+- Token of Truth
+- Tolan's Darkwood Boots
+- Tolan's Darkwood Bracer
+- Tolan's Darkwood Breastplate
+- Tolan's Darkwood Gauntlets
+- Tolan's Darkwood Greaves
+- Tolan's Darkwood Helm
+- Tolan's Darkwood Vambraces
+- Tolan`s Longsword of the Glade
+- Tolapumj's Robe
+- Tomar's Terrorfields
+- Tombcarver
+- Tome Binder
+- Tome of Dark Healing
+- Tome of Elemental Cognizance
+- Tome of Elemental Contemplation
+- Tome of Elemental Thought
+- Tome of Elemental Understanding
+- Tome of Instruction
+- Tome of Miragul
+- Tome of Order and Discord
+- Tome of Tash
+- Tome of the Eternal
+- Tomer Instogle
+- Ton Po's Bo Stick of Understanding
+- Ton Po's Shoulder Wraps
+- Ton Warrior Totem
+- Tooth of the Cobalt Scar
+- Tooth of the Great Divide
+- Tooth of the Wakening Lands
+- Top of Broken Staff
+- Top of a Fractured Rune
+- Topaz
+- Topaz Electrum Earring
+- Topaz Silver Necklace
+- Topaz Velium Necklace
+- Torch
+- Torch of Alna
+- Torch of Misty
+- Torch of Rathe
+- Torch of Ro
+- Torch of the Elements
+- Torklar's Battle Hammer
+- Torment of Argli
+- Torn Brown Shirt*
+- Torn Cloth Tunic*
+- Torn Elvish Tapestry
+- Torn Enchanted Silk Boots
+- Torn Enchanted Silk Gloves
+- Torn Enchanted Silk Pantaloons
+- Torn Enchanted Silk Robe
+- Torn Enchanted Silk Sleeves
+- Torn Enchanted Silk Turban
+- Torn Enchanted Silk Wristband
+- Torn Old Pouch
+- Torn Page of Magi`kot pg. 3
+- Torn Parchment
+- Torn Sash
+- Torn Tapestry
+- Torn Training Robe*
+- Torn White Tunic*
+- Torn and Ripped Tunic*
+- Torn, Frost covered book
+- Torn, burnt book
+- Torpor
+- Torque of Hoar Frost
+- Torrent of Poison
+- Torrid Corruptor
+- Tortoise's Healing
+- Totem of Disruption
+- Totem of Fiery War
+- Totem of the Freezing War
+- Totem of the Gorilla
+- Totem of the Ice Bear
+- Totem of the Spider
+- Totem of the Warrior Spirit
+- Totemic Boots
+- Totemic Bracers
+- Totemic Breastplate
+- Totemic Cloak
+- Totemic Gauntlets
+- Totemic Greaves
+- Totemic Helm
+- Totemic Vambraces
+- Touch of Night
+- Tovaxs Necklace
+- Tower Guard's Blade
+- Tracker Azeal
+- Tracker's Water Extractor
+- Trainer's Bauble
+- Training Bag Husk
+- Traitor's Bane Box
+- Traitor's Heart
+- Traitor's note
+- Trakanasaur Hide Gloves
+- Trakanasaur Hide Leggings
+- Trakanasaur Hide Sleeves
+- Trakanasaur Hide Tunic
+- Trakanon
+- Trakanon Idol
+- Trakanon's Teeth
+- Trakanon's Tooth
+- Trakasaur's Tooth
+- Tranquil Staff
+- Translated Parchment
+- Translocate: Cobalt Scar
+- Translocate: Combine
+- Translocate: Great Divide
+- Translocate: Iceclad
+- Translocate: Wakening Land
+- Translocate: Wakening Lands
+- Translocators
+- Transparent Eyepatch
+- Transparent Mask
+- Traveler's Boots
+- Treant Fists
+- Treant Staff
+- Treasure Hunter`s Satchel
+- Treatise on The Summoner Arte
+- Treatise on the Summoner Arte
+- Tree Snake Fang
+- Tree Weave
+- Tremor
+- Tri-Plated Golden Hackle Hammer
+- Tribal War Boots
+- Tribal War Mask
+- Trickster's Augmentation
+- Trident of the Deep Sea
+- Trita's Napkin
+- Triumphant Mask
+- Triumvirate Arte Quest
+- Triumvirate Missionary Robe
+- Trochilic's Skean
+- Troll Head
+- Troll Parts
+- Troll Shaped Cookie Cutter
 - Trolon Lightleer
-- Trooper Axlia
-- Trooper Axyl
-- Trooper Kraer
-- Trooper Loxra
-- Trooper Tygin
-- Tunic Pattern
-- Ty`Klerr
-- Uleen's Animation Summon
-- Ulrik the Devout
-- Umbral Platemail
-- Unbroken Golem Core
+- Trooper Derheim
+- Trooper Gyarll
+- Trooper Head Plans
+- Trooper Mozo
+- Trooper Relhjorn
+- Trooper Scale Boots
+- Trooper Scale Breastplate
+- Trooper Scale Gauntlets
+- Trooper Scale Greaves
+- Trooper Scale Helm
+- Trooper Scale Pauldron
+- Trooper Scale Vambraces
+- Trooper Shield
+- Trooper's Pike
+- Trooper's Pike Head
+- Troubadour's Boots
+- Troubadour's Bracer
+- Troubadour's Breastplate
+- Troubadour's Gauntlets
+- Troubadour's Greaves
+- Troubadour's Helm
+- Troubadour's Vambraces
+- Troveg's Flurryblade
+- Trucidation
+- True Mithril Breastplate
+- Trueheart Shield
+- Trueshot Longbow
+- Truesight Hammer
+- Truesight Helmet
+- Truesilver Mail Boots
+- Truesilver Mail Coif
+- Truesilver Mail Gloves
+- Truesilver Mail Pants
+- Truesilver Mail Shirt
+- Truesilver Mail Sleeves
+- Truewind Earring
+- Trumpet Valves
+- Truncheon of Doom
+- Trunt's Head
+- Truwian Baton
+- Tserrina's Staff
+- Tserrina's Symbol
+- Tserrina's Whip
+- Tserrina`s Key
+- Tserrina`s Robe
+- Tsiraka's Claws
+- Tsu Shaman Powder
+- Tuft of Polar Bear Fur
+- Tumpy Tonic
+- Tunare Scouts Dagger
+- Tunare's Renewal
+- Tunarean Signet Ring
+- Tunareberry
+- Tunarian Scimitar
+- Tundra Kodiak Meat
+- Tundra Mammoth Tusk
+- Tundrabear Sandwich
+- Tunic of Ridossan
+- Tunic of Wrath
+- Turgan's Note
+- Turquoise
+- Turquoise Eyepatch
+- Turtleshell Helm
+- Tuuak's Fishgutter
+- Tuuak's Fishing Pole
+- Tuyen's Chant of Disease
+- Tuyen's Chant of Flame
+- Tuyen's Chant of Frost
+- Tuyen's Chant of Poison
+- Tvenken`s Slippers of Silence
+- Twice-Woven Cloak
+- Twice-Woven Silk
+- Twisted Bone Earring
+- Twisted Druid Doll
+- Twisted Nature Armband
+- Twisted Nature Boots
+- Twisted Nature Bracer
+- Twisted Nature Chestguard
+- Twisted Nature Crown
+- Twisted Nature Gloves
+- Twisted Nature Leggings
+- Twisted Oaken Staff
+- Twisted Silver Torque
+- Twisted Stalk
+- Twisted Steel Bastard Sword
+- Twisted Steel Gauntlets
+- Two Handed Hammer
+- Two Handed Practice Sword
+- Two Handed Sword
+- Typhoon, Sword of the Tidalwave
+- Tzirathk
+- Ualkic Fe`Dhar
+- Uiliak`s Talisman
+- Ular Icepaw
+- Uliorn's Fishing Pole
+- Ulthork Hide Arms
+- Ulthork Hide Boots
+- Ulthork Hide Bracer
+- Ulthork Hide Collar
+- Ulthork Hide Gloves
+- Ulthork Hide Legs
+- Ulthork Hide Skullcap
+- Ulthork Hide Tunic
+- Ulthork Meat
+- Ulthork Meat Pie
+- Ultravision
+- Unadorned Breastplate
+- Unadorned Chain Boots
+- Unadorned Chain Bracer
+- Unadorned Chain Coif
+- Unadorned Chain Gauntlets
+- Unadorned Chain Leggings
+- Unadorned Chain Sleeves
+- Unadorned Chain Tunic
+- Unadorned Leather Boots
+- Unadorned Leather Bracelet
+- Unadorned Leather Cap
+- Unadorned Leather Gloves
+- Unadorned Leather Leggings
+- Unadorned Leather Sleeves
+- Unadorned Leather Tunic
+- Unadorned Plate Boots
+- Unadorned Plate Bracer
+- Unadorned Plate Gauntlets
+- Unadorned Plate Greaves
+- Unadorned Plate Helmet
+- Unadorned Plate Vambraces
+- Uncooked Rat Ear Pie
+- Undead Dragon Sinew
+- Undead Dragongut Strings
+- Undead Froglok Spine
+- Undead Froglok Tongue
+- Undead Jailer
+- Undead Shissar Scales
+- Undead crusader
+- Underfoot Mushroom
 - Underfoot Musings
+- Unfinished Brass Trumpet
+- Unfinished Lute Neck
+- Unfinished Sceptre
+- Unfired Animal Cookie Cutter
+- Unfired Barbarian Cookie Cutter
+- Unfired Deity
+- Unfired Gnome Cookie Cutter
+- Unfired Large Bowl
+- Unfired Large Container
+- Unfired Lined Poison Vial
+- Unfired Medium Bowl
+- Unfired Medium Container
+- Unfired Mixing Bowl
+- Unfired Muffin Tin
+- Unfired Pie Tin
 - Unfired Poison Vial
-- Unfortunate News
-- Unusual Wine and Ale - Part 1
-- Unusual Wine and Ale - Part 2
-- Vacto Molunel
-- Valorium Armor
-- Varish Balinsky
-- Vengeance for Frenway
+- Unfired Rune
+- Unfired Small Bowl
+- Unfired Small Container
+- Unfired Troll Cookie Cutter
+- Unfired Velium Vial
+- Unholy Coldstone
+- Unicorn Horn
+- Unicorn Horn Fragments
+- Unjeweled Dragon Head Hilt
+- Unopenable Box
+- Unswerving Hammer
+- Unswerving Hammer of Faith Summon
+- Unusual Tiger Pelt
+- Unyielding Arte Quest
+- Updated Zones
+- Upheaval
+- Ursa Tresses
+- Urticating Hairs
+- Used Gold Training Tunic*
+- Used Napkin
+- Used Pie Tin
+- Useless Cloth Cap
+- Utandar Rizndown
+- Vale Reinforced Belt
+- Vale Reinforced Boots
+- Vale Reinforced Cloak
+- Vale Reinforced Gloves
+- Vale Reinforced Gorget
+- Vale Reinforced Leggings
+- Vale Reinforced Mantle
+- Vale Reinforced Mask
+- Vale Reinforced Skullcap
+- Vale Reinforced Sleeves
+- Vale Reinforced Tunic
+- Vale Reinforced Wristbands
+- Vale Studded Belt
+- Vale Studded Boots
+- Vale Studded Cloak
+- Vale Studded Gloves
+- Vale Studded Gorget
+- Vale Studded Leggings
+- Vale Studded Mask
+- Vale Studded Shoulderpads
+- Vale Studded Skullcap
+- Vale Studded Sleeves
+- Vale Studded Tunic
+- Vale Studded Wristbands
+- Valley Spiritling Stone
+- Valtron`s Necklace of Wonder
+- Vambraces of Avoidance
+- Vambraces of Discontent
+- Vambraces of Distraction
+- Vambraces of Forbidden Rites
+- Vambraces of Harmony
+- Vambraces of Ro
+- Vambraces of Stability
+- Vambraces of Twilight
+- Vambraces of the Fervent
+- Vambraces of the Myrmidon
+- Vambraces of the Righteous
+- Vambraces of the Untamed
+- Vaniki's Heart
+- Vault Master Shu`zo
+- Vedico Windwhisper
+- Veeshan's Key
+- Veeshan's Key (Purchased)
+- Veeshan's Peak
+- Vegetable Pie
+- Vehement Sword of Reivaj
+- Veil of Elements
+- Veisha Fathomwalker's Head
+- Veisha's Engagement Ring
+- Veldrak's Shortblade
+- Velishoul's Tome Pg. 108 (Faded)
+- Velishoul's Tome Pg. 109
+- Velishoul's Tome Pg. 16
+- Velishoul's Tome Pg. 17
+- Velishoul's Tome Pg. 43
+- Velishoul's Tome Pg. 44
+- Velishoul's Tome Pg. 67
+- Velishoul's Tome Pg. 68
+- Velishoul's Tome Pg. 75
+- Velishoul's Tome Pg. 76
+- Velishoul's Tome Pg. 8
+- Velishoul's Tome Pg. 9
+- Velishoul's Tome Pg.43
+- Velishoul's Tome Pg.44
+- Velishoul's Tome Pg.67
+- Velishoul's Tome Pg.68
+- Velishoul's Tome Pg.75
+- Velium Amber Ring
+- Velium Battle Axe
+- Velium Bloodstone Earring
+- Velium Blue Diamond Bracelet
+- Velium Brawl Stick
+- Velium Carnelian Wedding Ring
+- Velium Claidhmore
+- Velium Coldain Insignia Ring
+- Velium Crawler Eye
+- Velium Dagger
+- Velium Delivery Note
+- Velium Diamond Wedding Ring
+- Velium Emerald Ring
+- Velium Encrusted Gauntlets
+- Velium Etched Circlet
+- Velium Etched Rune
+- Velium Etched Stone Mace
+- Velium Fire Wedding Ring
+- Velium Focus
+- Velium Great Staff
+- Velium Hematite Ring
+- Velium Hound Fur Cap
+- Velium Hound Fur Cloak
+- Velium Hound Fur Moccasins
+- Velium Jacinth Wedding Ring
+- Velium Jasper Ring
+- Velium Knuckledusters
+- Velium Lapis Lazuli Necklace
+- Velium Long Sword
+- Velium Malachite Ring
+- Velium Mastodon Fur
+- Velium Mastodon Fur Cloak
+- Velium Maul of Superiority
+- Velium Morning Star
+- Velium Onyx Bracelet
+- Velium Opal Engagement Ring
+- Velium Pearl Ring
+- Velium Peridot Ring
+- Velium Purifier
+- Velium Rapier
+- Velium Rose Engagement Ring
+- Velium Round Shield
+- Velium Ruby Veil
+- Velium Sapphire Necklace
+- Velium Scimitar
+- Velium Short Blade
+- Velium Short Sword
+- Velium Shuriken
+- Velium Spear
+- Velium Spear of Impaling
+- Velium Spider Leg
+- Velium Spiked Skull Helm
+- Velium Star Ruby Veil
+- Velium Studded Cloak
+- Velium Swiftblade
+- Velium Throwing Axe
+- Velium Throwing Knife
+- Velium Torque
+- Velium Turquoise Bracelet
+- Velium Two Handed Sword
+- Velium Vial
+- Velium War Lance
+- Velium War Mask
+- Velium War Maul
+- Velium War Wolf Choker
+- Velium Warhammer
+- Velium Warsword
+- Velium Wolf's Eye Necklace
+- Velium etched rune
+- Velketor's Spell Book
+- Velketors Experiment
+- Velvet Choker
+- Velvet-Trimmed Satin Robe
+- Vengeance of Nature
+- Venom of the Snake
+- Venomous Axe of the Velium Brood
+- Venomous Parchment
+- Venomwing
+- Venril Sathir
+- Venril Sathir (Triggered)
+- Venril the Chief
+- Venril`s Left Hand
+- Verdant Tessera
+- Veridix's Shortsword
 - VerifiedPages
-- Vermiculated Armor
-- Verogone Wayfinder
-- Vigilant Spirit Summon
-- Vira
+- Verlekarnorm's Horn of Disaster
+- Vermilion Orb of Torrefaction
+- Vermilion Robe of Torrefaction
+- Very Large Coin Purse
+- Very Large Pelt
+- Very Rusty Dagger
+- Very Tiny Crumpled Skeleton
+- Vessel Drozlin
+- Vhal`Sera Skull Earring
+- Vial of Clear Mana
+- Vial of Cloudy Mana
+- Vial of Datura Ink
+- Vial of Distilled Mana
+- Vial of Drachnid Blood
+- Vial of Healing Liquid
+- Vial of Infectious Disease
+- Vial of Kromzek blood
+- Vial of Purified Mana
+- Vial of Roiling Gas
+- Vial of Rolling Gas
+- Vial of Swamp Water
+- Vial of Swirling Smoke
+- Vial of Tamed Mercury
+- Vial of Tunare's Breath
+- Vial of Vampire Blood
+- Vial of Velium Vapors
+- Vial of Viscous Mana
+- Vibrating Gauntlets of Infuse
+- Vibrating Hammer of Infuse
+- Viik's Dark Defender
+- Viik`s Pauldrons of Pain
+- Vile Sarnak Brew
+- Vile sarnak brew
+- Vilnius the Small
+- Vindication
+- Violet Flame Lantern
+- Violet Jr Apprentice Robe*
+- Violet Sr Apprentice Robe*
+- Virulent Poison
+- Visage of Life
+- Visceral Dagger
+- Vitaela's Talisman
+- Vluudeen's Tail
+- Vocarate: Air
+- Vocarate: Air Summon
+- Vocarate: Earth Summon
+- Vocarate: Fire
+- Vocarate: Fire Summon
+- Vocarate: Water Summon
+- Vodka
+- Voice of the Berserker
+- Void Fragment of the Beyond
+- Void-Touched Potential
 - Void-Touched Reincarnation Token
 - Voidling
+- Voltaic Draught
+- Von's Talisman
+- Voucher for Mechanical Net
+- Voucher of Service to Naythox
+- Vraptin's Talisman
+- Vulak`Aerr
+- Vuzx's Container
+- Vyemm's Fang
+- Vyemm's Left Eye
+- Vyemm's Right Eye
+- Vyrinn`s Earring of Insanity
+- Waistguard of Withering
+- Wake of Tranquility
+- Wakening Lands Gate
+- Walnan
+- Walrus Hide Pauldrons
+- Walrus Skin Drum
+- Walrus Tooth
+- Walrusbone Shield
+- Wand
+- Wand of Conflagration
+- Wand of Darkness
+- Wand of Ice
+- Wand of Mana Tapping
+- Wand of Pain
+- Wand of Shadow
+- Wand of Souls
+- Wand of Swiftness
+- Wand of Swords
+- Wand of the Black Dragon Eye
+- War Bow of Rallos Zek
+- War Tactics of the Frostreavers
+- War Wolf Choker
+- War boned skeleton
+- War-Hardened Legplates
+- Warbone Chips
+- Warden Symbol of Tunare
+- Warder Cecilia
+- Warding Star
+- Warlock's Boots
+- Warlock's Crown
+- Warlock's Gloves
+- Warlock's Pantaloons
+- Warlock's Robe
+- Warlock's Sleeves
+- Warlock's Wristguard
+- Warlord Drawing Pen
 - Warlord Drrig
+- Warlord Mancatcher
+- Warlord Skargus
+- Warlord's Boots
+- Warlord's Bracer
+- Warlord's Breastplate
+- Warlord's Crown
+- Warlord's Gauntlets
+- Warlord's Greaves
+- Warlord's Vambraces
+- Warm Pulsing Treant Heart
+- Warmaster Utvara
+- Warmly Glowing Stone
+- Warpainted Spear
+- Warped Great Staff
+- Warrior Epic Quest
+- Warrior Pike Quests
+- Warsliks Woods
+- Warsong of the Vah Shir
 - Warstaff of Hope's Demise
-- Water Flask
-- Water Moccasin Tail
-- What Happened Here?
+- Warthread Kilt
+- Wasp Wing
+- Watch Captain Hir'roul
+- Watch Captain Hir`roul
+- Watch Captain Troveg
+- Watch Sergeant Riz'oul
+- Watch Sergeant Riz`oul
+- Watcher Signal Torch
+- Watchman Boots
+- Watchman's Spectacles
+- Water Crystal Staff
+- Water Dragon Meat
+- Water Reed
+- Water Soaked Journal
+- Water Sprinkler of Nem Ankh
+- Waters of Impenetrable Aura
+- Wave of Enfeeblement
+- Wave of Fear
+- Wavecrasher
+- Wax Candle
+- Wax Flower
+- Wax Sealed Note
+- Waz Skull
+- Weapons Master Paqas
+- Weaponsmith Ko`Zirr
+- Wee Harvester
+- Weeping Mantrap
+- Weeping Wand
+- Weighted Gloves
+- Weighted Velium Battle Axe
+- Weighted Velium Battlehammer
+- Weighted Velium Brawl Stick
+- Welgaz
+- Welgaz's Note
+- Well Worn Boots
+- Wenglawks Manly Purse
+- Werewolf Pelt
+- Werewolf Skin Cloak
+- Werewolf Talon
+- Whale Bone
+- Wharf rat
+- Whip of Strangulation
+- Whirling Agate
+- Whirling Amber
+- Whirling Bloodstone
+- Whirling Carnelian
+- Whirling Crystal
+- Whirling Hematite
+- Whirling Jasper
+- Whirling Lapis Lazuli
+- Whirling Malachite
+- Whirling Onyx
+- Whirling Quartz
+- Whirling Turquoise
+- Whispers of the Icestar
+- Whistling Dagger
+- Whistling Fists
+- White Bear Pelt Cloak
+- White Cauldron
 - White Chain Bridle
+- White Cod Card
+- White Dragon Helm
+- White Dragon Hide
+- White Dragon Idol
+- White Dragon Scale Sash
+- White Dragon Statue
+- White Dragonscale Boots
+- White Drum
+- White Flower of Functionality
+- White Gift Box
+- White Gold Earring
+- White Gold Necklace
+- White Headband
+- White Hellebore
 - White Leather Bridle
+- White Lizard Scale
+- White Lotus Arm Wraps
+- White Lotus Chest Wraps
+- White Lotus Headband
+- White Lotus Pants
+- White Lotus Slippers
+- White Lotus Wrist Wraps
+- White Paper
+- White Resistance Stone
 - White Rope Bridle
+- White Satin Gloves
 - White Silken Bridle
-- Wild Spirit Summon
-- Words of Magi'kot
-- Worn Corpse Chopper
-- Woven Mandrake
-- Wu's Fighting Armor
-- Xelha Nevagon
-- Yegoreff's Animation Summon
-- Yulcabis
-- Zok Crikk
-- Zok Moic
-- Zok Pirk
-- Zok Prolo
-- Zok Rurpp
-- Zok Seleka
-- Zok Virek
-- Zol Master Malgorn
+- White Spiroc Feather
+- White Symbol
+- White Tear
+- White Training Sash
+- White Wine
+- White Wolf Skin
+- White Wolf-hide Cloak
+- White Wolf-hide Girdle
+- White and Blue Tunic*
+- White-tipped Spiroc Feather
+- Whitestone Shield
+- Wild Lord's Armor
+- Wild Lord's Crown
+- Wild Lord's Sandals
+- Wild Lord's Sleeves
+- Wild Lord's Trousers
+- Wild One Wig
+- Wilder's Girdle
+- Wildfire
+- Will of Innoruuk
+- Willie Garrote
+- Willie's Confession
+- Willsapper
+- Wily Warlock Boots
+- Wily Warlock Bracer
+- Wily Warlock Crown
+- Wily Warlock Gloves
+- Wily Warlock Pants
+- Wily Warlock Robe
+- Wily Warlock Sleeves
+- Wind Etched Boots of Ro
+- Wind Etched Bracers of Ro
+- Wind Etched Gauntlets of Ro
+- Wind Etched Helm of Ro
+- Wind Rune Azia
+- Wind Rune Beza
+- Wind Rune Caza
+- Wind Rune Dena
+- Wind Rune Ena
+- Wind Rune Fana
+- Wind Rune Geza
+- Wind Rune Heda
+- Wind Rune Izah
+- Wind Rune Jaka
+- Wind Rune Kala
+- Wind Rune Lena
+- Wind Rune Meda
+- Wind Rune Neza
+- Wind Rune Ozah
+- Wind Saber
+- Wind Tablet
+- Wind Walker's Mantle
+- Wind of Tashani
+- Wind of the Desert
+- Wind of the South
+- Windetched Staff
+- Windraider`s Belt
+- Windruned Dagger
+- Winds of Gelid
+- Winds of Karana sheet 1
+- Winds of Karana sheet 2
+- Wine Thief
+- Winex's Staff
+- Wing of Xegony
+- Winged Death
+- Wings of the Drixie Queen
+- Winters Fury
+- Withered 2.5 Inch Finger
+- Withered 3 Inch Finger
+- Withered 3.1 Inch Finger
+- Withered 4 Inch Finger
+- Withered Leather Belt
+- Withered Leather Boots
+- Withered Leather Cloak
+- Withered Leather Gloves
+- Withered Leather Gorget
+- Withered Leather Leggings
+- Withered Leather Mask
+- Withered Leather Shoulderpads
+- Withered Leather Sleeves
+- Withered Leather Tunic
+- Withered Manisi Leaf
+- Wizard
+- Wizard Epic Quest
+- Woe
+- Wolf Caller's Boots
+- Wolf Caller's Bracer
+- Wolf Caller's Breastplate
+- Wolf Caller's Gauntlets
+- Wolf Caller's Greaves
+- Wolf Caller's Helm
+- Wolf Caller's Vambraces
+- Wolf Fur Earcovers
+- Wolf Fur Slippers
+- Wolf Meat
+- Wolf's Eye Electrum Bracelet
+- Wolf's Eye Golden Bracelet
+- Wolf's Eye Platinum Necklace
+- Wolf-Hide Sleeves
+- Wolfskin Gloves
+- Wolves Bane
+- Wolves Eye Necklace
+- Wondrous Rapidity
+- Wood Elf Parts
+- Wood Elf Scout Bauble
+- Wood Painting
+- Wooden Bands
+- Wooden Fishing Tackle
+- Wooden Kite Shield
+- Wooden Shield
+- Wooden Statue
+- Wooden Totem
+- Woodsman's Staff
+- Wooly Fungus
+- Word Divine
+- Word of Pain
+- Word of Redemption
+- Word of Restoration
+- Word of Shadow
+- Word of Vigor
+- Words of Abatement
+- Words of Absorption
+- Words of Acquisition (Azia)
+- Words of Acquisition (Beza)
+- Words of Allure
+- Words of Anthology
+- Words of Bidding
+- Words of Bondage
+- Words of Burnishing
+- Words of Cazic-Thule
+- Words of Cloudburst
+- Words of Coercion
+- Words of Collection (Azia)
+- Words of Collection (Beza)
+- Words of Collection (Caza)
+- Words of Convocation
+- Words of Covert
+- Words of Crippling Force
+- Words of Dark Paths
+- Words of Derivation
+- Words of Descrying
+- Words of Detachment
+- Words of Detention
+- Words of Dimension
+- Words of Discernment
+- Words of Disillusion
+- Words of Dissemination
+- Words of Dissolution
+- Words of Dominion
+- Words of Duration
+- Words of Duress
+- Words of Efficacy
+- Words of Endurance
+- Words of Enlightenment
+- Words of Eradication
+- Words of Eventide
+- Words of Grappling
+- Words of Haunting
+- Words of Imitation
+- Words of Incarceration
+- Words of Magi`kot
+- Words of Materials
+- Words of Mistbreath
+- Words of Motion
+- Words of Neglect
+- Words of Obligation
+- Words of Odus
+- Words of Parasitism
+- Words of Possession
+- Words of Projection
+- Words of Purification
+- Words of Quivering
+- Words of Radiance
+- Words of Recall
+- Words of Recluse
+- Words of Refuge
+- Words of Requisition
+- Words of Resolution
+- Words of Resolve
+- Words of Reviviscence
+- Words of Rupturing
+- Words of Seizure
+- Words of Sight
+- Words of Spirit
+- Words of Transcendence
+- Words of Tyranny
+- Words of Wealth: Bottom Left
+- Words of Wealth: Bottom Right
+- Words of Wealth: Top Left
+- Words of Wealth: Top Right
+- Words of the Element
+- Words of the Ethereal
+- Words of the Extinct
+- Words of the Incorporeal
+- Words of the Psyche
+- Words of the Quickening
+- Words of the Sentient (Azia)
+- Words of the Sentient (Beza)
+- Words of the Spectre
+- Words of the Spoken
+- Words of the Suffering
+- Worked Dragonhide Belt
+- Worked Dragonhide Breastplate
+- Worked Dragonhide Gauntlets
+- Worked Dragonhorn Boots
+- Worked Dragonhorn Bracers
+- Worked Dragonleg Breeches
+- Worked Dragonskin Mask
+- Worked Dragonskull Helm
+- Worked Dragonspine Vambraces
+- Worked Dragonwing Cloak
+- Worked Dragonwing Mantle
+- Worker Sledgemallet
+- Worm-eaten Gloves
+- Worn Charbone
+- Worn Cloth Mantle
+- Worn Coldain Tome
+- Worn Crescent Axe
+- Worn Dark Metal Coin
+- Worn Erudite Sewing Kit
+- Worn Felt Tunic*
+- Worn Great Staff
+- Worn Leather Shoulderpads
+- Worn Shai`din Naginata
+- Worn Weighted Gloves
+- Worn note
+- Woven Cap
+- Woven Cape
+- Woven Coldain Prayer Shawl
+- Woven Collar
+- Woven Cord of Mistletoe
+- Woven Frost Giant Beard
+- Woven Girth
+- Woven Gloves
+- Woven Grass Amulet
+- Woven Grass Boots
+- Woven Grass Bracelet
+- Woven Grass Chestguard
+- Woven Grass Gauntlets
+- Woven Grass Greaves
+- Woven Grass Headband
+- Woven Grass Vambraces
+- Woven Kelp Sandals
+- Woven Leggings
+- Woven Mantle
+- Woven Mask
+- Woven Sleeves
+- Woven Tunic
+- Woven Vine Wristband
+- Woven Wristbands
+- Wraith Bone Hammer
+- Wraith of Jaxion
+- Wraith of a Di`zok Hero
+- Wraithstone
+- Wrapped Entropy Serpent Spine
+- Wrapped Gorilla Totem
+- Wrapped Ice Bear Totem
+- Wrapped Spider Totem
+- Wrapped Velium Bow
+- Wrapped Velium Brawl Stick
+- Wrath Armor
+- Wrath Orc Wristbands
+- Wrath of Al'Kabor
+- Wreath of Nature
+- Wrist Guard of Thunder
+- Wrist Pouch
+- Wristband of Conjuration
+- Wristband of the Bonecaster
+- Wristguard of Distraction
+- Wristguard of Harmony
+- Writ of Di'zok
+- Writ of Di`zok
+- Writ of Innoruuk
+- Writ of Quellious
+- Written Announcement
+- Wu's Fighting Cap
+- Wu's Fighting Cloak
+- Wu's Fighting Collar
+- Wu's Fighting Gauntlets
+- Wu's Fighting Mantle
+- Wu's Fighting Mask
+- Wu's Fighting Pantaloons
+- Wu's Fighting Sash
+- Wu's Fighting Shirt
+- Wu's Fighting Sleeves
+- Wu's Fighting Slippers
+- Wu's Fighting Wristbands
+- Wu's Quivering Staff
+- Wu's Tranquil Fist
+- Wurm
+- Wurm Bone Ring
+- Wurm Claw Pauldrons
+- Wurm Egg
+- Wurm Lord Shawl
+- Wurm Meat
+- Wurm Scale Cape
+- Wurm Scale Coat
+- Wurm Tendon Whip
+- Wurmscale Fistwraps
+- Wurmscale Scroll
+- Wurmslayer
+- Wyvern Claw
+- Wyvern Claw Mask
+- Wyvern Hide Boots
+- Wyvern Hide Tunic
+- Wyvern Wing Cape
+- Xalgoz
+- Xalgozian Fang
+- Xelha's Sparkler
+- Xialn Mask
+- Xolion Rod
+- Xygoz
+- Yakatizma`s Shield of Crafting
+- Yakman Parts
+- Yal
+- Yal's Talisman
+- Yalroens Head
+- Yannikil
+- Yaulp IV
+- Yaulp V
+- Ye Auld Ball Peen Hammer
+- Yekan's Quickening
+- Yeldema
+- Yeldema's Talisman
+- Yelesom's Reports
+- Yelesom's Tools
+- Yelinak's Head
+- Yelinak's Talisman
+- Yellow Headband
+- Yellow Lizard Scale
+- Yellow Sash of Order
+- Yendar Starpyre
+- Yilbit Gerbigo
+- Ykeshan Broad Axe
+- Ykeshan War Club
+- Young Ebon Drake Bile
+- Ysgaril Root
+- Yun Shaman Powder
+- Yun Trainer Kintok
+- Yunnb's Earring
+- Zagran the Mad
+- Zealot's Incarnadine Sword
+- Zealot's Khukri
+- Zephyr: Combines
+- Zephyrwind
+- Zeriphra's Dagger of Blood
+- Zil Sapara's Talisman
+- Zimbittle's Pouch
+- Zimel's Blades (SoulFire)
+- Zlandicar's Heart
+- Zlandicar's Talisman
+- Zok Gluchh
+- Zokta Elder Fogug
+- Zokta Noble Groobl
+- Zombie Flesh Bracer
+- Zombie Skin
 - Zones
+- Zreezas

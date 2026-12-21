@@ -19,6 +19,7 @@ No eligible class
 <li>{{:Mithril-Runed Tunic}}</li>
 <li>{{:Shining Metallic Robes}}</li>
 <li>{{:Shiny Robe of the Underfoot}}</li>
+<li>{{:Mask of Efficiency}}</li>
 </ul>
 
 | slots = 

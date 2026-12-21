@@ -17,6 +17,7 @@ No eligible class
 <li>{{:Black Alloy Medallion}}</li>
 <li>{{:Mane Attraction}}</li>
 <li>{{:Nisch Mas Ilkvel}}</li>
+<li>{{:Mask of Efficiency}}</li>
 </ul>
 
 | slots = 

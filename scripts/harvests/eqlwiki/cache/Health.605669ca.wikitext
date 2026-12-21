@@ -8,10 +8,12 @@
 | classes = 
 
 * [[Shaman]] - Level 30
+* [[Beastlord]] - Level 52
 
 | items_with_effect = 
 
 <ul><li> {{:Jaundiced Bone Greaves}}
+</li><li> {{:Wild Lord's Trousers}}
 </li></ul>
 
 | slots = 

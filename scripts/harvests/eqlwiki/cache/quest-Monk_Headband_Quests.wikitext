@@ -1,6 +1,6 @@
 {{Classic Era}}
 __NOTOC__
-<onlyinclude>[[File:npc_phin_esrinap.png|frame|Phin Esrinap]]
+<onlyinclude>[[File:npc_phin_esrinap.png|thumb|Phin Esrinap]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Qeynos|North Qeynos]]

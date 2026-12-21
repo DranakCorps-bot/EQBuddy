@@ -44,7 +44,7 @@ You say, 'I will serve the Crown.'
 
 You have slain Gearheart!
 <div class="facblock">
-* Your faction standing with [[Fairie]] got worse.
+* Your faction standing with [[Faerie]] got worse.
 </div>
 --You have looted a [[Blackbox XIVD]].--
 

@@ -9,6 +9,7 @@
 
 * [[Shaman]] - Level 26
 * [[Enchanter]] - Level 27
+* [[Beastlord]] - Level 51
 
 | items_with_effect = 
 

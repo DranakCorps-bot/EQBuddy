@@ -12,6 +12,7 @@
 
 {{SpellSlotRow | 1 | Stun for 8.0 seconds }}
 {{SpellSlotRow | 2 | Decrease Mana by 100 }}
+{{SpellSlotRow | 3 | Hits up to 8 targets }}
 
 | skill = [[Skill Divination | Divination]]
 

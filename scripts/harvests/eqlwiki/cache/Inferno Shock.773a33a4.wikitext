@@ -9,7 +9,7 @@
 | classes = * [[Wizard]] - Level 26
 | slots = 
 
-{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 430 (L26) to 550 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 430 (L26) to 575 (L55) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Evocation | Evocation]]
 

@@ -1,0 +1,49 @@
+{{Classic Era}}
+
+{{Spellpage|
+
+| spellname = Throw Pool Ball
+
+| spellicon = 89
+
+| description = Throws a pool ball at your target, interrupting their spellcasting. Cast by [[The Game Master]].
+
+| classes =
+
+This spell is cast by NPCs only.
+
+| items_with_effect =
+
+| slots =
+
+| skill =
+
+| mana =
+
+| range = 200
+
+| casting_time = 1.00
+
+| fizzle_time =
+
+| recast_time = 1.00
+
+| duration =
+
+| target_type =
+
+| spell_type =
+
+| resist =
+
+| msg_cast_on_you = Your concentration wavers as you are stricken by a pool ball.
+
+| msg_cast_on_other = Someone staggers and winces in pain.
+
+| msg_wears_off =
+
+| where_to_obtain =
+
+}}
+
+[[Category:NPC Only Spells]]

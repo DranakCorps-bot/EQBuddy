@@ -16,6 +16,7 @@
 
 {{SpellSlotRowSmart | 1 | Increase All Resists by 10 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 2 | Increase Effective Casting Level by 2 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | 100% chance · Summon Minor Familiar | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 

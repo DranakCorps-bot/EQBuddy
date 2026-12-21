@@ -155,7 +155,7 @@ You receive your {{:Shackle of Stone}}.
 :* 
 *; Left Hand with {{Item Lore|Left Hand of Talon Southpaw}}
 :* Give [[The Great Oowomp]] 5 gold to spawn [[a dancing skeleton]]
-:* Talk to dancing skeleton to receive [[Hand With Only a Thumb]] (container)
+:* Talk to dancing skeleton (/say Who was Talon Southpaw?) to receive [[Hand With Only a Thumb]] (container)
 :* Kill [[Fingered skeleton]] to receive four fingers.
 ::*  A [[Withered 2.5 Inch Finger]]
 ::*  A [[Withered 3 Inch Finger]]

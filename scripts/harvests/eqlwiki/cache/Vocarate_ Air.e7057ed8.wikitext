@@ -34,10 +34,7 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-==Related Quests==
-
-* [[Magician Spells (Good)]]
-* [[Magician Spells (Evil)]]
-
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 }}

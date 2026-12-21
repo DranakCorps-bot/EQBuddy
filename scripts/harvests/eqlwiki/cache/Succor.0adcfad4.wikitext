@@ -21,7 +21,7 @@ Also drains 750 mana from group members. Decreased mana of entire group, includi
 
 | skill = [[Skill Alteration | Alteration]]
 
-| mana = 350
+| mana = 100
 | range = 0
 | casting_time = 9.00
 | fizzle_time = 2.25

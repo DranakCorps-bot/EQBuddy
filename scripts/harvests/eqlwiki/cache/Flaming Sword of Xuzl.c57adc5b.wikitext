@@ -18,9 +18,9 @@ Some wizards use this spell, plus a reclaim energy item, as an extra reserve man
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 700
+| mana = 250
 | range =  
-| casting_time = 2.50
+| casting_time = 0.50
 | fizzle_time = 2.25
 | recast_time = 2.25
 | duration = Instant
