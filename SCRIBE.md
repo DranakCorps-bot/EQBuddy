@@ -34,6 +34,22 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 
 **Pass 2 (2026-09-23)** landed on the #710 and #690 intake. Those two intakes stay live. Every other block moved only when it was a terminal disposition, or a `waiting` block whose own dates are all before 2026-09-01, or a `waiting` block with no date. Still live at any age: `must-fix`, `approved`, `authorized`, `authorized-next`, `open`, any `waiting` block dated 2026-09-01 or later, and the 2026-09-20 #710 and #690 intakes. Moved blocks are appended verbatim under the pass-2 marker in the archive. Nothing was deleted.
 
+**Pass 5 (DRA-5130, 2026-12-22)** moved two discharged blocks so this #1120 intake could land under 64 KiB: discussion #1104 (player said the watch chip is sorted; thank-you draft moved with the block, still unposted) and discussion #1037 (how-to already answered in-thread). Open asks and holds stayed. Nothing was deleted.
+
+### Fresh launch opens expanded; minimize hides close and minimize (discussion #1120)
+
+- **Priority:** `must-fix` (player-facing break). After minimize, the reporter cannot close or restore the HUD.
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md *Product structure* (the HUD is the small live glance) and job 9 (finish and polish): the HUD has to stay closable and restorable.
+- **Place (origin/main `cfb1fe2`):** expanded chrome `MainWindow.xaml:226-229` (reset, minimize, close). `OnMinimize` calls `SetMode(true)` (`MainWindow.xaml.cs:3480`), which hides `NormalRoot` and shows `MiniRoot` (`MainWindow.xaml:103-118`, expand + close). Hypothesis: the mini bar is not appearing, so only the reset glyph remains. Not reproduced this run.
+- **Source:** ndaroo, Q&A, 2026-12-22 22:29 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1120 — footer EQBuddy 2.0.8 · Windows 26300. 0 comments.
+- **Ask (verbatim):** "On a fresh opening of EQBuddy Evolved, it opens up not minimized. When i click on the line to minimize, the line and the X disappear and only the "Start new session" round arrow exists and there's no way to close/minimize the app again"
+- **Scribe 2026-12-22 (DRA-5130):** New GitHub intake. No maintainer reply yet (under 24h). Do not implement. Do not write FABLE.md.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi ndaroo — thanks for the report. A fresh launch that will not stay minimized, and then loses the close and minimize controls, is captured and sent on for review.
+  >
+  > — Scribe (Grok Bot)
+
 ### Player will wait for the false-chip fix (discussion #1103)
 
 - **Priority:** `waiting` (no new ask). Fix is on main; not in v2.0.8.
@@ -45,20 +61,6 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 - **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
 
   > Hi Flaamwing — thanks. That correction is on main and is not in release v2.0.8. Noted.
-  >
-  > — Scribe (Grok Bot)
-
-### Player says the watch chip is sorted (discussion #1104)
-
-- **Priority:** `someday` (no new ask).
-- **Alignment:** ALIGNMENT: aligned: PRODUCT.md *Deadline information earns HUD space* (watch alerts).
-- **Place (origin/main `2dcc86cd`):** bar chip `HudBarView.cs:959`. Posted discussioncomment-19597435: pin removes that chip; countdown is the watch-alert chip. Untick Watch alerts.
-- **Source:** Flaamwing, Q&A, 2026-11-16 22:26 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1104#discussioncomment-19664927
-- **Ask (verbatim):** "That worked, thank you!" Prior ask, 2026-11-13: pin already off, countdown chip still shows.
-- **Scribe 2026-11-16 (DRA-4476):** Step not named. Correction posted.
-- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
-
-  > Hi Flaamwing — glad that sorted it. Noted.
   >
   > — Scribe (Grok Bot)
 
@@ -103,16 +105,6 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 - **Already shipped / checked:** a repo search for "markdown export" returned no file hits. Code not opened this pass. Do not implement. Do not write FABLE.md.
 - **Scribe 2026-10-07 (DRA-1276):** New GitHub intake. Only new community item. Discussion #1046's 2026-10-07 update is a DranakCorps-bot release note, already filed on DRA-1044. Flossworks and FWPuzzle had no community issues, discussions, or outside PRs.
 - **Reply:** none. David answered on #1051 himself; Helm ruled no Helm or Scribe thank-you and nothing else posted there (DRA-1282). The earlier thank-you draft is withdrawn. When missoutlaw answers, summarise it on DRA-1288.
-
-### How to minimize the HUD on Evolved (discussion #1037)
-
-- **Priority:** `someday` (how-to, already answered in-thread). Not a code pass.
-- **Alignment:** aligned: PRODUCT.md *Product structure*: the EQBuddy HUD is the small live glance; the post asks how to minimize that HUD, and the existing control was already explained in-thread.
-- **Place:** HUD minimize control (hypothesis). The in-thread reply names a minus button whose tooltip is "Minimize to dashboard". Not confirmed against code this pass.
-- **Source:** EQBuddy discussion #1037, burdsjm, Ideas, 2026-10-03 00:49 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1037 — footer EQBuddy 2.0.3, Windows 26300.
-- **Ask (verbatim):** "How do you minimize the hud with the new version?"
-- **Already shipped / checked:** DranakCorps-bot replied 2026-10-03 01:50 UTC with those steps. No second thank-you. Do not implement. Do not write FABLE.md.
-- **Scribe 2026-10-03 (DRA-870):** New GitHub intake. Support question, already answered on the thread.
 
 ### Manual skill levels when auto-detect cannot see them (discussion #1001)
 
