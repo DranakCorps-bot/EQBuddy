@@ -25,12 +25,6 @@ After you take items, write a short note in `SCRIBE-FEEDBACK.md` so Scribe can l
 
 Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-Q3/SCRIBE.md`](docs/ops/claude-archive/channels/2026-Q3/SCRIBE.md).
 
-**Pass 1 (DRA-229, 2026-09-20)** moved `someday` / `taken` / `done` and the terminal dispositions (`FIXED-shipped`, `BUILT`, `CLOSED`, `ANSWERED`, `ROUTED`, `MOVED`). `must-fix`, `approved`, `authorized`, `authorized-next`, `open` and `waiting` stayed, at any age.
-
-**Pass 2 (2026-09-23)** landed on the #710 and #690 intake. Those two intakes stay live. Every other block moved only when it was a terminal disposition, or a `waiting` block whose own dates are all before 2026-09-01, or a `waiting` block with no date. Still live at any age: `must-fix`, `approved`, `authorized`, `authorized-next`, `open`, any `waiting` block dated 2026-09-01 or later, and the 2026-09-20 #710 and #690 intakes. Moved blocks are appended verbatim under the pass-2 marker in the archive. Nothing was deleted.
-
-**Pass 5 (DRA-5130, 2026-12-22)** moved two discharged blocks so this #1120 intake could land under 64 KiB: discussion #1104 (player said the watch chip is sorted; thank-you draft moved with the block, still unposted) and discussion #1037 (how-to already answered in-thread). Open asks and holds stayed. Nothing was deleted.
-
 **Pass 6 (DRA-5143, 2026-12-23)** moved two Reddit 1wn58ja someday blocks and the Pass 3/Pass 4 notes so discussions #1122 and #1123 could land under 64 KiB. GitHub is the only intake channel (DRA-742); those Reddit blocks stay verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
 
 ### Pet DPS: show each Summoner Arte pet separately (discussion #1123)
@@ -121,17 +115,6 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
   > Hi. Thanks for closing the loop. The cursor-ring question is already captured. Nothing further is promised.
   > — EQBuddy team
 
-### Markdown export of a character (discussion #1051)
-
-- **Priority:** `someday` (in scope, roadmap, no date). Not approved for a code pass; Planner sequences it behind the polish work.
-- **Alignment:** ALIGNMENT: aligned: in scope, roadmap, no date: Founder ruling 2026-10-07 10:46 AM CT (relayed by Helm on DRA-1282), yes in principle as the first agentic use case; PRODUCT.md *Your own files, and local-first* ("unless you explicitly export"). Roadmap card: DRA-1288. Scope lines: local-only, player-pressed, sends nothing; any change to those re-escalates. (Scribe's original verdict was unclear.)
-- **Place:** full application, a player-initiated file export (hypothesis). Not the HUD. File names not confirmed this pass.
-- **Source:** EQBuddy discussion #1051, missoutlaw (GitHub name Miss Outlaw), Ideas, 2026-10-07 14:48 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1051 — footer EQBuddy 2.0.5, Windows 26200.
-- **Ask (verbatim):** "A feature to export a markdown report on a character, including stats, items, inventory, storage, etc...showing everything currently known about the character. Being in markdown format will make the report usable not only in terms of custom AI personas but also with many other tools."
-- **Ask (scoped):** one markdown file of what EQBuddy already knows about the character. David has since asked the player on the thread why they want it.
-- **Already shipped / checked:** a repo search for "markdown export" returned no file hits. Code not opened this pass. Do not implement. Do not write FABLE.md.
-- **Scribe 2026-10-07 (DRA-1276):** New GitHub intake. Only new community item. Discussion #1046's 2026-10-07 update is a DranakCorps-bot release note, already filed on DRA-1044. Flossworks and FWPuzzle had no community issues, discussions, or outside PRs.
-- **Reply:** none. David answered on #1051 himself; Helm ruled no Helm or Scribe thank-you and nothing else posted there (DRA-1282). The earlier thank-you draft is withdrawn. When missoutlaw answers, summarise it on DRA-1288.
 
 ### Manual skill levels when auto-detect cannot see them (discussion #1001)
 
