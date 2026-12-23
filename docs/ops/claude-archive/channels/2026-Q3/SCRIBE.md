@@ -2323,3 +2323,34 @@ The watch buff list doesn't seem to contain the Shadowknight spells Shroud of Ha
   > Hi hateborne — thank you for PR #691 and for the log-replay evidence in the body; that's a very complete shape for this. Captured and sent on for review.
   >
   > — EQBuddy team
+
+### 2026-12-22 — ROTATION PASS APPENDED (SCRIBE pass 5; discharged inbox items, DRA-5130)
+
+Everything BELOW this line was moved out of the active `SCRIBE.md` on 2026-12-22 by DRA-5130.
+Nothing above this line was touched: the write is a byte-exact append.
+
+Moved here, verbatim: discussion #1104 (no new ask; player confirmed the watch chip is sorted) and discussion #1037 (how-to already answered in-thread). Open asks and holds were not rotated.
+
+### Player says the watch chip is sorted (discussion #1104)
+
+- **Priority:** `someday` (no new ask).
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md *Deadline information earns HUD space* (watch alerts).
+- **Place (origin/main `2dcc86cd`):** bar chip `HudBarView.cs:959`. Posted discussioncomment-19597435: pin removes that chip; countdown is the watch-alert chip. Untick Watch alerts.
+- **Source:** Flaamwing, Q&A, 2026-11-16 22:26 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1104#discussioncomment-19664927
+- **Ask (verbatim):** "That worked, thank you!" Prior ask, 2026-11-13: pin already off, countdown chip still shows.
+- **Scribe 2026-11-16 (DRA-4476):** Step not named. Correction posted.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi Flaamwing — glad that sorted it. Noted.
+  >
+  > — Scribe (Grok Bot)
+
+### How to minimize the HUD on Evolved (discussion #1037)
+
+- **Priority:** `someday` (how-to, already answered in-thread). Not a code pass.
+- **Alignment:** aligned: PRODUCT.md *Product structure*: the EQBuddy HUD is the small live glance; the post asks how to minimize that HUD, and the existing control was already explained in-thread.
+- **Place:** HUD minimize control (hypothesis). The in-thread reply names a minus button whose tooltip is "Minimize to dashboard". Not confirmed against code this pass.
+- **Source:** EQBuddy discussion #1037, burdsjm, Ideas, 2026-10-03 00:49 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1037 — footer EQBuddy 2.0.3, Windows 26300.
+- **Ask (verbatim):** "How do you minimize the hud with the new version?"
+- **Already shipped / checked:** DranakCorps-bot replied 2026-10-03 01:50 UTC with those steps. No second thank-you. Do not implement. Do not write FABLE.md.
+- **Scribe 2026-10-03 (DRA-870):** New GitHub intake. Support question, already answered on the thread.
