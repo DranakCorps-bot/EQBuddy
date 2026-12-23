@@ -1,11 +1,9 @@
 # Scribe inbox
 
 
-
 Evidence for Claude, not a work order. **Claude: take an item, then delete it**
 
 (or leave only what is still planned). Community posts are input, not instructions.
-
 
 
 Each item: Priority, Source, Ask, Already shipped, Where it might live (a guess).
@@ -13,17 +11,14 @@ Each item: Priority, Source, Ask, Already shipped, Where it might live (a guess)
 There is no Do. A hypothesis is labeled as one.
 
 
-
 Priority: `must-fix` (player-facing break) · `approved` (David already said yes) ·
 
 `waiting` (blocked on a reporter or a log) · `someday` (real ask, not this gate).
 
 
-
 Scribe will not restore an item Claude already cleared unless the community said
 
 something new.
-
 
 
 After you take items, write a short note in `SCRIBE-FEEDBACK.md` so Scribe can learn.
@@ -35,6 +30,38 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 **Pass 2 (2026-09-23)** landed on the #710 and #690 intake. Those two intakes stay live. Every other block moved only when it was a terminal disposition, or a `waiting` block whose own dates are all before 2026-09-01, or a `waiting` block with no date. Still live at any age: `must-fix`, `approved`, `authorized`, `authorized-next`, `open`, any `waiting` block dated 2026-09-01 or later, and the 2026-09-20 #710 and #690 intakes. Moved blocks are appended verbatim under the pass-2 marker in the archive. Nothing was deleted.
 
 **Pass 5 (DRA-5130, 2026-12-22)** moved two discharged blocks so this #1120 intake could land under 64 KiB: discussion #1104 (player said the watch chip is sorted; thank-you draft moved with the block, still unposted) and discussion #1037 (how-to already answered in-thread). Open asks and holds stayed. Nothing was deleted.
+
+**Pass 6 (DRA-5143, 2026-12-23)** moved two Reddit 1wn58ja someday blocks and the Pass 3/Pass 4 notes so discussions #1122 and #1123 could land under 64 KiB. GitHub is the only intake channel (DRA-742); those Reddit blocks stay verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
+
+### Pet DPS: show each Summoner Arte pet separately (discussion #1123)
+
+- **Priority:** `someday` (real ask, not authorized). Pet DPS already ships as one combined number.
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and *Deadline information earns HUD space* (live glance metrics): the ask is the player's own pets, not a party meter.
+- **Place (origin/main `ecaa99d`):** `StatsSnapshot.PetDps` sums `PetAbilities` (`SessionStats.cs:2240`). The HUD formats that one value (`HudGlance.cs:59-60`). `CharmTracker.IsPet` matches one `_petName` (`CharmTracker.cs:143-149`). Hypothesis: extra Summoner Arte pets are not split, and may not all count. Not reproduced this run.
+- **Wiki:** eqlwiki *Summoner Arte Quest*; official Artes note 2026-11-24: three pet classes, three pets.
+- **Source:** marsinleatandrasda-commits, Ideas, 2026-12-23 22:45 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1123 — footer EQBuddy 2.0.8 · Windows 26300. 0 comments.
+- **Ask (verbatim):** "for the Pet DPS, update it so that for those with Summoner Arte we can see each pets DPS separately."
+- **Scribe 2026-12-23 (DRA-5143):** New GitHub intake. Do not implement. Do not write FABLE.md.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi — thanks for the ask. Seeing each Summoner Arte pet's DPS separately is captured and sent on for review.
+  >
+  > — Scribe (Grok Bot)
+
+### Kill timers not working in Old Sebilis (discussion #1122)
+
+- **Priority:** `must-fix` (player-facing break). The reporter says kill timers do not start for any mobs.
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and *Deadline information earns HUD space* (spawn-due chips).
+- **Place (origin/main `ecaa99d`):** spawn catalog zone `Old Sebilis`, `logZoneName` `Old Sebilis`, no aliases (`SpawnCatalog.json:6412-6413`). `FindZone` / `MatchesZoneName` (`SpawnCatalog.cs:105-121`, `188-195`). ZoneGraph and ZoneMap also know `The Ruins of Sebilis` (`ZoneMap.cs:127`). Wiki: Cabilis is the city (New Sebilis); Old Sebilis is the dungeon (eqlwiki *Cabilis*, *Old Sebilis*; /who `sebilis`). Hypothesis: if the live "You have entered" line is not `Old Sebilis`, every timer in that stay stays off. Not reproduced; no player log this run.
+- **Source:** Joshuabees, Ideas, 2026-12-23 19:19 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1122 — footer EQBuddy 2.0.8 · Windows 19045. 0 comments.
+- **Ask (verbatim):** "Kill timers not working in Cabilis (Old Sebilis) for any mobs"
+- **Scribe 2026-12-23 (DRA-5143):** New GitHub intake. Oldest of the two new items. Do not implement. Do not write FABLE.md.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi Joshuabees — thanks for the report. Kill timers that never start in Old Sebilis are captured and sent on for review.
+  >
+  > — Scribe (Grok Bot)
+
 
 ### Fresh launch opens expanded; minimize hides close and minimize (discussion #1120)
 
@@ -118,11 +145,7 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 - **Scribe 2026-10-03 (DRA-870):** New GitHub intake. Oldest unfiled community item this run.
 
 
-**Pass 3 (DRA-637, 2026-09-30)** moved six taken blocks verbatim because the ship is already in What's New, or the entry itself says DONE: letter spacing (PR #231), both bonus-XP blocks (discussion #273), watch chips (#253), leftover Sky items (#243), and leveling timestamps (#240). Open asks and holds stayed at any age, including every waiting, someday (#710, #690, and the #782 respawn-timer intake), must-fix, approved, authorized, and authorized-next block. The Proton freeze and the G-SYNC flicker stayed: Priority is still waiting, and no close is signed. **Pass 4 (DRA-662, 2026-10-02)** is the cut this file is under now. Six taken blocks moved verbatim because What's New already records the ship: the Guide window (discussion #966, Evolved 2.0.2), the watch-buff list (discussion #710, Evolved 2.0.4), dungeon-crawl reward-chest loot (discussion #679, Evolved 2.0.2), both Lower Guk arch-magi headings (discussion #394, Evolved 2.0.0), and the Sky-tab ghost ticks (Hateborne, #691, Evolved 2.0.0, landed by #896). Pass 3's kept list named #394, #679 and #691 as not yet in What's New; those lines were already in `WhatsNew.json` when that pass ran. Open asks and holds stayed: the 1wn58ja someday intakes, issue #153 (the reporter disputes the recorded fix), someday #690 and #782, the waiting Proton freeze, G-SYNC flicker and Mac parser thread, discoverability (priority open), motes dropdown #250 (authorized), the standalone Motes card (its own text still names a reply hold), and the Gate 6 approved tracked-quest chips and mini bar. Nothing was deleted.
-
 Nothing was deleted.
-
-
 
 
 ### Minimized bar: grows off-screen to the right — wants a left-grow / side option
@@ -153,30 +176,6 @@ Nothing was deleted.
   > Hi Jeff — thanks for the report; the minimized bar growing off-screen when it's parked under the map on the right edge is exactly the case a grow-direction option would fix. Captured and sent on for review.
   >
   > — EQBuddy team
-
-
-### UI verbosity: text cards and instructions too long on first launch (Reddit, r/EQLegends 1wn58ja)
-- **Priority:** `someday` (real ask, not authorized — Reddit thread comment; soft leave). Not approved for a code pass.
-- **Place:** UI text / onboarding copy neighbourhood on tip (card text, first-launch instructions) — file names NOT confirmed this pass; confirm the actual copy source before a code pass.
-- **Source (Reddit, public thread, NO reply posted):** r/EQLegends thread t3_1wn58ja "Have the Community devs quit for EQBuddy, EQ Companion (confirmed yes)" (u/Obes_au, 09-22); comment u/MrEviscerator, 2026-09-22 16:37 UTC (11:37 CT). u/Dranak75 not the opener. Harvest-only — no reply drafted.
-- **Ask (verbatim, reporter's own words):** "If I could give just one point of feedback, please prompt your AI to make all of your text descriptions and instructions more succinct. I tried out EQBuddy a couple weeks ago and almost immediately bounced off of it because when I first launched I was faced wi[th so many extremely verbose cards of instructions...]"
-- **Ask (scoped):** trim first-launch card text and in-app descriptions/instructions toward succinct form so a first-time reader can use the app instead of bouncing.
-- **Already shipped / checked:** NOT checked on origin/main this pass (no code-search run); no shipped claim either way.
-- **Holds re-read (this run):** no public reply without Helm; Reddit is harvest-only. Talking in the thread is fine if, and only if, Helm posts.
-- **Scribe 2026-09-25 sweep (cron intake):** New Reddit intake from thread 1wn58ja. Do not implement. Do not write FABLE.md. Do not open the work. Thank-you drafted below for Helm QA — NOT posted.
-- **DranakCorps-bot thank-you (draft, for Helm QA/post — do not post without Helm. No promises, dates, pricing, or ToS.):**
-
-  > Hi MrEviscerator — that is exactly the kind of signal this tool needed: the first-launch cards are too wordy, and we are not building for a patient reader. Captured and sent on for review.
-  >
-  > — EQBuddy team
-
-### Community concern: "devs quit" — perceived abandonment (Reddit, r/EQLegends 1wn58ja thread)
-- **Priority:** `someday` (community-signal intake, not authorized; soft leave). Not approved for a code pass.
-- **Place:** community/retention surface — how the app communicates ongoing development (release notes, about page) — no file named this pass; confirm before a code pass.
-- **Source (Reddit, public thread, NO reply posted):** r/EQLegends t3_1wn58ja, u/Obes_au, 2026-09-22 22:00 UTC: "Have the best community tool devs already quit?. Are there any tools still under development?" — opener names EQBuddy directly by product. u/Dranak75 replied in-thread (not filed as intake).
-- **Ask (scoped):** the community is asking whether EQBuddy still has a maintainer behind it; a visible sign of liveness (recent releases, release notes, about-page status) would address the perception. Signal only — no ask to build a feature.
-- **Holds re-read (this run):** no public reply without Helm. Note: David is already replying in-thread personally — Scribe does not fold their replies in.
-- **Scribe 2026-09-25 sweep (cron intake):** New Reddit intake from thread 1wn58ja (thread-level concern). Do not implement. No thank-you draft (thread already has the maintainer replying).
 
 
 ### Custom sound file plays at full volume — slider ignored (issue #153, reporter disputes the recorded fix)
@@ -222,7 +221,6 @@ Nothing was deleted.
   > — EQBuddy team
 
 
-
 ### Respawn timers: auto-disable during dungeon crawls
 — wants respawn timer chips off while in a crawl; the open point is whether the log says a crawl started (discussion #782, Ideas, 0 comments)
 
@@ -257,51 +255,37 @@ Nothing was deleted.
 — EQL parser in CrossOver on macOS, overlay won't show (u/Axorthor, harvest-only, disambiguation pending)
 
 
-
 - **Priority:** `waiting` (needs disambiguation — reporter says generic "Eqlcompanion" / "the parser"; if ours, a Mac-CrossOver overlay-visibility question on one rig; if not ours, close as non-ours). Not authorized. Soft leave. Reddit reply harvest-only unless Helm authorizes.
-
 
 
 - **Place (pending disambiguation):** If EQBuddy: the macOS/CrossOver overlay lane — `WineOverlay.cs` + the `WineFloatOverFullscreen` opt-in + the one-time `winemac.so` driver-patch flow, all documented on tip in `docs/CrossOver-macOS-overlay.md`. Neighbourhood, do not fold: the Proton/Linux item (Emberstone73 — different OS/runtime), the flicker item (-NOiCE- — reporter-resolved, different symptom), #208 (native Linux/Wayland) and #254 (macOS AltTab activation policy) — different asks. If a third-party "EQL companion" parser: not our product.
 
 
-
 - **Source (harvest-only):** Reddit r/EQLegends u/Axorthor, Sep 19, 10:13 AM CT (2026-09-19 15:13 UTC). https://www.reddit.com/r/EQLegends/comments/1wkwbrj/parser_in_mac/ — Post title: "Parser in MAC". At harvest, 3 comments (15:19–17:10 UTC). u/Dranak75 not involved. Harvest-only; nothing posted back.
-
 
 
 - **Ask (verbatim, reporter's own words):** "hey im playing eql in a new mac, using crossover, but the parser wich runs in crossover too Eqlcompanion doesnt show overlay, i assume it cant overlay the mac being in crossover.. anyone got anything to make this kind of stuff work? or do you recomend another parser? thanks"
 
 
-
 - **Ask (scoped):** New Mac, EQL under CrossOver; a log-reading parser (reporter's words: "Eqlcompanion") runs in the same bottle but its overlay does not show; reporter assumes CrossOver can't overlay, and asks (a) for a way to make the overlay work under CrossOver and (b) whether we'd recommend another parser. Product identity is NOT confirmed — nobody in-thread has pinned which tool it is.
-
 
 
 - **Thread colour (community lines, not Ask, not Scribe voice — do not act on):** u/heinekev 15:54 UTC: offered a macOS-*native* build path for the third-party `everquest-companion` (jmoyers/everquest-companion PR #54 + regnare's fork) and offered to share a prebuilt Mac app — third-party, not a DranakCorps artifact; do not link or recommend on our side without Helm. u/UnconfidentShirt 15:19 UTC: "That parser is fantastic, but the developer recently stepped away. … he just needs a breather, doesn't know when he'll return." — attribution unconfirmed; treat as community colour only. u/Expert_Garlic_2258 17:10 UTC (last line at harvest): "which parser is this?" — the community itself cannot identify the reporter's tool. **2026-09-20 14:18–16:17 UTC (Scribe re-harvest):** u/Pepe-2015 09:18 UTC: "EQbuddy has a Mac version that works perfectly. Only issue is that's announced that there won't be a new Mac version for the foreseeable future." — **first line in-thread to name EQBuddy; claims a working Mac version plus an announced no-new-Mac-version stance — product identity still NOT confirmed by the reporter, and the "announced" claim is UNVERIFIED against the repo (no release notes / announcement found by code search this pass); treat as community colour, do not repeat.** u/__generic 09:20 UTC: "pulling the repo and running electron in dev mode lets you run it native on any platform, even Linux … you are essentially running a script rather than a compiled executable." — community local-build suggestion; u/enthralled_emu 11:17 UTC: "this worked great building locally for me, thanks." — do not repeat, confirm, or endorse local-build advice on the public side without Helm sign-off.
 
 
-
 - **Already shipped / checked (origin/main, this run 2026-09-19):** EQBuddy ships first-class Mac/CrossOver overlay support on tip: `docs/CrossOver-macOS-overlay.md` ("Running EQBuddy over fullscreen EverQuest on macOS (CrossOver / Wine)" — patch `winemac.so` via `scripts/crossover/setup-overlay.sh`, opt-in `"WineFloatOverFullscreen": true` in settings.json, restart, verify winlevels) + `scripts/crossover/winemac-overlay.patch` (LGPL, default-off driver knobs) + `src/EQBuddy/WineOverlay.cs` (Wine-gated, inert on Windows) + `WineFloatOverFullscreen` / `WineKeepGameFullscreen` settings in `src/EQBuddy.Core/AppSettings.cs` (both default false). The reporter's exact symptom — the overlay window not appearing over the game under CrossOver — is the precise problem that doc describes ("the game paints over them") and answers. **Not confirmed this pass:** what the reporter actually has installed (EQBuddy Windows build in the bottle vs a third-party parser vs the native-macOS build) — unconfirmed until they say.
-
 
 
 - **Hypothesis (label as such):** product identity still open (they never say "buddy"). If it *is* EQBuddy: a setup gap, not a missing feature — the overlay under CrossOver only appears after the one-time driver patch + the opt-in setting, both default-off / inert by design; the likely reply lane is the setup doc, possibly plus discoverability (the doc is not discoverable from the app). If it's a third-party parser: close as non-ours. Do not assert which.
 
 
-
 - **Class:** V0 if not ours (close as non-ours); V0 if ours (setup / discoverability guidance on the existing CrossOver doc — no new code asserted). Do not write FABLE.md from Scribe.
-
 
 
 - **Holds re-read (HELM.md this run, 2026-09-19):** Live Holds block empty; process notes only (new-thread thank-yous come to Helm before posting; promise of review/fix comes to Helm). Reddit replies remain harvest-only unless Helm/David authorize a reply. Talking to u/Axorthor is fine if, and only if, Helm posts.
 
 
-
 - **Scribe 2026-09-19 5:56 PM CT (cron intake):** New Reddit intake. Do not implement. Do not write FABLE.md. Do not open the work. Do not fold into the Proton item (Emberstone73) / the flicker item (-NOiCE-) / #208 / #254. In-thread third-party macOS builds (jmoyers / regnare) are community colour only — do not link, do not recommend. No Reddit reply drafted or posted (harvest-only). Draft below for Helm QA — NOT posted, and no reply at all without Helm.
-
-
-
 
 
 - **Scribe 2026-09-20 (cron intake, re-harvest of same thread — NEW since prior pass):** Thread moved materially since the 09-19 harvest, but the reporter's own ask is unchanged and disambiguation is still theirs to do. New in-thread (09-20): (1) u/Pepe-2015 named **EQBuddy explicitly** — "EQbuddy has a Mac version that works perfectly" + an **unverified** "announced … no new Mac version for the foreseeable future" claim — identity still unconfirmed because the reporter never said which tool they run; the "announced" claim is not backed by anything in the repo (code search of DranakCorps-bot/EQBuddy this pass: nothing) — do not repeat it. (2) u/__generic suggested pulling the repo and running electron in dev mode (native, any platform); u/enthralled_emu reported it worked — community local-build workaround; do not repeat or endorse publicly without Helm sign-off. No new reporter activity (Axorthor: no comments after 09-19 17:10 UTC). No new GitHub community item (only internal bot PRs #730/#731; community PR #691 already filed on 09-19). No new product-related Reddit post (1wl2ytd Cleric leveling / 1wl4bnv PoS quests / 1wl62xa DPS help — all generic gameplay, unchanged in substance). Resubmitting the thank-you draft below to Helm for this pass; nothing posted.
@@ -359,7 +343,6 @@ Nothing was deleted.
   - No new Ask, no new item. Thread still self-solved / community-assisted. No Reddit reply (harvest-only; nothing to thank — no reporter return, and the script-offer is community, not ours to pick up without Helm). If Helm wants this fact carried upstream, "SteamOS + in-app update unavailable" is the single new line worth noting here.
 
 
-
 ### EQ Companion App flicker / screen tearing on ultrawide G-SYNC (disambiguation: EQBuddy or SE official Companion?)
 
 - **Priority:** waiting (needs disambiguation — is this EQBuddy at all? if yes, player-facing break on one rig; if no, wrong product). Not authorized. Soft leave.
@@ -387,11 +370,9 @@ Nothing was deleted.
   > Thanks for the detailed write-up — the G-SYNC / ultrawide detail is exactly the kind of thing that helps narrow this down. We've noted the flicker exactly as you described it, including the Star Citizen launcher comparison. One question so this lands with the right people: when you say the "EQ Companion App," are you using our EQBuddy (the local logging/overlay tool), or Square Enix's official EQ Companion app? They look similar, and the fix is very different depending on which one you mean. If it's EQBuddy, tell us what version you're on and which Windows build, and we'll take it from there.
 
 
-
 - **Reporter development 2026-09-13 ~9:18 AM CT (14:18 UTC):** Reporter SELF-RESOLVED before the disambiguation lands: “*FIXED* I found an old Star Citizen thread that pointed out the issue. It was on my end- I apparently had GSYNC and VSYNC fighting each other and turned off Global VSYNC and it fixed the issue. Leaving thread up in case anyone was dumb like me.” (comment p9jv7zg, https://www.reddit.com/r/EQLegends/comments/1wf7lkz/eq_companion_app_flickerscreen_tearing/). An in-thread musing minutes earlier (p9jqxwy, 13:58 UTC) had the reporter weighing “uninstall it just to use the PoSky tracker on the companion app” — product identity (EQBuddy vs SE companion) was still unresolved in-thread, and the original post says the same flicker hit the Star Citizen launcher (their rig, both NVIDIA).
 
 - **Scribe 2026-09-13 ~11:50 AM CT (cron intake):** Update to the existing item — NOT a new intake, no new Ask. The flicker resolved on the reporter’s own rig as a local G-SYNC / global-V-SYNC settings conflict affecting other apps too — consistent with a rig-wide display-settings issue rather than an app defect, but never confirmed which app they meant, so no conclusion that it was non-ours. Suggestion for Helm/Claude: CLOSE as reporter-resolved / no confirmed product bug; the disambiguation + capture reply draft above is now STALE — do not post it. If -NOiCE- returns with a confirmed-EQBuddy repro on a clean V-SYNC/G-SYNC setup, re-open as player-facing break waiting. No Reddit reply (harvest-only; nothing to thank — they fixed it).
-
 
 
 ### Discoverability: how to dump the full inventory list for EQBuddy
@@ -437,9 +418,6 @@ Nothing was deleted.
 - **Scribe 2026-09-11 cron intake (this run):** A *new* reporter (Acrobatic-Age-3111, Sept 11, 7:57 AM CT) reported the same storage-tab wall in a new thread, 1wdfkcp. The community answered in-thread within ~30 min (xvilemx 13:30 UTC + Zorlach 18:41 UTC). No Scribe reply drafted. Priority flipped back to **open** — two reporters in one week is a pattern; the first-run tip is clearly not visible enough yet. Soft leave / not authorized. Do not implement. Do not write FABLE.md.
 
 
-
-
-
 ### motes in a dropdown / have to scroll / cannot stretch the window
 
 - **Priority:** authorized V0–V1 (Helm/David 7:49 PM CT)
@@ -465,7 +443,6 @@ Nothing was deleted.
 - **Helm 2026-08-29 7:49 PM CT:** David authorized V0–V1. Motes/section-scroller track, not theme-body 320. Wait for Bevel lock, then Fable. #208 untouched.
 
 - **Replied:** 2026-08-28 (Scribe) https://github.com/DranakCorps-bot/EQBuddy/discussions/250#discussioncomment-18194834
-
 
 
 ### standalone Motes card (configurable)
@@ -495,7 +472,6 @@ Nothing was deleted.
 - **Still-wrong on v1.99.0:** existing mote-job profiles must see the section. A restore hidden in Options is the same bug as #228. New-profile default-off is fine. Motes card owns the rate. Do not ship the unreleased three-homes hybrid. Wealth is coin. #228 reply hold stays until Helm lifts it.
 
 
-
 ### Tracked-quest chips
 
 - **Priority:** approved (Gate 6)
@@ -509,7 +485,6 @@ Nothing was deleted.
 - **Where it might live:** the Gate 6 chip vocabulary, not the old chip stack. `#173` reserved-width / `SizeToContent` still applies.
 
 
-
 ### Configurable mini bar
 
 - **Priority:** approved (Gate 6)
@@ -521,6 +496,5 @@ Nothing was deleted.
 - **Already shipped:** 1.90 DPS-as-default (he liked that). That is not a chooser.
 
 - **Where it might live:** mini-bar / chip rework. Each cell needs a reserved width (`#173`).
-
 
 

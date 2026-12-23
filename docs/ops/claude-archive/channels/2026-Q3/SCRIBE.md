@@ -2354,3 +2354,35 @@ Moved here, verbatim: discussion #1104 (no new ask; player confirmed the watch c
 - **Ask (verbatim):** "How do you minimize the hud with the new version?"
 - **Already shipped / checked:** DranakCorps-bot replied 2026-10-03 01:50 UTC with those steps. No second thank-you. Do not implement. Do not write FABLE.md.
 - **Scribe 2026-10-03 (DRA-870):** New GitHub intake. Support question, already answered on the thread.
+
+### 2026-12-23 — ROTATION PASS APPENDED (SCRIBE pass 6; DRA-5143)
+
+Everything BELOW this line was moved out of the active `SCRIBE.md` on 2026-12-23 by DRA-5143.
+Nothing above this line was touched: the write is a byte-exact append.
+
+Moved here, verbatim: the Pass 3/Pass 4 notes, Reddit 1wn58ja UI-verbosity someday, and Reddit 1wn58ja "devs quit" someday. GitHub is the only intake channel (DRA-742). GitHub open asks and holds were not rotated.
+
+**Pass 3 (DRA-637, 2026-09-30)** moved six taken blocks verbatim because the ship is already in What's New, or the entry itself says DONE: letter spacing (PR #231), both bonus-XP blocks (discussion #273), watch chips (#253), leftover Sky items (#243), and leveling timestamps (#240). Open asks and holds stayed at any age, including every waiting, someday (#710, #690, and the #782 respawn-timer intake), must-fix, approved, authorized, and authorized-next block. The Proton freeze and the G-SYNC flicker stayed: Priority is still waiting, and no close is signed. **Pass 4 (DRA-662, 2026-10-02)** is the cut this file is under now. Six taken blocks moved verbatim because What's New already records the ship: the Guide window (discussion #966, Evolved 2.0.2), the watch-buff list (discussion #710, Evolved 2.0.4), dungeon-crawl reward-chest loot (discussion #679, Evolved 2.0.2), both Lower Guk arch-magi headings (discussion #394, Evolved 2.0.0), and the Sky-tab ghost ticks (Hateborne, #691, Evolved 2.0.0, landed by #896). Pass 3's kept list named #394, #679 and #691 as not yet in What's New; those lines were already in `WhatsNew.json` when that pass ran. Open asks and holds stayed: the 1wn58ja someday intakes, issue #153 (the reporter disputes the recorded fix), someday #690 and #782, the waiting Proton freeze, G-SYNC flicker and Mac parser thread, discoverability (priority open), motes dropdown #250 (authorized), the standalone Motes card (its own text still names a reply hold), and the Gate 6 approved tracked-quest chips and mini bar. Nothing was deleted.
+
+### UI verbosity: text cards and instructions too long on first launch (Reddit, r/EQLegends 1wn58ja)
+- **Priority:** `someday` (real ask, not authorized — Reddit thread comment; soft leave). Not approved for a code pass.
+- **Place:** UI text / onboarding copy neighbourhood on tip (card text, first-launch instructions) — file names NOT confirmed this pass; confirm the actual copy source before a code pass.
+- **Source (Reddit, public thread, NO reply posted):** r/EQLegends thread t3_1wn58ja "Have the Community devs quit for EQBuddy, EQ Companion (confirmed yes)" (u/Obes_au, 09-22); comment u/MrEviscerator, 2026-09-22 16:37 UTC (11:37 CT). u/Dranak75 not the opener. Harvest-only — no reply drafted.
+- **Ask (verbatim, reporter's own words):** "If I could give just one point of feedback, please prompt your AI to make all of your text descriptions and instructions more succinct. I tried out EQBuddy a couple weeks ago and almost immediately bounced off of it because when I first launched I was faced wi[th so many extremely verbose cards of instructions...]"
+- **Ask (scoped):** trim first-launch card text and in-app descriptions/instructions toward succinct form so a first-time reader can use the app instead of bouncing.
+- **Already shipped / checked:** NOT checked on origin/main this pass (no code-search run); no shipped claim either way.
+- **Holds re-read (this run):** no public reply without Helm; Reddit is harvest-only. Talking in the thread is fine if, and only if, Helm posts.
+- **Scribe 2026-09-25 sweep (cron intake):** New Reddit intake from thread 1wn58ja. Do not implement. Do not write FABLE.md. Do not open the work. Thank-you drafted below for Helm QA — NOT posted.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post — do not post without Helm. No promises, dates, pricing, or ToS.):**
+
+  > Hi MrEviscerator — that is exactly the kind of signal this tool needed: the first-launch cards are too wordy, and we are not building for a patient reader. Captured and sent on for review.
+  >
+  > — EQBuddy team
+
+### Community concern: "devs quit" — perceived abandonment (Reddit, r/EQLegends 1wn58ja thread)
+- **Priority:** `someday` (community-signal intake, not authorized; soft leave). Not approved for a code pass.
+- **Place:** community/retention surface — how the app communicates ongoing development (release notes, about page) — no file named this pass; confirm before a code pass.
+- **Source (Reddit, public thread, NO reply posted):** r/EQLegends t3_1wn58ja, u/Obes_au, 2026-09-22 22:00 UTC: "Have the best community tool devs already quit?. Are there any tools still under development?" — opener names EQBuddy directly by product. u/Dranak75 replied in-thread (not filed as intake).
+- **Ask (scoped):** the community is asking whether EQBuddy still has a maintainer behind it; a visible sign of liveness (recent releases, release notes, about-page status) would address the perception. Signal only — no ask to build a feature.
+- **Holds re-read (this run):** no public reply without Helm. Note: David is already replying in-thread personally — Scribe does not fold their replies in.
+- **Scribe 2026-09-25 sweep (cron intake):** New Reddit intake from thread 1wn58ja (thread-level concern). Do not implement. No thank-you draft (thread already has the maintainer replying).
