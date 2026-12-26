@@ -204,6 +204,25 @@ public class SimultaneousPetTests
     }
 
     [Theory]
+    [InlineData("Vataro", "Other", 1)]
+    [InlineData("Other", "Vataro", 0)]
+    [InlineData("Vataro", "Vataro", 1)]
+    public void SessionRecentAndWatchCountPetKillsByLeaderAtTheKill(string leader, string laterLeader, int expected)
+    {
+        var rule = new TrackedRule { Name = "Orcs", Pattern = "orc", Kind = WatchKind.Kill, Enabled = true };
+        Line(0, $"Jibekn says, 'My leader is {leader}.'");
+        Line(1, "Orc pawn has been slain by Jibekn!");
+        Line(2, $"Jibekn says, 'My leader is {laterLeader}.'");
+
+        // Both readers must see the kill for the first time after the second claim.
+        var s = _stats.Snapshot(recentWindow: TimeSpan.FromMinutes(10), rules: [rule]);
+        Assert.Equal(expected, s.YourKillCount);
+        Assert.NotNull(s.Recent);
+        Assert.Equal(expected, s.Recent.Kills);
+        Assert.Equal(expected, Assert.Single(s.Tracked, r => r.Id == rule.Id).TotalQuantity);
+    }
+
+    [Theory]
     [InlineData(true)]
     [InlineData(false)]
     public void CombinedDamageKeepsTheRunningCharmClockWithoutASinglePetTitle(bool fight)
