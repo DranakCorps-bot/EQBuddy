@@ -302,6 +302,8 @@ public sealed record CompanionCombatBoard(
     /// <summary>The fight scope's mix strip + legend (2026-09-29), from
     /// <c>OutputKindPresentation.Mix</c> — empty when there is nothing to explain.</summary>
     public IReadOnlyList<CompanionKindSegment> FightMix { get; init; } = [];
+    public EQBuddy.UI.Shared.PetMeter? FightPets { get; init; }
+    public EQBuddy.UI.Shared.PetMeter? SessionPets { get; init; }
     /// <summary>The session scope's mix strip + legend.</summary>
     public IReadOnlyList<CompanionKindSegment> SessionMix { get; init; } = [];
 }

@@ -81,6 +81,9 @@ internal sealed class CharmTracker(SpellCatalog spells)
 
     // ---- state ----
 
+    // Direct claims without a charm landing remain independent until the log
+    // retires that name. Never add an attacker or a provisional blink here.
+    private readonly HashSet<string> _summons = new(StringComparer.OrdinalIgnoreCase);
     private string? _petName;        // normalized (article stripped, capitalized)
     private bool _petConfirmed;      // false = blink-only (charm suspected, no "Master" tell yet)
 
@@ -104,9 +107,9 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// too; the Master tell that confirms them keeps the original landing time.</summary>
     private (string Pet, DateTime LandedAt)? _provisional;
 
-    /// <summary>Break time → held seconds, so the fade alert's label can say "held 4:32"
+    /// <summary>Break time → pet and held seconds, so the fade alert's label can say "held 4:32"
     /// (the journal scan rebuilds labels repeatedly; this is its lookaside).</summary>
-    private readonly Dictionary<DateTime, double> _holdByBreak = new();
+    private readonly Dictionary<DateTime, (string Pet, double Seconds)> _holdByBreak = new();
 
     private DateTime? _sameNameProofAt;
 
@@ -122,7 +125,8 @@ internal sealed class CharmTracker(SpellCatalog spells)
 
     // ---- what the owner reads ----
 
-    public string? PetName => _petName;
+    public string? PetName => _summons.Count == 0 ? _petName
+        : _summons.Count == 1 && _petName is null ? _summons.Single() : null;
 
     /// <summary>Bumped whenever a hold is recorded — a new hold can retroactively relabel
     /// an already-scanned fade, so the incremental tracked scan must know to rebuild.</summary>
@@ -132,26 +136,35 @@ internal sealed class CharmTracker(SpellCatalog spells)
 
     /// <summary>The damage-source row this pet's damage belongs under. "Pet?" is the
     /// provisional state: a blink with no Master tell yet, which might be a stranger's.</summary>
-    public string SourceLabel => _petName is null ? "Pet"
-        : _petConfirmed ? $"Pet ({_petName})" : $"Pet? ({_petName})";
+    public string SourceLabel => PetName is { } name ? LabelFor(name) : "Pet";
+
+    private bool IsCharm(string name) => string.Equals(name, _petName, StringComparison.OrdinalIgnoreCase);
+
+    public string LabelFor(string attacker)
+    {
+        var name = LogParser.Normalize(attacker);
+        if (string.Equals(name, GenericPetName, StringComparison.OrdinalIgnoreCase)) return "Pet";
+        return IsCharm(name) && !_petConfirmed ? $"Pet? ({name})" : $"Pet ({name})";
+    }
 
     /// <summary>Raised the FIRST time a pet is confirmed, naming it — the owner merges its
     /// own provisional "Pet? (X)" damage rows into "Pet (X)". The tracker holds no damage
     /// itself; that stays where the aggregates are.</summary>
     public Action<string>? PetConfirmedFirstTime { get; set; }
+    public Action<string>? ProvisionalEnded { get; set; }
 
     public bool IsPet(string name)
     {
         var normalized = LogParser.Normalize(name);
         if (string.Equals(normalized, GenericPetName, StringComparison.OrdinalIgnoreCase))
             return true;
-        return _petName is not null &&
-            string.Equals(normalized, _petName, StringComparison.OrdinalIgnoreCase);
+        return IsCharm(normalized) || _summons.Contains(normalized);
     }
 
     public void Reset()
     {
-        _petName = null;
+        if (_petName is { } name) Retire(name);
+        _summons.Clear();
         _petConfirmed = false;
         _hold = null;
         _provisional = null;
@@ -353,8 +366,7 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// <summary>A pet tell. "My leader is X." rides the broadcast say channel, so a nearby
     /// player's pet answering THEIR /pet leader lands in our log too — the name is what
     /// separates them, and it has to be ours. An unknown character name can't check it,
-    /// and an unverifiable claim is not one we take: the pet slot is single, so a wrong one
-    /// swaps our pet's damage out for a stranger's. (The attack order names nobody and
+    /// and an unverifiable claim is not one we take. (The attack order names nobody and
     /// needs none — it is a tell addressed to us, which no bystander's pet ever sends.)
     /// Returns true when the tell proves a fight is on.</summary>
     public bool OnPetClaim(PetClaimEvent pc, string? characterName)
@@ -373,34 +385,7 @@ internal sealed class CharmTracker(SpellCatalog spells)
             // well BE us and the "disproof" would be us releasing our own pet. And only
             // for the creature the line names, since a statement about a different pet
             // says nothing about ours.
-            var disproved = LogParser.Normalize(pc.PetName);
-            if (characterName is { Length: > 0 } && _petName is not null
-                && string.Equals(_petName, disproved, StringComparison.OrdinalIgnoreCase))
-            {
-                // Deliberately NOT a charm break: nothing of ours ended, so recording a
-                // hold would print a duration for a pet we never had. Damage already
-                // credited stays as it was booked — rewinding aggregates would leave the
-                // session totals and the per-source rows disagreeing, and the provisional
-                // rows say "Pet?" precisely because they might be wrong.
-                _petName = null;
-                _petConfirmed = false;
-                // The whole tenure ends with the disproof — a surviving /pet hold or
-                // same-name proof from the disproved pet would suppress real break
-                // detection on whatever we charm next (Codex, round 2).
-                _petHeldSince = null;
-                _sameNameProofAt = null;
-                if (_hold is { } hold && string.Equals(
-                        hold.Pet, disproved, StringComparison.OrdinalIgnoreCase))
-                    _hold = null;
-                if (_provisional is { } prv && string.Equals(
-                        prv.Pet, disproved, StringComparison.OrdinalIgnoreCase))
-                    _provisional = null;
-            }
-            // The held cast must go too, or the next landing line re-claims the creature
-            // we were just told is not ours.
-            if (_candidate is { } foreign
-                && string.Equals(foreign.Pet, disproved, StringComparison.OrdinalIgnoreCase))
-                _candidate = null;
+            if (characterName is { Length: > 0 }) Retire(LogParser.Normalize(pc.PetName));
             return false;
         }
 
@@ -409,11 +394,19 @@ internal sealed class CharmTracker(SpellCatalog spells)
         // The claim must name the same creature the line did; a claim about a different
         // pet proves nothing about that cast.
         var claimed = LogParser.Normalize(pc.PetName);
-        // The tell names OUR pet with certainty. If we tracked a DIFFERENT creature,
-        // the landing path conservatively ignored the swap (a landing line is
-        // bystander-visible), so this is where the old tenure ends (Codex, 2026-08-18)
-        // — before the promotions below, which must not hand the new pet the old
-        // pet's landing time through their `_hold ??=`.
+        if (string.Equals(claimed, GenericPetName, StringComparison.OrdinalIgnoreCase))
+            return pc.Fighting;
+        // Repeated orders to an already identified summon cannot rename the charm.
+        if (_summons.Contains(claimed) && !IsCharm(claimed)) return pc.Fighting;
+        if (!IsCharm(claimed) && !(_candidate is { } c &&
+            string.Equals(c.Pet, claimed, StringComparison.OrdinalIgnoreCase)))
+        {
+            // Preserve the chain-charm replacement rule when a new pet speaks
+            // without a witnessed landing. Never lend it the previous clock.
+            if (_petConfirmed && _petName is not null) Retire(_petName);
+            _summons.Add(claimed);
+            return pc.Fighting;
+        }
         EndTenureIfRenaming(claimed, pc.Time);
         if (_candidate is { } cand && pc.Time - cand.Time <= BlinkToClaim
             && string.Equals(cand.Pet, claimed, StringComparison.OrdinalIgnoreCase))
@@ -439,9 +432,35 @@ internal sealed class CharmTracker(SpellCatalog spells)
         return pc.Fighting;
     }
 
-    /// <summary>Only for the creature the line names, and only when that is our pet: a
-    /// nearby charmer's pet answering THEIR hold order rides the same say channel, and
-    /// taking it would excuse a genuine break by ours.</summary>
+    /// <summary>Resolve once, before a death can end the claim.</summary>
+    public PetAction Attribute(PetAction action)
+    {
+        var ours = action switch
+        {
+            ThirdMeleeEvent hit => IsPet(hit.Attacker),
+            ThirdSchoolEvent spell => IsPet(spell.Attacker),
+            ThirdDotEvent dot => IsPet(dot.Caster),
+            KillEvent kill => IsPet(kill.Killer),
+            _ => false,
+        };
+        if (ours && action is ThirdMeleeEvent melee) ObserveMelee(melee);
+        if (action is KillEvent k) Retire(k.Target);
+        return action with { OwnPet = ours };
+    }
+
+    private void Retire(string name)
+    {
+        _summons.Remove(name);
+        if (_candidate is { } c && string.Equals(c.Pet, name, StringComparison.OrdinalIgnoreCase))
+            _candidate = null;
+        if (!IsCharm(name)) return;
+        if (!_petConfirmed) ProvisionalEnded?.Invoke(name);
+        _petName = null;
+        _petConfirmed = false;
+        _hold = _provisional = null;
+        _petHeldSince = _sameNameProofAt = null;
+    }
+
     public void OnPetHold(PetHoldEvent ph)
     {
         if (_petName is not null
@@ -464,6 +483,12 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// <summary>Attacker AND target share the pet's name: there are two of them.</summary>
     public void NoteSameNameProof(DateTime at) => _sameNameProofAt = at;
 
+    private void ObserveMelee(ThirdMeleeEvent hit)
+    {
+        if (IsCharm(LogParser.Normalize(hit.Attacker)) && IsCharm(LogParser.Normalize(hit.Target)))
+            NoteSameNameProof(hit.Time);
+    }
+
     /// <summary>A line is about to rename the pet to a DIFFERENT creature — a landing,
     /// a chain-charm's blink, a candidate swap, a tell naming a new pet. The old pet's
     /// tenure state ends FIRST, as one group: hold, provisional, same-name proof, the
@@ -474,10 +499,8 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// together — a stale /pet hold from the old pet even suppressed real break
     /// detection on the new one forever, since PetHeldAt compares no names.
     ///
-    /// Deliberately NOT RecordBreak: a rename-created ledger entry armed the fade-echo
-    /// window, which is name-agnostic — it swallowed the NEW pet's own real fade for
-    /// ten seconds and labeled it with the old pet's hold (Codex, round 2). The cost of
-    /// this direction is narrower and documented: the OLD charm's delayed TARGETLESS
+    /// A rename doesn't prove when the old charm broke. Recording a break here
+    /// could swallow the NEW pet's targetless fade. The OLD charm's delayed targetless
     /// fade (Befriend Animal's shape, inside the skew window, mid-chain-charm) can
     /// close the new clock early. That wrong self-corrects on the next landing; the
     /// other wrong silently kept claiming a pet that had left.</summary>
@@ -486,13 +509,7 @@ internal sealed class CharmTracker(SpellCatalog spells)
         if (_petName is null
             || string.Equals(_petName, newName, StringComparison.OrdinalIgnoreCase))
             return;
-        _hold = null;
-        _provisional = null;
-        _sameNameProofAt = null;
-        _petHeldSince = null;
-        if (_candidate is { } stale
-            && string.Equals(stale.Pet, _petName, StringComparison.OrdinalIgnoreCase))
-            _candidate = null;
+        Retire(_petName);
     }
 
     /// <summary>Is this wear-off line the end of OUR charm? Two shapes: one naming the
@@ -500,9 +517,8 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// worn off." — unique among the animal charms; only one charm can be active, so a
     /// targetless charm fade is ours).</summary>
     public bool IsOurCharmFade(SpellWornOffEvent wo) =>
-        !wo.Pet && _petName is not null
-        && spells.Classify(wo.Spell) == SpellCategory.Charm
-        && (wo.Target.Length == 0 || IsPet(wo.Target));
+        !wo.Pet && spells.Classify(wo.Spell) == SpellCategory.Charm
+        && (wo.Target.Length == 0 ? _petName is not null || _summons.Count > 0 : IsPet(wo.Target));
 
     /// <summary>The charm broke on our pet. Returns false when the line is a stale echo
     /// and nothing should change: a fade this soon after a recorded break is that break's
@@ -510,10 +526,19 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// must survive the stale line (#135: re-charm echo cascade).</summary>
     public bool OnCharmFade(SpellWornOffEvent wo)
     {
-        if (IsBreakEcho(wo.Time)) return false;
+        if (HoldForFade(wo) is not null) return false;
+        // A tell can precede our first witnessed landing (e.g. log starts
+        // mid-charm). A named fade retires just that name. With no tracked
+        // charm and no target we cannot safely identify which claim ended.
+        if (wo.Target.Length > 0 && !IsCharm(LogParser.Normalize(wo.Target)))
+            return _summons.Remove(LogParser.Normalize(wo.Target));
+        if (_petName is null)
+        {
+            _summons.Clear();
+            return true;
+        }
         RecordBreak(wo.Time);
-        _petName = null;
-        _petConfirmed = false;
+        Retire(_petName);
         return true;
     }
 
@@ -528,11 +553,13 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// the real fade minutes later then had no landing to measure (#135, charm5.txt).</summary>
     public bool OnIncomingHit(DamageTakenEvent dt)
     {
-        if (!IsPet(dt.Attacker) || dt.OverTime
-            || JustLanded(dt.Time) || SameNameDuplicateKnown(dt.Time))
+        if (dt.OverTime) return false;
+        var name = LogParser.Normalize(dt.Attacker);
+        if (!IsCharm(name)) return _summons.Remove(name);
+        if (JustLanded(dt.Time) || SameNameDuplicateKnown(dt.Time))
             return false;
         RecordBreak(dt.Time);
-        _petName = null;
+        Retire(name);
         return true;
     }
 
@@ -540,6 +567,7 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// provisional damage when this says so.</summary>
     public void ConfirmPet(string name)
     {
+        _summons.Remove(name);
         _petName = name;
         if (_petConfirmed) return;
         _petConfirmed = true;
@@ -576,15 +604,15 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// held 4:32").</summary>
     private void RecordBreak(DateTime at)
     {
-        var landed = CharmedSince;
+        var hold = _hold ?? _provisional;
         _hold = null;
         _provisional = null;
         _sameNameProofAt = null;
         _petHeldSince = null;   // the hold belonged to the pet we just stopped claiming
-        if (landed is not { } l) return;
-        var held = (at - l).TotalSeconds;
+        if (hold is not { } ended) return;
+        var held = (at - ended.LandedAt).TotalSeconds;
         if (held <= 0) return;
-        _holdByBreak[at] = held;
+        _holdByBreak[at] = (ended.Pet, held);
         // A new hold can retroactively relabel an already-scanned fade (FadeLabel
         // tolerates ordering skew), so the incremental tracked scan must rebuild.
         HoldRevision++;
@@ -594,13 +622,19 @@ internal sealed class CharmTracker(SpellCatalog spells)
                 _holdByBreak.Remove(old);
     }
 
-    /// <summary>#135: a charm fade line landing within the skew window of an already-
-    /// recorded break is that break's delayed echo, not a new break. Acting on it would
-    /// measure a bogus tiny hold from any re-charm in between AND null the re-charm's live
-    /// claim — the later real break then has no landing to measure from, which is exactly
-    /// the missing "held M:SS".</summary>
-    private bool IsBreakEcho(DateTime at) => _holdByBreak.Keys
-        .Any(k => k <= at && (at - k).TotalSeconds <= CharmFadeSkewSeconds);
+    /// <summary>Ingest and alert labels must agree on which break a delayed fade
+    /// belongs to (#135). Even at the exact second, a different named creature
+    /// cannot be an echo. Only targetless fades rely on timing alone.</summary>
+    private double? HoldForFade(SpellWornOffEvent wo)
+    {
+        var target = wo.Target.Length == 0 ? null : LogParser.Normalize(wo.Target);
+        return _holdByBreak
+            .Where(b => b.Key <= wo.Time && (wo.Time - b.Key).TotalSeconds <= CharmFadeSkewSeconds
+                && (target is null || string.Equals(b.Value.Pet, target, StringComparison.OrdinalIgnoreCase)))
+            .OrderByDescending(b => b.Key)
+            .Select(b => (double?)b.Value.Seconds)
+            .FirstOrDefault();
+    }
 
     /// <summary>Journal label for a fade row/alert — a charm break gets its hold duration
     /// appended (#130). The lookup tolerates ordering skew (#135, bjstrange: "doesn't
@@ -611,16 +645,7 @@ internal sealed class CharmTracker(SpellCatalog spells)
     public string FadeLabel(SpellWornOffEvent wo)
     {
         var label = wo.Target.Length > 0 ? $"{wo.Spell} ({wo.Target})" : wo.Spell;
-        if (!_holdByBreak.TryGetValue(wo.Time, out var held))
-        {
-            var near = _holdByBreak.Keys
-                .Where(k => k <= wo.Time && (wo.Time - k).TotalSeconds <= CharmFadeSkewSeconds)
-                .OrderByDescending(k => k)
-                .Cast<DateTime?>()
-                .FirstOrDefault();
-            if (near is not { } n) return label;
-            held = _holdByBreak[n];
-        }
+        if (HoldForFade(wo) is not { } held) return label;
         var t = TimeSpan.FromSeconds(held);
         var text = t.TotalHours >= 1
             ? $"{(int)t.TotalHours}:{t.Minutes:00}:{t.Seconds:00}"

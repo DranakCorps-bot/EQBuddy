@@ -229,8 +229,7 @@ public class SessionStatsTests
 
     /// <summary>The leader line rides the broadcast say channel, so a nearby player's pet
     /// answering their own /pet leader lands in our log too — the owner's name is the only
-    /// thing separating them. _petName is a single slot: honouring a stranger's line would
-    /// swap our pet's damage out for theirs.</summary>
+    /// thing separating them. A stranger’s line must never add their pet to ours.</summary>
     [Fact]
     public void PetLeaderClaimsOnlyForTheWatchedCharacter()
     {

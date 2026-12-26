@@ -1,0 +1,11 @@
+[Sat Dec 26 10:00:00 2026] Jibekn told you, 'Attacking orc pawn Master.'
+[Sat Dec 26 10:00:00 2026] Jibekn hits orc pawn for 20 points of damage.
+[Sat Dec 26 10:00:01 2026] Genektik says, 'My leader is Testchar.'
+[Sat Dec 26 10:00:02 2026] Genektik hits orc pawn for 40 points of damage.
+[Sat Dec 26 10:00:03 2026] Lebn told you, 'Attacking orc pawn Master.'
+[Sat Dec 26 10:00:04 2026] Orc pawn has taken 30 damage from Poison Bolt by Lebn.
+[Sat Dec 26 10:00:05 2026] Xykon says, 'My leader is Kaybek.'
+[Sat Dec 26 10:00:06 2026] Xykon hits orc pawn for 999 points of damage.
+[Sat Dec 26 10:00:07 2026] Genektik hit orc pawn for 20 points of magic damage by Lifespike.
+[Sat Dec 26 10:00:10 2026] Jibekn hits orc pawn for 100 points of damage. (Critical)
+[Sat Dec 26 10:00:10 2026] Orc pawn has been slain by Jibekn!

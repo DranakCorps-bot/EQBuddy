@@ -4,12 +4,18 @@ public enum DamageKind { Melee, Spell }
 
 public abstract record GameEvent(DateTime Time);
 
+// Null only on raw (unjournaled) events. Later claims must never rewrite a fight.
+public abstract record PetAction(DateTime Time) : GameEvent(Time)
+{
+    public bool? OwnPet { get; init; }
+}
+
 /// <summary><paramref name="ProperName"/> is decided HERE, at parse time, because
 /// <see cref="LogParser.Normalize"/> strips the leading article that decides it — a
 /// downstream reader holding "Skeleton" can no longer tell it was "a skeleton"
 /// (discussion #185). See <see cref="NamedMobHeuristic"/>.</summary>
 public record KillEvent(DateTime Time, string Target, string Killer, bool ProperName = false)
-    : GameEvent(Time);
+    : PetAction(Time);
 public record DeathEvent(DateTime Time, string Killer) : GameEvent(Time);
 /// <summary>IsAux marks automatic damage (damage shields) excluded from hit/accuracy counters.
 /// Note is the raw trailing annotation ("Riposte", "Double Bow Shot", …) when present.
@@ -230,11 +236,11 @@ public record PetHoldEvent(DateTime Time, string PetName, bool Holding) : GameEv
 /// Skill is the attack verb mapped to the same label the player's own hits use ("bashes" → Bash).
 /// Critical comes from the same trailing annotation your own hits carry — third-party lines
 /// do report it ("Lizzid slashes orc centurion for 13 points of damage. (Critical)").</summary>
-public record ThirdMeleeEvent(DateTime Time, string Attacker, string Target, int Amount, string Skill = "", bool Critical = false) : GameEvent(Time);
+public record ThirdMeleeEvent(DateTime Time, string Attacker, string Target, int Amount, string Skill = "", bool Critical = false) : PetAction(Time);
 /// <summary>Spell/DoT damage from someone other than the player (may be the player's pet).</summary>
-public record ThirdDotEvent(DateTime Time, string Caster, string Target, int Amount, string Spell, bool Critical = false) : GameEvent(Time);
+public record ThirdDotEvent(DateTime Time, string Caster, string Target, int Amount, string Spell, bool Critical = false) : PetAction(Time);
 /// <summary>Direct spell hit by someone else: "Jibekn hit orc centurion for 11 points of magic damage by Lifespike."</summary>
-public record ThirdSchoolEvent(DateTime Time, string Attacker, string Target, int Amount, string Spell, bool Critical = false) : GameEvent(Time);
+public record ThirdSchoolEvent(DateTime Time, string Attacker, string Target, int Amount, string Spell, bool Critical = false) : PetAction(Time);
 /// <summary>A missed attack between others (combat-clock signal only).</summary>
 public record ThirdMissEvent(DateTime Time, string Attacker) : GameEvent(Time);
 /// <summary>A resist. Target is set for the outgoing form ("X resisted your Y!") —

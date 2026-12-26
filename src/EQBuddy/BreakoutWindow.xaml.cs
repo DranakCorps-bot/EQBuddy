@@ -65,6 +65,16 @@ public partial class BreakoutWindow : Window
     /// axis (David, 2026-08-06).</summary>
     internal bool TargetScope => _fightScope;
 
+    // Read the name and DPS TextBlocks actually placed in the float.
+    internal string PetReadout => Rows.Items.Count > 0 && Rows.Items[0] is StackPanel panel
+        ? string.Join(",", panel.Children.OfType<Grid>()
+            .SelectMany(row => row.Children.OfType<Grid>())
+            .SelectMany(content => content.Children.OfType<TextBlock>())
+            .Select(t => t.Text.Replace(' ', '_')))
+        : "-";
+
+    internal string PetTitleReadout => $"{TitleText.TextWrapping},{TitleText.Text.Replace(' ', '_')}";
+
     /// <summary>The tick this window last painted from, so a filter click repaints now
     /// rather than up to a second later.</summary>
     internal StatsSnapshot? LastSnapshot => _lastSnapshot;
@@ -456,6 +466,10 @@ public partial class BreakoutWindow : Window
         // is the state a player opening this from the Procs chip lands in.
         UpdateProcs(s);
         var meter = LivePresentation.Meter(kind, s, _fightScope, DateTime.Now);
+        // The scope strip leaves only enough room for "Pet damage" at the
+        // default width. Let the live clock wrap instead of trimming it away.
+        if (_kind == BreakoutKind.Pet)
+            TitleText.TextWrapping = s.CharmedSince.HasValue ? TextWrapping.Wrap : TextWrapping.NoWrap;
         TitleText.Text = meter.Title;
         TitleIcon.Glyph = BreakoutPresentation.Icon(kind);
         SubText.Text = meter.Subtext;
@@ -481,6 +495,7 @@ public partial class BreakoutWindow : Window
         BreakdownRows.FillAbilityRowsSorted(this, Rows, meter.Rows, _sort,
             Math.Max(1, meter.Seconds), meter.RateLabel,
             max: 10, resists: resists, blockedBy: resists is null ? null : _blockedBy);
+        if (meter.Pets is { } pets) Rows.Items.Insert(0, BreakdownRows.PetRows(this, pets, _sort));
     }
 
     // ---- THE TRACKED QUESTS FLOAT (2026-09-29) -----------------------------------------

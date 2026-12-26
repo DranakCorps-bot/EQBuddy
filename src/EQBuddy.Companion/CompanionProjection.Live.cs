@@ -63,22 +63,25 @@ public static partial class CompanionProjection
         };
     }
 
-    private static CompanionCombatSection BuildCombat(StatsSnapshot? s)
+    private static CompanionCombatSection BuildCombat(StatsSnapshot? s, DateTime now)
     {
         if (s is null) return new CompanionCombatSection([]);
         var f = s.LastFight;
         var fightSeconds = f?.DurationSeconds ?? 0;
-        var petFightTotal = f?.PetAbilities.Sum(p => p.Total) ?? 0;
-        var petSessionTotal = s.PetAbilities.Sum(p => p.Total);
+        var petFight = LivePresentation.Meter(BreakoutPresentation.Pet, s, true, now);
+        var petSession = LivePresentation.Meter(BreakoutPresentation.Pet, s, false, now);
 
         return new CompanionCombatSection(
         [
             Board("damage", "Damage", "dps", f?.ByAbility ?? [], s.DamageBySource, f?.Dps ?? 0, s.SessionDps),
             Board("healing", "Healing", "hps", f?.HealsBySpell ?? [], s.HealsBySpell, f?.Hps ?? 0, s.Hps),
-            Board("pet", s.PetName.Length > 0 ? $"Pet — {s.PetName}" : "Pet", "dps",
-                f?.PetAbilities ?? [], s.PetAbilities,
-                fightSeconds > 0 ? petFightTotal / fightSeconds : 0,
-                s.CombatSeconds > 0 ? petSessionTotal / s.CombatSeconds : 0),
+            new CompanionCombatBoard("pet", PetMeter.PhoneTitle(s), petFight.Subtext, petSession.Subtext,
+                Rows(petFight.Rows, petFight.Seconds, petFight.RateLabel),
+                Rows(petSession.Rows, petSession.Seconds, petSession.RateLabel))
+            {
+                FightMix = Mix(petFight.Rows), SessionMix = Mix(petSession.Rows),
+                FightPets = petFight.Pets, SessionPets = petSession.Pets,
+            },
         ]);
 
         CompanionCombatBoard Board(

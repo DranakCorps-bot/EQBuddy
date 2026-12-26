@@ -34,13 +34,12 @@ public sealed partial class SessionStats
     private int _trackedScanIndex;
     // The scan's answers depend on more than the journal + rules: CharmTracker.FadeLabel
     // reads its own hold ledger, SpellFadeMatches/BuffFadeMatches classify via the (learning)
-    // spell catalog, and Kill rules ask IsPet against the CURRENT pet name. A
+    // spell catalog. Pet kill attribution is fixed at ingest. A
     // from-scratch scan re-evaluates all of that per tick; the incremental scan must
     // therefore rebuild whenever any of them changes, or an already-folded event
     // could be stuck with a stale answer. Each is a cheap revision/identity check.
     private int _trackedSpellsRevision = -1;
     private int _trackedHoldRevision = -1;
-    private string _trackedPetName = "";
     /// <summary>The enabled rules the tracked scan evaluates, in rule order — the
     /// subsequence the fingerprint (and the accumulator list) describes.</summary>
     private static List<TrackedRule> ActiveTrackedRules(IReadOnlyList<TrackedRule> rules)
@@ -64,24 +63,22 @@ public sealed partial class SessionStats
     /// forward over appended entries only; they rebuild from index 0 whenever anything
     /// an already-folded answer could have depended on changed — the rules fingerprint,
     /// the learning spell catalog (SpellFade classification), the charm-hold lookaside
-    /// (FadeLabel), or the current pet name (Kill rules' IsPet). Session resets null
+    /// (FadeLabel). Session resets null
     /// the accumulators in <see cref="ResetLocked"/>. The journal prune never removes
     /// an entry a rule can match, so pruning only shifts the index.</summary>
     private List<TrackedScan> ScanTrackedLocked(IReadOnlyList<TrackedRule> rules, string rulesFp)
     {
         var active = ActiveTrackedRules(rules);
-        var petName = _charm.PetName ?? "";
         var fpChanged = _trackedAccs is null || _trackedAccFingerprint != rulesFp;
         var stateChanged = _trackedSpellsRevision != _spells.Revision
-            || _trackedHoldRevision != _charm.HoldRevision
-            || !string.Equals(_trackedPetName, petName, StringComparison.OrdinalIgnoreCase);
+            || _trackedHoldRevision != _charm.HoldRevision;
         var start = _trackedScanIndex;
         var textStart = start;
         if (fpChanged || stateChanged)
         {
             // Raw lines are pruned past retention (perf audit #5), so the Text
             // accumulators are the ONLY keeper of pre-retention text counts. A
-            // state-triggered rescan (spell catalog / charm holds / pet name — none
+            // state-triggered rescan (spell catalog / charm holds — none
             // of which a Text rule's match depends on) therefore KEEPS them and
             // re-folds only the entries they haven't seen; every other kind
             // rebuilds from the journal as before. Only a rules edit (fingerprint
@@ -97,7 +94,6 @@ public sealed partial class SessionStats
             _trackedAccFingerprint = rulesFp;
             _trackedSpellsRevision = _spells.Revision;
             _trackedHoldRevision = _charm.HoldRevision;
-            _trackedPetName = petName;
         }
         for (var i = start; i < _journal.Count; i++)
         {
@@ -166,7 +162,7 @@ public sealed partial class SessionStats
         {
             (WatchKind.Loot, LootEvent l) when rule.Matches(l.Item) => (l.Item, 1),
             (WatchKind.Loot, AutoSellEvent a) when rule.Matches(a.Item) => (a.Item, a.Count),
-            (WatchKind.Kill, KillEvent k) when (k.Killer == "You" || IsPet(k.Killer))
+            (WatchKind.Kill, KillEvent k) when (k.Killer == "You" || k.OwnPet == true)
                 && rule.Matches(k.Target) => (k.Target, 1),
             (WatchKind.SkillUp, SkillUpEvent su) when rule.Matches(su.Skill) => (su.Skill, 1),
             (WatchKind.Death, DeathEvent de) when rule.Matches(de.Killer)

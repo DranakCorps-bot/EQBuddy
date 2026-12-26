@@ -708,6 +708,7 @@ internal sealed class LiveRoom : Grid, IShellRoom
             BreakdownRows.FillAbilityRowsSorted(_resources, _rows, meter.Rows, Sort,
                 Math.Max(1, meter.Seconds), meter.RateLabel, max: CardRowCap,
                 resists: resists, blockedBy: resists is null ? null : _blockedBy(s));
+            if (meter.Pets is { } pets) _rows.Items.Insert(0, BreakdownRows.PetRows(_resources, pets, Sort));
         }
 
         private string? SummaryFor(StatsSnapshot s) => _kind switch

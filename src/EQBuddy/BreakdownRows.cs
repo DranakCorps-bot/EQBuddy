@@ -13,6 +13,34 @@ internal enum StatSort { Total, Hits, Avg, Rate }
 /// <summary>Details!-style bar rows shared by the live widget and the History window.</summary>
 internal static class BreakdownRows
 {
+    // The abilities retain their own mix, scale and percentages. Put DPS
+    // in the headline column so it stays visible even at minimum width.
+    public static StackPanel PetRows(FrameworkElement resources, PetMeter pets, StatSort sort)
+    {
+        var panel = new StackPanel();
+        TextBlock Heading(string text) => new()
+        {
+            Text = text, FontSize = 11, TextWrapping = TextWrapping.Wrap,
+            Foreground = (Brush)resources.FindResource("DimBrush"), Margin = new Thickness(0, 4, 0, 4),
+        };
+        panel.Children.Add(Heading(pets.Heading));
+        var bar = BarBrush(resources);
+        var max = Math.Max(1, pets.Rows.Max(p => p.Total));
+        var sorted = pets.Rows.OrderByDescending(p => sort switch
+        {
+            StatSort.Hits => p.Hits,
+            StatSort.Avg => (double)p.Total / Math.Max(1, p.Hits),
+            _ => p.Total, // Rate and total share the same clock.
+        });
+        foreach (var p in sorted)
+            panel.Children.Add(Row(resources, p.Name, p.Rate, (double)p.Total / max, bar,
+                $"{p.Name} · {p.Total:N0} · ×{p.Hits} · {p.Rate}",
+                leading: OutputKindVisuals.Square(OutputKind.Pet),
+                barBrushKey: OutputKindPresentation.BrushKey(OutputKind.Pet)));
+        panel.Children.Add(Heading(pets.AbilityHeading));
+        return panel;
+    }
+
     /// <summary>The bar fill: accent gradient, deep→bright left to right — depth
     /// without a second palette row (2026-08-11 modernization).</summary>
     public static Brush BarBrush(FrameworkElement resources)

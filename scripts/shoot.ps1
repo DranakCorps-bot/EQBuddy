@@ -2814,6 +2814,18 @@ $Shots = [ordered]@{
     'damage-breakout' = @{ Title = 'Damage breakout'
                            Env = @{}
                            Set = @{ Minimized = $true; MiniStats = @('dps'); BreakoutDamageScope = 'session' } }
+    # DRA-5192 synthetic replay. Ten seconds, 12 + 6 + 3 = 21 DPS.
+    'pet-breakout'    = @{ Title = 'Pet breakout'
+                           Env = @{}
+                           Fixture = 'eqlog_Testchar_pets.txt'
+                           Set = @{ Minimized = $true; MiniStats = @('pet'); BreakoutPetScope = 'fight'
+                                    DisabledBreakouts = @('Damage','Healing','Watch','Loot','Buffs','Quests') } }
+    # DRA-5192. Only Wolf is still charmed. The clock runs over both pets' damage.
+    'pet-charm-clock' = @{ Title = 'Pet breakout'
+                           Env = @{}
+                           Fixture = 'eqlog_Testchar_petclock.txt'
+                           Set = @{ Minimized = $true; MiniStats = @('pet'); BreakoutPetScope = 'session'
+                                    DisabledBreakouts = @('Damage','Healing','Watch','Loot','Buffs','Quests') } }
     # 'progress-breakout' RETIRED 2026-08-25. The tab-less 272x125 Progress float is gone
     # (Bevel's fold, Helm-signed): the mini bar's xp chip opens the Progress WINDOW, which
     # has the tabs. Shoot 'progress-card' / 'progress-wealth' / 'progress-faction' /
@@ -3352,12 +3364,8 @@ $Shots = [ordered]@{
     # stop writing `DisabledBreakouts`. Three of them draw a body nothing else in this file
     # photographs, and an unreviewable surface reads as reviewed (trap 22).
     #
-    # **Pet has NO shot on purpose.** Its rows come from `LivePresentation.Meter`, the same
-    # builder `hud-expand-dps` already photographs, so a picture of it would only re-confirm
-    # a layout that shot already covers. What a picture could NOT settle for Pet is whether
-    # the target is wired to the right builder at all — "Pet damage" over the Damage meter is
-    # a correct-looking panel (trap 24, one layer in) — and that is the `hudExpandBody` dump
-    # fact, asserted in `tests/EQBuddy.E2E/HudExpandTests`.
+    # See pet-breakout for the by-name list shared with the Pet peek. The
+    # hudExpandBody dump in HudExpandTests checks which meter the peek draws.
     #
     # PREDICTIONS, written before the first run (trap 23):
     #   * `hud-expand-loot` — Bag vector, "Loot", ↗ and ✕; subtext "Session · 39 items ·
@@ -5701,6 +5709,10 @@ try {
         # what the shot asked for.
         if ($spec.Prime) { Invoke-PrimeRun $spec.Prime }
         Append-Log $spec.Append
+        if ($spec.Fixture) {
+            $fixturePath = Join-Path $PSScriptRoot "../tests/fixtures/$($spec.Fixture)"
+            & (Join-Path $PSScriptRoot 'make-test-session.ps1') -Fixture $fixturePath -Out $logsDir.FullName | Write-Host
+        }
         # LiveCharacter (DRA-700): the live session under ANOTHER name — the pristine fixture
         # copied to that character's log and stamped newest, because the app follows the
         # newest log. `_live` marks it as staging, and every shot removes any left by the

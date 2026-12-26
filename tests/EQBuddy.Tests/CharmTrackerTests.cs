@@ -278,6 +278,21 @@ public class CharmTrackerTests
     // ---- the hold ledger ----
 
     [Fact]
+    public void ANamedFadeCannotBorrowAnotherPetsHoldEvenAtTheSameSecond()
+    {
+        var charm = Charmed(out _);
+        charm.OnIncomingHit(new DamageTakenEvent(At(1, 0), "a puma", 100, true));
+        Assert.Equal("Charm (a wolf)", charm.FadeLabel(new(At(1, 0), "Charm", "a wolf")));
+
+        charm.OnCharmed(new CharmedEvent(At(1, 3), "a wolf"), ("Charm", At(1, 1)));
+        Assert.True(charm.OnCharmFade(new(At(1, 7), "Charm", "a wolf")));
+        Assert.Null(charm.CharmedSince);
+        Assert.Contains("held 0:04", charm.FadeLabel(new(At(1, 7), "Charm", "Wolf")));
+        Assert.Contains("held 1:00", charm.FadeLabel(new(At(1, 8), "Charm", "PUMA")));
+        Assert.Contains("held 0:04", charm.FadeLabel(new(At(1, 8), "Charm", "")));
+    }
+
+    [Fact]
     public void ABreakRecordsHowLongItHeldAndTheFadeLabelCarriesIt()
     {
         var charm = Charmed(out _);

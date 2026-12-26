@@ -20,7 +20,10 @@ namespace EQBuddy.UI.Shared;
 /// hold that TICKS, and a gate key with a ticking value in it is no gate at all (trap 8).</param>
 public sealed record LiveMeter(
     string Title, IReadOnlyList<SourceDamage> Rows, double Seconds,
-    string RateLabel, string Subtext, string? Empty, string? FightName);
+    string RateLabel, string Subtext, string? Empty, string? FightName)
+{
+    public PetMeter? Pets { get; init; }
+}
 
 /// <summary>
 /// **The Live room's words and the meter selection behind them, in one place because there
@@ -70,7 +73,7 @@ public static class LivePresentation
             BreakoutPresentation.Healing => (BreakoutPresentation.Title(BreakoutPresentation.Healing),
                 fightScope ? f?.HealsBySpell ?? [] : s.HealsBySpell,
                 fightScope ? f?.DurationSeconds ?? 0 : s.CombatSeconds, "hps"),
-            BreakoutPresentation.Pet => (BreakoutPresentation.PetTitle(s.PetName, s.CharmedSince, now),
+            BreakoutPresentation.Pet => (BreakoutPresentation.PetTitle(PetMeter.TitleName(s), s.CharmedSince, now),
                 fightScope ? f?.PetAbilities ?? [] : s.PetAbilities,
                 fightScope ? f?.DurationSeconds ?? 0 : s.CombatSeconds, "dps"),
             _ => (BreakoutPresentation.Title(BreakoutPresentation.Damage),
@@ -95,7 +98,10 @@ public static class LivePresentation
 
         return new LiveMeter(title, rows, secs, rate, subtext,
             rows.Count == 0 ? EmptyMeter(kind, s) : null,
-            fightScope ? f?.Name : null);
+            fightScope ? f?.Name : null)
+        {
+            Pets = kind == BreakoutPresentation.Pet ? PetMeter.Build(s, fightScope, secs, total) : null,
+        };
     }
 
     /// <summary>What a meter with no rows says. The two healing cases come first because
@@ -127,6 +133,7 @@ public static class LivePresentation
     /// does not rest on that coincidence.</summary>
     public static string MeterSignature(string kind, bool fightScope, string sort, LiveMeter meter) =>
         $"{kind}|{fightScope}|{sort}|{meter.FightName}|{meter.Seconds:0}|" +
+        PetMeter.Signature(meter.Pets) + "|" +
         string.Join(",", meter.Rows.Select(r => $"{r.Name}:{r.Total}:{(int)r.Kind}"));
 
     // ---- the room's tab badges -------------------------------------------------
@@ -149,7 +156,7 @@ public static class LivePresentation
             damage: s.SessionDps > 0 ? $"{s.SessionDps:0.#} dps" : null,
             healing: s.Hps > 0 ? $"{s.Hps:0.#} hps"
                 : s.RegenTicks > 0 ? $"{s.RegenTicks} ticks" : null,
-            pet: s.PetAbilities.Count > 0 && s.PetName.Length > 0 ? s.PetName : null,
+            pet: s.PetAbilities.Count > 0 && PetMeter.TitleName(s) is { Length: > 0 } pet ? pet : null,
             // The fight's own name, not its length: a duration ticks while the pull is
             // live, and a tab label that changes width every second is trap 12 wearing a
             // chip. Null between fights rather than "no fight" — the tab still opens.
