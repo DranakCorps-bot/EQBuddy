@@ -107,9 +107,9 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// too; the Master tell that confirms them keeps the original landing time.</summary>
     private (string Pet, DateTime LandedAt)? _provisional;
 
-    /// <summary>Break time → held seconds, so the fade alert's label can say "held 4:32"
+    /// <summary>Break time → pet and held seconds, so the fade alert's label can say "held 4:32"
     /// (the journal scan rebuilds labels repeatedly; this is its lookaside).</summary>
-    private readonly Dictionary<DateTime, double> _holdByBreak = new();
+    private readonly Dictionary<DateTime, (string Pet, double Seconds)> _holdByBreak = new();
 
     private DateTime? _sameNameProofAt;
 
@@ -499,10 +499,8 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// together — a stale /pet hold from the old pet even suppressed real break
     /// detection on the new one forever, since PetHeldAt compares no names.
     ///
-    /// Deliberately NOT RecordBreak: a rename-created ledger entry armed the fade-echo
-    /// window, which is name-agnostic — it swallowed the NEW pet's own real fade for
-    /// ten seconds and labeled it with the old pet's hold (Codex, round 2). The cost of
-    /// this direction is narrower and documented: the OLD charm's delayed TARGETLESS
+    /// A rename doesn't prove when the old charm broke. Recording a break here
+    /// could swallow the NEW pet's targetless fade. The OLD charm's delayed targetless
     /// fade (Befriend Animal's shape, inside the skew window, mid-chain-charm) can
     /// close the new clock early. That wrong self-corrects on the next landing; the
     /// other wrong silently kept claiming a pet that had left.</summary>
@@ -528,7 +526,7 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// must survive the stale line (#135: re-charm echo cascade).</summary>
     public bool OnCharmFade(SpellWornOffEvent wo)
     {
-        if (IsBreakEcho(wo.Time)) return false;
+        if (HoldForFade(wo) is not null) return false;
         // A tell can precede our first witnessed landing (e.g. log starts
         // mid-charm). A named fade retires just that name. With no tracked
         // charm and no target we cannot safely identify which claim ended.
@@ -606,15 +604,15 @@ internal sealed class CharmTracker(SpellCatalog spells)
     /// held 4:32").</summary>
     private void RecordBreak(DateTime at)
     {
-        var landed = CharmedSince;
+        var hold = _hold ?? _provisional;
         _hold = null;
         _provisional = null;
         _sameNameProofAt = null;
         _petHeldSince = null;   // the hold belonged to the pet we just stopped claiming
-        if (landed is not { } l) return;
-        var held = (at - l).TotalSeconds;
+        if (hold is not { } ended) return;
+        var held = (at - ended.LandedAt).TotalSeconds;
         if (held <= 0) return;
-        _holdByBreak[at] = held;
+        _holdByBreak[at] = (ended.Pet, held);
         // A new hold can retroactively relabel an already-scanned fade (FadeLabel
         // tolerates ordering skew), so the incremental tracked scan must rebuild.
         HoldRevision++;
@@ -624,13 +622,19 @@ internal sealed class CharmTracker(SpellCatalog spells)
                 _holdByBreak.Remove(old);
     }
 
-    /// <summary>#135: a charm fade line landing within the skew window of an already-
-    /// recorded break is that break's delayed echo, not a new break. Acting on it would
-    /// measure a bogus tiny hold from any re-charm in between AND null the re-charm's live
-    /// claim — the later real break then has no landing to measure from, which is exactly
-    /// the missing "held M:SS".</summary>
-    private bool IsBreakEcho(DateTime at) => _holdByBreak.Keys
-        .Any(k => k <= at && (at - k).TotalSeconds <= CharmFadeSkewSeconds);
+    /// <summary>Ingest and alert labels must agree on which break a delayed fade
+    /// belongs to (#135). Even at the exact second, a different named creature
+    /// cannot be an echo. Only targetless fades rely on timing alone.</summary>
+    private double? HoldForFade(SpellWornOffEvent wo)
+    {
+        var target = wo.Target.Length == 0 ? null : LogParser.Normalize(wo.Target);
+        return _holdByBreak
+            .Where(b => b.Key <= wo.Time && (wo.Time - b.Key).TotalSeconds <= CharmFadeSkewSeconds
+                && (target is null || string.Equals(b.Value.Pet, target, StringComparison.OrdinalIgnoreCase)))
+            .OrderByDescending(b => b.Key)
+            .Select(b => (double?)b.Value.Seconds)
+            .FirstOrDefault();
+    }
 
     /// <summary>Journal label for a fade row/alert — a charm break gets its hold duration
     /// appended (#130). The lookup tolerates ordering skew (#135, bjstrange: "doesn't
@@ -641,16 +645,7 @@ internal sealed class CharmTracker(SpellCatalog spells)
     public string FadeLabel(SpellWornOffEvent wo)
     {
         var label = wo.Target.Length > 0 ? $"{wo.Spell} ({wo.Target})" : wo.Spell;
-        if (!_holdByBreak.TryGetValue(wo.Time, out var held))
-        {
-            var near = _holdByBreak.Keys
-                .Where(k => k <= wo.Time && (wo.Time - k).TotalSeconds <= CharmFadeSkewSeconds)
-                .OrderByDescending(k => k)
-                .Cast<DateTime?>()
-                .FirstOrDefault();
-            if (near is not { } n) return label;
-            held = _holdByBreak[n];
-        }
+        if (HoldForFade(wo) is not { } held) return label;
         var t = TimeSpan.FromSeconds(held);
         var text = t.TotalHours >= 1
             ? $"{(int)t.TotalHours}:{t.Minutes:00}:{t.Seconds:00}"

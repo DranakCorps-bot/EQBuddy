@@ -424,3 +424,7 @@ keeps **DRA-252 gate 4 LAST**. Your review is gate 2; the Founder's ship word is
 ## 2026-12-26 — DRA-5192 · Pet replay feedback for Planner
 
 The DRA-5190 example that repeats the first pet after the third caught 120 missing damage in one replay. Adding a second pull cost four log lines and let both window scopes prove their own clock and ordering. Keep that second pull in future meter plans.
+
+## 2026-12-26 — DRA-5192 · Reviewer replay feedback
+
+Reviewer moved just three timestamps to isolate the fade bug. That control saved a separate investigation into ownership. The same-second check also caught a borrowed alert duration. Keep both timings in lifecycle replays. The fix and five regression cases are on #1127.

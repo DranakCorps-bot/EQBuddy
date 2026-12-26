@@ -180,6 +180,50 @@ public class SimultaneousPetTests
         Assert.Equal(2, _stats.Snapshot().DamageDealt);
     }
 
+    [Theory]
+    [InlineData(10)]
+    [InlineData(21)]
+    public void AnotherPetsFadeNeitherKeepsItsClaimNorBorrowsTheFirstHold(int fade)
+    {
+        var settings = new AppSettings();
+        settings.ApplyDefaultRules();
+        Line(0, "Lebn says, 'My leader is Vataro.'");
+        Line(1, "You begin casting Charm.");
+        Line(3, "a puma has been charmed.");
+        Line(8, "Your Charm spell has worn off of a puma.");
+        Line(9, "A wolf told you, 'Attacking a ghoul Master.'");
+        Line(9, "A wolf hits a ghoul for 3 points of damage.");
+        Line(fade, "Your Charm spell has worn off of a wolf.");
+        Line(fade + 1, "A wolf hits a ghoul for 99 points of damage.");
+        Line(fade + 2, "Lebn hits a ghoul for 2 points of damage.");
+
+        var s = _stats.Snapshot(recentWindow: null, rules: settings.TrackedRules);
+        Assert.Equal(5, s.DamageDealt);
+        Assert.Equal("Lebn", s.PetName);
+        Assert.Equal("Charm (Wolf)", Assert.Single(s.Tracked).LastItem);
+    }
+
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public void CombinedDamageKeepsTheRunningCharmClockWithoutASinglePetTitle(bool fight)
+    {
+        Line(1, "You begin casting Charm.");
+        Line(3, "a puma has been charmed.");
+        Line(4, "A puma hits a ghoul for 4 points of damage.");
+        Line(8, "Your Charm spell has worn off of a puma.");
+        Line(20, "You begin casting Charm.");
+        Line(22, "a wolf has been charmed.");
+        Line(23, "A wolf hits a ghoul for 3 points of damage.");
+
+        var s = _stats.Snapshot();
+        var now = new DateTime(2026, 12, 26, 10, 0, 32);
+        Assert.Equal("Wolf", s.PetName);
+        Assert.Equal(now.AddSeconds(-10), s.CharmedSince);
+        var meter = LivePresentation.Meter(BreakoutPresentation.Pet, s, fight, now);
+        Assert.Equal("Pet damage · charmed 0:10", meter.Title);
+    }
+
     [Fact]
     public void ReplacementAndTargetlessFadeLeaveTheOtherConfirmedNameAlone()
     {

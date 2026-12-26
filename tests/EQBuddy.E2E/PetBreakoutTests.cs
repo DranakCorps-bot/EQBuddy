@@ -3,18 +3,33 @@ namespace EQBuddy.E2E;
 [Collection("e2e")]
 public class PetBreakoutTests
 {
-    [Theory]
-    [InlineData("fight")]
-    [InlineData("session")]
-    public void PetFloatShowsEachNamesDps(string scope)
-    {
-        using var app = new AppHarness(settings =>
+    private static AppHarness PetFloat(string scope) =>
+        new(settings =>
         {
             settings.Minimized = true;
             settings.MiniStats = ["pet"];
             settings.DisabledBreakouts = ["Damage", "Healing", "Watch", "Loot", "Buffs", "Quests"];
             settings.BreakoutPetScope = scope;
         });
+
+    [Fact]
+    public void PetFloatWrapsTheActiveClockAfterChangingPets()
+    {
+        using var app = PetFloat("session");
+        FixtureLog.WriteShifted(Path.Combine(AppHarness.RepoRoot, "tests", "fixtures",
+            "eqlog_Testchar_petclock.txt"), app.LogsDir);
+        app.Launch();
+        app.WaitForDump("petReadout", "Puma,20_dps,Wolf,15_dps", "both pets in the session");
+        // The default float clips the elapsed time if the header stays on one line.
+        Assert.Matches(@"^Wrap,Pet_damage_·_charmed_\d+:\d{2}$", app.DumpText("petTitle"));
+    }
+
+    [Theory]
+    [InlineData("fight")]
+    [InlineData("session")]
+    public void PetFloatShowsEachNamesDps(string scope)
+    {
+        using var app = PetFloat(scope);
         FixtureLog.WriteShifted(Path.Combine(AppHarness.RepoRoot, "tests", "fixtures",
             "eqlog_Testchar_pets.txt"), app.LogsDir);
         app.Launch();

@@ -2820,6 +2820,12 @@ $Shots = [ordered]@{
                            Fixture = 'eqlog_Testchar_pets.txt'
                            Set = @{ Minimized = $true; MiniStats = @('pet'); BreakoutPetScope = 'fight'
                                     DisabledBreakouts = @('Damage','Healing','Watch','Loot','Buffs','Quests') } }
+    # DRA-5192. Only Wolf is still charmed. The clock runs over both pets' damage.
+    'pet-charm-clock' = @{ Title = 'Pet breakout'
+                           Env = @{}
+                           Fixture = 'eqlog_Testchar_petclock.txt'
+                           Set = @{ Minimized = $true; MiniStats = @('pet'); BreakoutPetScope = 'session'
+                                    DisabledBreakouts = @('Damage','Healing','Watch','Loot','Buffs','Quests') } }
     # 'progress-breakout' RETIRED 2026-08-25. The tab-less 272x125 Progress float is gone
     # (Bevel's fold, Helm-signed): the mini bar's xp chip opens the Progress WINDOW, which
     # has the tabs. Shoot 'progress-card' / 'progress-wealth' / 'progress-faction' /

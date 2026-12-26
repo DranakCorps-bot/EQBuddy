@@ -1,0 +1,8 @@
+[Sat Dec 26 10:00:01 2026] You begin casting Charm.
+[Sat Dec 26 10:00:03 2026] a puma has been charmed.
+[Sat Dec 26 10:00:04 2026] A puma hits a ghoul for 40 points of damage.
+[Sat Dec 26 10:00:08 2026] Your Charm spell has worn off of a puma.
+[Sat Dec 26 10:00:20 2026] You begin casting Charm.
+[Sat Dec 26 10:00:22 2026] a wolf has been charmed.
+[Sat Dec 26 10:00:23 2026] A wolf hits a ghoul for 30 points of damage.
+[Sat Dec 26 10:00:24 2026] A ghoul has been slain by a wolf!

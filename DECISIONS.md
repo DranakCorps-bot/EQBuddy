@@ -711,3 +711,7 @@ The [plan](docs/plans/DRA-5190.md) uses the same time window for every pet. Indi
 ## 2026-12-26 — DRA-5192 · Ambiguous pet names
 
 PetMeter groups confirmed hits by log name and shows “Your pet” as Unattributed even with only one name on record. A second pet could still be silent. A targetless charm fade with no tracked charm clears unresolved direct claims until they speak again. This can miss damage, but keeps an unidentified former charm from earning credit.
+
+## 2026-12-26 — DRA-5192 · Charm timing across pet changes
+
+Keep the existing ten-second allowance for delayed fades. When the log names a creature, both the claim and the alert match that name before using the time. A targetless fade still relies on time alone. The combined damage title keeps the active charm clock and omits the pet name.

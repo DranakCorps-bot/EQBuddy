@@ -194,10 +194,9 @@ public static class BreakoutPresentation
     /// <c>AppSettings.DisabledBreakouts</c> stores.</summary>
     public static string Kind(string enumMemberName) => enumMemberName.ToLowerInvariant();
 
-    /// <summary>The pet title with the pet's name and charm-hold suffix when there is
-    /// one — "Pet damage — Gnoll Pup (held 2:14)". Both UIs built this string themselves.</summary>
+    /// <summary>The active charm clock stays visible even when several pets
+    /// contributed damage and the meter cannot name a single pet.</summary>
     public static string PetTitle(string? petName, DateTime? charmedSince, DateTime now) =>
-        petName is { Length: > 0 } name
-            ? $"{Title(Pet)} — {name}" + CharmHoldText.Suffix(charmedSince, now)
-            : Title(Pet);
+        Title(Pet) + (petName is { Length: > 0 } ? $" — {petName}" : "")
+        + CharmHoldText.Suffix(charmedSince, now);
 }
