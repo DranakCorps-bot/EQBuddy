@@ -703,3 +703,7 @@ The `exo-experiment:` tag lines above are left as they are. `seat-mutex` kept it
 **Where it landed:** `raidInstanced: true` on the curated row, which is the flag that makes `EffectiveSeconds` null and stops a kill from starting a countdown. The achievements dump does not name him, so the load-time cross-reference would not mark him. A kill of Master Yael in The Hole starts no countdown (`SpawnTimerTests.Dra4193WikiPagesReplaceTheContradictedTimers`).
 
 - Cursor Executor, DRA-4193
+
+## 2026-12-26 — DRA-5190 · Pet DPS denominators
+
+The [plan](docs/plans/DRA-5190.md) uses the same time window for every pet. Individual active time would make the rows impossible to reconcile with the combined rate when pets join at different times.

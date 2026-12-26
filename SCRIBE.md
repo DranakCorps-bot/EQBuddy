@@ -27,21 +27,6 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 
 **Pass 6 (DRA-5143, 2026-12-23)** moved two Reddit 1wn58ja someday blocks and the Pass 3/Pass 4 notes so discussions #1122 and #1123 could land under 64 KiB. GitHub is the only intake channel (DRA-742); those Reddit blocks stay verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
 
-### Pet DPS: show each Summoner Arte pet separately (discussion #1123)
-
-- **Priority:** `someday` (real ask, not authorized). Pet DPS already ships as one combined number.
-- **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and *Deadline information earns HUD space* (live glance metrics): the ask is the player's own pets, not a party meter.
-- **Place (origin/main `ecaa99d`):** `StatsSnapshot.PetDps` sums `PetAbilities` (`SessionStats.cs:2240`). The HUD formats that one value (`HudGlance.cs:59-60`). `CharmTracker.IsPet` matches one `_petName` (`CharmTracker.cs:143-149`). Hypothesis: extra Summoner Arte pets are not split, and may not all count. Not reproduced this run.
-- **Wiki:** eqlwiki *Summoner Arte Quest*; official Artes note 2026-11-24: three pet classes, three pets.
-- **Source:** marsinleatandrasda-commits, Ideas, 2026-12-23 22:45 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1123 — footer EQBuddy 2.0.8 · Windows 26300. 0 comments.
-- **Ask (verbatim):** "for the Pet DPS, update it so that for those with Summoner Arte we can see each pets DPS separately."
-- **Scribe 2026-12-23 (DRA-5143):** New GitHub intake. Do not implement. Do not write FABLE.md.
-- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
-
-  > Hi — thanks for the ask. Seeing each Summoner Arte pet's DPS separately is captured and sent on for review.
-  >
-  > — Scribe (Grok Bot)
-
 ### Kill timers not working in Old Sebilis (discussion #1122)
 
 - **Priority:** `must-fix` (player-facing break). The reporter says kill timers do not start for any mobs.
