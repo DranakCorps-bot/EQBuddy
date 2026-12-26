@@ -99,20 +99,20 @@ public static class TimelineBuilder
                         new TimelineMark(sec, 0, false, Hollow: true, "fizzled"));
                     break;
 
-                case ThirdMeleeEvent tm when IsPet(tm.Attacker, petName):
+                case ThirdMeleeEvent tm when tm.OwnPet ?? IsPet(tm.Attacker, petName):
                     pet[bucket] += tm.Amount;
                     Add(lanes, LaneKind.Pet, tm.Skill.Length > 0 ? tm.Skill : "Melee",
                         new TimelineMark(sec, tm.Amount, tm.Critical, false,
                             tm.Critical ? "Critical" : ""));
                     break;
 
-                case ThirdDotEvent td when IsPet(td.Caster, petName):
+                case ThirdDotEvent td when td.OwnPet ?? IsPet(td.Caster, petName):
                     pet[bucket] += td.Amount;
                     Add(lanes, LaneKind.Pet, td.Spell,
                         new TimelineMark(sec, td.Amount, td.Critical, false, ""));
                     break;
 
-                case ThirdSchoolEvent tsc when IsPet(tsc.Attacker, petName):
+                case ThirdSchoolEvent tsc when tsc.OwnPet ?? IsPet(tsc.Attacker, petName):
                     pet[bucket] += tsc.Amount;
                     Add(lanes, LaneKind.Pet, tsc.Spell,
                         new TimelineMark(sec, tsc.Amount, tsc.Critical, false, ""));

@@ -89,9 +89,8 @@ public sealed partial class SessionStats
         _skillAliases.TryGetValue(skill, out var ability) ? ability : skill;
 
     private readonly Dictionary<string, AbilityAgg> _damageBySource = new(StringComparer.OrdinalIgnoreCase);
-    /// <summary>What the pet is doing, split out of its single "Pet (Name)" damage row.
-    /// Keyed by ability alone, not by pet: swapping charms keeps one readable list, and the
-    /// per-pet totals are already the rows above it.</summary>
+    /// <summary>Combined abilities across all pets. Individual contributions
+    /// are the OutputKind.Pet rows in the damage breakdown.</summary>
     private readonly Dictionary<string, AbilityAgg> _petAbilities = new(StringComparer.OrdinalIgnoreCase);
     private readonly Dictionary<string, int> _specialHits = new(StringComparer.OrdinalIgnoreCase);
 
@@ -150,7 +149,19 @@ public sealed partial class SessionStats
         // The version bump keeps the snapshot memo honest: the character key feeds
         // the AA ledger a snapshot shows, so identity changes must not serve a
         // cached snapshot (perf audit #12).
-        set { lock (_lock) { _characterName = value; _version++; } }
+        set
+        {
+            lock (_lock)
+            {
+                if (!string.Equals(_characterName, value, StringComparison.OrdinalIgnoreCase))
+                {
+                    _charm.Reset();
+                    _pendingCast = null;
+                }
+                _characterName = value;
+                _version++;
+            }
+        }
     }
 
     private string? _serverName;
@@ -273,9 +284,7 @@ public sealed partial class SessionStats
         /// The fight is already keyed by the attacker, so rows don't repeat its name.</summary>
         public readonly Dictionary<string, AbilityAgg> ByIncoming = new(StringComparer.OrdinalIgnoreCase);
         public readonly Dictionary<string, AbilityAgg> HealsBySpell = new(StringComparer.OrdinalIgnoreCase);
-        /// <summary>The pet's damage in this fight split by its ability — the per-fight
-        /// counterpart of the session-wide split, so a fight can answer "what did the pet
-        /// actually do here" (the ByAbility list keeps the pet as one labeled row).</summary>
+        /// <summary>Combined pet abilities for this fight. ByAbility has one row per pet name.</summary>
         public readonly Dictionary<string, AbilityAgg> PetAbilities = new(StringComparer.OrdinalIgnoreCase);
     }
 
@@ -531,6 +540,7 @@ public sealed partial class SessionStats
             _sessionStart ??= e.Time;
             _lastEventTime = e.Time;
 
+            if (e is PetAction action) e = _charm.Attribute(action);
             _journal.Add(e);
             // A matched text line is not evidence you were playing — a raid-assist macro or
             // a guild chat pattern fires just as happily while you're stood in the bank or
@@ -548,7 +558,7 @@ public sealed partial class SessionStats
 
             switch (e)
             {
-                case KillEvent k when k.Killer == "You" || IsPet(k.Killer):
+                case KillEvent k when k.Killer == "You" || k.OwnPet == true:
                     Bump(_yourKills, k.Target);
                     TrackCombat(k.Time);
                     FinalizeFight(k.Target, k.Time, "Killed");
@@ -651,31 +661,20 @@ public sealed partial class SessionStats
                     // already-recorded break changes nothing (#135).
                     _charm.OnCharmFade(wo);
                     break;
-                case ThirdMeleeEvent tm when IsPet(tm.Attacker):
-                    // Attacker AND target share the pet's name: there are two of them.
-                    if (IsPet(tm.Target)) _charm.NoteSameNameProof(tm.Time);
-                    AddPetDamage(tm.Time, tm.Amount, DamageKind.Melee, tm.Target, tm.Skill, tm.Critical);
+                case ThirdMeleeEvent { OwnPet: true } tm:
+                    AddPetDamage(tm.Attacker, tm.Time, tm.Amount, DamageKind.Melee, tm.Target, tm.Skill, tm.Critical);
                     break;
-                case ThirdDotEvent td when IsPet(td.Caster):
-                    AddPetDamage(td.Time, td.Amount, DamageKind.Spell, td.Target, td.Spell, td.Critical);
+                case ThirdDotEvent { OwnPet: true } td:
+                    AddPetDamage(td.Caster, td.Time, td.Amount, DamageKind.Spell, td.Target, td.Spell, td.Critical);
                     break;
-                case ThirdSchoolEvent tse when IsPet(tse.Attacker):
-                    AddPetDamage(tse.Time, tse.Amount, DamageKind.Spell, tse.Target, tse.Spell, tse.Critical);
+                case ThirdSchoolEvent { OwnPet: true } tse:
+                    AddPetDamage(tse.Attacker, tse.Time, tse.Amount, DamageKind.Spell, tse.Target, tse.Spell, tse.Critical);
                     break;
-                case ThirdSchoolEvent tse2:
-                    TrackCombat(tse2.Time, canStart: false);
+                case ThirdMissEvent miss when _charm.IsPet(miss.Attacker):
+                    TrackCombat(miss.Time);
                     break;
-                case ThirdMissEvent tm2 when IsPet(tm2.Attacker):
-                    TrackCombat(tm2.Time);
-                    break;
-                case ThirdMeleeEvent tm3:
-                    TrackCombat(tm3.Time, canStart: false);
-                    break;
-                case ThirdDotEvent td2:
-                    TrackCombat(td2.Time, canStart: false);
-                    break;
-                case ThirdMissEvent tm4:
-                    TrackCombat(tm4.Time, canStart: false);
+                case ThirdSchoolEvent or ThirdMeleeEvent or ThirdDotEvent or ThirdMissEvent:
+                    TrackCombat(e.Time, canStart: false);
                     break;
                 case DeathEvent d:
                     // "You died." names nobody, so credit whatever last hurt us — for a
@@ -1242,25 +1241,33 @@ public sealed partial class SessionStats
 
     public SessionStats()
     {
-        // The merge callback is the tracker's one reach back into the aggregates: it owns
-        // no damage, so when a pet stops being provisional the rows are re-keyed here.
-        _charm = new CharmTracker(_spells) { PetConfirmedFirstTime = MergeProvisionalPetDamage };
+        _charm = new CharmTracker(_spells)
+        {
+            PetConfirmedFirstTime = name => MergeProvisionalPetDamage(name, $"Pet ({name})"),
+            ProvisionalEnded = name => MergeProvisionalPetDamage(name, $"Pet? ({name}) · unconfirmed"),
+        };
     }
 
-    private bool IsPet(string name) => _charm.IsPet(name);
-
-    /// <summary>The tracker has just confirmed a pet for the first time: merge the
-    /// provisional "Pet? (X)" damage rows into "Pet (X)". The rows live here, so this
-    /// does; the tracker owns no damage.</summary>
-    private void MergeProvisionalPetDamage(string name)
+    private void MergeProvisionalPetDamage(string name, string to)
     {
-        if (!_damageBySource.Remove($"Pet? ({name})", out var provisional)) return;
-        var cur = Ability(_damageBySource, $"Pet ({name})");
-        cur.Count += provisional.Count;
-        cur.Total += provisional.Total;
-        cur.Crits += provisional.Crits;
-        cur.ActiveSeconds += provisional.ActiveSeconds;
-        if (provisional.LastTime > cur.LastTime) cur.LastTime = provisional.LastTime;
+        var from = $"Pet? ({name})";
+        Merge(_damageBySource);
+        foreach (var fight in _activeFights.Values) Merge(fight.ByAbility);
+        PetDamage.Relabel(_encounters, from, to);
+
+        void Merge(Dictionary<string, AbilityAgg> rows)
+        {
+            if (!rows.Remove(from, out var p)) return;
+            var cur = Ability(rows, to);
+            cur.Kind = OutputKind.Pet;
+            cur.Count += p.Count;
+            cur.Total += p.Total;
+            cur.Crits += p.Crits;
+            cur.ActiveSeconds += p.ActiveSeconds;
+            cur.Min = cur.Min == 0 ? p.Min : Math.Min(cur.Min, p.Min);
+            cur.Max = Math.Max(cur.Max, p.Max);
+            if (p.LastTime > cur.LastTime) cur.LastTime = p.LastTime;
+        }
     }
 
     private void AddTimelineDamage(DateTime t, int amount)
@@ -1269,19 +1276,14 @@ public sealed partial class SessionStats
         _damageTimeline[bucket] = _damageTimeline.GetValueOrDefault(bucket) + amount;
     }
 
-    /// <summary>Pet damage is the player's damage, reported under a "Pet (Name)" source
-    /// ("Pet? (Name)" while the charm is only suspected from a blink). The ability behind
-    /// each hit — the melee skill, or the spell the log names — is also totalled on its own
-    /// so the single pet row can be broken down.</summary>
-    private void AddPetDamage(DateTime t, int amount, DamageKind kind, string target, string ability,
+    /// <summary>Book a hit once, broken down both by source and by ability.</summary>
+    private void AddPetDamage(string attacker, DateTime t, int amount, DamageKind kind, string target, string ability,
         bool critical = false)
     {
         _damageDealt += amount;
         AddTimelineDamage(t, amount);
         if (kind == DamageKind.Melee) _meleeDamage += amount; else _spellDamage += amount;
-        // No name yet means this arrived via the generic "Your pet" form — still certainly
-        // ours, so it gets the confirmed label rather than the provisional one.
-        var label = _charm.SourceLabel;
+        var label = _charm.LabelFor(attacker);
         if (amount > _maxHit) { _maxHit = amount; _maxHitDesc = $"{label} on {target}"; }
         // Pet crits carry the same "(Critical)" annotation your own hits do, so the pet rows
         // show a real crit % rather than a blank one. Pet hits stay out of YOUR accuracy
@@ -1290,18 +1292,15 @@ public sealed partial class SessionStats
         // A verb the melee pattern matched but the mapping didn't recognise still counts;
         // it just lands in a generic bucket rather than being dropped.
         var petKind = kind == DamageKind.Melee ? OutputKind.Melee : OutputKind.Spell;
-        Ability(_petAbilities, ability.Length > 0 ? ability
-            : kind == DamageKind.Melee ? "Melee" : "Spell").Add(t, amount, critical, petKind);
+        if (ability.Length == 0) ability = kind == DamageKind.Melee ? "Melee" : "Spell";
+        Ability(_petAbilities, ability).Add(t, amount, critical, petKind);
         TrackCombat(t, amount);
         TouchFight(target, t, dmgOut: amount);
-        // The pet's damage joins the fight's ability rows as one labeled row (mirrors the
-        // session list, where the pet is a single row with its own split behind a click),
-        // and the per-fight pet split keyed by ability alongside it.
+        // Names and abilities describe the same damage on separate axes.
         if (_activeFights.TryGetValue(target, out var petFight))
         {
             Ability(petFight.ByAbility, label).Add(t, amount, critical, OutputKind.Pet);
-            Ability(petFight.PetAbilities, ability.Length > 0 ? ability
-                : kind == DamageKind.Melee ? "Melee" : "Spell").Add(t, amount, critical, petKind);
+            Ability(petFight.PetAbilities, ability).Add(t, amount, critical, petKind);
         }
     }
 
@@ -1798,7 +1797,7 @@ public sealed partial class SessionStats
                     switch (evt)
                     {
                         case XpEvent x: xp += x.Percent; break;
-                        case KillEvent k when k.Killer == "You" || IsPet(k.Killer): kills++; break;
+                        case KillEvent k when k.Killer == "You" || k.OwnPet == true: kills++; break;
                         case DamageDealtEvent dd: dmg += dd.Amount; break;
                         case HealEvent { Outgoing: true } h: healed += h.Amount; break;
                         case MoneyEvent m: coin += m.Copper; break;
@@ -2207,8 +2206,7 @@ public sealed class StatsSnapshot
     /// <summary>Your pet's damage split by what it used (melee skill or spell name), summing
     /// to the pet rows in <see cref="DamageBySource"/>. Empty when no pet damage was seen.</summary>
     public List<SourceDamage> PetAbilities { get; init; } = [];
-    /// <summary>The current pet's name, or "" when none is claimed — window titles want the
-    /// name without fishing it back out of a "Pet (Name)" row label.</summary>
+    /// <summary>Only when a single pet is claimed. Empty for none or several.</summary>
     public string PetName { get; init; } = "";
     /// <summary>When the current CHARM landed (#130) — null for summoned pets and
     /// when nothing is charmed. The pet breakout shows the running hold from it.</summary>

@@ -1,5 +1,7 @@
 ﻿using EQBuddy.Core;
 
+using EQBuddy.UI.Shared;
+
 namespace EQBuddy.Companion;
 
 /// <summary>
@@ -45,7 +47,7 @@ public static partial class CompanionProjection
                 ? BuildTravel(input.ZoneGraph, stats?.CurrentZone ?? "", input.TravelDestination) : null,
             Mez = On(CompanionSurfaces.Mez) ? BuildMez(input.Mezzes, now) : null,
             Buffs = On(CompanionSurfaces.Buffs) ? BuildBuffs(input.BuffSets, input.BuffLosses, now) : null,
-            Combat = On(CompanionSurfaces.Combat) ? BuildCombat(stats) : null,
+            Combat = On(CompanionSurfaces.Combat) ? BuildCombat(stats, now) : null,
             Session = On(CompanionSurfaces.Session)
                 ? new CompanionSessionSection(
                     Kills: stats?.YourKillCount ?? 0,
@@ -215,7 +217,8 @@ public static partial class CompanionProjection
             // total too), the gate should not rest on that. The mix strip is folded from
             // exactly these three fields, so it needs no key of its own.
             map[CompanionSurfaces.Combat] = Join(cb.Boards,
-                b => $"{b.Key}:{b.FightHeader}:{Join(b.Fight, r => $"{r.Name}={r.Total}/{r.Kind}")}" +
+                b => $"{b.Key}:{b.Label}:{b.SessionHeader}:{PetMeter.Signature(b.SessionPets)}:" +
+                     $"{PetMeter.Signature(b.FightPets)}:{b.FightHeader}:{Join(b.Fight, r => $"{r.Name}={r.Total}/{r.Kind}")}" +
                      $":{Join(b.Session, r => $"{r.Name}={r.Total}/{r.Kind}")}");
 
         // Session's numbers all drift every tick; its identity is the kill count (the

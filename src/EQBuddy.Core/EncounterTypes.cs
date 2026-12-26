@@ -57,6 +57,36 @@ public sealed record PullInfo(
     public List<SourceDamage> PetAbilities { get; init; } = [];
 }
 
+// The damage-source rows already carry the exact per-pet totals, including
+// crits. Derive the split from these so abilities never get counted twice.
+public static class PetDamage
+{
+    public static IReadOnlyList<SourceDamage> Contributors(StatsSnapshot s, bool fight)
+    {
+        var rows = fight ? s.LastFight?.ByAbility : s.DamageBySource;
+        return rows?.Where(r => r.Kind == OutputKind.Pet).ToList() ?? [];
+    }
+
+    // A kill can close a fight before the pet speaks. Replace immutable snapshot
+    // records, never mutate an encounter a caller may already be displaying.
+    internal static void Relabel(List<EncounterInfo> encounters, string from, string to)
+    {
+        for (int i = 0; i < encounters.Count; i++)
+        {
+            var fight = encounters[i];
+            if (!fight.ByAbility.Any(Matches)) continue;
+            encounters[i] = fight with
+            {
+                ByAbility = EncounterGrouping.Merge(fight.ByAbility.Select(
+                    row => Matches(row) ? row with { Name = to } : row)),
+            };
+        }
+
+        bool Matches(SourceDamage r) => r.Kind == OutputKind.Pet &&
+            string.Equals(r.Name, from, StringComparison.OrdinalIgnoreCase);
+    }
+}
+
 public static class EncounterGrouping
 {
     /// <summary>Quiet time that separates one pull from the next — matches the combat
@@ -106,7 +136,7 @@ public static class EncounterGrouping
         { PetAbilities = Merge(fights.SelectMany(f => f.PetAbilities)) };
     }
 
-    private static List<SourceDamage> Merge(IEnumerable<SourceDamage> rows) =>
+    internal static List<SourceDamage> Merge(IEnumerable<SourceDamage> rows) =>
         rows.GroupBy(r => r.Name, StringComparer.OrdinalIgnoreCase)
             .Select(g => new SourceDamage(g.First().Name, g.Sum(r => r.Hits), g.Sum(r => r.Total),
                 g.Sum(r => r.Crits), g.Sum(r => r.ActiveSeconds))

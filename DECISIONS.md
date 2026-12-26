@@ -707,3 +707,7 @@ The `exo-experiment:` tag lines above are left as they are. `seat-mutex` kept it
 ## 2026-12-26 — DRA-5190 · Pet DPS denominators
 
 The [plan](docs/plans/DRA-5190.md) uses the same time window for every pet. Individual active time would make the rows impossible to reconcile with the combined rate when pets join at different times.
+
+## 2026-12-26 — DRA-5192 · Ambiguous pet names
+
+PetMeter groups confirmed hits by log name and shows “Your pet” as Unattributed even with only one name on record. A second pet could still be silent. A targetless charm fade with no tracked charm clears unresolved direct claims until they speak again. This can miss damage, but keeps an unidentified former charm from earning credit.

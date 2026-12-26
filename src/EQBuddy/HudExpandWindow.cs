@@ -678,6 +678,8 @@ internal sealed class HudExpandWindow : Window
         var bar = BreakdownRows.BarBrush(this);
         // The kind marks, through the one builder every meter uses (2026-09-29): the mix over
         // the WHOLE meter above the capped rows, then each row's square and coloured bar.
+        if (meter.Pets is { } pets)
+            _rows.Children.Add(BreakdownRows.PetRows(this, pets, StatSort.Total));
         var mix = OutputKindVisuals.Mix(meter.Rows);
         if (mix is not null) _rows.Children.Add(mix);
         // Both dump facts are read off the DRAWN marks' tags, not recomputed from the rows, or

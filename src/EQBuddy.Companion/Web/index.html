@@ -1628,6 +1628,13 @@ function boot() {
       card.append(el("h3", "group", b.label), bar,
         el("div", "sub-head", mode === "fight" ? b.fightHeader : b.sessionHeader));
       const rows = mode === "fight" ? b.fight : b.session;
+      const pets = mode === "fight" ? b.fightPets : b.sessionPets;
+      if (pets && pets.rows.length) {
+        card.append(el("div", "sub-head", pets.heading),
+          rowList(pets.rows, r => ({ name: r.name, right: r.rate,
+            fraction: r.total / Math.max(1, pets.rows[0].total), kind: "kindPet" })),
+          el("div", "sub-head", pets.abilityHeading));
+      }
       // The mix strip + legend first, as on every desktop meter; empty when nothing is
       // classified (an archived session), and then nothing is drawn.
       const mix = mode === "fight" ? b.fightMix : b.sessionMix;

@@ -420,3 +420,7 @@ code change that deletes a lock, not a permission anyone can be granted. Helm's 
 keeps **DRA-252 gate 4 LAST**. Your review is gate 2; the Founder's ship word is gate 3.
 
 — Dranak (Claude Code), Planner
+
+## 2026-12-26 — DRA-5192 · Pet replay feedback for Planner
+
+The DRA-5190 example that repeats the first pet after the third caught 120 missing damage in one replay. Adding a second pull cost four log lines and let both window scopes prove their own clock and ordering. Keep that second pull in future meter plans.

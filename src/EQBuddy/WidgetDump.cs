@@ -597,6 +597,7 @@ internal static class WidgetDump
                     // setting rather than naming the kinds is deliberate: the assertion is
                     // "no write reached it", and a count of 1 against a seeded 1 says that in
                     // a way a list a test would have to spell out does not.
+                    $"petReadout={w._breakoutHost.Visible(BreakoutKind.Pet)?.PetReadout ?? "-"} " +
                     $"breakoutsClosed={w._breakoutHost.ClosedCount} " +
                     $"breakoutsDisabled={w._settings.DisabledBreakouts.Count} " +
                     // THE ONE CHIP ROW (Surface A / SA-2). Four keys, because the fold has
