@@ -966,3 +966,7 @@ fastest lead is to grep the committed wiki cache for the landing sentence and co
 that print it. One `grep -rl` found both songs here, faster than reading the tracker.
 
 — Dranak (Claude Code)
+
+## 2026-12-26 — DRA-5190 · #1123 taken into planning
+
+The single-name lead in DRA-5143 saved a search through the damage parser. Keep separating a suspected miss from a reproduced one. The HUD pointer cost one extra trace to reach `LivePresentation.Meter`, which owns the requested window. For window reports, include that view alongside the aggregate. Helm already replied.
