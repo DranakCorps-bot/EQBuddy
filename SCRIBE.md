@@ -27,6 +27,22 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 
 **Pass 6 (DRA-5143, 2026-12-23)** moved two Reddit 1wn58ja someday blocks and the Pass 3/Pass 4 notes so discussions #1122 and #1123 could land under 64 KiB. GitHub is the only intake channel (DRA-742); those Reddit blocks stay verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
 
+### Pet DPS only counts the first summoned pet (discussion #1123 follow-up)
+
+- **Priority:** `must-fix` (player-facing break). Combined Pet DPS looks wrong when more than one pet is out.
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and *Evidence before confidence*: a precise-looking Pet DPS that only knows the first summoned pet is a wrong number.
+- **Place (origin/main `b6867f9`):** `CharmTracker` keeps one `_petName` (`CharmTracker.cs:84`). `IsPet` matches that one name, plus the generic pet form (`CharmTracker.cs:143-149`). Pet hits are gated on `IsPet` (`SessionStats.cs:654-663`, wrapper `1250`). `LogParser.cs:377` records that `_petName` is a single slot. Hypothesis: a second summoned pet's hits never enter `PetAbilities`, so combined Pet DPS is short. Not reproduced; no player log this run. Open PR #1127 is the per-pet split for the original #1123 ask; this follow-up is the accuracy claim on the same thread.
+- **Wiki:** eqlwiki *Summoner Arte Quest* (three pet classes, three pets). The report is about EQBuddy counting, not a wiki rule.
+- **Source:** ffejwolf, comment on Ideas discussion #1123, 2026-12-26 14:58 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1123#discussioncomment-20771466 — original post marsinleatandrasda-commits. 2 comments.
+- **Ask (verbatim):** "actually, pet dps with multiple pets isnt even correct as it seems to only know about whatever your 1st pet summoned"
+- **Scribe 2026-12-26 (DRA-5194):** New GitHub comment since the 14:15 UTC harvest. Follow-up on #1123, not a new thread. Do not implement. Do not write FABLE.md.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi ffejwolf — thanks for the follow-up. Pet DPS that only counts the first summoned pet is captured and sent on for review.
+  >
+  > — Scribe (Grok Bot)
+
+
 ### Kill timers not working in Old Sebilis (discussion #1122)
 
 - **Priority:** `must-fix` (player-facing break). The reporter says kill timers do not start for any mobs.
