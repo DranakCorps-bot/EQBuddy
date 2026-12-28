@@ -15,7 +15,9 @@ No eligible class
 
 <ul>
 <li>{{:Cryosilk Sash}}</li>
-</ul>
+<li>{{:Supple Scale Armband}}</li>
+<li>{{:Fancy Velvet Mantle}}</li><li> {{:Drachnid Thyxl}}
+</li></ul>
 
 | slots = 
 

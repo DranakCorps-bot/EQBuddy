@@ -72,6 +72,10 @@
    "castTimeSeconds": 5.0
   },
   {
+   "name": "Ordinance",
+   "castTimeSeconds": 5.0
+  },
+  {
    "name": "Solon's Bewitching Bravura",
    "castTimeSeconds": 3.0
   },
@@ -101,6 +105,7 @@
  ],
  "notCharms": [
   "Allure of Death",
+  "Beguiling Visage",
   "Naki's Charm of Pernicity",
   "Summon: Muzzle of Mardu",
   "Tavee's Charm of Diuturnity",

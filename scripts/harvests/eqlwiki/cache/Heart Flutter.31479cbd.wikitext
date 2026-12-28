@@ -11,6 +11,9 @@
 
 | items_with_effect = 
 
+<ul><li> {{:Necromancer Skullcap}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 2 | Decrease STR by 15 (L16) to 20 (L26) }}

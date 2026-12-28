@@ -12,6 +12,7 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Tserrina's Whip}}
+</li><li> {{:Basilisk Poison}}
 </li></ul>
 
 | slots = 

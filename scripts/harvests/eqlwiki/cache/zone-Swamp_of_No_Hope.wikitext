@@ -12,7 +12,7 @@ The Swamp of No Hope is a vast marsh, extending from the southeast corner of Cab
 |Decaying Skeleton, Skeleton, Scalebone Skeleton, Lesser Charbone Skeleton, Lesser Icebone Skeleton, Icebone Skeleton, War Boned Skeleton, Frogloks of all Types, including: Tad, Skipper, Escort, Bounder, Fisher, Berserker, Raider, Ton Shaman, Tuk Warrior, Tuk Knight, Tuk Warder, Gaz Warrior, Gaz Knight, Gaz Shaman, Vis Shaman, Shin Shaman, Mosquito, Large Mosquito, Giant Mosquito, Scourgewing Mosquito, Bloodvein Mosquito, Large Bloodvein Mosquito, Giant Bloodvein Mosquito, Swamp Leech, Giant Swamp Leech, Marsh Leech, Morass Leech, Giant Morass Leech, Mire Leech, Giant Mire Leech, Venomous Lamprey, Iksar Footpad, Iksar Brigand, Iksar Manslayer, Iksar Marauder, Iksar Exile, Iksar Pariah, Heartblood Plant, Man Eating Shrub, Man Eating Fern, Man Eating Creeper, Man Eating Plant, Man Eating Vine, Insatiable Nibbler, Insatiable Gnawer, Insatiable Devourer, Black Avengers
 |-
 ! ''' Notable NPCs: '''
-|[[Bloodgorge]], [[an escaped froglok]], [[Deadeye]], [[Dreesix Ghoultongue]], [[Dugroz]], [[Fakraa the Forsaken]], [[Fangor]], [[Frayk]], [[Froglok Repairer]], [[Froszik the Impaler]], [[Grik the Exiled]], [[Grimewurm]], [[Grizshnok]], [[Soblohg]], [[Two Tails]], [[Ulump Pujluk]], [[Venomwing]]
+|[[Bloodgorge]], [[an escaped froglok]], [[Crookspine]], [[Deadeye]], [[Dreesix Ghoultongue]], [[Dugroz]], [[Fakraa the Forsaken]], [[Fangor]], [[Frayk]], [[Gluttik]], [[Froglok Repairer]], [[Froszik the Impaler]], [[Grik the Exiled]], [[Grimewurm]], [[Grizshnok]], [[Soblohg]], [[Thirgus]], [[Torgis]], [[Two Tails]], [[Ulump Pujluk]], [[Venomwing]]
 |-
 ! ''' Unique Items: '''
 | [[Busted Froglok Slave Shackles]], [[Piece of a medallion]]
@@ -38,7 +38,7 @@ The Swamp of No Hope is a vast marsh, extending from the southeast corner of Cab
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_swampofnohope.jpg|right|border]]
 '''Swamp of No Hope
 
@@ -75,6 +75,15 @@ The city of [[Cabilis]] has a small outpost in the northwestern section of the s
 The cave to Trackanon's Teeth is located at 1200, -3500.
 
 == What's in this zone? ==
+
+=== Additional NPC sightings ===
+* [[Crookspine]]: near (2053.70, -62.90, 22.69); dropped [[Swamp Leather Wristbands]].
+* [[Gluttik]]: near (1003.78, -2267.39, 34.81); dropped [[Swamp Leather Wristbands]].
+* [[Torgis]]: near (125.48, -2339.82, -18.40); dropped [[Swamp Leather Skullcap]].
+* [[Thirgus]]: near (41.22, -350.18, -48.29); dropped [[Swamp Leather Shoulderpads]].
+* [[Thirgus]]: near (1770.54, -2304.28, 19.53); dropped [[Swamp Leather Wristbands]].
+* [[Bulsgor]]: near (-1048.97, 1457.14, -12.56); dropped [[Swamp Leather Wristbands]].
+* [[Vissix]]: near (-723.20, -343.12, -22.63); dropped [[Swamp Leather Belt]].
 
 {{Special:DynamicZoneList/Swamp of No Hope}}
 

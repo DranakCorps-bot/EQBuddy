@@ -38,6 +38,13 @@
 [[City of Mist]]
 * [[Gyrating goo]]
 
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Dar Knight]]
+* [[Froglok Jin Shaman]]
+* [[Froglok Krup Knight]]
+* [[Skeletal champion]]
+
 ==Related Quests==
 
 * [[Necromancer Spells|Necromancer Spells (The Overthere)]]

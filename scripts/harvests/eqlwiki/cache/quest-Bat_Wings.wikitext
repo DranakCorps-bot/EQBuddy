@@ -44,7 +44,7 @@ You say, 'I will fetch components'
 
 : Niola Impholder says, 'What I need are some bat wings for a spell I am researching. If you bring me back four bat wings, I would be willing to reward you with a scroll.'
 
-'''Hand [[Niola Impholder]] 4 [[Bat Wing]]s, unstacked.'''
+'''Hand [[Niola Impholder]] 4 [[Bat Wing]]s, (2026 Dec these can be stacked, so you may hand her 4 stacks).'''
 
 : Niola Impholder says, 'Ah yes. These are exactly what I need. Thank you very much.'
 

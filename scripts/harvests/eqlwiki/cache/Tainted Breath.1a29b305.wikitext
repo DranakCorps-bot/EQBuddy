@@ -13,6 +13,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Poisoned Whip}}
+</li><li> {{:SkyIron Cudgel of the Arisen}}
 </li></ul>
 
 | slots = 

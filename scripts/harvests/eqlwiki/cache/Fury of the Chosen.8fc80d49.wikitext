@@ -2,15 +2,26 @@
 
 | spellname = Fury of the Chosen
 | spellicon = 49
-| description = Causes you to simmer with fury, granting increased strength, armor class, dexterity, and lowering stamina loss for up to 6 secs (1 ticks @L1 to 3 ticks @L6).
+| description = Causes you to simmer with fury, granting increased strength, armor class and dexterity for 18 secs.
 
 
 | slots = 
 
-{{SpellSlotRow | 3 | Increase AC by 20 }}
-{{SpellSlotRow | 5 | Increase AGI by 35 }}
-{{SpellSlotRow | 6 | Increase Stamina by 1 }}
-{{SpellSlotRow | 7 | Increase DEX by 20 }}
+{{SpellSlotRow | 1 | Increase STR by 15 }}
+{{SpellSlotRow | 2 | Increase AC by 5 }}
+{{SpellSlotRow | 3 | Increase DEX by 20 }}
+
+| classes =
+| skill =
+| resist =
+| spell_type =
+| mana = 10
+| range = 100
+| casting_time = 0.50
+| fizzle_time = 1.50
+| recast_time = 4.00
+| duration = 18 seconds
+| target_type = Self
 
 | msg_cast_on_you = You simmer with fury.
 | msg_cast_on_other = Someone simmers with fury.

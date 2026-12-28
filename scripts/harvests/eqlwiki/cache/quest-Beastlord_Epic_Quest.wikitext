@@ -1,0 +1,392 @@
+{{Epics Era}}
+[[File:EQL Beastlord Epic.png|thumb|Claws of the Savage Spirit]]
+[[File:Beastlord_Epic.png|thumb|Claws of the Savage Spirit]]
+{| class="questTopTable"
+! ''' Start Zone: '''
+| [[Field of Bone]]
+|-
+! ''' Quest Giver: '''
+| [[Elder Animist Dumu]]
+|-
+! ''' Recommended Level: '''
+| 50+ (the claws' effect works at level 50)
+|-
+! ''' Classes: '''
+| [[Beastlord]]
+|-
+! ''' Related Zones: '''
+| [[Field of Bone]], [[Karnor's Castle]], [[Emerald Jungle]], [[Permafrost]], [[The Feerrott]], [[Lesser Faydark]], [[Stonebrunt Mountains]], [[Swamp of No Hope]], [[Timorous Deep]], [[Cabilis]], [[Butcherblock Mountains]], [[Trakanon's Teeth]], [[Old Sebilis]], [[City of Mist]], [[Kaesora]]
+|-
+! ''' Related NPCs: '''
+| [[Elder Animist Dumu]], [[Scout Vyrak]], [[Scout Saoirse]], [[Scout Noglak]], [[Scout Rauntiq]], [[Scout Skogsra]], [[Scout ODyer]], [[Scout Shmoj]], [[Librarian Zimor]], [[Weapons Master Paqas]], [[Scout Zydox]], [[Draz Nurakk]]
+|}
+
+'''Note:''' This quest is best done solo. It can be done as a group, but each person must turn in their own seal and totem at every Scout, which can cause unintended issues.
+
+== Reward ==
+
+* [[Claw of the Savage Spirit (Claw 1)]]
+* [[Claw of the Savage Spirit (Claw 2)]]
+
+== Items You Can Get Any Time ==
+
+You don't need to be on a step of the quest to loot these, so gather them whenever you like. They are all No Trade, so you have to loot them yourself.
+
+{{CheckboxList}}
+{| class="wikitable"
+! Item !! NPC !! Zone !! Stage
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-ancient-war-commendation">[[Ancient War Commendation]]</li></ul>
+| [[Skeletal warlord]] || [[Karnor's Castle]] || 1 (needed before you talk to Dumu)
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-2-gems-of-the-void">2 [[Gem of the Void|Gems of the Void]]</li></ul>
+| [[Spectral Champion]] or [[Spectral Commander]] || [[Trakanon's Teeth]] || 4
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-chunk-of-dense-fungal-padding">[[Chunk of Dense Fungal Padding]]</li></ul>
+| The myconids || [[Old Sebilis]] || 4
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-shard-of-skyiron">[[Shard of Skyiron]]</li></ul>
+| [[Mighty Golem]] || [[City of Mist]] || 4
+|}
+{{End}}
+
+== Before You Start ==
+
+'''Get the [[Ancient War Commendation]] first.''' [[Elder Animist Dumu]] only starts the quest once you hand it in. It drops from the [[Skeletal warlord]] in [[Karnor's Castle]].
+
+'''Bring a way to [[Levitate]].''' You need it to run up the waterfall in [[Stonebrunt Mountains]]. Have it ready before you turn in the seal there, because the spirit appears at the top.
+
+'''Keep every seal, box and claw''' until the final turn-in. The Scouts hand your seal back each time.
+
+'''Draz Nurakk can't be hurt by normal melee.''' Only the [[Jagged Claw of Rending|Jagged Claws of Rending]] or spells work, so anyone with spells can kill him, even if their class can't use the claws.
+
+'''Getting to [[Timorous Deep]]:'''
+* From [[Field of Bone]], ask [[Translocator Srathus]] for '''Elves''' (not Ogres).
+* From [[Butcherblock Mountains]], ask [[Translocator Gethia]] to travel to Timorous Deep.
+* [[Translocator Deela]] in Timorous Deep, at {{Loc|Timorous Deep|-4556, -3258}}, can send you back to Butcherblock or Field of Bone.
+
+'''Fights to plan for:'''
+
+{| class="wikitable"
+! Target !! Zone !! Level !! Good to know
+|-
+| [[Skeletal warlord]] || [[Karnor's Castle]] || 44 || 4,500 hit points. Hits harder when he has his staff
+|-
+| [[Spectral Champion]] or [[Spectral Commander]] || [[Trakanon's Teeth]] || 39 to 43 || Always drop the [[Gem of the Void]]
+|-
+| [[Mighty Golem]] || [[City of Mist]] || 49 ||
+|-
+| Six spirits || Six zones || Not known || Each attacks the person who turned in the seal
+|-
+| [[Draz Nurakk`s Image|Draz Nurakk's Images]] || [[Timorous Deep]] || 53 || Six of them
+|-
+| [[Draz Nurakk]] || [[Kaesora]] || 55 || Can't be hurt by normal melee
+|}
+
+== Checklist ==
+
+These steps assume you already have the items from [[#Items You Can Get Any Time|Items You Can Get Any Time]].
+
+{{CheckboxList}}
+'''Stage 1: The Official Seal'''
+<ul>
+<li data-eql-persist="step-hail-elder-animist-dumu-in-field-of-bone-and-say">Hail [[Elder Animist Dumu]] in [[Field of Bone]] and say '''what beast'''</li>
+<li data-eql-persist="step-give-the-ancient-war-commendation-to-dumu-and">Give the [[Ancient War Commendation]] to Dumu and receive the [[Official Seal of the Khati Sha]] and [[Carved Wooden Chest]]</li>
+</ul>
+
+'''Stage 2: The Six Spirit Totems'''
+<ul>
+<li data-eql-persist="step-emerald-jungle-give-the-seal-to-scout-vyrak-kill">[[Emerald Jungle]]: give the seal to [[Scout Vyrak]], kill [[The Spirit of Rage]], and trade the [[Totem of the Gorilla]] for the [[Wrapped Gorilla Totem]]</li>
+<li data-eql-persist="step-permafrost-give-the-seal-to-scout-saoirse-kill-the">[[Permafrost]]: give the seal to [[Scout Saoirse]], kill [[The Icebound Spirit]], and trade the [[Totem of the Ice Bear]] for the [[Wrapped Ice Bear Totem]]</li>
+<li data-eql-persist="step-the-feerrott-give-the-seal-to-scout-noglak-kill-the">[[The Feerrott]]: give the seal to [[Scout Noglak]], kill [[The Spirit of Decay]], and trade the [[Totem of the Spider]] for the [[Wrapped Spider Totem]]</li>
+<li data-eql-persist="step-lesser-faydark-give-the-seal-to-scout-rauntiq-kill">[[Lesser Faydark]]: give the seal to [[Scout Rauntiq]], kill [[The Spirit of Malevolence]], and trade the [[Totem of the Wolf]] for the [[Wrapped Wolf Totem]]</li>
+<li data-eql-persist="step-stonebrunt-mountains-give-the-seal-to-scout-skogsra">[[Stonebrunt Mountains]]: give the seal to [[Scout Skogsra]], kill [[The Spirit of Torment]], and trade the [[Totem of the Watcher]] for the [[Wrapped Watcher Totem]]</li>
+<li data-eql-persist="step-swamp-of-no-hope-give-the-seal-to-scout-odyer-kill">[[Swamp of No Hope]]: give the seal to [[Scout ODyer]], kill [[The Spirit of Sorrow]], and trade the [[Totem of the Alligator]] for the [[Wrapped Alligator Totem]]</li>
+<li data-eql-persist="step-combine-the-6-wrapped-totems-in-the-carved-wooden">Combine the 6 wrapped totems in the [[Carved Wooden Chest]] to make the [[Sealed Box of Totems]]</li>
+<li data-eql-persist="step-give-the-sealed-box-of-totems-to-elder-animist-dumu">Give the [[Sealed Box of Totems]] to [[Elder Animist Dumu]] and receive the [[Seal of Elder Dumu]]</li>
+</ul>
+
+'''Stage 3: Draz Nurakk's Images'''
+<ul>
+<li data-eql-persist="step-give-the-seal-of-elder-dumu-to-scout-shmoj-in">Give the [[Seal of Elder Dumu]] to [[Scout Shmoj]] in [[Timorous Deep]] and receive the [[Black Silk Sack]]</li>
+<li data-eql-persist="step-kill-the-six-draz-nurakks-images-and-loot-six">Kill the six [[Draz Nurakk`s Image|Draz Nurakk's Images]] and loot six [[Shards of Broken Glass]]</li>
+<li data-eql-persist="step-combine-the-six-shards-in-the-black-silk-sack-to">Combine the six shards in the [[Black Silk Sack]] to make the [[Sack of Broken Glass]]</li>
+<li data-eql-persist="step-give-the-sack-of-broken-glass-to-scout-shmoj">Give the [[Sack of Broken Glass]] to [[Scout Shmoj]]</li>
+<li data-eql-persist="step-give-the-sack-of-broken-glass-to-elder-animist-dumu">Give the [[Sack of Broken Glass]] to [[Elder Animist Dumu]] and receive the [[Note for Zimor]]</li>
+</ul>
+
+'''Stage 4: The Jagged Claws of Rending'''
+<ul>
+<li data-eql-persist="step-give-the-note-for-zimor-to-librarian-zimor-in">Give the [[Note for Zimor]] to [[Librarian Zimor]] in [[Cabilis]] and receive [[Zimor's Receipt]]</li>
+<li data-eql-persist="step-give-zimors-receipt-to-weapons-master-paqas-in">Give [[Zimor's Receipt]] to [[Weapons Master Paqas]] in [[Butcherblock Mountains]] and receive [[Paqas's Collection Box]]</li>
+<li data-eql-persist="step-combine-the-shard-of-skyiron-2-gems-of-the-void-and">Combine the [[Shard of Skyiron]], 2 [[Gem of the Void|Gems of the Void]] and [[Chunk of Dense Fungal Padding]] in the box to make the [[Sealed Collection Box]]</li>
+<li data-eql-persist="step-give-the-sealed-collection-box-to-weapons-master">Give the [[Sealed Collection Box]] to [[Weapons Master Paqas]] and receive two [[Jagged Claw of Rending|Jagged Claws of Rending]]</li>
+<li data-eql-persist="step-give-both-claws-to-elder-animist-dumu-and-receive">Give both claws to [[Elder Animist Dumu]] and receive them back with the [[Khati Sha Seal of War]] and [[Acrylia Gilded Box]]</li>
+</ul>
+
+'''Stage 5: Claws of the Savage Spirit'''
+<ul>
+<li data-eql-persist="step-give-the-khati-sha-seal-of-war-to-scout-zydox-in">Give the [[Khati Sha Seal of War]] to [[Scout Zydox]] in [[Kaesora]]. [[Draz Nurakk]] appears, and Zydox gives the seal back. Keep it</li>
+<li data-eql-persist="step-kill-draz-nurakk-and-loot-draz-nurakks-head">Kill [[Draz Nurakk]] and loot [[Draz Nurakk's Head]]</li>
+<li data-eql-persist="step-combine-draz-nurakks-head-the-khati-sha-seal-of-war">Combine [[Draz Nurakk's Head]], the [[Khati Sha Seal of War]] and both [[Jagged Claw of Rending|Jagged Claws of Rending]] in the [[Acrylia Gilded Box]] to make the [[Sealed Gilded Wooden Chest]]</li>
+<li data-eql-persist="step-give-the-sealed-gilded-wooden-chest-to-elder">Give the [[Sealed Gilded Wooden Chest]] to [[Elder Animist Dumu]] and receive the '''[[Claw of the Savage Spirit|Claws of the Savage Spirit]]'''</li>
+</ul>
+{{End}}
+
+== Walkthrough ==
+
+=== Stage 1: The Official Seal ===
+
+'''The Ancient War Commendation'''
+
+The [[Skeletal warlord]] in [[Karnor's Castle]] has three possible spawn points: the rooms at the back of the left courtyard, the jail rooms, and the end of the entry hall between the two courtyards. He shares his spawn with placeholders on a 27 minute timer, and only one can be up at a time. He drops the [[Ancient War Commendation]].
+
+'''Elder Animist Dumu'''
+
+[[Elder Animist Dumu]] is on the small island at the north end of [[Field of Bone]], at {{Loc|Field of Bone|3296, 2065}}. Hail Dumu, then say '''what beast'''. Hand in the [[Ancient War Commendation]] to receive the [[Official Seal of the Khati Sha]] and the [[Carved Wooden Chest]]. If you lose the seal, Dumu says you can ask for another.
+
+=== Stage 2: The Six Spirit Totems ===
+
+'''How the Scouts work'''
+
+Every Scout works the same way. Give the [[Official Seal of the Khati Sha]] to the Scout, and a corrupted spirit appears nearby. Kill it and loot its totem, then give the totem back to the Scout. You get the wrapped totem and your seal back. Do the six zones in any order.
+
+* The spirit attacks whoever turned in the seal.
+* After you turn in the seal, the Scout is replaced by a version that only takes totems. That one disappears once you hand in the totem. Both versions look the same when you con them.
+* While a spirit is up, no one can turn in a seal.
+* The spirit stays up after you turn in the totem. How long it takes to come back is not known.
+
+'''In a group,''' everyone can loot a totem from one kill, but the Scout takes only one totem for each seal. Each person has to turn in their own seal, then their own totem. Every extra seal turn-in spawns another spirit, but you don't have to kill it: you can turn in a totem from the earlier kill.
+
+'''Emerald Jungle'''
+
+[[Scout Vyrak]] is on the west side of [[Emerald Jungle]] at {{Loc|Emerald Jungle|225, 4218}}. [[The Spirit of Rage]] appears in the ruins just south of him, near {{Loc|Emerald Jungle|-568, 4053}}. It drops the [[Totem of the Gorilla]]. Vyrak disappears after the totem turn-in.
+
+'''Permafrost'''
+
+[[Scout Saoirse]] is just inside [[Permafrost]] at {{Loc|Permafrost|-220, -10}}. [[The Icebound Spirit]] has taken over one of the bears in the lower chambers. It drops the [[Totem of the Ice Bear]]. If Saoirse won't take the totem, zone out and back in.
+
+'''The Feerrott'''
+
+[[Scout Noglak]] is on the east side of [[The Feerrott]] at {{Loc|The Feerrott|383, -2453}}. [[The Spirit of Decay]] appears in the ruins north of him, near {{Loc|The Feerrott|1104, -2828}}. It drops the [[Totem of the Spider]].
+
+'''Lesser Faydark'''
+
+[[Scout Rauntiq]] is on the east side of [[Lesser Faydark]] at {{Loc|Lesser Faydark|197, -1889}}. [[The Spirit of Malevolence]] appears near the odd structure just over the hill, south of him, near {{Loc|Lesser Faydark|-267, -1649}}. Watch for the invisible creatures that roam near it. It drops the [[Totem of the Wolf]].
+
+'''Stonebrunt Mountains'''
+
+[[Scout Skogsra]] is in the northeast corner of [[Stonebrunt Mountains]]. '''Have [[Levitate]] ready before you turn in the seal.''' Levitate and run up the waterfall to the top, at {{Loc|Stonebrunt Mountains|4167, -3367}}, where [[The Spirit of Torment]] waits. It drops the [[Totem of the Watcher]].
+
+'''Swamp of No Hope'''
+
+[[Scout ODyer]] is near the [[Tomar's Terrorfields]] zone line in [[Swamp of No Hope]], at {{Loc|Swamp of No Hope|-3641, 2309}}. [[The Spirit of Sorrow]] rests near the surface of the large body of water northeast of him, near {{Loc|Swamp of No Hope|-2900, 2187}}. It drops the [[Totem of the Alligator]].
+
+'''Back to Dumu'''
+
+Put all six wrapped totems in the [[Carved Wooden Chest]] and combine them to make the [[Sealed Box of Totems]]. Give it to [[Elder Animist Dumu]] for the [[Seal of Elder Dumu]].
+
+=== Stage 3: Draz Nurakk's Images ===
+
+[[Scout Shmoj]] is camped on the island with the great statue in southwestern [[Timorous Deep]], at {{Loc|Timorous Deep|-8962, 2956}}. See [[#Before You Start|Before You Start]] for how to get there. Give him the [[Seal of Elder Dumu]] for the [[Black Silk Sack]].
+
+The six [[Draz Nurakk`s Image|Draz Nurakk's Images]] are in the ruined building on the neighboring island, at {{Loc|Timorous Deep|-9203, 1982}}. Each one drops [[Shards of Broken Glass]]. Put all six in the [[Black Silk Sack]] and combine them to make the [[Sack of Broken Glass]].
+
+Give the sack to [[Scout Shmoj]], who sends you back to Dumu with it. Give the [[Sack of Broken Glass]] to [[Elder Animist Dumu]] for the [[Note for Zimor]].
+
+=== Stage 4: The Jagged Claws of Rending ===
+
+'''Zimor and Paqas'''
+
+[[Librarian Zimor]] is near the Shadow Knight guild in [[Cabilis]], at {{Loc|Cabilis|957, 303}}. Give him the [[Note for Zimor]] for [[Zimor's Receipt]].
+
+[[Weapons Master Paqas]] is near the [[Greater Faydark]] zone line in [[Butcherblock Mountains]], at {{Loc|Butcherblock Mountains|-1163, -1954}}. Give him the receipt for [[Paqas's Collection Box]].
+
+'''The four parts'''
+
+If you haven't already, gather these:
+* A [[Shard of Skyiron]] from the [[Mighty Golem]] in [[City of Mist]].
+* 2 [[Gem of the Void|Gems of the Void]] from a [[Spectral Champion]] or [[Spectral Commander]] in [[Trakanon's Teeth]]. They can spawn anywhere a [[Spectral keeper]] spawns, including the ruins above Old Sebilis.
+* A [[Chunk of Dense Fungal Padding]] from a [[Myconid Adept]], [[Myconid priest|Myconid Priest]], [[Myconid Reaver]], [[Myconid Spore King]] or [[Myconid Warrior]] in [[Old Sebilis]].
+
+'''Put all four in the box and combine it first.''' Don't hand the parts to Paqas loose. Give the [[Sealed Collection Box]] to Paqas for two [[Jagged Claw of Rending|Jagged Claws of Rending]], one for each hand.
+
+Show the claws to [[Elder Animist Dumu]]. Dumu gives them back, along with the [[Khati Sha Seal of War]] and the [[Acrylia Gilded Box]].
+
+=== Stage 5: Claws of the Savage Spirit ===
+
+'''Draz Nurakk'''
+
+[[Scout Zydox]] is in a cave toward the eastern end of [[Kaesora]], at {{Loc|Kaesora|13, -612}}. Give him the [[Khati Sha Seal of War]], and [[Draz Nurakk]] appears at the tunnel entrance nearby, at {{Loc|Kaesora|52, -660}}. '''Zydox gives you the seal back. Keep it, because you need it for the final box.'''
+
+Draz Nurakk is immune to normal melee. Fight him with the [[Jagged Claw of Rending|Jagged Claws of Rending]], which do bane damage to him, or with spells. Loot [[Draz Nurakk's Head]]. He can also drop the [[Heart of Draz Nurakk]], [[Dark Animist's Tunic]], [[Dark Animist's Greaves]] and [[Elf Bone Snout Ring]].
+
+'''The final box'''
+
+Put [[Draz Nurakk's Head]], the [[Khati Sha Seal of War]] and both [[Jagged Claw of Rending|Jagged Claws of Rending]] in the [[Acrylia Gilded Box]] and combine them to make the [[Sealed Gilded Wooden Chest]]. Give it to [[Elder Animist Dumu]] to receive the '''[[Claw of the Savage Spirit|Claws of the Savage Spirit]]'''!
+
+== Full Dialogue ==
+
+=== Stage 1 Dialogue: The Official Seal ===
+
+''Hail [[Elder Animist Dumu]].''
+
+: Elder Animist Dumu says, 'Take care not to draw attention to yourself. Do you see that magnificent beast? Never have I seen such an enormous specimen in these lands. While I intend to continue studying it, it appears to be wholly natural and not the byproduct of some repugnant magic. Very interesting, don't you think?'
+
+'''You say, 'What beast?''''
+
+: Elder Animist Dumu says, 'Well, my prying friend. Someone as inquisitive as you may be of use to us. Perhaps you were sent to us by the very ones we seek to help. The spirits are capable of far more impressive manipulations. If any time warrants such trickery or nudging of fate, I would guess that this day would qualify. Be aware of one thing... the beastlord that follows the path I see before us this day may not return to this house unscathed... if they return to me at all. If you are the Khati Sha I seek, prove your worth by venturing to Karnor's Castle and revoking an Ancient War Commendation from an undead warlord. Bring me the proof of your prowess in combat.'
+
+''Give Dumu the [[Ancient War Commendation]].''
+
+: Elder Animist Dumu says, 'You have returned at a most opportune time, [Name]. If this medal is indicative of your abilities in combat, I may be able to find a slight amount of hope soon. We have learned answers for many of the questions that we had prior to your last visit. Please take this seal and this container. Place them somewhere safe, while I gather the information that we've accumulated so far. Let me know when you have the seal packed and are ready to be briefed. Should you ever lose it, just ask for another.'
+
+=== Stage 2 Dialogue: The Six Spirit Totems ===
+
+All six spirits say, ''"You will not evade me, [Name]!"'' to the person they attack.
+
+'''Emerald Jungle'''
+
+: Scout Vyrak says, 'It is a pleasure to meet you, but I do not have time to speak. I am waiting on official word from the Khati Sha Animists. If you have been sent to assist me, please show me the Official Seal of the Khati Sha at this time. If you are not such a person, please carry on with your business and leave me to tend to mine.'
+
+''Give Vyrak the [[Official Seal of the Khati Sha]].''
+
+: Scout Vyrak says, 'Well met, [Name], well met indeed! I find comfort in the fact that the jungle permitted your passage to me! Maybe there is still hope that we can stop this disturbance before any more damage can be done. I have spent several weeks tracking this corrupted spirit. It seems to have made a home of the ruins just south of here. The beast no longer resembles the creature it once was. It is quickly becoming something foul and savage. Let us hope that you are not too late.'
+
+: Scout Vyrak says, 'Destroy the body the spirit currently inhabits and you will be able to retrieve the implement which has befouled it. Once you gather that totem, please return it to me and I will wrap it, so that you may carry it in the case that you were given.'
+
+''Give Vyrak the [[Totem of the Gorilla]].''
+
+: Scout Vyrak says, 'Excellent work, [Name]! Judging by the speed with which it altered that spirit, this totem must be extremely powerful. I've wrapped it, so you should be safe from its influence. Just be sure to keep it in the case. Once you have all of the totems, seal the case and make your way back to elder Dumu. She will be waiting for you there. I'll continue to look for the person that perpetrated this vile act.'
+
+'''Permafrost'''
+
+: Scout Saoirse says, 'It is a comfort to meet you, [Name]. I was afraid that you might not be able to track me with the weather out there being what it is. I must admit that my fondness of the snow is at an all time low right now. The sooner you release the spirit that resides in here, the sooner we can make a way back to a warmer climate.'
+
+''Give Saoirse the seal.''
+
+: Scout Saoirse says, 'The spirit that you seek is deep within these halls. I tracked it into this lair more than a week ago. The spirit has taken residence amongst the bears in the lower chambers here, and taken hold of one of them. It should be relatively easy for you and your people to reach. Once you cull the beast, please return the totem to me. I will seal the spirit within its totem so it cannot cause further issue. May stealth and good fortune move with you.'
+
+''Kill [[The Icebound Spirit]].''
+
+: ''Zehkes the Great Storm takes form before you. It growls and sniffs the air. The strange spirit appears to nod at you and then looks to the ground. The bear's form begins to lose shape, as its fur turns to snow and begins to blow away.''
+
+''Give Saoirse the [[Totem of the Ice Bear]].''
+
+: Scout Saoirse says, 'Perfect work, [Name]! I am glad the elder Animists made such a wise choice in sending you. I must admit, I was rather scared during the exploration of these halls. This lair is quite foul, quite foul indeed! Take this wrapped totem and place it in the case that you were given. Once you have all of the totems, seal the case and bring it to Dumu for further study. I will work my way home as well. Thank you again.'
+
+'''The Feerrott'''
+
+''Give Noglak the seal.''
+
+: Scout Noglak says, 'Well met, I'm glad that you made it! This jungle is oppressive, with its dank earth and dark canopy. The sooner you dispatch this beast and contain the tainted spirit, the sooner we can both make our way out of this vile place. Move towards the ruins that lie about two hundred feet from here. The spirit will be there. Release it from its current form and return the totem to me. I will wrap it for you, so that you may place it in the container that you should have been given. Take care and be swift!'
+
+''Give Noglak the [[Totem of the Spider]].''
+
+: Scout Noglak says, 'Amazing work, [Name]! We are all in your debt. I have wrapped the totem to prevent its harmful magic from affecting you. Please keep it in the box until you can return it to Elder Dumu. If you have not found the other spiritual aberrations, please seek them out. If you have filled the container, seal the box tight and return to Dumu. Here is your seal. May the spirits watch over you.'
+
+'''Lesser Faydark'''
+
+''Give Rauntiq the seal.''
+
+: Scout Rauntiq says, 'Keep your head down, mate! The spirit that you have come for is active and the beast it has possessed is very close. I have spotted it several times today. It keeps appearing near that odd structure just over the hill. Be careful not to attract the attention of those invisible creatures that roam near the structure. Just stop the beast and return the totem to me. I'll prepare the totem for placement in the container that you were given.'
+
+''Kill [[The Spirit of Malevolence]].''
+
+: ''Kahliz the Mist Runner appears in the misty corpse of the fallen spirit. It nods at you and appears to grin. The mist that makes up its shape then begins to dissipate.''
+
+''Give Rauntiq the [[Totem of the Wolf]].''
+
+: Scout Rauntiq wraps the totem and returns it with the seal you gave him and says, 'That spirit was very powerful. I'm glad that you were able to put down the beast and recover the totem of this fouled spirit. Once you collect all of the totems, seal the box and return it to your master. May the spirits watch over you!'
+
+'''Stonebrunt Mountains'''
+
+''Give Skogsra the seal.''
+
+: Scout Skogsra says, 'Thank you for coming. I am surprised that you were able to find me. I barely know where I am at this point. I followed the vile fiend that has been corrupting the spirits, but he eluded me after I followed him to that ridge up there. Fortunately, the spirit that you seek has remained at the site of its transformation. Use levitation to work your way up the falls and return to me with the totem that you will acquire from slaying the possessed beast.'
+
+''Kill [[The Spirit of Torment]].''
+
+: Sharik the Watcher says, 'Your efforts are most brave. The realm of spirits is in constant danger these days. Mortals are tampering with the balance more and more often. Learn from these battles and make note of the importance of balance. The task that you complete this day may mock you in the days to come if you do not heed its lesson. Take care, my friend.'
+
+''Give Skogsra the [[Totem of the Watcher]].''
+
+: Scout Skogsra says, 'Great work, friend. Take this totem and place it in the case that you were given in Shar Vahl. Do not unwrap the totem and be quick in your pursuit of the others. Once you have all of the totems, please seal the case and return it to Shar Vahl. I can only hope that you will get to all of the spirits in time. Take care, friend.'
+
+'''Swamp of No Hope'''
+
+: Scout ODyer says, 'It is a relief to see you. I was beginning to fear that no one would be able to find me in this miserable swamp. I wanted to get word back to our elders about my location, but I was afraid that I would lose the trail of this spirit if I were to break off my pursuit. This location is as strange of a destination for our spirit as it is dangerous. I have seen the spirit several times and the flesh it inhabits has become twisted and frightening.'
+
+''Give ODyer the seal.''
+
+: Scout ODyer says, 'If you move towards the large body of water just north of here, you should be able to find a vantage point that will allow you to see it. The spirit has been resting near the surface of the water there for several days now. Once you release the spirit, please return to me with the totem that binds it. I will prepare the totem, to be stored with the others, for further study by Animist Dumu.'
+
+''Give ODyer the [[Totem of the Alligator]].''
+
+: Scout ODyer says, 'Splendid job, [Name]! This wrapping should shield you from the fouled spirit contained within the totem. You should be fine if you keep it in the box that you were given. Once you collect all the totems, be sure to seal them inside the carved chest you carry. Be careful to protect the totems during the course of your travels. The balance of power in several realms is reliant on your ability to fulfill this mission. Please do not fail us.'
+
+'''Back to Dumu'''
+
+''Give Dumu the [[Sealed Box of Totems]].''
+
+: Elder Animist Dumu says, 'I have received word from several of our scouts indicating your impending arrival. We are all very pleased that you were able to contain these spirits and their wickedness before any true harm could manifest itself. Your efforts have not only restored some balance to the spirit realm, they seem to have also acted to hinder any other plans our antagonist may have had... for the time being.'
+
+: Elder Animist Dumu says, 'Our scouts have discovered Draz Nurakk's location. A scout has returned from a set of islands on the Old World. The islands are in a place called Timorous. One scout remained behind to insure that the depraved Animist does not evade us any further. You will need to find the island on which our scout has set up camp. The island has a great statue on it. Hopefully, he will still be in that location. Show him this seal and he will know that I sent you to assist.'
+
+=== Stage 3 Dialogue: Draz Nurakk's Images ===
+
+: Scout Shmoj says, 'Greetings, friend. Please show me the Seal of Elder Dumu and I will brief you on the situation.'
+
+''Give Shmoj the [[Seal of Elder Dumu]].''
+
+: Scout Shmoj says, 'Good to see you, now keep your head down friend. He may look out here at any moment, though he's been asleep most of the day. He's been staying in a ruined building on that island over there. I'm sure you can see it from here. You should be able to surprise him with little trouble. Just take care to avoid any traps he may have set. He's proven to be a very capable magic-user.'
+
+: Scout Shmoj says, 'When you finish with him, please bring any evidence of his being dispatched back to me in this bag. I'll direct you from there. Good luck... I'll watch from here.'
+
+''Give Shmoj the [[Sack of Broken Glass]].''
+
+: Scout Shmoj says, 'I knew that this creature had power, but how do you explain this? That fight was well beyond my comprehension. I'm not sure what to do other than have you return the bag to Elder Dumu. I'm sure that he will know what to do next. Take care and be swift.'
+
+''Give Dumu the [[Sack of Broken Glass]].''
+
+: Elder Animist Dumu says, 'My fears were well founded, and I am glad that I have had people that are able to understand those fears. Please do not think that I have intentionally placed you in the path of harm, but I did have my suspicions about our adversary's strength. I am not surprised that he was able to deceive us in this manner. I thank the spirits that you were able to evade harm in your completion of this task.'
+
+: Elder Animist Dumu says, 'Take this note to Librarian Zimor. He has been researching a means of circumventing any protective magic that Draz Nurakk may have in place. When you meet him next, you will be well equipped to complete the restoration of balance to the spirit realm. Make your way to Zimor and do as he says.'
+
+=== Stage 4 Dialogue: The Jagged Claws of Rending ===
+
+''Give Zimor the [[Note for Zimor]].''
+
+: Librarian Zimor says, 'I've compiled what they requested, and already dispatched the details to the one master weaponsmith I believe can fabricate a weapon to the demanding specifications of the Khati Sha. The smith is currently trading smithing knowledge with the famed Brightblaze smiths. Present Paqas this receipt for the order and collect his creation.'
+
+''Give Paqas [[Zimor's Receipt]].''
+
+: Weapons Master Paqas says, 'Ahh yes, the weapon that Zimor requested. We need you to gather a few items in order to complete the weapon. Someone like yourself shouldn't have much trouble collecting these items. Place all of the items in this box and return it to me as quickly as possible.'
+
+: Weapons Master Paqas says, 'Now, seek out a shard of Skyiron, two Gems of the Void, and a chunk of dense fungal padding. Once I have those items, I can finish the weapon that you will need to use to kill the dark animist.'
+
+''Give Paqas the [[Sealed Collection Box]].''
+
+: Weapons Master Paqas says, 'These claws should work well for you. The design is a product of Zimor's research. They should work to neutralize the magical field that protects the dark animist and allow you to tear his scaly flesh from his frame. Remember that all of this is theoretical. Those claws are an original creation. You will be the first to prove their effectiveness in combat.'
+
+: Weapons Master Paqas says, 'Take the claws back to Dumu and show her their design. Use them well, [Name]. May the spirits guide you in your attack.'
+
+''Give Dumu the [[Jagged Claw of Rending|Jagged Claws of Rending]].''
+
+: Elder Animist Dumu says, 'These claws are exquisite. I can see that a great deal of thought went into their design. Now it is your turn to demonstrate your proficiency in your chosen role. You have a great challenge ahead of you, for we have determined that only these claws will work to harm this dark animist, this corrupter of spirits. You will need the support of your people; but in the end, only the strength of your will can save us.'
+
+: Elder Animist Dumu says, 'Our scouts have tracked Draz Nurakk deep into the ruins of old Kaesora, the five towers of Teraaz long since fallen. A place of great history and magics. We learned of his intent to track you down. I take it that he did not appreciate your willingness to assist us. He knows who you are, so it will be best for us to get him before he can conjure up any more surprises. Find our scout and present this seal. Then bring the evidence of his destruction to me when you are done. Place his head, the seal, and those claws in this box and return it to me.'
+
+=== Stage 5 Dialogue: Claws of the Savage Spirit ===
+
+: Scout Zydox says, 'Thank the spirits that you have arrived! I would not have been able to stop the dark animist alone. He's been camped in and thoroughly searching the ruins just outside this cave. He has made no attempt to leave the area, so I would be wary of traps. I must admit that I am afraid of the power this one wields.'
+
+''Give Dumu the [[Sealed Gilded Wooden Chest]].''
+
+: Elder Animist Dumu opens the container and looks at its contents and says, '[Name], you have saved the balance of the spirit realm. Your selflessness has made an impression that will last well beyond the effects of your recent deeds. The inhabitants of this realm are all in your debt. Your efforts to restore balance in the material realm have been worth more than we can reward you for.'
+
+: Elder Animist Dumu shouts, 'Everyone, please take the time to acknowledge the efforts of a true champion and hero to our people. [Name] has worked valiantly with great personal risk, to restore balance to our realm. We, the Elder Animists of the Khati Sha, feel that only a spirit as strong as [Name]'s can be entrusted with the Claws of the Savage Spirit. Please take this time to give [Name] your thanks and respect.'
+
+[[Category:Quests]]
+[[Category:Field of Bone]]
+[[Category:Beastlord Quests]]

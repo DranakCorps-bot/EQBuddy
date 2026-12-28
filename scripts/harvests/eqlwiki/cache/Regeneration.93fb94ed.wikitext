@@ -20,6 +20,8 @@
 </li><li> {{:Spiroc Healer's Cloak}}
 </li><li> {{:Zlandicar's Heart}}
 </li><li> {{:Ceremonial Iksar Chestplate}}
+</li><li> {{:Marr's Sustenance}}
+</li><li> {{:Shield of Hatred}}
 </li></ul>
 
 | slots = 

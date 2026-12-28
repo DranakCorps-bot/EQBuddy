@@ -57,9 +57,6 @@ Hail Sir Hobble and protect him until Squire Fuzzmin arrives.  Then let Hobble d
 
 Hand the 3 scales from Gylton, Azdalin, and Lord Lyfyx to the Squire to receive a {{:Wurmslayer}}.
 
-
-'''*''' Some NPCs on project99 will not immediately know you are talking to them.  If Bronto does not respond to "what cabby pale ale", then continue hailing him until he turns toward you, and repeat the phrase.
-
 == Dialogue ==
 NOTE: Hailing Sir Hobble with apprehensively faction resulted in the response. "You are no ally of the Union of Vie!! Leave my sight before I incarcerate you." Which did not spawn Squire Fuzzmin.
 

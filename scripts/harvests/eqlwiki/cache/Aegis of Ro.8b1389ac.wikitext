@@ -32,14 +32,25 @@
 | msg_wears_off = The Aegis dies down.
 
 | where_to_obtain = 
+
+* Plane of Sky Dungeon Crawl Reward Chest
 * Kunark Level 50+ Mob Drop
 
 [[Old Sebilis]]
 * [[Tolapumj]]
 * [[Trakanon]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+* [[Sebilite protector]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Veeshan's Peak]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

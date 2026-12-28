@@ -35,7 +35,26 @@
 
 | where_to_obtain = 
 
+
+* Plane of Sky Level 50+ Mob Drop
 * Kunark Level 50+ Mob Drop
+
+[[Chardok]]
+* [[Grave Master Zo`lun]]
+* [[The Bridge Keeper]]
+
+[[City of Mist]]
+* [[A wraith]]
+
+[[Howling Stones]]
+* [[A sepulcher spectre]]
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Jin Shaman]]
+* [[Froglok Krup Knight]]
+* [[Froglok Krup Wizard]]
+* [[Skeletal champion]]
 
 ==Related Quests==
 

@@ -119,9 +119,8 @@ A player at maximum XP (100% into 60) who de-levels to 59 can be sacrificed seve
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* This spell is obtained via the quests:
-** [[Necromancer Spells|Necromancer Spells (The Overthere)]]
-** [[Necromancer Spells (Cabilis)]]
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

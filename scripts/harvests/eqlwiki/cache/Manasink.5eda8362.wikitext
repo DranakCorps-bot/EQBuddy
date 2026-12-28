@@ -41,6 +41,9 @@
 [[Trakanon's Teeth]]
 * [[Spectral Commander]]
 
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
+
 
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

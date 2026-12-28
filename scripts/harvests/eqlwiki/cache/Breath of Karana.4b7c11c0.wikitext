@@ -17,7 +17,7 @@
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 250
+| mana = 180
 | range = 200
 | casting_time = 3.00
 | fizzle_time = 2.50
@@ -32,6 +32,8 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
+
+* Plane of Sky Level 50+ Mob Drop
 * Kunark Level 50+ Mob Drop
 
 [[Dreadlands]]
@@ -39,6 +41,9 @@
 
 [[Emerald Jungle]]
 * [[Severilous]]
+
+[[Old Sebilis]]
+* [[Crypt Caretaker]]
 
 
 

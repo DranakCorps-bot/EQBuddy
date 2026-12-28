@@ -36,6 +36,15 @@
 * Drops from Level 50+ Kunark Mobs
 * [[a forest giant ancient]]
 
+[[City of Mist]]
+* [[A mist golem]]
+
+[[Old Sebilis]]
+* [[Froglok Bok Shaman]]
+* [[Froglok Krup Knight]]
+* [[Froglok Krup Shaman]]
+* [[Krup Ghoul Knight]]
+
 
 ==Related Quests==
 

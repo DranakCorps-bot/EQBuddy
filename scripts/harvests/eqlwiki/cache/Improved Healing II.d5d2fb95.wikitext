@@ -13,8 +13,8 @@ No eligible class
 
 | items_with_effect = 
 
-<ul>
-</ul>
+<ul><li>  {{:Medicine Totem}}
+</li></ul>
 
 | slots = 
 

@@ -7,7 +7,6 @@
 
 | classes = 
 
-* [[Cleric]] - Level 29
 * [[Shaman]] - Level 29
 
 | slots = 

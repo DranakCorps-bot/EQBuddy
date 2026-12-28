@@ -14,6 +14,8 @@ This spell is cast by NPCs only.
 </li><li> {{:Potion of Rejuvenation}}
 </li><li> {{:Potion of Lesser Rejuvenation}}
 </li><li> {{:Potion of Greater Rejuvenation}}
+</li><li> {{:10 Doses of Greater Rejuvenation}}
+</li><li> {{:10 Doses of Lesser Rejuvenation}}
 </li></ul>
 
 | slots = 

@@ -146,4 +146,5 @@ When creating the raid instance, players can choose between solo and multiplayer
 Trash mobs and boss placement also differ between the two versions.  Multiplayer will have additional trash mobs, and Magus Roykl will move from the stairwell outside of Nagafens room to inside the room with Nagafen.  It can be advised to have a character with feign death in order to pull Magus Roykl without also pulling Nagafen.
 
 [[Category:Zones]]
+[[Category:Raid Zones]]
 [[Category:Loc Mapped]]

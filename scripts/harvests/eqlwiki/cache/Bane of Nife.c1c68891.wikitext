@@ -16,9 +16,9 @@
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 425
+| mana = 860
 | range = 200
-| casting_time = 5.00
+| casting_time = 3.00
 | fizzle_time = 2.50
 | recast_time = 2.25
 | duration = 7 ticks
@@ -32,6 +32,8 @@
 
 | where_to_obtain = 
 
+
+* Plane of Sky Level 50+ Mob Drop
 * Kunark Level 50+ Mob Drop
 
 [[Skyfire Mountains]]
@@ -39,4 +41,14 @@
 
 [[The Overthere]]
 * [[A Cliff Golem]]
+
+[[Old Sebilis]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+* [[Sebilite protector]]
+
+[[Plane of Sky]]
+* [[A windrider drake]]
+* [[Bazzt Zzzt]]
+* [[Bizazzzt]]
 }}

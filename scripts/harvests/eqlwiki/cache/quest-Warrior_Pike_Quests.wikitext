@@ -29,9 +29,9 @@ __NOTOC__
 </li><li> {{:Soldier's Pike}} (#3)
 </li><li> {{:Trooper's Pike}} (#4)
 </li><li> {{:Legionnaire's Mancatcher}} (#5)
-</li><li class='grayout'> {{:Champion's Mancatcher}} (#6) - '''NOT Classic - Quest finished in Gates of Discord'''
-</li><li class='grayout'> {{:Warlord Mancatcher}}    (#7) - '''NOT Classic - Quest finished in Gates of Discord'''
-</li><li class='grayout'> {{:Pride of the Legion}} (#8) - '''NOT Classic - Quest finished in Gates of Discord'''
+</li><li> Champion's Mancatcher (#6)
+</li><li> {{:Warlord Mancatcher}}    (#7) 
+</li><li> {{:Pride of the Legion}} (#8) 
 </li></ul>
 
 == Walkthrough ==
@@ -49,6 +49,8 @@ Hand in your note to [[Drill Master Vygan]].
 * Your faction standing with [[Crusaders Of Greenmist]] got better.
 * Your faction standing with [[Swift Tails]] got better.
 </div>
+
+If you did not start as an Iksar Warrior, you will need to do the [[Iksar Penance]] quest.  For warriors, speak to Crusader Zixo and he will ask if you lost your pike.  /say 'Yes' to get the Ragged Book to turn in to the Toilmaster.  Once you've filled and combined your bag from  the Toilmaster, turn in the book that the ToilMaster gave you and the combined bag back into Crusader Zixo to get your Partisan's Pack.
 
 === Militia's Pike (#1) ===
 
@@ -386,9 +388,293 @@ You say, 'What legionnaire mancatcher?'
 
 Congratulations, you've received your [[Legionnaire's Mancatcher]]!
 
-== Subsequent Pikes ==
 
-Were not finished/working pre-Luclin, and so possibly never be implemented on EQL.
+== Champion's Mancatcher (#6) ==
+
+Drill Master Vygan may be found at the top of Fortress Talishan at -456, 26 in Cabilis.
+
+You say, 'Hail, Drill Master Vygan'
+
+Drill Master Vygan says 'I am a Drill Master of the Legion of Cabilis. I have no time for idle chitchat. Be off if you were not summoned to this fortress! Find that guild which was chosen for you as an egg.'
+
+You say, 'I am a true warrior of the legion.'
+
+Drill Master Vygan says 'Ah, I have heard much of your deeds as of late ______, but there is still much to be [done].'
+
+You say, 'What is to be done?'
+
+Drill Master Vygan says 'It seems as though there is an uprising starting to brew and the War Baron would like a [legionnaire] to handle the situation.'
+
+You say, 'I am a legionnaire.'
+
+Drill Master Vygan says 'Yes you are. I see you are willing to possibly sacrifice yourself for the cause. That is good. Take this container and hunt down their messengers. They are the ones that relay battle plans to the different tribes. Their combined messages will reveal the master plan. Go now and do not return until you have them all.'
+
+He hands you a Book of Bindings, a 4-slot TINY container. You need to gather four different pieces called An Unfinished Note and combine them in the book.
+
+The first may be found off A Goblin Messenger in Warsliks Woods.  (Lore: Top Right)
+
+The second may be found off A Sarnak Messenger in The Overthere. (Lore: Top Left)
+
+The third may be found off A Goblin Messenger in the Frontier Mountains.  (Lore: Bottom Right)
+
+The fourth may be found off A Sarnak Messenger at the Lake of Ill Omens.  (Lore: Bottom Left)
+
+Combine the four pieces in the book to craft an Illegible Message and give this back to Vygan.
+
+Drill Master Vygan says 'Hmm. . . even if the writing wasn't as smudged as it is, I still would not be able to decipher the hidden message. You must now take this and find someone with the ability to read it. I hear there is such a person on patrol but I cannot recall where.'
+
+You receive the note back. The person you're looking for is Trooper Drix, on patrol at the small ruins north of the pit in the Field of Bone.
+
+You say, 'Hail, Trooper Drix'
+
+Trooper Drix says 'Can't you see I am busy on patrol!'
+
+Give him the note.
+
+Trooper Drix says 'Ah, I see you know my true [calling].'
+
+You say, 'What calling?'
+
+Trooper Drix says 'I am the leading authority on restoring and deciphering hidden messages. I can probably make out the message if you can bring me back some [items] I commonly use.'
+
+You say, 'What items?'
+
+Trooper Drix says 'I will need your message, a frost crystal, a sarnak war braid, and some silver oxide. Bring these items back to me and be quick about it.'
+
+You receive a 4-slot container called Drix's Satchel.
+
+Frost crystals are foraged in Dreadlands (rare).
+
+Sarnak War Braids drop from a Sarnak berserker in The Overthere. 
+
+Silver Oxide drops off of a A Bloodgill Goblin Scavenger in the Lake of Ill Omen, found on one of the pillars underwater near the entrance to Veksar.
+
+Combine the note and the three other items in the box to craft a different version of Drix's Satchel. Give this to Drix.
+
+Trooper Drix says 'Let me see now.'
+
+Trooper Drix uses the mixture you brought him and spreads it evenly across your document. It settles into all the wrinkles and with the speed of a Master, Trooper Drix uses the sarnak braid to seal the pieces as one.
+
+You receive a sealed note (what are the exact name and item lore in-game?).
+
+Trooper Drix says 'Take this sealed note back to whoever you need to. I dare not say what it reads out loud.'
+
+Return to Vygan and give him the Sealed Message and the Legionnaire's Mancatcher.
+
+Drill Master Vygan says 'I see you have returned in one piece. That is good. You have shown that you are a true warrior of the Legion indeed! Take this, and show that you are more than a legionnaire. I fear we may need just that [before this issue is over].'
+
+You receive Champion Crown Plans.
+
+You say, 'Before what issue is over?'
+
+Drill Master Vygan says 'Do not concern yourself for now. Rejoice instead and seek out Weaponsmith Grugl to guide you in forging your new weapon. I must speak to War Baron Eator regarding the welfare of Cabilis now.'
+
+To Weaponsmith Grugl and ask him: 'How do I forge a Champion's Mancatcher?'
+
+Weaponsmith Grugl says 'To forge a Champion mancatcher a blacksmith of great skill would need a steel rod, a forge hammer, and a forged Champion mancatcher crown. That crown is forged with a geozite tool, crown plans, a raw crown, and an opal.'
+
+'''Buy a a [[Mancatcher Crown]], [[Forging Hammer]], and a [[Steel Rod]] from [[Weaponsmith Grugl]]. Purchase a [[Opal]] (gem) from the gem merchants near the bank.'''
+
+'''In a forge, combine "A Raw Mancatcher Crown", "Legionnaire Crown Plans", "Opal", and your [[Geozite Tool]] (obtained by a quest from Drill Master Vygan). You'll receive Champion's Mancatcher. If you fail you'll receive your Geozite Tool and your Plans back.'''
+
+'''You then need to combine an "Steel Rod", "Forging Hammer", and your Crown in the forge to obtain your Champion's Mancatcher. If you fail the combine you'll receive your Crown back.'''
+
+== Warlord Mancatcher (#7) ==
+You say, 'Hail, Klok Scaleroot'
+
+Klok Scaleroot says 'What's that? Oh, I'm sorry I've been preoccupied with the recent [attacks] as of late.'
+
+You say, 'What attacks?'
+
+Klok Scaleroot says 'You don't know? I thought everyone was aware now. It seems as though, there have been [mercenaries] doing horrible things to the city.'
+
+You say, 'What mercenaries?'
+
+Klok Scaleroot says 'They wear the bands of Xyzith's troop. Unfortunately, War Baron Eator doesn't believe that the situation has gotten this bad. If only someone was able to find a way to [help] show him how bad the issue is.'
+
+You say, 'I will help.'
+
+Klok Scaleroot says 'Will you now? That is good. Bring me the bands and we will take it from there.'
+
+If not where, at least we know what we are looking for.
+
+You have to kill five Iksar Mercenaries in Field of Bone. They are wandering around near the Warsliks Woods zone line. They run very slowly and will stop chasing you quickly - most likely that was done so noobie Iksar aren't getting slaughtered by them. Each Mercenary can drop one of three different lore bracers. Collect all three and bring them to Klok Scaleroot.
+
+Klok Scaleroot says 'What's this? I see you have the proof that I have been looking for. Take this note and speak to Drill Master Kyg. She is a stubborn one but true to keeping the Legion safe.'
+You gain party experience!!
+You receive 'Klok Scaleroot's Note'
+
+Upon turning in the note to Drill Master Kyg,
+
+Drill Master Kyg says, 'What's this you have? Hmmm...I knew there were issues brewing by not of this magnitude. The War Baron has seemed preoccupied with [other issues]. These issues may be one in the same.'
+
+You say, 'What other issues?'
+
+Drill Master Kyg says, 'It seems as though a [Warlord] recently brought back news of Xyzith's fate. The War Baron could not understand how Xyzith could turn on his fellow brother so. The War Baron now seeks to find one that can solve this mystery.'
+
+You say, 'Who was the Warlord?'
+
+Drill Master Kyg says, 'The Warlord's name? I believe it was...wait a minute! Why does this concern you? All you need know is that the Warlord is very brave and serves this Legion proudly unlike you! If you wish to prove yourself you'll speak to War Baron Eator regarding his findings and give him this to show your worth.'
+
+Drill Master Kyg gives you a note named Kyg's Approval for the War Baron. Deliver it and he will ask you to find out where Warlord Xyzith went, maybe that way you can find out why he changed in such a way. The War Baron also tells you that Xyzith went out to find a legendary metal that would bring new glory to Cabilis as it could be forged into a powerful weapon.
+
+Find War Baron Eator in East Cabilis. Turn in Kyg's Approval to him.
+
+War Baron Eator says 'Ah, I see you have gained the approval of another. I suppose you are the one I should [share our findings] with then.'
+
+You gain party experience!!
+
+You say, 'Share our findings, this will help.'
+
+War Baron Eator says 'It seems we have no clue as to why Xyzith turned against us. We need you to find where he traveled and get down to the bottom of this mystery. Go speak to Geot. He was the closest to Xyzith. He may remember where Xyzith searched for the legendary metal.'
+
+You say, 'What did I miss? What legendary metal?'
+
+And then say to him, Kyg's Approval
+
+Go and find Warlord Geot in Lake of Ill Omen. He was Xyzith's best friend. Ask him "Who was Xyzith?" and also ask him "Where did Xyzith search for the legendary metal?" Unfortunately Geot has no idea where Xyzith went.
+
+Your next stop are the Mines of Nurga. That's where Xyzith hoped to find the metal but unfortunatley he didn't make it out alive. Kill A Rebellious Goblin, A Victorious Goblin, A Challenging Goblin and A Fearless Goblin. They spawn pretty close to the entrance of Nurga (Frontier Mountain side) and each possess one of Xyzith's belongings: his bracer, shield, badge and broken mancatcher.
+
+For your Nurga map file:
+P 844.1221, 2065.6187, -223.9042, 240, 0, 0, 2, challenging_goblin
+P 483.8747, 1555.4758, -191.9354, 240, 0, 0, 2, rebellious_goblin
+P 968.6270, 1954.7889, -223.9042, 240, 0, 0, 2, fearless_goblin
+P 1174.5126, 1367.9830, -175.9354, 240, 0, 0, 2, victorious_goblin
+
+Upon handing the bracer to Warlord Geot:
+
+Warlord Geot says 'This was the bracer of [Xyzith]. . .I can only fear the worst now. Take this satchel with you. It was a gift from Xyzith when I first became a Warlord. Please find the rest of his remains and bring me the filled satchel again.'
+
+He will return the item you showed him and also gives you a satchel called "Geot's Pack". Put the four items you collected in Nurga and combine them to produce Xyzith's Belongings.
+
+Give the Belongings to Warlord Geot:
+
+Warlord Geot says 'I see you have found all of his belongings. If only we could find a way to [communicate] with him again to find out what information he found during his journey.'
+
+You say, 'How can we communicate with him again?'
+
+Warlord Geot says 'That is a good question deserving of an answer. Go seek out members of brood with necromantic origin and see if any of them know how to [speak to the dead].'
+
+Head to West Cabilis and talk to Master Rixiz in the Tower of Death, saying "Can you speak to the dead?":
+
+You say, 'Hail, Master Rixiz'
+
+Master Rixiz says 'You are on the grounds of the Brood of Kotiz. If you do not belong, you must leave at once. There shall be no [third rank skullcap] for you.'
+
+You say, 'Can you speak to the dead?'
+
+Master Rixiz says 'How dare you ask of such a thing! I am a Master of the Necromantic Arts. If you wish to have me conjure this spirit you must first seek out a traitor to our cause. His name is Ixzec. He can be found roaming with a group of renegades in a jungle not far from here. Return with his head and some items from the soul you want summoned and I will aid you in your request.'
+
+Ixzec (called "an Iksar traitor") can be found in the Emerald Jungle. He hangs around at a Forsaken camp at the base of the cliff near the NW corner of the zone. Be careful, he has three friends hanging around there with him. Kill the traitor and loot his head. Bring it to Master Rixiz along with Xyzith's Belongings.
+
+Master Rixiz says 'Ah, this brings me great joy. Now I shall have full control over this fool in his death. As for your request, here is what you asked for. . .'
+
+As you hand Master Rixiz Xyzith's belongings, you can see black smoke begin to arise from the cracks in the floor. In a bright flash of light, the spirit of Xyzith appears in front of you and attacks!
+You gain party experience!!
+Warlord Xyzith regards you indifferently -- he appears to be quite formidable.
+
+You have slain Warlord Xyzith!
+--You have looted a Xyzith's Destroyed Belongings.--
+
+Turn in Xyzith's Destroyed Belongings to Master Rixiz:
+
+Master Rixiz says 'You should return back to your brethren and give them the news of what has happened here young one. To make sure War Baron Eator recognizes the truth I shall give you my seal.'
+
+Receive a Seal of Rixiz, which you need to take to War Baron Eator:
+
+War Baron Eator says 'What is this?! This cannot be true. What has happened to Xyzith to make him so against those he served so proudly? I must get to the bottom of this. I shall however reward you for courage against him. Take this and replace that which you have defeated!'
+
+You receive "Warlord Crown Plans".
+
+Ask Weaponsmith Grugl "How do I forge Warlord Mancatcher?" and follow his instructions. Smithing combines were trivial at 86.
+
+Weaponsmith Grugl says, 'To forge a Warlord Mancatcher a blacksmith of great skill would need the titanium rod, a forge hammer, and a forged Warlord mancatcher crown. The crown is forged with a geozite tool, crown plans, a raw crown, and a black pearl.'
+
+We need all dialogues, faction hits, quest items, quest mobs, additional zones, etc.
+
+== Pride of the Legion (#8) ==
+Head to Temple of Droga and kill Stone Seer Kaigek (has a PH at -885, -514).
+
+Kaigek drops a Broken Medal. When identified it reads: "Bring us great honor on your mission -Geot"
+
+Head to Warlord Geot in Lake of Ill Omen and give him the Medal.
+
+You say, 'Hail, Warlord Geot'
+
+Warlord Geot says 'Where did you find this?! No matter. This was a present I gave Xyzith when he first left on his final mission. Hmm, it seems as though there is a stone hidden inside of it.'
+
+Warlord Geot says 'Warlord Xyzith may have fallen inside of those mines but that still does not explain his recent actions. Maybe the stone will shed light on this situation. I knew a shaman that practiced the art of alchemy. Maybe she can recall what kind of stone this is. Take this stone and search for her.'
+You gain experience!!
+
+He'll find a Black Stone in it and asks you to find someone who knows much about stones.
+
+Head to Timorous Deep and approach the Chessboard where you will find a female Iksar shaman called Izatri (approx. loc. is neg. 6000, 3000). Give her the Black Stone.
+
+You say, 'Hail, Izatri'
+
+Izatri says 'Hello there yourself! If you don't mind I am quite busy here studying the rocks of this region.'
+
+Izatri says 'Where did you find this? Never mind that, it doesn't matter. I hope you didn't have it for long. This stone has the power to drain the soul of the owner. In its pure form it can remove curses from creatures, but the one you have has been used already. In its [dark form] it does far worse.'
+You gain experience!!
+
+You say, 'What is it's dark form?'
+
+Izatri says 'Well it slowly poisons the owner's mind eventually killing them. But it doesn't end at that, there's [more].'
+
+You say, 'Tell me more'
+
+Izatri says 'Yes. . .I'm afraid it also traps the soul of the owner in the stone. I cannot perform the ritual any longer but I believe there is another that may be able to. I'm sorry I don't remember where to find him but you can ask around for him if you can't find him. His name is Liyx. Take your stone and find him. You will need it to summon the spirit to finally put him to rest properly.'
+
+She returns the item (a different item of the same name) and asks you to find Hierophant Liyx.
+
+You can find him in Field of Bone due west of the Plane of Knowledge book, approximate location -3000, 2700.
+
+You say, 'Hail, Hierophant Liyx'
+
+Hierophant Liyx says 'Hello. You have caught me before I started another mission. What can I do for you? Do you need my [aid]?'
+
+You say, 'I need your aid'
+
+Hierophant Liyx says 'If that is the case you must know what I specialize in. Bring me the stone, a mirrored gem, and two chunks of bone chips. I will do the rest by helping you set your friend free.'
+
+Bring him the Black Stone, two bone chips and a Mirrored Gem. The Mirorred Gem drops off "a reflective soul" in Emerald Jungle (can be found in one of the northern ruins).   (note:  normal bone chips are used instead of original Celestial Essence)
+
+Upon turning in those items:
+
+Hierophant Liyx says 'He is here now. Send him off to the next plane.'
+You gain experience!!
+
+Hierophant Liyx summons Warlord Xyzith (skeleton version). He hits for a max ~150. Kill him, loot his spirit, and bring it to War Baron Eator.
+
+Warlord Xyzith regards you indifferently -- looks kind of dangerous.
+
+Hierophant Liyx says, 'Now he is free. Take his essence which is now pure, and return to your Head Master. He will know what to do from here. As for me, I have other errands to tend to.' As Hierophant Liyx finishes his words, he steps into the shadows and departs again.
+
+You have slain Warlord Xyzith!
+
+Upon turning in to War Baron Eator:
+
+War Baron Eator says 'I see you have figured out the issue and ended it as well. The Legion. . .no. . .I owe you much thanks. It is regretful that Xyzith did not come back to us safely but we will all be in good hands with you here. Take these plans for the Pride of the Legion, and protect those as Warlord Xyzith did. Speak to Weaponsmith Gurgl to learn how to make your weapon of great power.'
+You gain experience!!
+
+You receive Pride of Legion Plans.
+
+Head to Weaponsmith Grugl to find out how to make the weapon, asking "How do I forge Pride of the Legion?"
+
+You say, 'Hail, Weaponsmith Grugl'
+
+Weaponsmith Grugl sets down a blood-spattered mace. 'Come to assist in the testing of the bashing equipment? Nah. Not you. You are too small. You must be here to practice your forging.'
+
+You say, 'How do I forge the Pride of the Legion?'
+
+Weaponsmith Grugl says 'You must be special indeed to have gained the Baron's prize possession, the Pride of the Legion. To forge Pride of the Legion, a blacksmith of great skill would need a titanium rod, a forge hammer, and an unfinished mancatcher. The unfinished mancatcher is forged with a geozite tool, a blue diamond, Pride of the Legion Plans, and a Warlord's Mancatcher.'
+
+Combine the Plans, Warlord Mancatcher, Geozite Tool and Blue Diamond to receive an Unfinished Mancatcher.
+
+Combine the Unfinished Mancatcher with a Titanium Rod and Forging Hammer to receive the Pride of the Legion.
+
+Combines were trivial at smithing 85.
 
 == Related Quests ==
 

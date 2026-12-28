@@ -43,6 +43,7 @@
 <ul><li>{{:White Dragon Helm}}
 </li><li>{{:Deepwater Boots}}
 </li><li> {{:Potion of Shumar's Breath}}
+</li><li> {{:Wild Lord's Crown}}
 </li></ul>
 
 | where_to_obtain = 

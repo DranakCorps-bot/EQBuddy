@@ -30,6 +30,13 @@
 
 | where_to_obtain = 
 
+
+* Plane of Sky Level 50+ Mob Drop
 * Kunark Level 50+ Mob Drop
+
+[[Old Sebilis]]
+* [[A Necrosis Scarab]]
+* [[Blood of chottal]]
+* [[Myconid Warrior]]
 
 }}

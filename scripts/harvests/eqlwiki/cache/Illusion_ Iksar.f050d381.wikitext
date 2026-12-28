@@ -33,9 +33,9 @@
 |items_with_effect = 
 
 <ul>
-<li>{{:Iksar Hide Mask}}</li>
-<li>{{:Iksar Egg}}</li>
-</ul>
+<li>{{:Iksar Hide Mask}}</li><li> {{:Essence of Iksar}}
+</li><li> {{:Vision of Sebilite}}
+</li></ul>
 
 | where_to_obtain = 
 

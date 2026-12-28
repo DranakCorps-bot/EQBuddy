@@ -34,4 +34,7 @@ Provides less AGI than the single target version, [[Deliriously Nimble]].
 
 * Kunark Level 50+ Mob Drop
 
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
+
 }}

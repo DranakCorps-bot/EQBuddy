@@ -12,6 +12,7 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Potion of Dulsehound}}
+</li><li> {{:10 Dose Potion of Dulsehound}}
 </li></ul>
 
 | slots = 

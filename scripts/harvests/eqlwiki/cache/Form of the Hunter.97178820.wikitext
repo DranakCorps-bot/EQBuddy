@@ -37,6 +37,12 @@
 
 * Kunark Level 50+ Mob Drop
 * [[Harla Dar]]
+
+[[Veeshan's Peak]]
+* [[Guardian wurm]]
+* [[Hoshkar]]
+* [[Phara Dar]]
+
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

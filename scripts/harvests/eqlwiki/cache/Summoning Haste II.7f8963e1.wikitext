@@ -15,8 +15,8 @@ No eligible class
 
 <ul>
 <li>{{:Incandescent Mask}}</li>
-<li>{{:Robe of the Elements}}</li>
-</ul>
+<li>{{:Robe of the Elements}}</li><li> {{:Sarnak Hide Boots}}
+</li></ul>
 
 | slots = 
 

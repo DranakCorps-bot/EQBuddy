@@ -9,6 +9,11 @@
 * [[Beastlord]] - Level 49
 
 
+| items_with_effect = 
+
+<ul><li> {{:Spiroc Beak Earcuff}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 1 | Increase Current Hit Points by 671 }}

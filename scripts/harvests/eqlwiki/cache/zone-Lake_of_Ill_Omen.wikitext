@@ -36,6 +36,9 @@ The [[Lake of Ill Omen]] (aka "LOIO") is the ancient site of the city of Varnek,
 ! [[Recommended Levels and ZEM List | ZEM]] ''' Value:'''
 <!--LoIO matched exp gains of WW so updated to match ZEM (Same gain for solo even con mobs)-->
 |<s>75</s> '''82.5''' (110%)
+|-
+! Common Loot
+| {{:Ice of Velious}}
 |}
 |}
 
@@ -43,7 +46,7 @@ The [[Lake of Ill Omen]] (aka "LOIO") is the ancient site of the city of Varnek,
 == Map ==
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_lakeofillomen.jpg|frame|Map of the Lake of Ill Omen]]
 '''Lake of Ill Omen'''
 * 1. Cabilis Outpost Ruins - Merchants selling Patch Hide Armor, Newbie Weapons, Survival Gear, and Food Items
@@ -63,10 +66,11 @@ The [[Lake of Ill Omen]] (aka "LOIO") is the ancient site of the city of Varnek,
 * B. Tunnels leading to interior of Sarnak Fortress
 * C. Astral Projection (-1913, -952) Near water, between 9 and 12 on the map. (Monk Epic NPC)
 * Zone line to Frontier Mountains is located at -400, 3300
+* Voidling for Faydedar Raid Zone is at -374, -328
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_loio_sarnakfortress.jpg|frame|Map of the Lake of Ill Omen - Sarnak Fortress]]
 [[File:map_loio_gobtunnels.jpg|frame|Map of the Lake of Ill Omen - Goblin Tunnels]]
 ''' Sarnak Fortress/Goblin Fortress '''
@@ -99,5 +103,41 @@ Far to the west, just north of the sarnak fortress lies the narrow pass to the [
 
 {{Special:DynamicZoneList/Lake of Ill Omen}}
 
+= Raid Instance =
+'''Lake of Ill Omen (Raid)''' is a Raid Encounter in EverQuest Legends that includes the Raid Boss, [[Faydedar]].  Entrance to the raid is by hailing a [[voidling]] in the [[Lake of Ill Omen]] zone.
+
+{|
+|rowspan="6" valign="top" width="15%"| <div style='float:left;'>__TOC__</div>
+|valign="top"|
+{| class="zoneTopTable"
+! ''' Level of Monsters: '''
+|55
+|-
+! ''' Raid Boss NPC: '''
+|'''[[Faydedar]]'''
+|-
+| ''' Faydedar Drops '''
+|{{:Crystalline Spear}}, {{:Dragon Bone Bracelet}}, {{:Dragon Hero Bracer}}, {{:Kavruul`s Mystic Pouch}}, {{:McVaxius` Horn of War}}, {{:Orb of Tishan}}, {{:Pod of Seawater}}, {{:Runed Bolster Belt}}, {{:Sea Dragon Meat}}, {{:Selo`s Drums of the March}}, {{:Shield of the Water Dragon}}, {{:Torn, Frost covered book}}, {{:Treasure Hunter`s Satchel}}, {{:Water Dragon Meat}}, {{:Water Dragon Scales}}, [[Gift of Pure Thought|Spell: Gift of Pure Thought]], [[Greater Vocaration: Air|Spell: Greater Vocaration: Air]], [[Savagery|Spell: Savagery]], [[Torpor|Spell: Torpor]]
+|}
+|}
+
+== Raid Map ==
+
+{|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
+|-
+|style="padding:10px;"|
+'''Lake of Ill Omen'''
+<ul><li> 1. [[Faydedar]] at (-329, 185)
+</li></ul>
+|}
+
+== Solo vs. Multiplayer ==
+
+When creating the raid instance, players can choose between solo and multiplayer instances.  These instances share lockouts, so players cannot do both in the same week and receive full loot.
+
+There are currently no known differences between the solo and multiplayer versions.
+
 [[Category:Zones]]
+[[Category:Raid Zones]]
 [[Category:Loc Mapped]]
+<noinclude>[[Category:EoZ]]</noinclude>

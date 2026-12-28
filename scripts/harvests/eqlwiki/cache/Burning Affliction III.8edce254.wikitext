@@ -17,7 +17,10 @@ No eligible class
 <ul>
 <li>{{:Bone-Clasped Girdle}}</li>
 <li>{{:Cryosilk Cap}}</li>
+<li>{{:Hand of the Reaper}}</li>
+<li>{{:Ring of Unholy Conquest}}</li>
 <li>{{:Summoned: Rallican's Iron Bracelet}}</li>
+<li>{{:Waistguard of Withering}}</li>
 </ul>
 
 | slots = 

@@ -19,7 +19,7 @@
 | casting_time = 4.00
 | fizzle_time = 2.25
 | recast_time = 5.00
-| duration = 150 Min
+| duration = 165 Min
 | target_type = Single
 | spell_type = Beneficial
 | resist = Unresistable

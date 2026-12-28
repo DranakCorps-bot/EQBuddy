@@ -1,3 +1,4 @@
+{{Classic Era}}
 
 <onlyinclude>{{Itempage
 |notes       = {{Item Lore | Once the soul of a paladin who retired with the Sky Nobles.. }}
@@ -27,3 +28,4 @@ As you stare into the fading embers within your palm, the fear of your mistakes 
 [[Category:Quests]]
 [[Category:Paladin Quests]]
 [[Category:Shadow Knight Quests]]
+[[Category:Quest Items]]

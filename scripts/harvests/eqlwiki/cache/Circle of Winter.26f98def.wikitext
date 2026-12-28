@@ -38,6 +38,14 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[Howling Stones]]
+* [[A Pyre Golem]]
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Jin Wizard]]
+* [[Froglok Krup Shaman]]
+
 ==Related Quests==
 
 * [[Druid Spells]]

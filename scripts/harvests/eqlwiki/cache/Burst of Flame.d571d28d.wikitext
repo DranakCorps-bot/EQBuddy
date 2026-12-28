@@ -17,6 +17,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Staff of Fire}}
+</li><li> {{:Runed Branding Iron}}
 </li></ul>
 
 | slots = 

@@ -26,9 +26,9 @@ This spell is called Unswerving Hammer of Faith once scribed.
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 600
+| mana = 175
 | range =  
-| casting_time = 2.50
+| casting_time = 0.50
 | fizzle_time = 2.25
 | recast_time = 2.25
 | duration = Instant

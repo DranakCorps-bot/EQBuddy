@@ -10,7 +10,7 @@
 
 | slots = 
 
-{{SpellSlotRow | 1 | Summon Pet: SumAirR14 }}
+{{SpellSlotRow | 1 | Summon Pet: Level 49 [[Greater Vocaration: Air Summon|Air Elemental]] }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 
@@ -41,8 +41,24 @@
 
 [[Old Sebilis]]
 * [[Sebilite protector]]
+* [[Sebilite Juggernaut]]
+* [[Tolapumj]]
+* [[Trakanon]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Chardok]]
+* [[A Chokidai Wardog]]
+
+[[Lake of Ill Omen]]
+* [[Faydedar]]
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 }}

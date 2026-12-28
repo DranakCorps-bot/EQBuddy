@@ -32,7 +32,7 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* This spell is obtained via a quest - [[Enchanter Spells (Good)]] or [[Enchanter Spells (Evil)]].
-
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 }}

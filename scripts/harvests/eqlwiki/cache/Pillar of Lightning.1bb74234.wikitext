@@ -36,6 +36,24 @@ This is a '''recommended''' quad-kiting spell for Wizards, replacing [[Pillar of
 | where_to_obtain = 
 
 * Drops from Level 50+ Kunark Mobs
+
+[[Chardok]]
+* [[A Di`zok Guardian]]
+* [[A Greater Guardian]]
+
+[[Old Sebilis]]
+* [[Baron Yosig]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Dar Knight]]
+* [[Froglok Jin Shaman]]
+* [[Froglok Krup Knight]]
+* [[Froglok Krup Wizard]]
+* [[Hierophant Prime Grekal]]
+* [[Skeletal champion]]
+
+[[Plane of Sky]]
+* [[Bazzzazzt]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

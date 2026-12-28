@@ -1,9 +1,10 @@
 {{Kunark Era}}
 __NOTOC__
-[[File:npc_hierophant_oxyn.png|frame|Hierophant Oxyn]]
-[[File:npc_heirophant_zand.png|frame|Heirophant Zand]]
-[[File:npc_crusader_quarg.png|frame|Crusader Quarg]]
-[[File:npc_mystic_dovan.png|frame|Mystic Dovan]]
+[[File:npc_hierophant_oxyn.png|thumb|Hierophant Oxyn]]
+[[File:npc_hierophant_zand.png|thumb|Hierophant Zand]]
+[[File:npc_crusader_quarg.png|thumb|Crusader Quarg]]
+[[File:npc_mystic_dovan.png|thumb|Mystic Dovan]]
+[[File:npc_hierophant_dexl.png|thumb|Hierophant Dexl]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Cabilis|East Cabilis]]
@@ -32,16 +33,22 @@ __NOTOC__
 </li><li> {{:Iron Cudgel of the Mystic}} (#3)
 </li><li> {{:Iron Cudgel of the Prophet}} (#4)
 </li><li> {{:Iron Cudgel of the Channeler}} (#5)
+</li><li> {{:Iron Cudgel of the Hierophant}} (#6)
+</li><li> {{:SkyIron Cudgel of the Arisen}} (#7)
+</li><li> {{:Skyiron Cudgel of the Ancients}} (#8)
 </li></ul>
 
 == Skull Quest No. 1 ==
 
-After completing the [[Cursed Wafers Quest]], Heirophant Oxyn mentions [lost skulls] and the [iron cudgel of the clairvoyant]. (Note: You do not actually need to complete the cursed wafers quest to begin the shaman skull quests. The completion dialogue in the cursed wafers quest just points you in the direction of the skull quests.)
+After completing the [[Cursed Wafers Quest]], Heirophant Oxyn mentions [lost skulls] and the [iron cudgel of the clairvoyant]. (Note: You do not actually need to complete the cursed wafers quest to begin the shaman skull quests. The completion dialogue in the cursed wafers quest just points you in the direction of the skull quests. However, you ''do'' need the [[Iron Cudgel of the Petitioner]], so you may need to do [[The Penance]] quest.)
 
-;You say, 'What Iron Cudgel of the Clairvoyant?'
-:Hierophant Oxyn shakes his head and waves a finger in your face. 'If you are looking to be handed the Iron Cudgel of the Clairvoyant then you are sadly mistaken. Perhaps if you were to gather a few [lost skulls] for the temple we may find you worthy to wield one.'
-;You say, 'What lost skulls?'
-:Hierophant Oxyn says, 'You must have heard of the Trilac Brotherhoods disappearance. They are the skulls of three soon to be ancients. They were taken from this temple by a silent intruder. Crusaders are always on duty. I do not know how they got into our vault. Every petitioner is ordered to search for the three skulls and return them to me along with their petitioner cudgel and then they shall become clairvoyants.'
+You say, 'What Iron Cudgel of the Clairvoyant?'
+
+: Hierophant Oxyn shakes his head and waves a finger in your face. 'If you are looking to be handed the Iron Cudgel of the Clairvoyant then you are sadly mistaken. Perhaps if you were to gather a few [lost skulls] for the temple we may find you worthy to wield one.'
+
+You say, 'What lost skulls?'
+
+: Hierophant Oxyn says, 'You must have heard of the Trilac Brotherhoods disappearance. They are the skulls of three soon to be ancients. They were taken from this temple by a silent intruder. Crusaders are always on duty. I do not know how they got into our vault. Every petitioner is ordered to search for the three skulls and return them to me along with their petitioner cudgel and then they shall become clairvoyants.'
 
 The three skulls drop from [[an iksar outcast]], found in the [[Cabilis|East Cabilis]] sewers or in the [[Swamp of No Hope]].
 *[[Logrin Skull]]
@@ -56,9 +63,9 @@ To reach the Iksar in the sewers, watch the video found in Vessel Drozlin's wiki
 
 Note 2: It may not be possible currently to jump up to the ledge because setting max frames to 30 no longer works. However, it is easy enough to aggro the outcast simply by swimming beneath him through the tunnel and fighting him in the water. Alternatively, you can use the pit in the shaman's guild to reach the area. At level 4 I was able to survive the fall from the pit, though barely, and it is possible to take no damage, though very difficult. There are two fake walls you must pass through after falling into the pit in order to reach the area of the catacombs the iksar outcast is in. If you fall through a second pit before reaching him, you missed the second fake wall.
 
-Give all three skulls and your [[Iron Cudgel of the Petitioner]] to Heirophant Oxyn
+Give all three skulls and your [[Iron Cudgel of the Petitioner]] to Heirophant Oxyn:
 
-:Heirophant Oxyn says, 'Excellent!! You have proven yourself worthy to wield the iron cudgel of the clairvoyant. As a clairvoyant, I feel I can trust you, so I will tell you that the issue of the missing skulls is a [much larger problem] than last stated.'
+: Heirophant Oxyn says, 'Excellent!! You have proven yourself worthy to wield the iron cudgel of the clairvoyant. As a clairvoyant, I feel I can trust you, so I will tell you that the issue of the missing skulls is a [much larger problem] than last stated.'
 
 <div class='facblock'>
 Your faction standing with ScaledMystics got better.<br>
@@ -172,7 +179,7 @@ The first is [[Iksar Skull Helm]], which identifies as 'Skull of Die Nozok'. It 
 
 The second requires a multi-step subquest.
 
-You need to kill [[Overseer Dlubish]] in Nurga or Droga and get the [[Dai Nozok skull canopic]]. You also need to get the two keys of Dai. The first drops as a complete [[Ton Warrior Totem]] off [[Froglok Ton Warrior]]s. Froglok Ton Warriors also drop three distinct [[Piece of Totem]] items, each of which identifies as a different portion of the Dai key. Combine these three pieces with some mendglow clay in a pottery wheel (no-fail combine) to get the second Ton Warrior Totem. You then hand the totems/keys and the canopic and 400 gp to [[Galdon Vok Nir]] in the Overthere to get an [[Iksar Skull]] (identifies as "Skull of Dai Nozok"). Be careful of your faction here. You may need an enchanter to help you do this part.
+You need to kill [[Overseer Dlubish]] in Nurga or Droga and get the [[Dai Nozok skull canopic]]. You also need to get the two keys of Dai. The first drops as a complete [[Ton Warrior Totem]] off [[Froglok Ton Warrior]]s. Froglok Ton Warriors also drop three distinct [[Piece of Totem]] items, each of which identifies as a different portion of the Dai key. Combine these three pieces with some mendglow clay in a pottery wheel (no-fail combine) to get the second Ton Warrior Totem. You then hand the totems/keys and the canopic and 400 gp to [[Galdon Vok Nir]] in [[Tomar's Terrorfields]] (just north-northwest of the bridge to Tomar's fort/port) to get an [[Iksar Skull]] (identifies as "Skull of Dai Nozok"). Be careful of your faction here. You may need an enchanter to help you do this part.
 
 Turn in both skulls and your Cudgel of the Prophet to Hierophant Zand and you will get {{:Iron Cudgel of the Channeler}}.
 

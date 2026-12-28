@@ -34,8 +34,6 @@
 
 | where_to_obtain = 
 
-| where_to_obtain = 
-
 {{SpellWhereTable|
 {{SpellWhereRowB | [[New Sebilis Expedition]] | [[Apostate Cakazu]] | Spell Vendor Area | (96, -162, -21) }}
 }}

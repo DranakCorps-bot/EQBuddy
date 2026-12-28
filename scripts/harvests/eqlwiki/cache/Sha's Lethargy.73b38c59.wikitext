@@ -11,7 +11,10 @@
 
 * [[Beastlord]] - Level 50
 
-| items_with_effect =
+| items_with_effect = 
+
+<ul><li> {{:Spirit Render}}
+</li></ul>
 
 | slots =
 

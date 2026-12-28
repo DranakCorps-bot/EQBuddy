@@ -9,7 +9,7 @@
 
 | slots = 
 
-{{SpellSlotRow | 1 | Summon Pet: SumEarthR13 }}
+{{SpellSlotRow | 1 | Summon Pet: Level 45 [[Vocarate: Earth Summon|Earth Elemental]] }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 

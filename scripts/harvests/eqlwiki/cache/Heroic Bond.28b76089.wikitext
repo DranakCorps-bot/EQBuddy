@@ -37,6 +37,13 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[Howling Stones]]
+* [[A sepulcher skeleton]]
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Jin Wizard]]
+
 ==Related Quests==
 
 * [[Cleric Spells (Good)]]

@@ -53,6 +53,10 @@ When using ranger as an extra class you'll find that it shines brightest when fi
 
 Tanks can benefit from adding ranger thanks to gaining access to evasive stance, strikethrough (which prevents riposte) and high-threat generating spells like [[Snare]], as well as AC and damage shield lines.
 
+
+== Resist Bonuses ==
+Rangers have Fire Resist and Cold Resist bonuses of up to +10 each.
+
 =Creation Guide=
 
 ==Core Races==
@@ -582,7 +586,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Magic DD
 |targ=Targeted AE
 |mana=32
-|effects=1: Decrease Hitpoints by 20 (L4) to 25 (L9)
+|effects=1: Decrease Hitpoints by 20 (L4) to 25 (L9)<br>2: Hits up to 4 targets
 |duration=Instant
 |school=Evocation
 |location=Autogranted Vendor
@@ -794,7 +798,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=HP Buff (Line 1)
 |targ=Friendly
 |mana=60
-|effects=1: Increase AC by 5 (L14) to 6 (L18)<br>2: Increase Max Hitpoints by 54 (L14) to 90 (L50)<br>3: Increase Hitpoints by 54 (L14) to 90 (L50)
+|effects=1: Increase AC by 5 (L14) to 6 (L18)<br>2: Increase Max Hitpoints by 54 (L14) to 95 (L55)<br>3: Increase Hitpoints by 54 (L14) to 95 (L55)
 |duration=27 Min
 |school=Abjuration
 |location=Vendor
@@ -1487,7 +1491,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Fire DoT
 |targ=Single
 |mana=72
-|effects=1: Decrease Hitpoints by 42 (L25) to 67 (L50) per tick<br>2: Decrease AC by 8 (L25) to 11 (L35)
+|effects=1: Decrease Hitpoints by 42 (L25) to 72 (L55) per tick<br>2: Decrease AC by 8 (L25) to 11 (L35)
 |duration=48 Sec
 |school=Evocation
 |location=Vendor
@@ -1610,7 +1614,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Damage Shield
 |targ=Friendly
 |mana=50
-|effects=1: Increase Damage Shield by 4<br>2: Increase AC by 19 (L48) to 20 (L50)
+|effects=1: Increase Damage Shield by 4<br>2: Increase AC by 19 (L48) to 21 (L55)
 |duration=60 Min
 |school=Abjuration
 |location=Vendor
@@ -1688,7 +1692,7 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 |kind=Damage Shield
 |targ=Self
 |mana=100
-|effects=1: Increase Hitpoints by 16 per tick<br>2: Increase Damage Shield by 5<br>3: Increase ATK by 20<br>4: Increase Endurance by 10
+|effects=1: Increase Hitpoints by 16 (L50) to 18 (L55) per tick<br>2: Increase Damage Shield by 5<br>3: Increase ATK by 20<br>4: Increase Endurance by 10
 |duration=Permanent
 |school=Alteration
 |location=Vendor
@@ -1708,7 +1712,349 @@ Starting Cities can have multiple vendors for class spells - they all sell the s
 </table>
 </div>
 
+<div id="spells_level_51">
+==Level 51==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Ensnare
+|kind=Snare
+|targ=Single
+|mana=35
+|effects=1: Decrease Movement Speed by 56%
+|duration=14 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Strength of Nature
+|kind=HP Buff (Line 2)
+|targ=Friendly
+|mana=125
+|effects=1: Increase ATK by 25<br>2: Increase Max Hitpoints by 75
+|duration=60 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_52">
+==Level 52==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Firestrike
+|kind=Fire DD
+|targ=Single
+|mana=138
+|effects=1: Decrease Hitpoints by 402 (L38) to 422 (L43)
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_53">
+==Level 53==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Storm Strength
+|kind=Strength
+|targ=Friendly
+|mana=85
+|effects=1: Increase Strength by 32 (L44) to 35 (L50)
+|duration=54 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_54">
+==Level 54==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Drones of Doom
+|kind=Magic DoT
+|targ=Single
+|mana=287
+|effects=1: Decrease Hitpoints by 148 (L32) to 156 (L40) per tick
+|duration=48 Sec
+|school=Conjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Skin like Diamond
+|kind=HP Buff (Line 1)
+|targ=Friendly
+|mana=200
+|effects=1: Increase AC by 10 (L36) to 11 (L40)<br>2: Increase Max Hitpoints by 172 (L36) to 200 (L50)<br>3: Increase Hitpoints by 172 (L36) to 200 (L50)
+|duration=54 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_55">
+==Level 55==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Chloroplast
+|kind=Health
+|targ=Friendly
+|mana=200
+|effects=1: Increase Hitpoints by 10 (L39) to 18 (L55) per tick<br>2: Increase Endurance by 7 (L39) to 10 (L44)
+|duration=20 Min 30 Sec
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Cinder Jolt
+|kind=Jolt
+|targ=Single
+|mana=60
+|effects=1: Decrease Hate by 500
+|duration=Instant
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Resist Cold
+|kind=Resist Buff
+|targ=Friendly
+|mana=50
+|effects=1: Increase Cold Resist by 39 (L24) to 40 (L25)
+|duration=36 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_56">
+==Level 56==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Chill Sight
+|kind=Vision
+|targ=Self
+|mana=75
+|effects=1: Ultravision
+|duration=Permanent
+|school=Divination
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Greater Wolf Form
+|kind=Movement
+|targ=Self
+|mana=90
+|effects=1: Ancient Wolf<br>2: Increase Movement Speed by 50% (L30) to 60% (L50)<br>3: Increase ATK by 31 (L30) to 40 (L39)
+|duration=Permanent
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_58">
+==Level 58==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Nullify Magic
+|kind=Dispel
+|targ=Single
+|mana=50
+|effects=1: Dispel (4)
+|duration=Instant
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Shield of Spikes
+|kind=Damage Shield
+|targ=Friendly
+|mana=100
+|effects=1: Increase Damage Shield by 14 (L37) to 17 (L48)
+|duration=15 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_59">
+==Level 59==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Dustdevil
+|kind=Magic DD
+|targ=Single
+|mana=162
+|effects=1: Decrease Hitpoints by 582
+|duration=Instant
+|school=Evocation
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Skin like Nature
+|kind=HP Buff (Line 1)
+|targ=Friendly
+|mana=300
+|effects=1: Increase AC by 12 (L46) to 13 (L50)<br>2: Increase Max Hitpoints by 242 (L46) to 250 (L50)<br>3: Increase Hitpoints by 242 (L46) to 250 (L50)<br>4: Increase Hitpoints by 2 per tick
+|duration=72 Min
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
+<div id="spells_level_60">
+==Level 60==
+<table class="eoTable2 " style="width:100%;">
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Target</th>
+      <th>Mana</th>
+      <th>Effects</th>
+      <th>Duration</th>
+      <th>Skill</th>
+      <th>Location</th>
+      <th>Era</th>
+    </tr>
+{{KhazamSpellRow
+|name=Enveloping Roots
+|kind=Root
+|targ=Single
+|mana=80
+|effects=1: Decrease Hitpoints by 82 (L36) to 110 (L50)<br>2: Root
+|duration=1 Min
+|school=Alteration
+|location=
+|era={{Kunark Short}}
+}}
+{{KhazamSpellRow
+|name=Thorncoat
+|kind=Damage Shield
+|targ=Self
+|mana=175
+|effects=1: Increase AC by 26<br>2: Increase Damage Shield by 5
+|duration=Permanent
+|school=Abjuration
+|location=
+|era={{Kunark Short}}
+}}
+</table>
+</div>
+
 = Ranger AAs =
+'''[[Alternate Advancement#Archetype AAs|Archetype AAs]]''' include: Ambidexterity, Double Riposte, Entrap, Finishing Blow, Healing Adept, Healing Gift, Innate Camouflage, Point Blank Fire.
+
 All AAs are available at [[Alternate Advancement]], the class AAs listed here are updated automatically from there.
 {{#lsth:Alternate Advancement|Ranger Class AAs}}
 
@@ -1732,94 +2078,117 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 ! Level
 ! Skill
 ! Cap at 50
+! Cap Above 50
 |-
 | 1
 | [[1 Hand Blunt]]
 |250
+| 265
 |-
 | 1
 | [[Piercing|1 Hand Piercing]]
 |250
+| 265
 |-
 | 1
 | [[1 Hand Slashing]]
 |250
+| 265
 |-
 | 1
 | [[2 Hand Blunt]]
 |250
+| 265
 |-
 | 1
 | [[2H Piercing|2 Hand Piercing]]
 |250
+| 265
 |-
 | 1
 | [[2 Hand Slashing]]
 |250
+| 265
 |-
 | 1
 | [[Archery]]
 |270
+| 285
 |-
 | 1
 | [[Defense]]
 |220
+| 235
 |-
 |1
 | [[Dual Wield]]
 |210
+| 230
 |-
 | 1
 | [[Hand to Hand]]
 |210
+| 210
 |-
 | 1
 | [[Kick]]
 |
+| 250
 |-
 | 1
 | [[Offense]]
 |210
+| 235
 |-
 |1
 | [[Taunt]]
 |170
+| 185
 |-
 | 1
 | [[Throwing]]
 |250
+| 265
 |-
 | 1
 | [[Strategy]]
 |
+| 250
 |-
 | 10
 | [[Disarm]]
 | ?
+| 280
 |-
 | 10 
 | [[Dodge]]
 |205
+| 230
 |-
 | 10
 | [[Parry]]
 |205
+| 230
 |-
 | 15
 | [[Block]]
 |180
+| 205
 |-
 | 20
 | [[Double Attack]]
 |225
+| 235
 |-
 | 20
 | [[Riposte]]
 |155
+| 180
 |-
 | 46
 | [[Skill Triple Attack|Triple Attack]]
 |100
+| 175
 |}
 
 == Casting Skills ==
@@ -1835,43 +2204,43 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | No
 | [[Abjuration]]
 | 235
-| 235
+| 270
 |-
 | 1
 | No
 | [[Alteration]]
 | 235
-| 235
+| 270
 |-
 | 1
 | No
 | [[Conjuration]]
 | 235
-| 235
+| 270
 |-
 | 1
 | No
 | [[Divination]]
 | 235
-| 235
+| 270
 |-
 | 1
 | No
 | [[Evocation]]
 | 235
-| 235
+| 270
 |-
 | 1
 | No
 | [[Channelling]]
 | 200
-| 200
+| 210
 |-
 | 1
 | No
 | [[Meditate]]
 | 235
-| 252
+| 275
 |}
 
 == Miscellaneous Skills ==
@@ -1886,13 +2255,13 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | No
 | [[Athletics]]
 | ?
-| ?
+| 250
 |-
 | 1
 | No
 | [[Strategy]]
 | ?
-| ?
+| 250
 |-	
 | 1
 | No
@@ -1922,13 +2291,13 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | No
 | [[Alcohol Tolerance]]
 | 255
-| 255
+| 300
 |-
 | 1
 | No
 | [[Beg]]
 | 200
-| 200
+| 275
 |-
 | 1
 | No
@@ -1946,7 +2315,20 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | No
 | [[Swimming]]
 | 200
-| 200
+| 275
+|}
+
+= Reincarnation =
+Ranger reincarnation has 3 ranks, gained through the [[Reincarnation System]]. Rank 3 grants both the passive and the activated ability. The activated ability has a 2 minute cooldown, shared with other reincarnation abilities.
+
+{| class="wikitable"
+! Rank !! Passive !! Activated ability
+|-
+| 1 || +3% chance to hit || None
+|-
+| 2 || +6% chance to hit || None
+|-
+| 3 || +9% chance to hit || '''Perfect Technique''': Double hit chance and 100% strikethrough for 24 seconds.
 |}
 
 = Ranger-Specific Quests =

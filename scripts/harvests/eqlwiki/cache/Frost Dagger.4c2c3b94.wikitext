@@ -10,6 +10,11 @@
 * [[Beastlord]] - Level 23
 
 
+| items_with_effect = 
+
+<ul><li> {{:Drolvarg Warbow}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 1 | Decrease Current Hit Points by 136 }}

@@ -41,13 +41,28 @@
 * Kunark Level 50+ Mob Drop
 
 [[Chardok]]
+* [[Overseer Dal'guur]]
 * [[Prince Selrach Di`zok]]
 
 [[Old Sebilis]]
 * [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+* [[Tolapumj]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Lake of Ill Omen]]
+* [[Faydedar]]
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Commander Grimsnarl]]
+* [[Guardian wurm]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

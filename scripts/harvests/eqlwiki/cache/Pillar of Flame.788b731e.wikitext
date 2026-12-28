@@ -35,6 +35,10 @@ This is a '''recommended''' quad-kiting spell for Wizards, replacing [[Pillar of
 | where_to_obtain = 
 
 * Drops from Level 50+ Kunark Mobs
+
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

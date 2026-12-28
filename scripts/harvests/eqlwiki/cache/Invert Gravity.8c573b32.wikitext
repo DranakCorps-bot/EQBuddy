@@ -34,6 +34,14 @@
 | where_to_obtain = 
 
 * Drops from Kunark Level 50+ Mobs
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Commander Grimsnarl]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

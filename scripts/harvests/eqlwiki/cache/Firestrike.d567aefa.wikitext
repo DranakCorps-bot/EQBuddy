@@ -15,7 +15,6 @@
 | items_with_effect = 
 
 <ul><li> {{:Rain Caller}}
-</li><li> {{:Blade of Shadowed Flame}} (GM Event Item)
 </li></ul>
 
 | slots = 

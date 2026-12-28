@@ -11,6 +11,7 @@
 <ul><li> {{:Rod of the Protecting Winds}}
 </li><li> {{:Rod of Warding Winds}}
 </li><li> {{:Runed Blade}}
+</li><li> {{:Unbroken Golem Core}}
 </li></ul>
 
 | slots = 

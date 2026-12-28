@@ -1,0 +1,45 @@
+{{Kunark Era}}
+
+{{Spellpage|
+
+| spellname = Perfect Self
+
+| spellicon = 99
+
+| description = This ahility, when activated, instantly cures you of all detrimental effects, and heals you for 50% of your maximum health. As a passive effect, this ahility increases your chance to dodge by 6%.
+
+| classes =
+
+| items_with_effect =
+
+| slots =
+
+| skill =
+
+| mana =
+
+| range =
+
+| casting_time =
+
+| fizzle_time =
+
+| recast_time = 0:02:00 - Ability Timer{s): 90
+
+| duration =
+
+| target_type =
+
+| spell_type =
+
+| resist =
+
+| msg_cast_on_you =
+
+| msg_cast_on_other =
+
+| msg_wears_off =
+
+| where_to_obtain =
+
+}}

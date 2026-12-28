@@ -16,8 +16,8 @@ No eligible class
 
 <ul>
 <li>{{:Robe of the Kedge}}</li>
-<li>{{:Runed Mithril Bracer}}</li>
-</ul>
+<li>{{:Runed Mithril Bracer}}</li><li> {{:Iksar Hide Cap}}
+</li></ul>
 
 | slots = 
 

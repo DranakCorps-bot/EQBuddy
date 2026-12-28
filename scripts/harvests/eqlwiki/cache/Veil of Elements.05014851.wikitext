@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Veil of Elements
+| spellicon = 18
+| description = Covers you in a veil of elements, rendering you invisible to many creatures for 10 Min.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Magician]] - Level 54
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Improved Invisibility | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Divination | Divination]]
+
+| mana = 100
+| range = 100
+| casting_time = 4.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = 10 Min
+| target_type = Self
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = A veil of elements hides you from sight.
+| msg_cast_on_other =  is hidden by a veil of elements.
+| msg_wears_off = The veil fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

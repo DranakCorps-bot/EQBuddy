@@ -36,9 +36,7 @@ Like the Evac and [[Succor]] spells, Egress does have a small chance to leave yo
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* This spell is obtained via a quest: [[Druid Spells]].
-| TableLocations = Quest
-| TableEra = {{{TableEra|Kunark}}}
-
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 }}

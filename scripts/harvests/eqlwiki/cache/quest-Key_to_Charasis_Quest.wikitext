@@ -1,5 +1,5 @@
 {{Kunark Era}}
-[[File:npc_dugroz.png|frame|Dugroz]]
+[[File:npc_dugroz.png|thumb|Dugroz]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Swamp of No Hope]]
@@ -27,7 +27,7 @@
 
 == Walkthrough ==
 
-Dugroz may be found at {{Loc|Swamp of No Hope|411, -4023}}, in the tunnel to Trakanon's Teeth by the froglok temple in the Swamp of No Hope. ''Once inside the cave, follow the right wall and you will find a tunnel leading to Dugroz halfway between the tunnel entrance and the large area with the iksar outcasts. The tunnel is slightly above ground level, and the loc of the entrance is (1193, -3696). Once inside the tunnel the path will fork, follow the left fork and you will find Dugroz.''
+Dugroz may be found at {{Loc|Swamp of No Hope|-254, -1775}}, in just north of the medium settlement in the southeast of the Swamp of No Hope. 
 
 You say, 'Hail, Dugroz'
 
@@ -50,7 +50,7 @@ You say, 'What small favor?'
 : Dugroz blinks his eyes and leans forward. He whispers so quietly you must strain to hear him, 'I have taken up the same magics as my master. I require two components to complete a spell I have been researching for quite some time. The first is a vampire's fang. I have heard tales of a vampire who haunts the ruins of Kaesora. I also need a jade weapon stained by the blood of a chokidai. Look in the Lake of Ill Omen at the sarnak outpost. The leader used to herd chokidai, or so I am told.'
 
 Dugroz wants:{{CheckboxList}}* "a vampire's fang" -- a [[Xalgozian Fang]], dropped by [[Xalgoz]] in the depths of [[Kaesora]]
-* "a jade weapon stained by the blood of a chokidai" -- a [[Jade Chokidai Prod]], dropped by the [[Chancellor of Di`Zok]] at the back of the Sarnak fort, by the [[Lake of Ill Omen]]
+* "a jade weapon stained by the blood of a chokidai" -- a [[Green Jade Chokidai Prod]], dropped by the [[Chancellor of Di`Zok]] at the back of the Sarnak fort, by the [[Lake of Ill Omen]] - *NOTE: Make sure this is the [[Green Jade Chokidai Prod]], not the [[Jade Chokidai Prod]]
 {{end}}
 
 '''Give these two items to Dugroz to receive the Key to [[Charasis]] (a.k.a. Howling Stones). Ensure you hand the items to Dugroz, and not Dugroz's Pet who sits very close Dugroz. This key is soulbound.''' 

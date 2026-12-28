@@ -42,7 +42,7 @@ You say, 'I will fetch spiderling silk'
 
 : Sylia Windlehands says, 'Very spirited of you!! Gather four spiderling silk and return them to me. Good hunting, my friend!!'
 
-'''Hand [[Sylia Windlehands]] 4 [[Spiderling Silk]]s, unstacked.'''
+'''Hand [[Sylia Windlehands]] 4 [[Spiderling Silk]]s, in multiples of 4.'''
 
 : Sylia Windlehands says, 'Splendid job! Now if you can just keep a tune, you'll be a fine bard.'
 

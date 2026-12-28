@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Frozen Harpoon
+| spellicon = 56
+| description = Creates a fierce spear of ice to strike your target, causing between 680 and 680 damage.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Wizard]] - Level 52
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 680 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Evocation | Evocation]]
+
+| mana = 160
+| range = 150
+| casting_time = 4.00
+| fizzle_time =
+| recast_time = 13.00
+| duration = Instant
+| target_type = Single
+| spell_type = Detrimental
+| resist = Cold (-10)
+
+| msg_cast_on_you = A harpoon of ice pierces your body.
+| msg_cast_on_other =  staggers as a harpoon of ice strikes them.
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

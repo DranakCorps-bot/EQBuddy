@@ -14,7 +14,7 @@
 | [[Bard]], [[Cleric]], [[Druid]], [[Enchanter]], [[Magician]], [[Monk]], [[Necromancer]], [[Paladin]], [[Shadowknight]], [[Shaman]], [[Warrior]], [[Wizard]]
 |-
 ! ''' Races '''
-| [[Barbarian]], [[Dwarf]], [[Halfling]], [[High Elf]], [[Wood Elf]], [[Dark Elf]], a[[Ogre]], [[Troll]], [[Erudite]], [Gnome]], [[Half-Elf]], [[Human]]
+| [[Barbarian]], [[Dwarf]], [[Halfling]], [[High Elf]], [[Wood Elf]], [[Dark Elf]], a[[Ogre]], [[Troll]], [[Erudite]], [[Gnome]], [[Half-Elf]], [[Human]]
 |-
 !''' Related Zones: '''
 | [[North Kaladim]]
@@ -61,7 +61,7 @@ Go to find [[Myre]].  She is at location 565.09, 218.12 in [[North Kaladim]].
 
 === Go Kill Cleaner VII ===
 
-[[Cleaner VII]] spawns in [[North Kaladim]] on the mining bridge at 762.16, 294.86. [[Cleaner VII]] has several rat placeholders and has about a 10% chance of spawning. It is on a six minute spawn cycle so keep killing placeholders until Cleaner VII spawns, then kill, kill, kill. Set up at 762.58, 395.85 to be able to be positioned to easily pick them off. [[Cleaner VII]] does not always drop the pestle. He will also drop [[scrap metal]], and [[blackbox fragment]] for other quests.
+[[Cleaner VII]] spawns in [[North Kaladim]] on the mining bridge at 762.16, 294.86. [[Cleaner VII]] has several rat placeholders and has about a 10% chance of spawning. It is on a six minute spawn cycle so keep killing placeholders until Cleaner VII spawns, then kill, kill, kill. Set up at 762.58, 395.85 to be able to be positioned to easily pick them off. [[Cleaner VII]] does not always drop the pestle. He will also drop [[scrap metal]], and [[Blackbox Fragment|blackbox fragment]] for other quests.
 
 When you kill Cleaner VII
 

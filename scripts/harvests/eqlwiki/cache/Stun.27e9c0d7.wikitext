@@ -18,8 +18,9 @@
 </li><li> {{:Howling Harpoon}}
 </li><li> {{:Ropy Tendril}}
 </li><li> {{:Sarnak Warhammer}}
-</li><li> {{:Skullcrusher of Kragg}}
 </li><li> {{:Spear of Mortification}}
+</li><li> {{:TornEar Thumper}}
+</li><li> {{:Warlord Mancatcher}}
 </li></ul>
 
 | slots = 

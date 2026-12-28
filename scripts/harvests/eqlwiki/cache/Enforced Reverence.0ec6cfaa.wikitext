@@ -31,6 +31,8 @@
 
 | where_to_obtain = 
 
+
+* Plane of Sky Level 50+ Mob Drop
 * Kunark Level 50+ Mob Drop
 
 [[Emerald Jungle]]
@@ -40,6 +42,7 @@
 * [[Blood of chottal]]
 * [[Sebilite juggernaut]]
 * [[Trakanon]]
+* [[Emperor Chottal]]
 
 [[The Overthere]]
 * [[A Cliff Golem]]

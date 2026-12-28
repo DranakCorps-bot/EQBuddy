@@ -1,4 +1,4 @@
-{{Chardok Revamp Era}}
+{{Kunark Era}}{{revamped}}
 [[File:npc_queen_velazul_di`zok.png|frame|Queen Velazul Di`zok]]
 {| class="questTopTable"
 ! ''' Start Zone: '''

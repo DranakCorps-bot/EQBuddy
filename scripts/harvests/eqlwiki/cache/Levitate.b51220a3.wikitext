@@ -26,6 +26,7 @@
 </li><li> {{:Pegasus Feather Cloak}}
 </li><li> {{:Summoned: Ring of Levitation}}
 </li><li> {{:Potion of Antiweight}}
+</li><li> {{:Summoned: Ring of Flight}}
 </li></ul>
 
 | slots = 

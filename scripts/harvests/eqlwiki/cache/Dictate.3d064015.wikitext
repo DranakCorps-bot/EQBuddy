@@ -37,4 +37,20 @@ Merchant class npcs can '''not''' be charmed.[https://www.project1999.com/forums
 [[Burning Woods]]
 * [[Ixiblat Fer]]
 
+[[Chardok]]
+* [[A Security Advisor]]
+
+[[Old Sebilis]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+* [[Sebilite protector]]
+* [[Tolapumj]]
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Guardian wurm]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
+
 }}

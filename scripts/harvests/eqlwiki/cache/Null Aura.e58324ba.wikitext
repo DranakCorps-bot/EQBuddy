@@ -15,6 +15,11 @@ This spell is cast by NPCs only.
 </li><li> {{:Greater Null Potion}}
 </li><li> {{:Null Potion}}
 </li><li> {{:Minor Null Potion}}
+</li><li> {{:10 Dose Greater Null Potion}}
+</li><li> {{:10 Dose Minor Null Potion}}
+</li><li> {{:10 Dose Null Potion}}
+</li><li> {{:5 Dose Greater Null Potion}}
+</li><li> {{:5 Dose Minor Null Potion}}
 </li></ul>
 
 | slots = 

@@ -12,9 +12,9 @@
 * [[Class]] - Level ?
 
 | items_with_effect =
-
-* None
-
+<ul>
+ </li><li> {{:Schemer's Guise}}
+</ul>
 | slots =
 
 {{SpellSlotRow | 1 | Spell effect }}

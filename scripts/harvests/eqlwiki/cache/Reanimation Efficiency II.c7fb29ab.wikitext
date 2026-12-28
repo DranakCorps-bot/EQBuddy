@@ -15,8 +15,8 @@ No eligible class
 
 <ul>
 <li>{{:Platinum Skull Ring}}</li>
-<li>{{:Runed Cowl}}</li>
-</ul>
+<li>{{:Runed Cowl}}</li><li> {{:Flowing Black Robe}}
+</li></ul>
 
 | slots = 
 

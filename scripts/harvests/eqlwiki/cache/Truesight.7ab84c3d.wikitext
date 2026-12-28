@@ -17,6 +17,9 @@
 </li><li> {{:Ssra`s Bloodstone Eyepatch}}
 </li><li> {{:Truesight Helmet}}
 </li><li> {{:Frostreaver's Velium Crown}}
+</li><li> {{:Custom Crown of the Kromzek Kings}}
+</li><li> {{:Custom Frostreaver's Velium Crown}}
+</li><li> {{:Mask of Draconic Enhancement}}
 </li></ul>
 
 | slots = 

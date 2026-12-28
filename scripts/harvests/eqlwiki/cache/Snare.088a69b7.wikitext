@@ -22,6 +22,7 @@
 </li><li> {{:Glaive of Marltek}}
 </li><li> {{:Silken Whip of Ensnaring}}
 </li><li> {{:Tolan's Darkwood Gauntlets}}
+</li><li> {{:Elder Spellist's Gauntlets}}
 </li></ul>
 
 | slots = 

@@ -23,6 +23,7 @@
 </li><li> {{:Shamanistic Shenannigan Boots}}
 </li><li> {{:Sly Summoners Boots}}
 </li><li> {{:Twisted Nature Boots}}
+</li><li> {{:Wily Warlock Boots}}
 </li></ul>
 
 | slots = 

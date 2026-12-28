@@ -14,6 +14,7 @@ NPC Only Spell
 | items_with_effect =
 
 * [[Broken Minotaur Lord's Horn]]
+* {{:Crude Wooden Flute}}
 
 | slots =
 

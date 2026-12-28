@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Greater Mass Distill Mana
+| spellicon = 83
+| description = Distills mana into a physical form, creating twenty vials of distilled mana.  Consumes twenty poison vials and fourty sapphires when cast.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Enchanter]] - Level 59
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | {{:Vial of Distilled Mana}} (×20) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 4800
+| range = 0
+| casting_time = 10.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = Instant
+| target_type = Self
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = 
+| msg_cast_on_other = 
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

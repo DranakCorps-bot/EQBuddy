@@ -1,8 +1,10 @@
 {{Spellpage|
 
-| spellname = Wind of Tishanian
+| spellname = Wind of Tashanian
 | spellicon = T
 | description = Causes the ears of all creatures in a small radius around your target to echo with the barking of Tashan, lowering their magic resistance. <s>Use this spell when you want your character to die fast.</s> Previously caused a high amount of threat.
+
+The in-game spell name is Wind of Tashanian.
 
 Usage tips: this spell is often considered garbage but is a good time saver when reverse charming. Root everything down and plop one into the pack. Also good in chardok to drop in a pack and then gating before lulling. Takes a little extra time but makes lulling a lot more reliable on top of having your named pre-tashed.
 
@@ -34,16 +36,30 @@ Usage tips: this spell is often considered garbage but is a good time saver when
 | where_to_obtain = 
 
 * Kunark Level 50+ Mob Drop
+* Plane of Sky Level 50+ Mob Drop
 [[Old Sebilis]]
 * [[Trakanon]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
 
 [[The Overthere]]
 * [[A Cliff Golem]]
 
 [[Veeshan's Peak]]
 * [[Silverwing]]
+* [[A lava drake]]
+* [[Hoshkar]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Lake of Ill Omen]]
+* [[Faydedar]]
+
+[[Plane of Sky]]
+* [[A windrider drake]]
+* [[Sister of the Spire]]
 
 }}

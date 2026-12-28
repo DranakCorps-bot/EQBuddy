@@ -1,0 +1,37 @@
+{{Kunark Era}}
+{{Spellpagesmart|
+
+| spellname = Blood Scream
+| spellicon = 1
+| description = Burns away tainted blood, removing 1 disease counter from your target.
+
+| classes = None
+
+| items_with_effect = 
+
+<ul><li> {{:Bore Axes of the Spirit}}
+</li></ul>
+
+| slots = 
+
+{{SpellSlotRow | 1 | Decrease Disease Counter by 1 }}
+
+| skill = 
+
+| mana = 100
+| range = 150
+| casting_time = Instant
+| fizzle_time = 
+| recast_time = 
+| duration = Instant
+| target_type = Single
+| spell_type = Detrimental
+| resist = Unresistable
+
+| msg_cast_on_you = You stagger as the blood is burned away.
+| msg_cast_on_other = Someone screams as the blood is burned away.
+| msg_wears_off = 
+
+| where_to_obtain = 
+
+}}

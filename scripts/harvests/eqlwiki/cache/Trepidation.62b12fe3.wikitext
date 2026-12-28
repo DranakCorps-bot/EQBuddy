@@ -39,6 +39,10 @@
 {{SpellWhereRow  | [[Cabilis|West Cabilis]] | [[Lithrise Frizen]] | Building SE of Necromancer Guild | (170,660) }}
 }}
 
+[[Old Sebilis]]
+* [[Baron Yosig]]
+* [[Sebilite Juggernaut]]
+
 }}
 [[Old Sebilis]]
 * [[Blood of chottal]]

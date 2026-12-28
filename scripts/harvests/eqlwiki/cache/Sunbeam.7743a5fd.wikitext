@@ -16,6 +16,7 @@
 | slots = 
 
 {{SpellSlotRowSmart | 1 | Blindness | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Hits up to 30 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Divination | Divination]]
 

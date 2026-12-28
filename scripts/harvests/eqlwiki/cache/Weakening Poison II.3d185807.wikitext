@@ -11,6 +11,7 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Atrophic Sap}}
+</li><li> {{:Athropic Sap}}
 </li></ul>
 
 | slots = 

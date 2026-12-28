@@ -42,7 +42,7 @@ The Timorous Deep is the name of the ocean that lies between Kunark and the othe
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_timdeep.jpg|right|border]]
 '''Timorous Deep
 <ul><li>  1. Ogre Camp with the [[The Great Oowomp]] who drops {{:Batfang Headband}}, {{:Batskull Earring}}, {{:Bone Armplates}}, {{:Bone Legplates}}, {{:Chipped Bone Bracelet}}, {{:Chipped Bone Collar}}, {{:Giant Snakespine Belt}}, {{:Sheer Bone Mask}}, {{:Turtleshell Helm}}
@@ -82,7 +82,7 @@ The other creatures in the zone are also aggressive, like the bandits, the undea
 
 Timorous Deep is also a place that one can easily get lost in. There are vast stretches of nothing but water, and either knowing how to use the /loc command or sensing headings can make up a lot of potentially lost time.
 
-Also, it is no longer possible to bind in Timorous Deep.  It was possible immediately after Kunark's release, but was nerfed to be impossible a few months later (it was nerfed on live because binding at the firepots was too powerful).
+In EverQuest Legends, [[Bind Affinity]] works in the Timorous Deep firepot room, and [[Gate]] can return a character to that bind point (confirmed in-game December 21, 2026).
 
 == Benefits ==
 

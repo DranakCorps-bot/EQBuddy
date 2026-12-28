@@ -2,22 +2,22 @@
 
 Auto-written by `guides-transform.py`. Nothing here is curated; `GuideCatalog.json` is, and wins on `questName`.
 
-- Catalog quests: 1181
-- Guides written: 1166
-- Objectives: 11225
-- Distinct eqlwiki pages cited: 923
-- Wikitext verified current as of: 2026-12-07 (last completed refresh)
+- Catalog quests: 1187
+- Guides written: 1172
+- Objectives: 11156
+- Distinct eqlwiki pages cited: 928
+- Wikitext verified current as of: 2026-12-28 (last completed refresh)
 
 ## Per shape
 
 | Shape | Guides |
 |---|---|
-| checklist | 108 |
-| checklist-yielded-nothing | 6 |
+| checklist | 115 |
+| checklist-yielded-nothing | 5 |
 | no-guide | 15 |
-| no-section | 48 |
-| split-step | 243 |
-| summary | 9 |
+| no-section | 44 |
+| split-step | 244 |
+| summary | 12 |
 | walkthrough | 669 |
 | walkthrough-yielded-nothing | 83 |
 
@@ -35,28 +35,28 @@ have. The rule picks by presence, not by yield — see `prose_stages`.
 
 ## Authoring states
 
-- `Authored`: 1195
-- `Stub`: 4094
-- `Transcribed`: 5936
+- `Authored`: 1202
+- `Stub`: 4240
+- `Transcribed`: 5714
 
 ## Objective types
 
-- `Collect`: 4069
-- `Custom`: 5936
-- `TalkToNpc`: 359
-- `TurnIn`: 861
+- `Collect`: 4216
+- `Custom`: 5714
+- `TalkToNpc`: 356
+- `TurnIn`: 870
 
 ## Transcribed rows per guide
 
-- 0 rows: 380 guides
+- 0 rows: 376 guides
 - 1 rows: 36 guides
 - 2 rows: 116 guides
-- 3 rows: 117 guides
-- 4 rows: 103 guides
-- 5 rows: 69 guides
-- 6 rows: 56 guides
-- 7 rows: 51 guides
-- 8 rows: 23 guides
+- 3 rows: 119 guides
+- 4 rows: 105 guides
+- 5 rows: 71 guides
+- 6 rows: 62 guides
+- 7 rows: 56 guides
+- 8 rows: 26 guides
 - 9 rows: 24 guides
 - 10 rows: 17 guides
 - 11 rows: 25 guides
@@ -66,41 +66,36 @@ have. The rule picks by presence, not by yield — see `prose_stages`.
 - 15 rows: 9 guides
 - 16 rows: 8 guides
 - 17 rows: 3 guides
-- 18 rows: 3 guides
-- 19 rows: 6 guides
-- 20 rows: 2 guides
-- 21 rows: 46 guides
+- 18 rows: 2 guides
+- 19 rows: 5 guides
+- 20 rows: 3 guides
+- 21 rows: 45 guides
 - 22 rows: 2 guides
 - 23 rows: 2 guides
-- 24 rows: 4 guides
+- 24 rows: 3 guides
 - 25 rows: 1 guides
 - 27 rows: 2 guides
 - 28 rows: 1 guides
-- 30 rows: 1 guides
-- 31 rows: 1 guides
 - 32 rows: 2 guides
 - 33 rows: 1 guides
 - 34 rows: 1 guides
-- 35 rows: 2 guides
-- 36 rows: 2 guides
+- 35 rows: 1 guides
 - 42 rows: 1 guides
-- 46 rows: 1 guides
 - 49 rows: 1 guides
 - 53 rows: 1 guides
-- 66 rows: 1 guides
-- 83 rows: 1 guides
+- 84 rows: 1 guides
 
-## Skeleton-only guides (380)
+## Skeleton-only guides (376)
 
 No walkthrough and no checklist reached these — the 250 collection split-steps,
 whose page is their parent's, plus the pages that carry neither section.
 
 - 10th Coldain Ring Quest
-- A sealed letter
 - Adamantium Coldain Insignia Ring (#7)
 - Aegis of Life Quest
 - Akkirus' Boots of the Risen
 - Akkirus' Gauntlets of the Risen
+- Akkirus' Greaves of the Risen
 - All Positive Faction Quests
 - Animal Skin Armor
 - Arch Mage's Gloves
@@ -295,7 +290,6 @@ whose page is their parent's, plus the pages that carry neither section.
 - Metal Bits for the New Sebilisian Expedition
 - Militia's Pike (#1)
 - Mithril Coldain Insignia Ring (#6)
-- Monk Epic Quest
 - Monk Headband Quests
 - Monk Sash Quests
 - Mooto's Proof
@@ -329,7 +323,6 @@ whose page is their parent's, plus the pages that carry neither section.
 - Quellious Symbol Quests
 - Quench Lasen's Thirst
 - Rallos Zek Symbol Quests
-- Ranger Epic Quest
 - Ranger Plane of Sky Tests
 - Red Headband
 - Red Sash of Order
@@ -340,7 +333,6 @@ whose page is their parent's, plus the pages that carry neither section.
 - Resonant Gauntlets
 - Robe of Icicles
 - Robe of the Invoker
-- Rogue Epic Quest
 - Rogue Plane of Sky Tests
 - Rotting Boots
 - Rotting Gloves
@@ -462,7 +454,6 @@ whose page is their parent's, plus the pages that carry neither section.
 - Warrior Plane of Sky Tests
 - White Headband
 - White Training Sash
-- Wizard Epic Quest
 - Wizard Plane of Sky Tests
 - Wolf Caller's Boots
 - Wolf Caller's Bracer

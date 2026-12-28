@@ -11,6 +11,9 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:10 Dose Greater Potion of Antibody}}
+</li><li> {{:Greater Potion of Antibody}}
+</li><li> {{:Minor Potion of Antibody}}
+</li><li> {{:Potion of Antibody}}
 </li></ul>
 
 | slots = 

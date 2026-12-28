@@ -38,6 +38,9 @@
 [[Skyfire Mountains]]
 * [[an ancient wyvern]]
 
+[[Chardok]]
+* [[An off duty Overseer]]
+
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

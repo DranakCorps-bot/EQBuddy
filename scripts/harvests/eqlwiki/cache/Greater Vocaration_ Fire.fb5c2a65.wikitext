@@ -10,7 +10,7 @@
 
 | slots = 
 
-{{SpellSlotRow | 1 | Summon Pet: SumFireR14 }}
+{{SpellSlotRow | 1 | Summon Pet: Level 49 [[Greater Vocaration: Fire Summon|Fire Elemental]] }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 

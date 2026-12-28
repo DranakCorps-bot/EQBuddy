@@ -41,13 +41,20 @@ Increased ATK by 27 (L53) to 31 (L60) until Feb. 2001, when Paladins gained the 
 | msg_cast_on_other = Someone  lets loose a mighty yaulp.
 | msg_wears_off = Your surge of strength fades.
 
-| where_to_obtain = 
+| where_to_obtain =
+[[Howling Stones]]
+* [[A helot spectre]]
 
-* Kunark Level 50+ Mob Drop
-
-==Related Quests==
-
-* [[Cleric Spells (Good)]]
-* [[Cleric Spells (Evil)]]
+[[Old Sebilis]]
+* [[A Pox Scarab]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Jin Wizard]]
+* [[Froglok Krup Knight]]
+* [[Froglok Krup Shaman]]
+* [[Krup Ghoul Knight]]
+* [[Skeletal champion]] 
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

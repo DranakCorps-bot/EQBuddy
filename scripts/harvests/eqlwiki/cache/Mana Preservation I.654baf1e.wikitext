@@ -18,8 +18,8 @@ No eligible class
 <li>{{:Polished Bone Hoop}}</li>
 <li>{{:Testament of Vanear}}</li>
 <li>{{:Vagrant's Tunic}}</li>
-<li>{{:Wicked Sallet}}</li>
-</ul>
+<li>{{:Wicked Sallet}}</li><li> {{:Tarnished Ancient Tiara}}
+</li></ul>
 
 | slots = 
 

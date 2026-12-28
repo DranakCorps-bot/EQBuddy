@@ -18,6 +18,8 @@ No eligible class
 <li>{{:White Dragonscale Cloak}}
 <li>{{:Warstaff of Hope's Demise}}
 <li>{{:Checkmate}}
+<li>{{:Imperial Wardog Collar}}
+<li>{{:Thurible of Efficacy}}</li>
 </ul>
 
 | slots = 

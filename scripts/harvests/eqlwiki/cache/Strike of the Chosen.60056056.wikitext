@@ -13,7 +13,7 @@ This spell is cast by NPCs only.
 
 <ul><li> {{:Gharn's Rock of Smashing}}
 </li><li> {{:Jaelen's Katana}}
-</li><li> {{:Palladius' Axe of Slaughter‎}}
+</li><li> {{:Palladius` Axe of Slaughter}}
 </li></ul>
 
 | slots = 

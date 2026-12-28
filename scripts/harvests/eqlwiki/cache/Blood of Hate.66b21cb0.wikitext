@@ -1,0 +1,30 @@
+{{Spellpage|
+
+| spellname = Blood of Hate
+
+| spellicon = O
+| description = Shadowknight DoT, originally from Planes Of Power era.
+
+| classes = * [[Shadowknight]] - Level 63
+
+| slots = 
+
+{{SpellSlotRow | 1 | Decreases Health by 156 per tick }}
+
+| mana = 330
+| skill = [[Alteration]]
+| range = 200
+| casting_time = 2.00
+| fizzle_time = 1.50
+| recast_time = 1.00
+| duration = 0:36 (6 ticks total)
+| target_type = Single
+| spell_type = Detrimental
+| resist = Poison (-100)
+
+| msg_cast_on_you = Hatred burns your veins.
+| msg_cast_on_other = Soandso's blood is seared with hatred.
+| msg_wears_off = Your blood cools.
+
+
+}}

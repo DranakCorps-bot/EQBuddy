@@ -32,7 +32,7 @@
 
 == Walkthrough ==
 
-''[[Trooper Mozo]] can be found at -2555, +3565, guarding the zone-in to East Cabilis.''
+''[[Trooper Mozo]] can be found at -2555, +3565, guarding the zone-in to Cabilis.''
 
 You say, 'Hail, Trooper Mozo'
 
@@ -50,30 +50,15 @@ You say, 'I can kill the decaying skeletons.'
 : Trooper Mozo gasps in astonishment. Wha...? This!! But... I... Why you... I oughts.. All right!! A bet is a bet. Here you go. A few silver pieces for your achievement. What?!! You thought I would give ten? Fat chance! Now get lost or I will haul you in for impersonating a froglok.'
 
 <div class="facblock">
-* Your faction standing with [[Legion of Cabilis]] got better. +1
-* Your faction standing with [[Cabilis Residents]] got better. +1
-* Your faction standing with [[Scaled Mystics]] got better. +1
-* Your faction standing with [[Crusaders Of Greenmist]] got better. +1
-* Your faction standing with [[Swift Tails]] got better. +1
+* Your faction standing with [[Legion of Cabilis]] as been adjusted by 5.
+* Your faction standing with [[Cabilis Residents]] as been adjusted by 5.
+* Your faction standing with [[Scaled Mystics]] as been adjusted by 5.
+* Your faction standing with [[Crusaders Of Greenmist]] as been adjusted by 5.
+* Your faction standing with [[Swift Tails]] as been adjusted by 5.
 </div>
 {{YouGainExperience}}
 
 You receive ~7 silver from Trooper Mozo.
-
-== Experience & Faction Gains ==
-
-At level 1 it's 11% xp per turn in so 2 stacks gets you a ding. After that you double the chips every level more or less, but it's still very easy to hit level 4-5 without too much carpal damage.
-
-=== Faction gains ===
-
-:''See also: [[Faction Tricks]]''
-
-* http://everquest.allakhazam.com/db/quest.html?quest=260&p=2#m102640577693677
- Here are the results for a Human Warrior who follows Rallos Zek. 
-  * 4600 Bone chips -- Threateningly with both Quarg and Bodil. (didn't check other factions but i'm assuming they were as well since they all changed at the same time later on) 
-  * 5600 Bone chips -- Dubious to Quarg and Bodil 
-  * 7000 Bone chips -- Apprehensive to Crusaders, Shaman, Monks, Residents. 
-  * 7400 Bone Chips -- Indifferent (and maxed) to Crusaders, Shaman, Monks, Residents, and Troopers (troopers maxed long before this during the quest) 
 
 [[Category: Quests]]
 [[Category:Field of Bone]]

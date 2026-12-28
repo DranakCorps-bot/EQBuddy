@@ -13,6 +13,7 @@
 
 {{SpellSlotRow | 1 | Mesmerize (2/55) }}
 {{SpellSlotRow | 2 | Memblur(1%) }}
+{{SpellSlotRow | 3 | Hits up to 30 targets }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 

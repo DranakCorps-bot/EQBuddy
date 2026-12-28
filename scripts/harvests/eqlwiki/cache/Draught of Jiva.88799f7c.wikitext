@@ -17,7 +17,7 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 215
+| mana = 176
 | range = 200
 | casting_time = 3.00
 | fizzle_time = 2.50
@@ -34,6 +34,11 @@
 | where_to_obtain = 
 
 * Drops from Level 50+ Kunark Mobs
+* [[Plane of Sky]] (level 50+ spell loot)
+
+[[Chardok]]
+* [[An Ancient Guardian]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

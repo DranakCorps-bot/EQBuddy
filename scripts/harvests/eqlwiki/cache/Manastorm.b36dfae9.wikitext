@@ -41,10 +41,19 @@
 
 [[Veeshan's Peak]]
 * [[Xygoz]]
+* [[Guardian wurm]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
 * [[Klandicar]]
+
+[[Old Sebilis]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
 
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

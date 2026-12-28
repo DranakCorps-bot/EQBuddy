@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>
+{{Spellpage|
+
+| spellname = Sha's Vengeance
+| spellicon = 17
+| description = Wracks your target with the vengeance of Sha, lowering disease resistance, attack speed, and hit points by 23 every 6 seconds for up to 2 min.
+
+| classes = 
+
+This spell is cast by NPCs only.
+
+| items_with_effect = 
+
+<ul><li> {{:Claw of the Savage Spirit (Claw 1)}}
+</li></ul>
+
+| slots = 
+
+{{SpellSlotRow | 2 | Slows Attack Speed by 55% (L55) }}
+{{SpellSlotRow | 3 | Increase Disease Counters by 9 }}
+{{SpellSlotRow | 4 | Reduces Hit Points by -23 per tick }}
+
+| skill = 
+| mana = 0
+| range = 100
+| casting_time = 0.00
+| fizzle_time = 0.00
+| recast_time = 0.00
+| duration = 120 minutes
+| target_type = Single
+| spell_type = Slow
+| resist = Magic (0)
+
+| msg_cast_on_you = You are wracked by the vengeance of Sha.
+| msg_cast_on_other = Someone is wracked by the vengeance of Sha.
+| msg_wears_off = The pain subsides.
+}}
+
+[[Category:NPC Only Spells]]

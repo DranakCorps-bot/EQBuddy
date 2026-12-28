@@ -5,6 +5,7 @@
 | description = Fills your pet with rage, giving it increased attack speed, armor class, and strength for 60 min.
 
 | classes = * [[Necromancer]] - Level 35
+* [[Shadowknight]] - Level 60
 | items_with_effect = 
 
 <ul><li> {{:Pantaloons of the Bonecaster}}

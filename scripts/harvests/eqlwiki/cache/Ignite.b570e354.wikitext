@@ -16,6 +16,7 @@
 
 <ul><li> {{:Burning Rapier}}
 </li><li> {{:Firerune Brand}}
+</li><li> {{:Shimmering Ruby Stiletto}}
 </li></ul>
 
 | slots = 

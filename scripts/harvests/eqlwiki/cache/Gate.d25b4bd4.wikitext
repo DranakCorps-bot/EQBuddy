@@ -21,8 +21,8 @@
 | items_with_effect = 
 
 <ul><li> {{:Vial of Swirling Smoke}}
-</li><li> {{:Glimmer Ring}} (GM Event Only)
 </li><li> {{:Gate Potion}}
+</li><li> {{:Dabner's Staff of Recall}}
 </li></ul>
 
 | slots = 

@@ -17,8 +17,8 @@ No eligible class
 <ul>
 <li>{{:Batskull Earring}}</li>
 <li>{{:Drake-hide Leggings}}</li>
-<li>{{:Happy Love Bracers}}</li>
-</ul>
+<li>{{:Happy Love Bracers}}</li><li> {{:The Artist's Brush}}
+</li></ul>
 
 | slots = 
 

@@ -11,7 +11,10 @@
 
 * [[Shaman]] - Level 16 (Autogranted)
 
-| items_with_effect =
+| items_with_effect = 
+
+<ul><li> {{:Titan Potion}}
+</li></ul>
 
 | slots =
 

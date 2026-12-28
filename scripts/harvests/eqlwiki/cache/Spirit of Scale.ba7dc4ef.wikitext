@@ -36,6 +36,19 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[Chardok]]
+* [[Sorcerer of Di`zok]]
+
+[[Old Sebilis]]
+* [[A Pox Scarab]]
+* [[Froglok Bok Shaman]]
+* [[Froglok Bok Wizard]]
+* [[Froglok Dar Knight]]
+* [[Froglok Krup Knight]]
+* [[Froglok Krup Shaman]]
+* [[Krup Ghoul Knight]]
+* [[Skeletal champion]]
+
 ==Related Quests==
 
 * [[Shaman Spells (Good)]]

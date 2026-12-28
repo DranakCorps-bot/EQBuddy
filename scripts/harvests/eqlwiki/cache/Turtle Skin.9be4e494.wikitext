@@ -34,6 +34,7 @@
 
 <ul><li> {{:Lodizal Shell Boots}}
 </li><li> {{:Turtle's Drink}}
+</li><li> {{:Wild Lord's Sleeves}}
 </li></ul>
 
 | where_to_obtain = 

@@ -1,4 +1,4 @@
-<noinclude>{{Velious Era}}</noinclude>{{Spellpagesmart|
+{{Kunark Era}}{{Spellpagesmart|
 
 | spellname = Translocate: Combine
 | spellicon = V
@@ -8,7 +8,7 @@
 | TableLevel = {{{TableLevel|}}}
 | classes = 
 
-* [[Wizard]] - Level 39
+* [[Wizard]] - Level 38
 
 | slots = 
 
@@ -33,9 +33,10 @@
 | where_to_obtain = 
 
 {{SpellWhereTable|
-{{SpellWhereRowB | [[Temple of Solusek Ro]] | [[Terblyn Zelbus]] | Caster Quest NPC Area | (441,-72) }}
+{{SpellWhereRowB | [[Temple of Solusek Ro]] | [[Terblyn Zelbus]] | Caster Quest NPC Area (unconfirmed for Kunark) | (441,-72) }}
+{{SpellWhereRowB | [[Cabilis|Cabilis]] | [[Scribe Traxiss]] | Southwest region | (-105,490) }}
 }}
 | TableLocations = Temple of Solusek Ro
-| TableEra = {{{TableEra|Velious}}}
+| TableEra = {{{TableEra|Kunark}}}
 
 }}

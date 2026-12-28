@@ -149,7 +149,6 @@ When creating the raid instance, players can choose between solo and multiplayer
 
 Both instances are a single room, with four seahorse trash mobs and the boss.  The seahorses are in the north, south, east and west of the map, with the boss roaming below them.
 
-[[Category: Zones]]
-[[Category: Loc Mapped]]
-
-[[Category: Zones]]
+[[Category:Zones]]
+[[Category:Raid Zones]]
+[[Category:Loc Mapped]]

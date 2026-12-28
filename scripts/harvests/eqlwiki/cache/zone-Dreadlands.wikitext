@@ -15,7 +15,7 @@ The Dreadlands is the name given to the harsh lands surrounding the ancient Karn
 |'''[[Gorenaire]]''', [[A dread widow]], [[a mountain giant patriarch]], [[a wulfware lonewolf]], [[wraithbone champion]]
 |-
 ! ''' Unique Items: '''
-|{{:Axe of the Iron Back}}, {{:Yellow Whip}}, {{:Drachnid Thyxl}}, {{:Forest Loop}}, {{:Gem Encrusted Ring}}, {{:Giant Foreman's Tunic}}, {{:Giant Grub Digger}}, {{:Giant Lord's Tunic}}, {{:Giant Sized Monocle}}, {{:Giant Tree Flayer}}, {{:Hammer of Flattening}}, {{:Lumberjack's Cap}}, {{:Straw Spun Belt}}, {{:Treeflayer}}, {{:Tree Weave}}, {{:Weighted Axe}}, {{:Wraith Bone Hammer}}
+|{{:Axe of the Iron Back}}, {{:Yellow Whip}}, {{:Drachnid Thyxl}}, {{:Forest Loop}}, {{:Gem Encrusted Ring}}, {{:Giant Foreman's Tunic}}, {{:Giant Grub Digger}}, {{:Giant Lord's Tunic}}, {{:Giant Sized Monocle}}, {{:Giant Tree Flayer}}, {{:Hammer of Flattening}}, {{:Lumberjack's Cap}}, {{:Straw Spun Belt}}, {{:Tree Weave}}, {{:Weighted Axe}}, {{:Wraith Bone Hammer}}
 |-
 ! ''' Related Quests: '''
 |[[Bard Epic Quest]], [[Necromancer Skullcap Quests|Necromancer Skullcap]], [[The Lost Circle]]

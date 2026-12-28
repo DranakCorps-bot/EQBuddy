@@ -19,7 +19,17 @@
 </li><li> {{:Pearlescent Mask}}
 </li><li> {{:Razing Sword of Skarlon}}
 </li><li> {{:Silvery Two Handed Axe}}
+</li><li> {{:Singing Steel Vambraces}}
 </li><li> {{:Potion of Wolves Blood}}
+</li><li> {{:10 Dose Serpent's Conviction}}
+</li><li> {{:Cobalt Helm}}
+</li><li> {{:Serpent's Conviction}}
+</li><li> {{:Shiverback-Hide Gloves}}
+</li><li> {{:Spiroc Wingblade}}
+</li><li> {{:Summoned: Heatstone}}
+</li><li> {{:Tolan's Darkwood Boots}}
+</li><li> {{:Ceremonial Giant War Sword}}
+</li><li> {{:Ring of the Frozen Flame}}
 </li><li> See also items with [[Ultravision]]
 </li><li> See also items with [[Truesight]]
 </li></ul>

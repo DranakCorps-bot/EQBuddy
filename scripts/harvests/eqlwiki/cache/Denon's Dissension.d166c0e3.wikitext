@@ -12,7 +12,8 @@
 
 | slots = 
 
-{{SpellSlotRowSmart | 1 | Decrease Mana by 22 (L35) to 30 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Decrease Mana by 22 (L35) to 32 (L55) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Hits up to 8 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | Enhanced by instrument? | '''Yes''' | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Brass | Brass]]

@@ -11,6 +11,7 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Shissar Focus Staff}}
+</li><li> {{:Shissar Psyonicist Staff}}
 </li></ul>
 
 | slots = 

@@ -1,7 +1,7 @@
 {{Kunark Era}}
 {{Spellpagesmart|
 
-| spellname = Sloths Healing
+| spellname = Sloth's Healing
 | spellicon = 118
 | description = Imbues your target with healing of a sloth spirit, healing 300 hit points every 6 seconds for 24 seconds, but vastly decreasing their movement rate. 
 | Table = {{{Table|0}}}
@@ -10,7 +10,7 @@
 | classes = 
 
 
-* [[Shaman]] - Level 50+
+* [[Shaman]] - Level 58+
 | slots = 
 
 {{SpellSlotRow | 1 | Increase Current Hit Points by 300 per Tick }}

@@ -29,11 +29,11 @@
    "Era": "Classic",
    "Verbatim": "{{Classic Era}}"
   },
-  "Chardok (Post-Revamp)": {
-   "Era": "Chardok Revamp",
-   "Verbatim": "{{Chardok Revamp Era}}"
+  "Chardok": {
+   "Era": "Kunark",
+   "Verbatim": "{{Kunark Era}}"
   },
-  "Chardok (Pre-Revamp)": {
+  "Chardok (Post-Revamp)": {
    "Era": "Kunark",
    "Verbatim": "{{Kunark Era}}"
   },
@@ -382,6 +382,10 @@
    "Verbatim": "{{Velious Era}}"
   },
   "Timorous Deep": {
+   "Era": "Kunark",
+   "Verbatim": "{{Kunark Era}}"
+  },
+  "Tomar's Terrorfields": {
    "Era": "Kunark",
    "Verbatim": "{{Kunark Era}}"
   },

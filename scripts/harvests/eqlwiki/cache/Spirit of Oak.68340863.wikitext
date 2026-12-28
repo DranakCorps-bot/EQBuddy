@@ -43,6 +43,13 @@
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Guardian wurm]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
+
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

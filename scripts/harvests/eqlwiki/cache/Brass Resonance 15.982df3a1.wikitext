@@ -13,8 +13,8 @@ BRD
 | items_with_effect = 
 
 <ul>
-<li>{{:Denon's Horn of Disaster}}</li>
-</ul> 
+<li>{{:Denon's Horn of Disaster}}</li><li> {{:Drolvarg Warcaller}}
+</li></ul> 
 
 | slots = 
 {{SpellSlotRow | 1 | Increases the power of brass instrument based bard songs by up to 150% }}

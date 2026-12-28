@@ -11,7 +11,6 @@
 | slots = 
 
 {{SpellSlotRow | 1 | Increase Hitpoints v2 by 300 per tick }}
-{{SpellSlotRow | 3 | Decrease Movement Speed by 70-90% }} (unsure of exact %).
 {{SpellSlotRow | 11 | Decrease Attack Speed by 30% }}
 
 | skill = [[Skill Alteration | Alteration]]
@@ -63,6 +62,8 @@
 * [[Nexona]]
 * [[Phara Dar]]
 * [[Silverwing]]
+* [[Hoshkar]]
+* [[Venril`s Left Hand]]
 
 [[Western Wastes]]
 * [[Harla Dar]]

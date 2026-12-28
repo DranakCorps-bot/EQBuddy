@@ -10,6 +10,7 @@
 | classes =
 
 * [[Druid]] - Level 43
+* [[Ranger]] - Level 59
 
 | items_with_effect =
 

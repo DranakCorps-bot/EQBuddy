@@ -1,0 +1,38 @@
+{{Classic Era}}
+{{Spellpagesmart|
+
+| spellname = Jarsath's Frenzy
+| spellicon = 49
+| description = Sends you into a frenzy, increasing your strength, dexterity, and armor class.
+
+| classes = 
+
+| slots = 
+
+{{SpellSlotRow | 3 | Increase AC by 8 }}
+{{SpellSlotRow | 5 | Increase AGI by 10 (L1) to 25 (L50) }}
+{{SpellSlotRow | 6 | Increase STR by 15 (L1) to 27 (L50) }}
+{{SpellSlotRow | 7 | Increase DEX by 11 (L1) to 25 (L50) }}
+
+| skill = [[Skill Abjuration | Abjuration]]
+
+| mana = 0
+| range = 0
+| casting_time = 0
+| fizzle_time = 0
+| recast_time = 0
+| duration = 20.5 min
+| target_type = Self
+| spell_type = Statistic Buff
+| resist = Unresistable
+
+| msg_cast_on_you = You go berserk.
+| msg_cast_on_other = Target goes berserk.
+| msg_wears_off = Your frenzy fades.
+
+| items_with_effect = 
+
+<ul><li> {{:Claw of the Spiritual Elder}}
+</li></ul>
+
+}}

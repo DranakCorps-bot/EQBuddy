@@ -12,6 +12,9 @@ This spell is cast by NPCs only.
 
 <ul><li> {{:10 Dose Greater Potion of Heat}}
 </li><li> {{:10 Dose Minor Potion of Heat}}
+</li><li> {{:Greater Potion of Heat}}
+</li><li> {{:Minor Potion of Heat}}
+</li><li> {{:Potion of Heat}}
 </li></ul>
 
 | slots = 

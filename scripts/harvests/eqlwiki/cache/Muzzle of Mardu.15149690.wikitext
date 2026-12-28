@@ -36,6 +36,9 @@
 [[Emerald Jungle]]
 * [[Severilous]]
 
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 }}

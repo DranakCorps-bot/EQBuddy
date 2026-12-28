@@ -26,7 +26,9 @@
 | msg_cast_on_other = Someone  shrieks as their bones are set ablaze.
 | msg_wears_off =  
 
-| where_to_obtain = 
+| where_to_obtain =
+[[Chardok]]
+* [[Battle Master Ska`tu]] 
 
 <ul>
 <li>[[Necromancer#Spell Vendors|Necromancer Spell Vendors]]</li>

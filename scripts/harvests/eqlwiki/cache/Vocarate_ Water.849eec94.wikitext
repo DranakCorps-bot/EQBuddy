@@ -9,7 +9,7 @@
 
 | slots = 
 
-{{SpellSlotRow | 1 | Summon Pet: SumWaterR13 }}
+{{SpellSlotRow | 1 | Summon Pet: Level 45 [[Vocarate: Water Summon|Water Elemental]] }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 
@@ -39,5 +39,13 @@
 
 
 * Kunark Level 50+ Mob Drop
+* Plane of Sky Level 50+ Mob Drop
+
+[[Old Sebilis]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+
+[[Plane of Sky]]
+* [[Keeper of Souls]]
 
 }}

@@ -1,0 +1,36 @@
+{{Kunark Era}}{{Spellpage|
+
+| spellname = Water Elemental Strike
+| spellicon = 56
+| description = Slashes your target with shards of ice causing 132 damage.
+
+| classes = 
+
+This spell is cast by NPCs only.
+
+| slots = 
+
+{{SpellSlotRow | 1 | Decrease Hitpoints by 132 }}
+
+| other = 
+
+* [[Magician|Magician's]] [[Vocarate: Water]] Elemental Ability
+
+| skill = 
+| mana = 0
+| range = 50
+| casting_time = 0.00
+| fizzle_time = 0.00
+| recast_time = 6.00
+| duration = Instant
+| target_type = Single
+| spell_type = Direct Damage
+| resist = Cold (0)
+
+| msg_cast_on_you = You are slashed by shards of ice.
+| msg_cast_on_other = Someone is slashed by shards of ice.         
+| msg_wears_off =                
+
+}}
+
+[[Category:NPC Only Spells]]

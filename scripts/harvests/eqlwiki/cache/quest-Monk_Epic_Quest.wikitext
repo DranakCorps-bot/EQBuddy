@@ -1,7 +1,4 @@
 {{Epics Era}}
-
-<onlyinclude>
-
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Erudin]]
@@ -10,271 +7,338 @@
 | [[Tomekeeper Danl]]
 |-
 ! ''' Recommended Level: '''
-| 46+
+| 46+ to equip the reward, 50 to use its click effect
 |-
 ! ''' Classes: '''
 | [[Monk]]
 |-
 ! ''' Related Zones: '''
-| Various
+| [[Erudin]], [[Rathe Mountains]], [[Southern Karana]], [[Chardok]], [[Karnor's Castle]], [[Dreadlands]], [[Skyfire Mountains]], [[Timorous Deep]], [[Lavastorm Mountains]], [[Plane of Sky]], [[Mines of Nurga]], [[The Overthere]], [[Lake of Ill Omen]], [[Trakanon's Teeth]]
 |-
 ! ''' Related NPCs: '''
-| Various
+| [[Tomekeeper Danl]], [[Brother Zephyl]], [[Brother Qwinn]], [[Brother Balatin]], [[Lheao]], [[a fire sprite]], [[Eejag]], [[a presence]], [[Gwan]], [[a sleeping ogre]], [[Trunt]], [[Astral Projection (Overthere)|Astral Projection]], [[Deep]], [[Vorash]], [[Xenevorash]], [[Kaiaren]]
 |}
 
-== Rewards ==
+== Reward ==
 
-<ul><li> {{:Robe of the Lost Circle}}
-</li><li> {{:Robe of the Whistling Fists}}
-</li><li>{{:Celestial Fists}}
-     <ul><li>Require level 46 to equip, level 50 to click, and change the Damage / Delay of both of your fists to 9/16.
-     </li></ul>
-</li></ul>
+* [[Celestial Fists]]
 
-== Short Walkthrough/Checklist ==
+The fists change the damage and delay of both of your hands to 9/16.
+
+== Faction Requirements ==
+
+'''You don't need to raise any faction, but these two only take items while they are indifferent to you.'''
+
+{| class="wikitable"
+! Who !! You need !! How to get there
+|-
+| [[Brother Balatin]] (Stage 1) || Indifferent || [[Skill Sneak|Sneak]] up from behind, or have him charmed
+|-
+| [[a sleeping ogre|The sleeping ogre]] (Stage 5) || Indifferent || [[Skill Sneak|Sneak]] up from behind, or have him charmed
+|}
+
+== Items You Can Get Any Time ==
+
+You don't need to be on a step of the quest to loot these, so gather them whenever you like. They are all No Trade, so you have to loot them yourself.
+
 {{CheckboxList}}
-* ''' Kill [[Brother Zephyl]] or [[Brother Qwinn]] and loot [[Robe of the Lost Circle]] OR perform the following sub-quest. '''
-:* ''' [[Monks of The Whistling Fist|Robe of the Lost Circle]] sub-quest '''
-::* Obtain [[Purple Headband]] via quests.
-::* Obtain [[Red Sash of Order]] via quests.
-::* Kill [[Targin the Rock]] in [[Nagafen's Lair]] King room to get [[Code of Zan Fi]].
-::* Kill [[Raster of Guk]] in [[Lower Guk]] to get [[The Idol]]. It should be noted you CANNOT MQ the idol and sash to [[Brother Zephyl]].
-::* Turn in [[Purple Headband]] and [[Code of Zan Fi]] to [[Brother Qwinn]] in [[Southern Karana]] to get [[Needle of the Void]]. This turn-in was successfully multiquested (MQ'd) as of 2024-09-14.
-::* Turn in [[Red Sash of Order]] and [[The Idol]] to [[Brother Zephyl]] in [[Rathe Mountains]] to get [[Rare Robe Pattern]].
-::* Combine [[Shadow Wolf Pelt]], [[Silk Swatch]], and [[Gather Shadows|Spell: Gather Shadows]] in sewing kit to make [[Shadow Silk]] ([[Tailoring]] 36).
-::* Combine [[Shadow Silk]], [[Needle of the Void]], [[Rare Robe Pattern]], and [[Jonthan's Whistling Warsong|Song: Jonthan's Whistling Warsong]] in a sewing kit to make '''[[Robe of the Lost Circle]]''' (no skill check)
-
-* ''' [[The Lost Circle|Robe of the Whistling Fists]] sub-quest'''
-:* Kill [[an iksar betrayer]] in [[Chardok]] and loot [[A Metal Pipe]] (Fi).
-:* Kill [[a drolvarg pawbuster]] in [[Karnor's Castle]] and loot [[A Metal Pipe]] (Zan).
-:* Turn in the two pipes and [[Robe of the Lost Circle]] to [[Brother Balatin]] (must not be aggro'd. Charm and sneak both work, pacify does NOT work.) in [[Dreadlands]] to receive '''[[Robe of the Whistling Fists]]'''.
-
-* ''' First Book'''
-:* Get an [[Immortals]] book from any named mob in [[Skyfire]].
-:* Turn in [[Immortals]] to [[Tomekeeper Danl]] in the [[Erudin]] library for [[Danl's Reference]].  Do not turn in while Feigned Death.  Danl will eat your turn in. 
-:* Save this until the final turn in so you may keep your robe longer.
-:* Find [[Lheao]] in the hidden cove in [[Timorous Deep]]. Turn in [[Danl's Reference]] and [[Robe of the Whistling Fists]] to get '''[[Celestial Fists (book)]]'''.
-
-* ''' Fist of Fire'''
-:* Find [[a fire sprite]] in [[Lavastorm Mountains]] and say "I challenge Eejag" to spawn [[Eejag]]. Kill Eejag and loot '''[[Charred Scale]]'''.
-
-* ''' Fist of Air'''
-:* Go to Dojorn's Island (Isle 1.5) in [[Plane of Sky]]. Hand Scale to [[a presence]] to spawn [[Gwan]]. Kill Gwan and loot '''[[Breath of Gwan]]'''.
-
-* ''' Fist of Earth'''
-:* Hand [[Breath of Gwan]] in to [[a sleeping ogre]] in [[Mines of Nurga]] to spawn [[Trunt]]. Kill Trunt and loot '''[[Trunt's Head]]''' (Note: a sleeping ogre must con indifferently, use sneak from behind to turn in).
-
-* ''' Fist of Water'''
-:* '''OPTIONAL''' Find dark elf named [[Deep]] in underwater caverns of [[Lake Rathetear]] and turn in the Head. She will give it back then despawn. 
-:* Go to [[Overthere]] and locate a monk named [[Astral Projection (Overthere)]]. Hand him [[Trunt's Head]] and receive [[Eye of Kaiaren]].
-:* In [[Lake of Ill Omen]] (It's not on the platform, but on the shore, loc neg 1900 neg 950), give an [[Astral Projection (LOIO)]] the [[Eye of Kaiaren]] to spawn [[Vorash]] and [[Deep]]. Once [[Vorash]] dies, [[Xenevorash]] will spawn. Kill [[Xenevorash]] and loot '''[[Demon Fangs]]'''.
-
-* ''' Book Conversion (Dealing with Kaiaren): '''
-:* SUPER DUPER IMPORTANT: If you are doing/receiving an MQ or you do not have your Demon Fangs in hand and ready, do NOT turn in [[Celestial Fists (book)]] to Sane Kaiaran and receive [[Book of Celestial Fists]] because Sane Kaiaren will despawn within 30 minutes. If you lose [[Celestial Fists (book)]] you can no longer spawn Sane Kaiaren for the final epic turn in and will have to either 1) wait for another monk to spawn Sane Kaiaren or 2) petition for reimbursement and wait a month or more for Sirken's response.
-:* Give [[Celestial Fists (book)]] to <b><u>mad</u></b> [[Kaiaren]] at the ruins near Sebilis in [[Trakanon's Teeth]] and he hands you back the book, then he punches you in the face - you can either kill him or feign off the aggro.
-:* Go to <b><u>sane</u></b> [[Kaiaren]], who spawns over by the lake in TT (p305, p2470 in an empty hut) <b><u>after</u></b> you hand in [[Celestial Fists (book)]] to mad [[Kaiaren]].
-:* Hand [[Celestial Fists (book)]] to <b><u>sane</u></b> [[Kaiaren]] and he hands you back a ''slightly different'' book called [[Book of Celestial Fists]].
-
-* ''' Final Turn-in'''
-:* Turn in the modified [[Book of Celestial Fists]] and [[Demon Fangs]] to <b><u>sane</u></b> [[Kaiaren]] to receive the monk epic, [[Celestial Fists]].
+{| class="wikitable"
+! Item !! NPC !! Zone !! Stage
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-robe-of-the-lost-circle">[[Robe of the Lost Circle]]</li></ul>
+| [[Brother Zephyl]] or [[Brother Qwinn]] || [[Rathe Mountains]] or [[Southern Karana]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-a-metal-pipe-fi">[[A Metal Pipe]] (Fi)</li></ul>
+| [[an iksar betrayer]] || [[Chardok]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-a-metal-pipe-zan">[[A Metal Pipe]] (Zan)</li></ul>
+| [[a drolvarg pawbuster]] || [[Karnor's Castle]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-immortals">[[Immortals]]</li></ul>
+| The named creatures || [[Skyfire Mountains]] || 2
+|}
 {{End}}
 
-'''IMPORTANT: Turning your final pieces in to <u>mad</u> [[Kaiaren]] instead of <u>sane</u> Kaiaren will cause your items to be lost.'''
-''' Summary Version of Final Turnin '''
-Go to Kaiaren near Seb, turn in book, feign death.
-Run to Hut by the lake where new Kaiaren spawns.
-Hand him just the book. he gives it back.
-Give your new book and demon fangs back to him for your epic...
+== Before You Start ==
+
+'''There are two Kaiarens in [[Trakanon's Teeth]].''' One is mad and one is sane. '''Never give your final items to the mad one, because you will lose them.'''
+
+'''Have the [[Demon Fangs]] in hand before you see either Kaiaren.''' The sane one only appears after you visit the mad one, and he doesn't stay for long. If he leaves after he has swapped your book, you can't bring him back yourself. You would have to wait for another monk to do it.
+
+'''Don't hand anything to [[Tomekeeper Danl]] while you are feigning death.''' He keeps the item and gives you nothing.
 
-== Long Walkthrough with dialogue ==
+'''Fights to plan for:'''
 
-''' The Books '''
+{| class="wikitable"
+! Target !! Zone !! Level !! Hit points !! Good to know
+|-
+| [[Brother Zephyl]] || [[Rathe Mountains]] || 61 || 60,000 || Summons and knocks you back. Resists magic
+|-
+| [[Brother Qwinn]] || [[Southern Karana]] || 61 || 20,000 || You need only one of the two brothers. Summons
+|-
+| [[an iksar betrayer]] || [[Chardok]] || 52 to 53 || 14,750 || Can be slowed and rooted
+|-
+| [[Eejag]] || [[Lavastorm Mountains]] || 55 || 22,750 || You fight him in the lava. Summons
+|-
+| [[Gwan]] || [[Plane of Sky]] || 57 || 24,000 || Knocks you back. Enrages
+|-
+| [[Trunt]] || [[Mines of Nurga]] || 59 || 29,000 || Immune to magic and poison. Enrages
+|-
+| [[Deep]] and [[Vorash]] || [[Lake of Ill Omen]] || 57 to 59 || 29,500 / 25,750 || Both attack at once
+|-
+| [[Xenevorash]] || [[Lake of Ill Omen]] || 65 || 32,500 || Summons. Stuns everyone nearby
+|}
 
-[[Tomekeeper Danl]] can be found on the second floor of the library (the three story building in the center of Erudin's courtyard nearest Tox forest.
+== Checklist ==
 
-You say, 'Hail Tomekeeper Danl' 
+These steps assume you already have the items from [[#Items You Can Get Any Time|Items You Can Get Any Time]].
 
-Tomekeeper Danl says 'Good day, citizen. Please remember to keep your voice down in our library. Feel free to browse the extensive collection of books we have on display. Learning is all about you and our library is the greatest collection of educational literature in the world, as you can no doubt see. However, there are a few books we do not own and we are prepared to pay well to acquire [rare finds]. 
+{{CheckboxList}}
+'''Stage 1: Robe of the Whistling Fists'''
+<ul>
+<li data-eql-persist="step-give-both-metal-pipes-and-the-robe-of-the-lost">Give both [[A Metal Pipe|Metal Pipes]] and the [[Robe of the Lost Circle]] to [[Brother Balatin]] in [[Dreadlands]] and receive the [[Robe of the Whistling Fists]]</li>
+</ul>
 
-You say, 'What rare finds?' 
+'''Stage 2: The Celestial Fists Book'''
+<ul>
+<li data-eql-persist="step-give-immortals-to-tomekeeper-danl-in-erudin-and">Give [[Immortals]] to [[Tomekeeper Danl]] in [[Erudin]] and receive [[Danl's Reference]]</li>
+<li data-eql-persist="step-give-danls-reference-and-the-robe-of-the-whistling">Give [[Danl's Reference]] and the [[Robe of the Whistling Fists]] to [[Lheao]] in [[Timorous Deep]] and receive the '''[[Celestial Fists (book)]]'''. You lose the robe here, so you can leave this until last</li>
+</ul>
 
-Tomekeeper Danl says 'Yes, any rare books, tomes, essays, or other literature you find may be of interested to me. Although the finds I am interested in are quite high profile and would most likely only be found in the possession of very powerful or influential beings. Give me what you have found and I will pay you what it is worth to us. 
+'''Stage 3: Fist of Fire'''
+<ul>
+<li data-eql-persist="step-say-i-challenge-eejag-to-a-fire-sprite-in-lavastorm">Say '''I challenge Eejag''' to [[a fire sprite]] in [[Lavastorm Mountains]]</li>
+<li data-eql-persist="step-kill-eejag-and-loot-the-charred-scale">Kill [[Eejag]] and loot the '''[[Charred Scale]]'''</li>
+</ul>
 
-'''The book he requires is called Immortals, which can be found on various named mobs in [[Skyfire]] (Guardian of Felia, A Lava Walker, A Wandering Wurm, Black Scar). '''
+'''Stage 4: Fist of Air'''
+<ul>
+<li data-eql-persist="step-give-the-charred-scale-to-a-presence-in-plane-of">Give the [[Charred Scale]] to [[a presence]] in [[Plane of Sky]]</li>
+<li data-eql-persist="step-kill-gwan-and-loot-the-breath-of-gwan">Kill [[Gwan]] and loot the '''[[Breath of Gwan]]'''</li>
+</ul>
 
-'''Give Tomekeeper Danl the book of Immortals and get this response:''' 
+'''Stage 5: Fist of Earth'''
+<ul>
+<li data-eql-persist="step-give-the-breath-of-gwan-to-a-sleeping-ogre-in-mines">Give the [[Breath of Gwan]] to [[a sleeping ogre]] in [[Mines of Nurga]] while he is indifferent to you</li>
+<li data-eql-persist="step-kill-trunt-and-loot-trunts-head">Kill [[Trunt]] and loot '''[[Trunt's Head]]'''</li>
+</ul>
 
-Tomekeeper Danl gasps at the sight of the rare book and says, 'This is a great find indeed! I can only imagine who you had to.. persuade to give you the book. Our library would be very interested in acquiring this and I am prepared to give you this platinum and a referral that marks you as a friend of the library. If only [Lheao] could see this.' 
+'''Stage 6: Fist of Water and the Master'''
+<ul>
+<li data-eql-persist="step-give-trunts-head-to-the-astral-projection-in-the">Give [[Trunt's Head]] to the [[Astral Projection (Overthere)|Astral Projection]] in [[The Overthere]] and receive the [[Eye of Kaiaren]]</li>
+<li data-eql-persist="step-give-the-eye-of-kaiaren-to-the-astral-projection-in">Give the [[Eye of Kaiaren]] to the [[Astral Projection (LOIO)|Astral Projection]] in [[Lake of Ill Omen]]. [[Deep]] and [[Vorash]] appear</li>
+<li data-eql-persist="step-kill-vorash-then-kill-xenevorash-and-loot-the-demon">Kill [[Vorash]], then kill [[Xenevorash]] and loot the '''[[Demon Fangs]]'''</li>
+</ul>
 
-You say, 'Who is Lheao?' 
+'''Stage 7: Celestial Fists'''
+<ul>
+<li data-eql-persist="step-give-the-celestial-fists-book-to-the-mad-kaiaren-in">Give the [[Celestial Fists (book)]] to the '''mad''' [[Kaiaren]] in [[Trakanon's Teeth]]. He hands it back and attacks</li>
+<li data-eql-persist="step-go-to-the-sane-kaiaren-by-the-lake-and-give-him">Go to the '''sane''' [[Kaiaren]] by the lake and give him only the [[Celestial Fists (book)]]. Receive the [[Book of Celestial Fists]]</li>
+<li data-eql-persist="step-give-the-book-of-celestial-fists-and-demon-fangs-to">Give the [[Book of Celestial Fists]] and [[Demon Fangs]] to the '''sane''' [[Kaiaren]] and receive the '''[[Celestial Fists]]'''</li>
+</ul>
+{{End}}
 
-Tomekeeper Danl says 'Lheao was my predecessor here at the Library of Erudin. He has since retired, just a few years ago. I'm sure he would be most impressed with your find and offer insightful conversation on the subject. Although I'm not sure one of your profession would be interested in such a scholarly endeavor, no offense. If you are interested, find him and tell him you found the book 'Immortals.' I'm not sure where he has retired to, but I hear it is near an ocean somewhere. 
+== Walkthrough ==
 
-'''He gives you a piece of paper called [[Danl's Reference]]. '''
+=== Stage 1: Robe of the Whistling Fists ===
 
-'''Before continuing on, you will need to complete the following quests in this order: '''
+'''Robe of the Lost Circle'''
 
-* [[Monk Sash Quests]] to obtain [[Red Sash of Order]]
-* [[Monk Headband Quests]] to obtain [[Purple Headband]]
-* [[Monks of The Whistling Fist]] to obtain [[Robe of the Lost Circle]]
-* [[The Lost Circle]] to obtain [[Robe of the Whistling Fists]], which is required in the next part of the monk epic
+The quickest way is to loot it. You need only one of these two:
+* [[Brother Zephyl]] walks around the hill giant hill in [[Rathe Mountains]]. Fight with your back to a tree or wall. If his knockback keeps you away too long, he goes back to full health.
+* [[Brother Qwinn]] appears at {{Loc|Southern Karana|-4833, 3176}} in [[Southern Karana]] and wanders. He shares his spawn with [[Narra Tanith]] and [[an escaped Splitpaw gnoll]] on a 20 minute timer.
 
-'''Next, head to the hidden oasis in [[Timorous Deep]]. Once there, speak to Lheao.''' 
+You can also earn the robe through the [[Monks of The Whistling Fist]] quest. That one needs a [[Purple Headband]] ([[Monk Headband Quests]]) and a [[Red Sash of Order]] ([[Monk Sash Quests]]).
 
-You say, 'Hail Lhaeo' 
+'''The two pipes'''
 
-Lheao jumps at your voice and begins laughing at his skittishness. He says, 'Ahh, hello there. Not many people know of this place, so visitors are quite rare. Hehehe. It's a very beautiful place indeed, so, ummm, please don't go telling everyone you know about it. Heheh. Thanks, friend.' 
+Both are called [[A Metal Pipe]], but they are different items. Cast [[Identify]] on one to see which you have.
+* '''Fi:''' [[an iksar betrayer]] is in [[Chardok]] by the bridge, near {{Loc|Chardok|-325, -25}}.
+* '''Zan:''' [[a drolvarg pawbuster]] is in [[Karnor's Castle]].
 
-You say, 'I have found the book Immortals' 
+'''Brother Balatin'''
 
-Lheao looks up at you, eyes wide in astonishment, and says, 'My god, you found 'Immortals'?! Where did you find it? Never mind, that is unimportant. I have in my possession a book that explains more about these individuals. Its value is unimaginable as well as the impact it is capable of. As you can see, I grow old. I need an individual to watch over this book and make sure it is protected. Would you be willing to [take this responsibility]?' 
+[[Brother Balatin]] is a skeleton in the undead city in [[Dreadlands]], at {{Loc|Dreadlands|973, 9055}}. He is an uncommon spawn that shares his spot with a [[plaguebone skeleton]], and he leaves after 10 minutes. He won't take items while he is hostile. Sneaking up from behind or charming him works. [[Pacify]] does not.
 
-You say, 'I will take this responsibility' 
+Give him both pipes and the [[Robe of the Lost Circle]] for the [[Robe of the Whistling Fists]]. See [[The Lost Circle]] for his full story.
 
-Lheao says 'I'm sorry, but I could only give this book to a true master, such as a member of the Whistling Fists Order. And unless you can give me proof that you are one, in addition to Danl's reference, which is very unlikely, there is no way I'll let you take charge of [the Celestial Fists]. 
+=== Stage 2: The Celestial Fists Book ===
 
-You say, 'What Celestial Fists?' 
+[[Immortals]] drops from named creatures in [[Skyfire Mountains]]. The [[Immortals]] page lists them all.
 
-Lheao says 'The Celestial Fists is the title of a book written by an unknown author. His writing is sub par but the legend is interesting from a biographical standpoint alone. Its rarity commands top dollar in the scholarly community but the secrets revealed in the book are what truly makes it dangerous. I've thought many times to destroy it but just couldn't. I hope I'm able to find someone to watch over it soon. 
+[[Tomekeeper Danl]] is on the second floor of the library in [[Erudin]], at {{Loc|Erudin|-1093, -243}}. Give him [[Immortals]] for [[Danl's Reference]].
 
-'''Hand in [[Robe of the Whistling Fists]] and [[Danl's Reference]] to get this response:''' 
+[[Lheao]] is in the Hidden Oasis at the far south end of [[Timorous Deep]], at {{Loc|Timorous Deep|-11630, -2210}}. Give him the reference and the [[Robe of the Whistling Fists]] for the '''[[Celestial Fists (book)]]'''. You don't need the book until Stage 7, so you can keep wearing the robe until then.
 
-Lheao says 'Astonishing! To think that you are a master of an order thought to be lost to our world. Forgive my earlier doubts. I believe you are indeed worthy to be given the responsibility of watching over this book. Take great care that it does not fall into the wrong hands as it would be truly disastrous. 
+=== Stage 3: Fist of Fire ===
 
-'''The Celestial Fists Book is illegible. '''
+Find [[a fire sprite]] in [[Lavastorm Mountains]]. It looks like an imp and roams the western half of the zone. If none are up, kill [[a fire imp|fire imps]] until one appears. Say '''I challenge Eejag'''. If you don't see a shout across the zone, [[Eejag]] is already up.
 
-'''The next section for the book requires you to go to [[Trakanon's Teeth]] and find an NPC named [[Kaiaren]]. [You should wait on doing this part until you have defeated Eejag, Gwan, Trunt, Vorash, Deep and Xenovorash, because you want to spawn Sane Kaiaren when (and ONLY when) you are ready for the final turn in - otherwise he will despawn after several hours, and turning the items in to Mad Kaiaren will lead to your items being eaten.] He is located at Loc -1609, -2679, in the undead ruins.''' 
+He is at the bottom of the lava pit near the entrance to [[Nagafen's Lair]], at {{Loc|Lavastorm Mountains|1073, 273}}. Look for the thin plume of smoke near the middle and go straight down. He can't be pulled out, so everyone fights in the lava. Loot the '''[[Charred Scale]]'''.
 
-You say, 'Hail Kaiaren' 
+=== Stage 4: Fist of Air ===
 
-: Kaiaren says, "AHHH get it away from me go away .. leave me alone". 
+Go to island 1.5 in [[Plane of Sky]], also called Noble Dojorn's island. [[a presence|The presence]] is at {{Loc|Plane of Sky|286, 1043}}. It is invisible, so you only see its name.
 
-You say, 'What Celestial Fists?' 
+Give it the [[Charred Scale]] and [[Gwan]] takes its place. He waits until you attack or say '''I am prepared'''. Pull him into the windmill so his knockback can't throw you off the island. Loot the '''[[Breath of Gwan]]'''.
 
-: Kaiaren says 'Eh? What's that? Bah! That was destroyed long ago. Don't waste my time with fairy taAAAAAGGHHH GET IT AWAY!!!! HELP!!! They're all over MEHEHEHEHEEEEEEee!! 
+=== Stage 5: Fist of Earth ===
 
-'''Hand [[Celestial Fists (book)]] to [[Kaiaren]], you will get the [[Celestial Fists (book)]] back and get this response:''' 
+[[a sleeping ogre|The sleeping ogre]] is in [[Mines of Nurga]]. He attacks on sight, so use [[Skill Sneak|Sneak]] from behind or have him charmed before you hand him the [[Breath of Gwan]].
 
-: Kaiaren's eyes open wide and he attacks you! 
+[[Trunt]] attacks right away. He is immune to magic, poison and stuns, and he hits everyone close to him for about 200. A sturdy tank matters most here. Loot '''[[Trunt's Head]]'''.
 
-'''If you kill him, you'll get the response:'''
+=== Stage 6: Fist of Water and the Master ===
 
-: 'Not bad.. Now lets see if you can find my trueform if you do we discuss this further.' 
+'''The two projections'''
 
-'''However it is not necessary to kill him. You can just Feign Death to eliminate his aggro.''' 
+You can first show [[Trunt's Head]] to [[Deep]], who lives in the caverns under [[Lake Rathetear]]. This is optional. She gives it back and leaves.
 
-'''Now go out and find Kaiaren's true form, which spawned when you gave the book to the angry form. This version is also called Kaiaren, and spawns at approximately +300, +2400 in a building next to the lake. He is indifferent to all. '''
+The first [[Astral Projection (Overthere)|Astral Projection]] is at the bottom of the scorpion chasm in [[The Overthere]], at {{Loc|The Overthere|767, 855|767, 855, -488}}. Give him [[Trunt's Head]] for the [[Eye of Kaiaren]]. There is no fight.
 
-'''Hand Kaiaren the book. (NOTE: The book you handed in was called [[Celestial Fists (book)]]. The book you get back is called [[Book of Celestial Fists]]. Do NOT hand this book in yet, as he will also be expecting an item you have not yet obtained).''' 
+'''Vorash, Deep and Xenevorash'''
 
-'''When you hand him the book, he says the following:'''
+'''Gather your group before this hand-in.''' The second [[Astral Projection (LOIO)|Astral Projection]] is on the platform in [[Lake of Ill Omen]], at {{Loc|Lake of Ill Omen|-806, -542}}. Give him the [[Eye of Kaiaren]] and [[Deep]] and [[Vorash]] both attack.
 
-: Kaiaren says 'Now, then. Where did you find this, monk? This is not just some light reading to be borrowed from the town library. Who gave this to you? 
+* Only [[Vorash]] has to die. Someone can lead [[Deep]] away.
+* When Vorash dies, [[Xenevorash]] appears on the platform, wherever you killed Vorash.
+* [[Xenevorash]] summons, and his stun hits everyone near him. Magic resistance helps, and so does standing at the edge of your melee range. Bring at least two healers.
+* Players have also killed them by leading them to the guards at [[Cabilis]].
 
-You say, 'I got it from Lheao' 
+Loot the '''[[Demon Fangs]]'''.
 
-: Kaiaren says 'Hmmm, never heard of him. Well, it doesn't matter, the book is here now. Curse that idiot for writing it in the first place. Not even sure why I let him stick around. If you ever see that clown monk Aradiel kick him in the shins for me! At any rate, I suppose you'd like to find the Fists and [have a nice chat with them], eh? Their master owes me much. I would reward you well if you were to bring me proof of the master's defeat' 
+=== Stage 7: Celestial Fists ===
 
-You say, 'I would like to have a nice chat with them' 
+'''Check that you have the [[Demon Fangs]] and the [[Celestial Fists (book)]] with you before you begin.'''
 
-: Kaiaren says 'Yes, I suppose you would. All you children looking for fame and glory will eventually learn the poison of ambition. But how will you find them? They are able to meld with their elements seamlessly and they certainly have no interest in fooling with the likes of you. No, you will need to get their attention. Fortunately, I know [how you can do this]. 
+# '''Mad Kaiaren''' is in the undead ruins near [[Old Sebilis]], at {{Loc|Trakanon's Teeth|-1609, -2679}}. Give him the [[Celestial Fists (book)]]. He hands it back and attacks. Kill him or use [[Feign Death]].
+# '''Sane Kaiaren''' now appears in the hut by the lake, at {{Loc|Trakanon's Teeth|305, 2470}}. Give him only the [[Celestial Fists (book)]]. He gives you a different one, the [[Book of Celestial Fists]].
+# Give '''sane Kaiaren''' the [[Book of Celestial Fists]] and the [[Demon Fangs]].
 
-You say, 'How can I do this?' 
+You receive the '''[[Celestial Fists]]'''! If you handed him the fangs together with the first book by mistake, give him the [[Book of Celestial Fists]] and he still finishes the quest.
 
-: Kaiaren says, 'My guess is that the weakest of the Fists will be the easiest to draw out. He is egotistical and arrogant. How he came to master the Discipline of Fire, I do not know. He will most likely be in another form, one of his element. When you find the one you believe to be the Fist, you must challenge him. If you use his true name, Eejag, in your formal challenge, he will respond. A flame can burn intensely but it cannot last for long. Know this when you battle him. 
+== Full Dialogue ==
 
-=== Eejag ===
+=== Stage 2 Dialogue: The Celestial Fists Book ===
 
-'''At this point, head on over to the [[Lavastorm Mountains]] with a group and find an imp named "[[A Fire Sprite]]" and say "I challenge Eejag." There will be a shout to the zone (if no shout, it means Eejag is already up):''' 
+'''You say, 'Hail Tomekeeper Danl''''
 
-: Eejag shouts, "What imbecile dares challenges a Celestial Fist?! Do you even know who you are challenging? HA! You are nothing but an insect! I will enjoy crushing you, I have not charred the flesh of an idiot in decades! If you truly wish to fight me, the battle shall be held in my own element. Come, challenger, come down to the pits of flowing fire." 
+: Tomekeeper Danl says 'Good day, citizen. Please remember to keep your voice down in our library. Feel free to browse the extensive collection of books we have on display. Learning is all about you and our library is the greatest collection of educational literature in the world, as you can no doubt see. However, there are a few books we do not own and we are prepared to pay well to acquire rare finds.
 
-'''Head over to the fire pit by the entrances to Sol A and Sol B. Under the middle smoke plume, about half way down, you'll see [[Eejag]] (an Iksar) swimming. He cannot be pulled so you'll have to fight him where he is -- in the lava. '''
+'''You say, 'What rare finds?''''
 
-'''Once killed, he drops a [[Charred Scale]]. '''
+: Tomekeeper Danl says 'Yes, any rare books, tomes, essays, or other literature you find may be of interested to me. Although the finds I am interested in are quite high profile and would most likely only be found in the possession of very powerful or influential beings. Give me what you have found and I will pay you what it is worth to us.
 
-=== Gwan ===
+''Give [[Tomekeeper Danl]] the [[Immortals]] book.''
 
-'''Now head up to the [[Plane of Sky]] and find an NPC named "[[A Presence]]" on Noble Dojorn's island. It is in the form of a shadowman so only the name is visible. '''
+: Tomekeeper Danl gasps at the sight of the rare book and says, 'This is a great find indeed! I can only imagine who you had to.. persuade to give you the book. Our library would be very interested in acquiring this and I am prepared to give you this platinum and a referral that marks you as a friend of the library. If only Lheao could see this.'
 
-'''Hand the [[Charred Scale]] over to [[A Presence]] and get this response:''' 
+'''You say, 'Who is Lheao?''''
 
-: a presence says 'Hahaha! That dolt Eejag fell to the likes of you? I'm not surprised. So, I guess this means you're here to challenge me. Normally, I wouldn't waste my time, but since you've defeated my younger brother, I suppose I'm obligated. I'm ready when you are, tell me when you're [prepared]. 
+: Tomekeeper Danl says 'Lheao was my predecessor here at the Library of Erudin. He has since retired, just a few years ago. I'm sure he would be most impressed with your find and offer insightful conversation on the subject. Although I'm not sure one of your profession would be interested in such a scholarly endeavor, no offense. If you are interested, find him and tell him you found the book 'Immortals.' I'm not sure where he has retired to, but I hear it is near an ocean somewhere.
 
-'''The Presence will despawn and a Human monk named [[Gwan]] appears in his place. Telling him 'I am prepared' causes him to attack (or do it the old fashioned way by engaging him first). '''
+''Go to [[Lheao]] in [[Timorous Deep]].''
 
-(NOTE: Gwan procs Fist of Air which can knock you backwards. This can be dangerous if you're too close to the island's edge.)
+'''You say, 'Hail Lhaeo''''
 
-'''Once dead, loot the [[Breath of Gwan]] and go directly to the [[Mines of Nurga]] to find [[a sleeping ogre]]. He's KOS so you may have to sneak for the turn-in or have an enchanter charm him.''' 
+: Lheao jumps at your voice and begins laughing at his skittishness. He says, 'Ahh, hello there. Not many people know of this place, so visitors are quite rare. Hehehe. It's a very beautiful place indeed, so, ummm, please don't go telling everyone you know about it. Heheh. Thanks, friend.'
 
-=== Trunt ===
+'''You say, 'I have found the book Immortals''''
 
-'''Once you're ready for a fight, hand him the Breath of Gwan to get this response:''' 
+: Lheao looks up at you, eyes wide in astonishment, and says, 'My god, you found 'Immortals'?! Where did you find it? Never mind, that is unimportant. I have in my possession a book that explains more about these individuals. Its value is unimaginable as well as the impact it is capable of. As you can see, I grow old. I need an individual to watch over this book and make sure it is protected. Would you be willing to take this responsibility?'
 
-: a sleeping ogre says 'Your path of wanton destruction ends here. Gwan and Eejag were impatient and hot-headed. You will not defeat me, for I have the patience and perseverance of stone, unlike the children you have beaten before me. Are you sure you want to challenge me? 
+'''You say, 'I will take this responsibility''''
 
-'''He won't give you a chance to respond. Trunt, a 59th level KOS ogre will immediately spawn and attack. He is immune to magic and a tougher fight than the previous ones. '''
+: Lheao says 'I'm sorry, but I could only give this book to a true master, such as a member of the Whistling Fists Order. And unless you can give me proof that you are one, in addition to Danl's reference, which is very unlikely, there is no way I'll let you take charge of the Celestial Fists.
 
-'''He drops [[Trunt's Head]].''' 
+'''You say, 'What Celestial Fists?''''
 
-=== Deep ===
+: Lheao says 'The Celestial Fists is the title of a book written by an unknown author. His writing is sub par but the legend is interesting from a biographical standpoint alone. Its rarity commands top dollar in the scholarly community but the secrets revealed in the book are what truly makes it dangerous. I've thought many times to destroy it but just couldn't. I hope I'm able to find someone to watch over it soon.
 
-'''Take the head to [[Lake Rathetear]] and find a 58th level dark elf named Deep who lives in the lake. Hand Trunt's Head to her to get the following:''' 
+''Give Lheao [[Danl's Reference]] and the [[Robe of the Whistling Fists]].''
 
-: Deep slowly opens her eyes and looks up at you. She stares at you a long while and then closes her eyes and lowers her head again, saying, 'Very well, if you wish death so greatly, we will be happy to oblige. My master projects part of himself in the wilder lands known as the Overthere. He has granted you an audience. Find him and show him the head of our earth brother. At that point, we will discuss how we will end your life. 
+: Lheao says 'Astonishing! To think that you are a master of an order thought to be lost to our world. Forgive my earlier doubts. I believe you are indeed worthy to be given the responsibility of watching over this book. Take great care that it does not fall into the wrong hands as it would be truly disastrous.
 
-'''Deep despawns immediately and you get the Head of Trunt back. '''
+=== Stage 3 Dialogue: Fist of Fire ===
 
-'''Head to [[the Overthere]], and find [[Astral Projection (Overthere)]] in the bottom of the scorpion chasm at +3830, -3545. He does not need to be fought.''' 
+'''You say, 'I challenge Eejag.''''
 
-'''Hand [[Trunt's Head]] over and get the following response:'''
+: Eejag shouts, "What imbecile dares challenges a Celestial Fist?! Do you even know who you are challenging? HA! You are nothing but an insect! I will enjoy crushing you, I have not charred the flesh of an idiot in decades! If you truly wish to fight me, the battle shall be held in my own element. Come, challenger, come down to the pits of flowing fire."
 
-: Astral Projection looks up and down and says, 'Hmmm, I was hoping for something more impressive. This is just a small token of the last person who tried to interfere with my plans. He failed as you shall. But tell me truly, are you the one who has so rudely removed my students?' 
+=== Stage 4 Dialogue: Fist of Air ===
 
-You say, 'Yes' 
+''Give [[a presence]] the [[Charred Scale]].''
 
-: Astral Projection says 'I assume you have read about us and spoken with the old man, Kaiaren. Since that time, I have grown in power and influence to a point unseen by any mortal. Unfortunately, I will have to demonstrate a small amount of my skill when I destroy you. This is bad. I must decide whether you are worthy to see the techniques I wield, even though you will die shortly thereafter. Tell me, who are you? 
+: a presence says 'Hahaha! That dolt Eejag fell to the likes of you? I'm not surprised. So, I guess this means you're here to challenge me. Normally, I wouldn't waste my time, but since you've defeated my younger brother, I suppose I'm obligated. I'm ready when you are, tell me when you're prepared.
 
-You say, 'I am the one' 
+=== Stage 5 Dialogue: Fist of Earth ===
 
-: Astral Projection chuckles and says, 'That's quite a boast. All beings strive for nothingness at the most basic level of sentience. However, almost none ever achieve this. Not even I have discarded my ego yet and you stand here and tell me you have? Perhaps you will be a worthy opponent. I shall be waiting in the great lake near here. Take that token as proof of things to come for you. If you still wish to throw your life away so needlessly, return it to my image there. I await your decision.' 
+''Give [[a sleeping ogre]] the [[Breath of Gwan]].''
 
-'''He will give you an [[Eye of Kaiaren]] and then despawn.''' 
+: a sleeping ogre says 'Your path of wanton destruction ends here. Gwan and Eejag were impatient and hot-headed. You will not defeat me, for I have the patience and perseverance of stone, unlike the children you have beaten before me. Are you sure you want to challenge me?
 
-=== The Final Fight ===
+=== Stage 6 Dialogue: Fist of Water and the Master ===
 
-'''Head to the [[Lake of Ill Omen]] for the final fight of the monk epic. You can find [[Astral Projection (LOIO)]] at neg1900, neg900 (along the shore of the lake between Windmill and Fronteir Mountains zone).
+''Optional: show [[Trunt's Head]] to [[Deep]].''
 
-'''When you give the [[Eye of Kaiaren]] to [[Astral Projection (LOIO)]], he despawns. [[Deep]] and [[Vorash]] will then both spawn, and are very much KOS. '''
+: Deep slowly opens her eyes and looks up at you. She stares at you a long while and then closes her eyes and lowers her head again, saying, 'Very well, if you wish death so greatly, we will be happy to oblige. My master projects part of himself in the wilder lands known as the Overthere. He has granted you an audience. Find him and show him the head of our earth brother. At that point, we will discuss how we will end your life.
 
-Deep procs Fist of Water, and hits for 170ish. Vorash procs Fist of Mastery, which is a DD and a stun, and hits for around the same as Deep. Both Deep and Vorash have no items.
+''Give the [[Astral Projection (Overthere)|Astral Projection]] in [[The Overthere]] [[Trunt's Head]].''
 
-Once killed, Vorash says:
+: Astral Projection looks up and down and says, 'Hmmm, I was hoping for something more impressive. This is just a small token of the last person who tried to interfere with my plans. He failed as you shall. But tell me truly, are you the one who has so rudely removed my students?'
 
-: 'Foolish mortal! You think you have defeated me? Now, witness the true power of Rallos Zek! 
+'''You say, 'Yes''''
 
-'''[[Xenevorash]] will then spawn on the platform, regardless of where Vorash dies. ''' Xenevorash procs Fist of Sentience which is a 500DD and a stun, and hits for 250. 
+: Astral Projection says 'I assume you have read about us and spoken with the old man, Kaiaren. Since that time, I have grown in power and influence to a point unseen by any mortal. Unfortunately, I will have to demonstrate a small amount of my skill when I destroy you. This is bad. I must decide whether you are worthy to see the techniques I wield, even though you will die shortly thereafter. Tell me, who are you?
 
-Once he is killed, his death message is: 
+'''You say, 'I am the one''''
 
-: Xenevorash's corpse shouts 'Grraaaagghhhh!! NOT.. POSSIBLE! 
+: Astral Projection chuckles and says, 'That's quite a boast. All beings strive for nothingness at the most basic level of sentience. However, almost none ever achieve this. Not even I have discarded my ego yet and you stand here and tell me you have? Perhaps you will be a worthy opponent. I shall be waiting in the great lake near here. Take that token as proof of things to come for you. If you still wish to throw your life away so needlessly, return it to my image there. I await your decision.'
 
-'''He drops [[Demon Fangs]]. '''
+''When [[Vorash]] dies:''
 
-=== Final Turn-in ===
+: Vorash says, 'Foolish mortal! You think you have defeated me? Now, witness the true power of Rallos Zek!'
 
-*Give [[Celestial Fists (book)]] to <b><u>mad</u></b> [[Kaiaren]] (he will be apprehensive) at the ruins in [[Trakanon's Teeth]] and he hands you back the book.
-*Go to <b><u>sane</u></b> [[Kaiaren]], who spawns over by the lake in TT (approx +300, +2400) after you hand in [[Celestial Fists (book)]] to <b><u>mad</u></b> [[Kaiaren]].
-*Hand [[Celestial Fists (book)]] ONLY to <b><u>sane</u></b> [[Kaiaren]] and he hands you back A NEW BOOK, now called [[Book of Celestial Fists]].
-*Turn in [[Book of Celestial Fists]] and [[Demon Fangs]] to <b><u>sane</u></b> [[Kaiaren]] to receive the monk epic, [[Celestial Fists]].
+''When [[Xenevorash]] dies:''
 
-'''Finally, head back to [[Trakanon's Teeth]] and hand <u>sane</u> Kaiaren (NOT to be confused with <u>mad</u> Kaiaren) the [[Demon Fangs]] and [[Book of Celestial Fists]]. '''
+: Xenevorash's corpse shouts 'Grraaaagghhhh!! NOT.. POSSIBLE!'
+
+=== Stage 7 Dialogue: Celestial Fists ===
+
+''Go to the mad [[Kaiaren]].''
+
+'''You say, 'Hail Kaiaren''''
+
+: Kaiaren says, "AHHH get it away from me go away .. leave me alone".
+
+'''You say, 'What Celestial Fists?''''
+
+: Kaiaren says 'Eh? What's that? Bah! That was destroyed long ago. Don't waste my time with fairy taAAAAAGGHHH GET IT AWAY!!!! HELP!!! They're all over MEHEHEHEHEEEEEEee!!
+
+''Give him the [[Celestial Fists (book)]].''
+
+: Kaiaren's eyes open wide and he attacks you!
+
+''Give the sane [[Kaiaren]] the [[Celestial Fists (book)]].''
+
+: Kaiaren says 'Now, then. Where did you find this, monk? This is not just some light reading to be borrowed from the town library. Who gave this to you?
+
+'''You say, 'I got it from Lheao''''
+
+: Kaiaren says 'Hmmm, never heard of him. Well, it doesn't matter, the book is here now. Curse that idiot for writing it in the first place. Not even sure why I let him stick around. If you ever see that clown monk Aradiel kick him in the shins for me! At any rate, I suppose you'd like to find the Fists and have a nice chat with them, eh? Their master owes me much. I would reward you well if you were to bring me proof of the master's defeat'
+
+'''You say, 'I would like to have a nice chat with them''''
+
+: Kaiaren says 'Yes, I suppose you would. All you children looking for fame and glory will eventually learn the poison of ambition. But how will you find them? They are able to meld with their elements seamlessly and they certainly have no interest in fooling with the likes of you. No, you will need to get their attention. Fortunately, I know how you can do this.
+
+'''You say, 'How can I do this?''''
+
+: Kaiaren says, 'My guess is that the weakest of the Fists will be the easiest to draw out. He is egotistical and arrogant. How he came to master the Discipline of Fire, I do not know. He will most likely be in another form, one of his element. When you find the one you believe to be the Fist, you must challenge him. If you use his true name, Eejag, in your formal challenge, he will respond. A flame can burn intensely but it cannot last for long. Know this when you battle him.
+
+''Give the sane Kaiaren the [[Book of Celestial Fists]] and [[Demon Fangs]].''
 
 : Kaiaren bows his head and breathes a long sigh as if relived of a great weight. He then looks up at you and says, 'I honestly did not believe you could have defeated Vorash. Even though he sought nothing but war and bloodshed, it is a life nonetheless and we must mourn him. I will sew these fangs into magical fist wraps and they shall be yours. Remember Xenevorash. A purpose can be found for every situation and individual. To achieve perfection is to perceive this truth.'
-</onlyinclude>
-
-*NOTE* If on step 3 you also handed in [[Demon Fangs]] along with the [[Celestial Fists (book)]], you can hand the [[Book of Celestial Fists]] back to Kaiaren to receive your epic.
-
 
 [[Category:Quests]]
+[[Category:Erudin]]
 [[Category:Monk Quests]]

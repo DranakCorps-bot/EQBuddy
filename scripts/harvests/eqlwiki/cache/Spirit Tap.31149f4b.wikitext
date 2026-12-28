@@ -14,6 +14,7 @@
 
 <ul><li> {{:Ivandyr's Hoop}}
 </li><li>{{:The Scimitar of Lifestealing}}
+</li><li>{{:The Jagged Scimitar of Slaying}}
 </li></ul>
 
 | slots = 

@@ -37,6 +37,15 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[City of Mist]]
+* [[A mist golem]]
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Bok Knight]]
+* [[Froglok Bok Shaman]]
+* [[Froglok Dar Knight]]
+
 ==Related Quests==
 
 * [[Magician Spells (Good)]]

@@ -16,9 +16,9 @@
 
 | skill = [[Skill Conjuration | Conjuration]]
 
-| mana = 430
+| mana = 579
 | range = 200
-| casting_time = 5.00
+| casting_time = 3.00
 | fizzle_time = 2.50
 | recast_time = 2.25
 | duration = 1.8 minutes
@@ -39,12 +39,14 @@
 [[Old Sebilis]]
 * [[Trakanon]]
 * [[Emperor Ganak]]
+* [[Emperor Chottal]]
 
 [[Veeshan's Peak]]
 * [[Druushk]]
 * [[Hoshkar]]
 * [[Phara Dar]]
 * [[Xygoz]]
+* [[Venril`s Left Hand]]
 
 [[Western Wastes]]
 * [[Harla Dar]]

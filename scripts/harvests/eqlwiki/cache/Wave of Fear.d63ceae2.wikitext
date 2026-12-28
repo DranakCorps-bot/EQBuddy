@@ -8,6 +8,7 @@
 | slots = 
 
 {{SpellSlotRow | 1 | Fear(1) }}
+{{SpellSlotRow | 2 | Hits up to 8 targets }}
 
 | skill = [[Skill Alteration | Alteration]]
 

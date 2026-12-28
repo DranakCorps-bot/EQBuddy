@@ -13,6 +13,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Deepwater Greaves}}
+</li><li> {{:Bracer of Wrath}}
 </li></ul>
 
 | slots = 

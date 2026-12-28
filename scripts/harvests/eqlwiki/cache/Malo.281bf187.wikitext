@@ -41,6 +41,7 @@
 [[Old Sebilis]]
 * [[Emperor Chottal]]
 * [[Tolapumj]]
+* [[Sebilite protector]]
 
 [[The Overthere]]
 * [[A Cliff Golem]]
@@ -48,5 +49,10 @@
 [[Western Wastes]]
 * [[Harla Dar]]
 * [[Klandicar]]
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Commander Grimsnarl]]
+* [[Phara Dar]]
 
 }}

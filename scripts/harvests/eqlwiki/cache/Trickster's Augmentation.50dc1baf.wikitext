@@ -1,0 +1,42 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Trickster's Augmentation
+| spellicon = 163
+| description = Cloaks your target in the image of an imp, allowing them levitation, increased fire resistance, and a chance to perform an enraging attack.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Enchanter]] - Level 52
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Procs Trickster's Torment | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Imp | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Levitate | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 4 | Increase Fire Resist by 30 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Divination | Divination]]
+
+| mana = 150
+| range = 100
+| casting_time = 4.00
+| fizzle_time =
+| recast_time = 200.00
+| duration = 6 Min 30 Sec
+| target_type = Group Member
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = 
+| msg_cast_on_other = 
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

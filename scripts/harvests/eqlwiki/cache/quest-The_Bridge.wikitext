@@ -117,7 +117,7 @@ You say, 'Hail, Trantor Everhot'
 
 Kill Trantor Everhot and loot the [[Dwarf Decapitated Head]].
 
-Head back to [[Erudin]] and give [[Weligon Steelherder]] the [[Sealed Letter], [[Human Decapitated Head]], [[Gnome Decapitated Head]], and [[Dwarf Decapitated Head]].
+Head back to [[Erudin]] and give [[Weligon Steelherder]] the [[Sealed Letter]], [[Human Decapitated Head]], [[Gnome Decapitated Head]], and [[Dwarf Decapitated Head]].
 
 : Weligon Steelherder says, 'It is done!  I pray to Prexus that the knowledge of the bridge's design has departed from this world with the passing of these intelligent men.  A pity they had to die.  As for you, the other states may not tolerate your presence any longer, but you have proven that allegiance to Erudin is paramount among all Erudites.  I am afraid the [harpoon is no more]! I bestow upon you Deep Six, my personal cutlass!  May you wield it in the name of Erudin.'
 

@@ -30,6 +30,7 @@ This spell is cast by NPCs only.
 </li><li> {{:Singing Steel Breastplate}}
 </li><li> {{:Warlord's Breastplate}}
 </li><li> {{:White Lotus Chest Wraps}}
+</li><li> {{:Tunic of Wrath}}
 </li></ul>
 
 | slots = 

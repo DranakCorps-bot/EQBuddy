@@ -12,6 +12,8 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Mrylokar`s Dagger of Vengeance}}
+</li><li> {{:Mrylokar's Dagger of Blood}}
+</li><li> {{:Zeriphra's Dagger of Blood}}
 </li></ul>
 
 | slots = 

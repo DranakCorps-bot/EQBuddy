@@ -16,11 +16,16 @@
 * [[Cleric]] - Level 38
 * [[Druid]] - Level 43
 * [[Shaman]] - Level 44
+* [[Beastlord]] - Level 58
+* [[Paladin]] - Level 58
+* [[Ranger]] - Level 58
+* [[Shadowknight]] - Level 58
 
 | items_with_effect = 
 
 <ul><li> {{:10 Dose Greater Potion of Negation}}
 </li><li> {{:Greater Potion of Negation}}
+</li><li> {{:Cone of the Mystics}}
 </li><li> {{:Crystallized Pumice}}
 </li><li> {{:Crazy Cleric Gauntlets}}
 </li><li> {{:Maleficent Gloves}}

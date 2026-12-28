@@ -9,6 +9,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Golem Metal Wand}}
+</li><li> {{:Golem Metal Rod}}
 </li></ul>
 
 | slots = 

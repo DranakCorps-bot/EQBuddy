@@ -59,6 +59,8 @@ You say, 'I am a ranger'
 : Devin Ashwood says 'Bah! Why would the greatest forester in all of Norrath ask you to marry him? Between his time spent protecting wildlife, hunting poachers and training me, I doubt he has any spare time for a foolish girl like you, sister.'
 : Lily Ashwood sulks. 
 
+Target [[Devin Ashwood]]
+
 You say, 'Who is Ganelorn Oast?' 
 
 : Devin Ashwood says 'Ganelorn Oast! For he has single-handedly caught more poachers than any other ranger. He is credited for helping numerous endangered species recover from certain extinction. I suppose I am lucky he is fond of my sister, as I am soon to train under him as an apprentice. Perhaps one day I will even [call upon the flames] in the way that he does.' 
@@ -73,11 +75,13 @@ You say, 'I want to learn'
 : Devin Ashwood says 'He is a very busy individual. I believe he is currently in the eastern part of the Karanas trying to track down a poacher. Even if you can track him down, don't get your hopes up.' 
 Lily Ashwood says 'Oh! If you're going to see him, would you please take this letter to him? I trust you, since you're a ranger and all.' 
 
+Target [[Lily Ashwood]]
+
 You say, 'I will take him the letter'
 
 '''<s>(If you are not a level 50+ Ranger, she says "I'm sorry, I don't trust you with such a task" and you cannot proceed with the quest)</s>'''
 
-(Received the note as a ROG/ENC/DRU with Lily conning as an ally)
+(Received the note as a ROG/ENC/DRU with Lily conning as an ally) This seems to be a level requirement rather than a class one. I was not able to as lower level RNG but got on PAL-DRU-ENC also ally so uncertain of faction requirement.
 
 : Lily Ashwood smiles sweetly. 'Thank you sooo much.' 
 

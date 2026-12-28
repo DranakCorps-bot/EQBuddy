@@ -1,8 +1,8 @@
 <noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
 
-| spellname = Wind of the South
+| spellname = Circle of Skyfire Mountains
 | spellicon = V
-| description = Opens a mystical portal that transports your group to the [[Emerald Jungle]].  This spell no longer has a Kunark dungeon requirement; it can currently be cast from anywhere in the world.
+| description = Opens a mystical portal that transports your group to the [[Skyfire Mountains]]. This spell no longer has a Kunark dungeon requirement; it can currently be cast from anywhere in the world.
 
 | Table = {{{Table|0}}}
 | TableLevel = {{{TableLevel|}}}
@@ -13,7 +13,7 @@
 
 | slots = 
 
-{{SpellSlotRowSmart | 1 | Evacuate to -3100,3500,-340 in [[Emerald Jungle]] | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Evacuate to -3186,2732,-161 in [[Skyfire Mountains]] | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Alteration | Alteration]]
 
@@ -40,7 +40,3 @@
 | TableLocations = Firiona Vie
 | TableEra = {{{TableEra|Kunark}}}
 }}
-<noinclude>
-==See also==
-*[[Markar's Relocation]]
-</noinclude>

@@ -29,17 +29,18 @@
 == Checklist ==
 {{CheckboxList}}
 * Collect six bones, a shield, and a sword. All are ground spawns; collectable in open world or a personal instance. Suggested order to collect:
-** [[A Dusty Old Backbone]] and [[Dusty Ribcage]] - Both spawn in the Ghost Room Pit in [[Unrest]]. Go into the basement, then through the invisible wall, go through the lava, and the bag is in the pit. Dusty Ribcage also spawns in Mistmoore Castle. You can skip going to Mistmoore if you collect it in Unrest.
-** [[Dusty Old Finger Bones]] - Inside Phinigel Autropos's room in [[Kedge Keep]].
+** [[A Dusty Old Backbone]] and [[Dusty Ribcage]] - Both spawn in the Ghost Room Pit in [[Unrest]]. Go into the basement, then through the invisible wall, go through the lava, and the bag is in the pit (532, 682, -372) & (510, 93, -59). Dusty Ribcage also spawns in Mistmoore Castle. You can skip going to Mistmoore if you collect it in Unrest.
+** [[Dusty Old Finger Bones]] - Inside Phinigel Autropos's room in [[Kedge Keep]] (-145, 147, -220).
 ** [[Dusty Ribcage]] - <b>Skip if you got in Unrest already.</b> The Garden in [[Mistmoore Castle]]. This is in Fountain Room #7 on the map.
 ** [[Dusty Old Skull]] - Minotaur caves in [[Steamfont Mountains]] in Meldrath's room.
-** [[A Dusty Old Jawbone]] - Underwater Ice Cave (Miragul's area) in [[Everfrost Peaks]]. There are emblems on the wall in the cave. The item is under the third emblem at about 4535, -5235.
-** [[A Dusty Broken Sword]] - In the mines of [[North Kaladim]] in the water. Ground spawn in the water at roughly +761, +332.
+** [[A Dusty Old Jawbone]] - Underwater Ice Cave (Miragul's area) in [[Everfrost Peaks]]. There are emblems on the wall in the cave. The item is under the third emblem at about (4535, -5235).
+** [[A Dusty Broken Sword]] - In the mines of [[North Kaladim]] in the water. Ground spawn in the water at roughly (761, +332).
 *** While in Kaladim, buy a [[Pick]] from [[Kadek Norkhitter]] in [[North Kaladim]] and two [[Dwarven Ale]]s from [[Dura Darkfoam]] in [[South Kaladim]] (or any other number of vendors that sell it).
-** [[A Dusty Broken Shield]] - On a ledge on right cliffs in [[Erudin]] from the docks. Ground spawn at -605, -725.  You must swim from the docks to reach the shield.
+** [[A Dusty Broken Shield]] - On a ledge on right cliffs in [[Erudin]] from the docks. Ground spawn at (-605, -725).  You must swim from the docks to reach the shield.
 ** [[A Dusty Old Leg Bone]]
-*** If not done already, purchase a [[Pick]] from [[Kadek Norkhitter]] in [[North Kaladim]] and two [[Dwarven Ale]]s from [[Dura Darkfoam]] in [[South Kaladim]] (or any other number of vendors that sell it).
-*** Hand the [[Pick]] and both [[Dwarven Ale]]s to [[Diggs Duggun]] in [[Beholder's Maze]].
+*** If not done already, purchase a [[Pick]] from [[Kadek Norkhitter]] in [[North Kaladim]] in bank (583, 237, -33) and two [[Dwarven Ale]]s from [[Dura Darkfoam]] in [[South Kaladim]] (or any other number of vendors that sell it).
+*** Hand the [[Pick]] and both [[Dwarven Ale]]s to [[Diggs Duggun]] in [[Beholder's Maze]] (1262, -545)
+.
 * Get [[Empty Gem Bag]] from [[Ping Fuzzlecutter]] in [[West Freeport]].
 ** Say 'What components?' to [[Ping Fuzzlecutter]].
 * Gather the following gems for the Empty Gem Bag:
@@ -111,7 +112,7 @@ You say, 'I accept.'
 # [[A Dusty Old Jawbone]] - Underwater Ice Cave (Miragul's area) in [[Everfrost Peaks]]. There are emblems on the wall in the cave. The item is under the third emblem at about 4535, -5235.
 # [[A Dusty Broken Sword]] - In the mines of North [[Kaladim]] in the water. Ground spawn in the water at roughly +761, +291.
 # [[A Dusty Broken Shield]] - [[Erudin]], take the small gem teleporter to the Docks area (not the Palace). Once you get outdoors, hug the right wall, swimming all the way to the edge of the zone. The shield spawns on an outcropping of rock at -605, -716.
-# [[Dusty Old Finger Bones]] - Inside Phinigel Autropos's room in [[Kedge Keep]]. Beware of the [[Swirlspine Seahorse]]s (there are 4 of them, 51 Clerics), they can see invis, but can be lulled! So bring a group! Swim down through the star in the center of the room down to where Phinny spawns. There's an alcove on the SOUTH WALL with a large rock; the bag spawns to the LEFT of the rock. Exact Location is -150, +127, -270.
+# [[Dusty Old Finger Bones]] - Inside Phinigel Autropos's room in [[Kedge Keep]]. Beware of the [[Swirlspine Seahorse]]s (there are 4 of them, 51 Clerics), they can see invis, but can be lulled! So bring a group! Swim down through the star in the center of the room down to where Phinny spawns. There's an alcove on the SOUTH WALL with a large rock; the bag spawns <s>to the LEFT of the rock</s> on the rock (Dec 24, 2026). Exact Location is (-145, 147, -220).
 [[File:Dust_Old_Finger_Bones.png]]
 ''*NOTE:'' The respawn timer on bones seems to be 20 minutes. Tested 6/30/2022 with two Paladins in Unrest and Mistmoore.
 

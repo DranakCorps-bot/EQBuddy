@@ -30,7 +30,10 @@
 | msg_cast_on_other = Someone  has been protected by the Talisman of Jasinth.
 | msg_wears_off = The Talisman fades.
 
-| where_to_obtain = 
+| where_to_obtain =
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Krup Knight]] 
 
 <ul>
 <li>[[Shaman#Spell Vendors|Shaman Spell Vendors]]?</li>

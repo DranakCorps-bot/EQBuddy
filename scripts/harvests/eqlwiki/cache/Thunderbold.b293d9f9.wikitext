@@ -32,9 +32,9 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* This spell is obtained via quests: [[Wizard Spells (Evil)]] or [[Wizard Spells (Good)]].
-| TableLocations = [[Wizard Spells (Evil)]] or [[Wizard Spells (Good)]]
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 | TableEra = {{{TableEra|Kunark}}}
 
 }}

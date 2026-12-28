@@ -149,7 +149,7 @@ The East Wing is relatively small and uninteresting. It contains the Library, a 
 
 ==== Library ====
 
-This room contains many bookcases and [[Posie the Librarian]]. Don't forget your [[Library Card]]! In a nearby room, you'll find [[Gorilla Scholar]]s.
+This room contains many bookcases and [[Posie the Librarian]]. Don't forget your [[A Library Card|Library Card]]! In a nearby room, you'll find [[Gorilla Scholar]]s.
 
 ==== Back Halls ====
 

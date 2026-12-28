@@ -6,6 +6,11 @@
 | description = Fills your target with energy, increasing their attack speed, agility, and stamina regeneration. NOTE: Does not stack with haste line of spells (e.g. Alacrity)
 
 | classes = * [[Enchanter]] - Level 28
+| items_with_effect = 
+
+<ul><li> {{:Pawbuster Bandana}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 1 | Increase Attack Speed by 22% (L29) to 28% (L52) }}

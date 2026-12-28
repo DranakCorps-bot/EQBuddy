@@ -10,7 +10,7 @@
 
 | slots = 
 
-{{SpellSlotRow | 1 | Summon Pet: SumFireR13 }}
+{{SpellSlotRow | 1 | Summon Pet: Level 45 [[Vocarate: Fire Summon|Fire Elemental]] }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 
@@ -34,7 +34,8 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* This spell is obtained via quests: [[Magician Spells (Evil)]] or [[Magician Spells (Good)]].
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

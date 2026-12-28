@@ -14,11 +14,13 @@
 * [[Druid]] - Level 28
 * [[Necromancer]] - Level 36
 * [[Beastlord]] - Level 45
+* [[Paladin]] - Level 56
 
 | items_with_effect = 
 
 <ul><li> {{:Kithar's Disease Treatment}} ([[Skill Alchemy|Potion]])
 </li><li> {{:Earring of Purity}}
+</li><li> {{:10 Dose Kithar's Disease Treatment}}
 </li></ul>
 
 | slots = 

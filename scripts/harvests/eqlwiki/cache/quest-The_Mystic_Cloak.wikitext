@@ -27,7 +27,7 @@
 
 == Walkthrough ==
 
-''A minimum faction level is required with [[Keepers of the Art]] to interact with [[Linara Parlone]] and [[Tolkar Parlone]] (please confirm what faction is required). Use of charm or sneak might prove useful to bypass this requirement. Otherwise, use the [[Bat Wings]] quest to raise the faction.''
+''A minimum faction level is required with [[Keepers of the Art]] to interact with [[Linara Parlone]] and [[Tolkar Parlone]] (12-10-26: Able to turn in keys to Linara Parlone at dubious). Use of charm or sneak might prove useful to bypass this requirement. Otherwise, use the [[Bat Wings]] quest to raise the faction.''
 
 You say, 'Hail, Tolkar Parlone'
 
@@ -47,35 +47,41 @@ You say, 'Where is she adventuring?'
 [NOTE: Feign Death turn ins do NOT work.](Can charm Linara for turn-in.).
 Additional Note: Was able to turn the key in to Linara at Dubious as a Dark Elf.
 
-'''Give [[Tarnished Bronze Key]] to [[Linara Parlone]] in jail cell in [[Najena]], for [[A Sealed Letter]]. Then give the [[A Sealed Letter]] to her father in [[Felwithe]] near the lake.'''
+'''Give [[Tarnished Bronze Key]] to [[Linara Parlone]] in jail cell in [[Najena]], for [[A Sealed Letter]] (You may hand her four at a time, and you will receive four letters back and four faction adjustment messages.) Then give the [[A Sealed Letter]] to her father in [[Felwithe]] near the lake.'''
 
 :Linara Parlone says, 'Take this letter to my father immediately, his name is [[Tolkar Parlone]]!'
 
 {{YouGainExperience}}
+<div class="facblock">
+* Your faction standing with [[Keepers of the Art]] has been adjusted by 10.
+* Your faction standing with [[King Tearis Thex]] has been adjusted by 5.
+* Your faction standing with [[Faydark Champions]] got better (+5? Needs confirmation.)
+* Your faction standing with [[The Dead]] has been adjusted by -2.
+</div>
 
-You hand the letter to Tolkar Parlone:
+You hand the letter to Tolkar Parlone. You may hand them to him four at a time, and you will get four cloaks and four reputation changes.:
 
 :Tolkar Parlone says, 'Oh my she did get herself into some trouble! I thank you for rescuing her my friend. Here, take this old cloak. I am afraid its power has faded, but if you bring it to my wife, she might be able to do something for you. She is currently studying in Erudin.'
 
 <div class="facblock">
-* Your faction standing with [[Keepers of the Art]] got better.
-* Your faction standing with [[King Tearis Thex]] got better.
-* Your faction standing with [[Faydarks Champions]] got better.
-* Your faction standing with [[The Dead]] got worse.
+* Your faction standing with [[Keepers of the Art]] has been adjusted by 15.
+* Your faction standing with [[King Tearis Thex]] has been adjusted by 5.
+* Your faction standing with [[Faydarks Champions]] got better (+5? Needs confirmation).
+* Your faction standing with [[The Dead]] has been adjusted by -3.
 </div>
 {{YouGainExperience}}
 
 You receive a [[Faded Cloak]].
 
-Give it to [[Trilani Parlone]] in the Enchanter Guild of [[Erudin]]:
+Give it to [[Trilani Parlone]] in the Enchanter Guild of [[Erudin]]. You may hand in four at a time.:
 
 :Trilani Parlone says, 'Oh my lord Tunare! I did not know my daughter was in trouble. I thank you for saving her. Here, I have returned the once lost power to this cloak. Wear it with my humblest gratitude.
 
 <div class="facblock">
-* Your faction standing with [[Keepers of the Art]] got better.
-* Your faction standing with [[King Tearis Thex]] got better.
-* Your faction standing with [[Faydarks Champions]] got better.
-* Your faction standing with [[The Dead]] got worse.
+* Your faction standing with [[Keepers of the Art]] has been adjusted by 15.
+* Your faction standing with [[King Tearis Thex]] has been adjusted by 5.
+* Your faction standing with [[Faydarks Champions]] got better (+5? Needs confirmation).
+* Your faction standing with [[The Dead]] has been adjusted by -3.
 </div>
 {{YouGainExperience}}
 

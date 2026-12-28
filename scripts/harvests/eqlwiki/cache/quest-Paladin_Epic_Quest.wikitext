@@ -1,12 +1,10 @@
 {{Epics Era}}
-
-__NOTOC__
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Plane of Fear]]
 |-
 ! ''' Quest Giver: '''
-| Irak Altil
+| [[Irak Altil]], [[Reklon Gnallen]]
 |-
 ! ''' Recommended Level: '''
 | 46+
@@ -15,340 +13,359 @@ __NOTOC__
 | [[Paladin]]
 |-
 ! ''' Related Zones: '''
-| Various
+| [[Erudin]], [[Plane of Fear]], [[Plane of Hate]], [[The Hole]], [[Nektulos Forest]], [[Kaladim|North Kaladim]], [[Freeport|West Freeport]], [[Felwithe|Northern Felwithe]], [[Neriak]], [[Ocean of Tears]], [[Everfrost Peaks]], [[Upper Guk]], [[Skyfire Mountains]], [[Plane of Sky]]
 |-
 ! ''' Related NPCs: '''
-| Various
+| [[Irak Altil]], [[Reklon Gnallen]], [[thought destroyer]], [[Keeper of the Tombs]], [[Kirak Vil]], [[Jark]], [[Nella Stonebraids]], [[Joshua]], [[Elia the Pure]], [[Oracle of K`Arnon]], [[Lich of Miragul]], [[Miragul]], [[Dason Goldblade]], [[Inte Akera]]
 |}
 
 == Reward ==
 
-<ul><li> {{:Fiery Defender}}
-</li></ul>
+* [[Fiery Defender]]
 
-== Checklist ==
+The [[Fiery Avenger]] you make along the way is handed in at the end, so you don't keep it.
+
+== Faction Requirements ==
+
+'''This quest needs real faction work, so start early.'''
+
+{| class="wikitable"
+! Who !! Faction !! You need !! How to get there
+|-
+| [[Altunic Jartin]] ([[SoulFire]] quest) || [[Priests of Marr]] || Amiable || Kill low-level [[The Freeport Militia|Freeport Militia]] guards
+|-
+| [[Valeron Dushire]] ([[SoulFire]] quest) || [[Knights of Truth]] || Warmly || See [[Fabian's Strings]]. Militia guards also raise it
+|-
+| [[Brother Hayle]] ([[SoulFire]] quest) || [[Priests of Life]] || Warmly || See [[Bone Chips Qeynos]] or [[Werewolf Hunters]]
+|-
+| [[Inte Akera]] ([[Fiery Avenger]]) || [[Deepwater Knights]] || Warmly || Kill the creatures on the island at the far south of [[Kerra Isle]], for +5 each. Players confirmed in October 2026 that Amiable is enough for the two blessings
+|-
+| [[Reklon Gnallen]] (Stage 2) || [[Peace Keepers]] || Indifferent || Con him before you hand anything over
+|}
+
+== Items You Can Get Any Time ==
+
+You don't need to be on a step of the quest to get these, so gather them whenever you like.
+
 {{CheckboxList}}
-''' [[Fiery Avenger]] '''
-* Complete quest for [[The Fiery Avenger]], which includes the quest for [[SoulFire]] and camping (or questing) [[Ghoulbane]]
-
-''' Gleaming Crested Breastplate '''
-* [[Tainted Darksteel Breastplate]] - [[thought destroyer]] in Plane of Hate.
-* Do the [[Pure Crystal Quest]] or in other words Find Jark in North Kaladim. Tell him "I will get your dinner". Nella Stonebraids will spawn in the temple area, tell her "Do you have Jark's Dinner?" Receive: [[Cold Plate of Beef and Bread]]
-* Give [[Cold Plate of Beef and Bread]] to Jark Receive: [[Pure Crystal]].
-* Give [[Tainted Darksteel Breastplate]] and [[Pure Crystal]] to [[Reklon Gnallen]] in Quellious Temple in Erudin for [[Gleaming Crested Breastplate]].
-
-''' Gleaming Crested Sword '''
-* [[Tainted Darksteel Sword]] - [[Keeper of the Tombs]], the Hole.
-* Tell [[a peasant woman]] in [[West Freeport]] at -190, -725 "I will take it to him." Receive: [[Bucket of Water]]
-* Give the [[Bucket of Water]] to [[Joshua]] in [[West Freeport]] at -245, -710 in the back of the bakery. Receive: [[Bucket of Pure Water]]
-* Give the [[Tainted Darksteel Sword]] and [[Bucket of Pure Water]] to [[Reklon Gnallen]] in Quellious Temple in Erudin Recieve: [[Gleaming Crested Sword]].
-
-''' Gleaming Crested Shield '''
-* [[Tainted Darksteel Shield]] - [[Kirak Vil]] (56th level), Nektulous Forest.
-* Give to [[Elia the Pure]], in Felwithe, for [[Gleaming Crested Shield]].
-
-''' Mark of Atonement '''
-* Turn in the three purified items (Gleaming Crested Shield, Gleaming Crested Breastplate, and Gleaming Crested Sword) to [[Reklon Gnallen]] for the [[Mark of Atonement]].
-
-''' Fiery Defender '''
-* Turn in Mark of Atonement and Fiery Avenger to [[Irak Altil]], a wandering skeleton in Plane of Fear to receive your [[Fiery Defender]].
+{| class="wikitable"
+! Item !! NPC !! Zone !! Stage
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-ghoulbane">[[Ghoulbane]]</li></ul>
+| [[the froglok shin lord]] || [[Upper Guk]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-torn-burnt-book">[[Torn, burnt book]]</li></ul>
+| Chest, after all three dragons are dead; or [[Lord Nagafen]] || [[Skyfire Mountains]] raid; or [[Nagafen's Lair]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-torn-frost-covered-book">[[Torn, Frost covered book]]</li></ul>
+| Chest, after all three dragons are dead; or [[Lady Vox]] || [[Skyfire Mountains]] raid; or [[Permafrost]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-tainted-darksteel-breastplate">[[Tainted Darksteel Breastplate]]</li></ul>
+| [[thought destroyer]] or [[thought corruptor]] || [[Plane of Hate]] || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-tainted-darksteel-sword">[[Tainted Darksteel Sword]]</li></ul>
+| [[Keeper of the Tombs]] || [[The Hole]] || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-tainted-darksteel-shield">[[Tainted Darksteel Shield]]</li></ul>
+| [[Kirak Vil]] || [[Nektulos Forest]] || 2
+|}
 {{End}}
 
-== Resources ==
+== Before You Start ==
 
-* [https://web.archive.org/web/20120317075733/http://www.red3.com/twc/Quest/Defender.htm The White Cross - Fiery Defender Walkthrough (with pictures)]
+'''This quest has two halves.''' You make the [[Fiery Avenger]], you earn the [[Mark of Atonement]], and then you hand both in together. You can do the halves in either order.
 
-== Short Walkthrough ==
+'''Save about 1,500 platinum:''' 1,000 for the [[Book of Scale]] and 500 for [[Dason Goldblade]].
 
-=== The Beginning ===
+'''Only the person who hands in [[Miragul's Phylactery]] can loot [[Miragul]].'''
 
-The Paladin Epic is a little more complicated than other classes because it was the first Epic to be put in game. In some ways it is easier than other classes, but it is fairly lengthy. You must first acquire a Soulfire, convert it into a Fiery Avenger, and then hand that in to receive the Fiery Defender.
+'''Give the [[Book of Scale]] to the [[Oracle of K`Arnon]] before anyone kills him''' for his robe.
 
-The Paladin Epic Quest starts out in Erudin where you talk to Reklon Gnallen for the basic quest information. The quest giver is the skeleton (once Fetid Fiend) Irak Altil, found in [[Plane of Fear]].
+'''Fights to plan for:'''
 
-You say, "what are you mumbling about?"
+{| class="wikitable"
+! Target !! Zone !! Level !! Hit points !! Good to know
+|-
+| [[Talendor]], [[Severilous]] and [[Gorenaire]] || [[Skyfire Mountains]] raid || 60 || 32,000 to 33,000 || One raid can give you both books
+|-
+| [[thought destroyer]] || [[Plane of Hate]] || 55 || 13,750 || Night only. Immune to magic
+|-
+| [[Keeper of the Tombs]] || [[The Hole]] || 55 || 13,750 || Bring someone who can mesmerize
+|-
+| [[Kirak Vil]] || [[Nektulos Forest]] || 56 || 29,000 || Summons. Almost no spells land on him
+|-
+| [[Miragul]] || [[Everfrost Peaks]] || 53 || Not known || Necromancer
+|}
 
-Irak will explain that he was betrayed by a Corruptor of Thought and that he was stripped of his armor. You must return his breastplate, sword, and shield to him after cleansing them.
+== Checklist ==
 
-'''The Breastplate'''
+These steps assume you already have the items from [[#Items You Can Get Any Time|Items You Can Get Any Time]].
 
-The breastplate can be found off of the Thought Destroyer in [[Plane of Hate]]. This is a level 55 hag who randomly spawns out of the corpse of [[A scorn banshee]] in Plane of Hate. The item is called the Tainted Dark Steel Breastplate. To cleanse this item you must complete a small sub-quest in Kaladim.
+{{CheckboxList}}
+'''Stage 1: Fiery Avenger'''
+<ul>
+<li data-eql-persist="step-finish-the-soulfire-quest-and-receive-soulfire">Finish the [[Zimel's Blades (SoulFire)|SoulFire quest]] and receive '''[[SoulFire]]'''</li>
+<li data-eql-persist="step-give-the-torn-burnt-book-torn-frost-covered-book">Give the [[Torn, burnt book]], [[Torn, Frost covered book]] and 1,000 platinum to [[Rysva To`Biath]] in [[Neriak]] or [[Rineval Talyas]] in [[Qeynos|North Qeynos]] and receive the [[Book of Scale]]</li>
+<li data-eql-persist="step-give-the-book-of-scale-to-the-oracle-of-karnon-in">Give the [[Book of Scale]] to the [[Oracle of K`Arnon]] in [[Ocean of Tears]] and receive [[Miragul's Phylactery]]</li>
+<li data-eql-persist="step-give-miraguls-phylactery-to-the-lich-of-miragul-in">Give [[Miragul's Phylactery]] to the [[Lich of Miragul]] in [[Everfrost Peaks]]</li>
+<li data-eql-persist="step-kill-miragul-and-loot-miraguls-head-and-miraguls">Kill [[Miragul]] and loot [[Miragul's Head]] and [[Miragul's Robe]]</li>
+<li data-eql-persist="step-have-a-friend-give-500-platinum-to-dason-goldblade">Have a friend give 500 platinum to [[Dason Goldblade]] in [[Plane of Sky]] while you wait in the windmill on island 4. [[Inte Akera]] appears for 5 minutes</li>
+<li data-eql-persist="step-give-soulfire-by-itself-to-inte-akera-and-receive">Give [[SoulFire]] by itself to [[Inte Akera]] and receive the [[Blessing of Nobility]]</li>
+<li data-eql-persist="step-give-ghoulbane-by-itself-to-inte-akera-and-receive">Give [[Ghoulbane]] by itself to [[Inte Akera]] and receive the [[Blessing of Sacrifice]]</li>
+<li data-eql-persist="step-give-miraguls-head-miraguls-robe-and-both-blessings">Give [[Miragul's Head]], [[Miragul's Robe]] and both blessings together to [[Inte Akera]] and receive the '''[[Fiery Avenger]]'''</li>
+</ul>
 
-Locate [[Jark]] in the mines of Kaladim. Hail him and say "some."
+'''Stage 2: Mark of Atonement'''
+<ul>
+<li data-eql-persist="step-tell-jark-in-north-kaladim-i-will-get-your-dinner">Tell [[Jark]] in [[Kaladim|North Kaladim]] '''I will get your dinner'''. [[Nella Stonebraids]] appears</li>
+<li data-eql-persist="step-ask-nella-do-you-have-jarks-dinner-and-receive-the">Ask Nella '''Do you have Jark's dinner?''' and receive the [[Cold Plate of Beef and Bread]]</li>
+<li data-eql-persist="step-give-the-cold-plate-of-beef-and-bread-to-jark-and">Give the [[Cold Plate of Beef and Bread]] to [[Jark]] and receive the [[Pure Crystal]]</li>
+<li data-eql-persist="step-tell-the-peasant-woman-in-west-freeport-i-will-take">Tell the [[peasant woman]] in [[Freeport|West Freeport]] '''I will take this water to him''' or '''I will take the bucket''' and receive the [[Bucket of Water]]</li>
+<li data-eql-persist="step-give-the-bucket-of-water-to-joshua-and-receive-the">Give the [[Bucket of Water]] to [[Joshua]] and receive the [[Bucket of Pure Water]]</li>
+<li data-eql-persist="step-give-the-tainted-darksteel-shield-to-elia-the-pure">Give the [[Tainted Darksteel Shield]] to [[Elia the Pure]] in [[Felwithe|Northern Felwithe]] and receive the [[Gleaming Crested Shield]]</li>
+<li data-eql-persist="step-give-the-tainted-darksteel-breastplate-and-pure">Give the [[Tainted Darksteel Breastplate]] and [[Pure Crystal]] to [[Reklon Gnallen]] in [[Erudin]] and receive the [[Gleaming Crested Breastplate]]</li>
+<li data-eql-persist="step-give-the-tainted-darksteel-sword-and-bucket-of-pure">Give the [[Tainted Darksteel Sword]] and [[Bucket of Pure Water]] to [[Reklon Gnallen]] and receive the [[Gleaming Crested Sword]]</li>
+<li data-eql-persist="step-give-all-three-gleaming-crested-pieces-to-reklon">Give all three Gleaming Crested pieces to [[Reklon Gnallen]] and receive the '''[[Mark of Atonement]]'''</li>
+</ul>
 
-:''Huh? Oh, I struck me some silver. Aint gonna make me rich but it'll sure pay for me minin costs. Speakin of, that wife o` mine was supposed ta bring me food already. Hey, you, wanna go get me my dinner? I aint got nothing ta pay ya with but I sure would appreciate it.''
+'''Stage 3: Fiery Defender'''
+<ul>
+<li data-eql-persist="step-give-the-mark-of-atonement-and-fiery-avenger">Give the [[Mark of Atonement]] and [[Fiery Avenger]] together to [[Irak Altil]] in [[Plane of Fear]] and receive the '''[[Fiery Defender]]'''</li>
+</ul>
+{{End}}
 
-You say, "I will get you your dinner."
+== Walkthrough ==
 
-:Jark says 'Har, I know you were a good sort. Nella has it. Shes out there somewhere in the lower areas. She likes to visit the temple so maybe shes there. Just tell er Jark sent ya and she'll prolly have everythin ready fer me.
+=== Stage 1: Fiery Avenger ===
 
-Go to Nella Stonebraids in front of the temple next to the Pond of Crystal Water. Hail her and say "dinner."
+The full guides are [[Zimel's Blades (SoulFire)]] and [[The Fiery Avenger]]. This is the short version.
 
-Nella Stonebraids says 'Ach! I forgot me husbands dinner. Im so sorry. I was sendin my wishes ta Brell for health and long life. I was just floatin coins into the wishin pool. Usually its for children but things havent been so good lately. Here, please take this to him and tell him where I was.
+'''SoulFire and Ghoulbane'''
 
-Take the dinner that Nella gave you back to Jark. He will thank you and hand you the gem that he just dug up.
+[[SoulFire]] comes from [[Brother Hayle]] in [[Splitpaw Lair]]. He wants a [[Note]], your [[Testimony]], the [[Glowing Sword Hilt]] and the [[Brilliant Sword of Faith]]. Most of the steps are in and around [[Freeport]].
 
-'''The Sword'''
+[[Ghoulbane]] drops from [[the froglok shin lord]] in [[Upper Guk]].
 
-The Sword is found off of Keeper of the Tombs, a level 55 creature in [[The Hole]]. The spawn time can be 7-10 days long so you will have to do a lot of waiting for this part unless you are lucky. The actual name of the sword is [[Tainted Darksteel Sword]]. The cleansing item for the sword is found from another tiny sub-quest.Talk to a peasant woman near the monk guild in West Freeport. You say to peasant woman "what water" then "I will take it to him". You get a bucket of water. Hand it in to her brother Joshua and it will be turned into Pure water. Joshua is in the bakery near his sister.
+'''Miragul'''
 
+# Take both torn books and 1,000 platinum to [[Rysva To`Biath]], downstairs in the Blind Fish tavern in [[Neriak]]. If Neriak isn't safe for you, use [[Rineval Talyas]] in [[Qeynos|North Qeynos]]. Either one gives you the [[Book of Scale]].
+# Give the book to the [[Oracle of K`Arnon]] in [[Ocean of Tears]], at {{Loc|Ocean of Tears|-529, -8843}}, for [[Miragul's Phylactery]].
+# Find the [[Lich of Miragul]] in the underwater ice caves in northern [[Everfrost Peaks]]. If he isn't there, create a new instance of the zone. Give him the phylactery, and [[Miragul]] appears.
+# Kill [[Miragul]] and loot [[Miragul's Head]] and [[Miragul's Robe]].
 
-'''The Shield'''
+'''Inte Akera'''
 
-The Shield is loot from Kirak Vil, a level 55 guard in [[Nektulos Forest]]. His spawn time is 7-10 days and takes many people to kill because he is absolutely resistant to all spells. You just need a lot of tanks and a lot of clerics. To cleanse this item, hand it to Elia the Pure in Felwithe and she will give you the Gleaming Crested Shield.
+[[Inte Akera]] only stays for 5 minutes, so you need a friend. Wait in the windmill on island 4 of [[Plane of Sky]] while your friend gives 500 platinum to [[Dason Goldblade]] in the quest room.
 
-=== The End ===
+[[Inte Akera]] attacks anyone nearby that [[Deepwater Knights]] hate. Keep evil characters on island 3 until he leaves.
 
-Now take the Sword and the Pure Water and give them to Reklon Gnallen, a Paladin on the patio of the paladin guild in Erudin. He will give you the Gleaming Crested Sword. Give him the breastplate and the gem and he will give you the Gleaming Breastplate. Now give Reklon the Gleaming Crested Shield, the Gleaming Crested Sword, and the Gleaming Breastplate and he will give you "Mark of Atonement."
+Hand him the items '''in this order''':
+# [[SoulFire]] alone
+# [[Ghoulbane]] alone
+# [[Miragul's Head]], [[Miragul's Robe]] and both blessings, all together
 
-He will then say:
+You receive the '''[[Fiery Avenger]]'''.
 
-Reklon Gnallen says 'I never thought our order would see these artifacts again. With the return of these relics we can now put at ease a scar upon the history of our order. This cleansing will atone for his failure. Your soul must be pure to have given so freely of yourself. Go now, take this crested token of our order. If you wish to free his soul you must undertake another sacrifice.
+=== Stage 2: Mark of Atonement ===
 
-You say, 'What sacrifice'
+'''The breastplate'''
 
-Reklon Gnallen says 'Only this crest and the sacrifice of something that symbolizes your strength and purity will release his spirit into the cleansing flames of our lady Quellious. Go now.'
+A [[thought destroyer]] or [[thought corruptor]] sometimes rises from the corpse of [[a scorn banshee]] in [[Plane of Hate]] at night. Loot the [[Tainted Darksteel Breastplate]].
 
-The crest he speaks of is the Mark of Atonement he just gave you. The symbol of strength and purity is your Fiery Avenger. This is a whole separate quest that is recommended to be completed before you start this one.
+To cleanse it you need a [[Pure Crystal]]. [[Jark]] is in the mines in [[Kaladim|North Kaladim]], at {{Loc|North Kaladim|709, 225}}. Tell him '''I will get your dinner'''. His wife, [[Nella Stonebraids]], appears by the pool outside the temple at {{Loc|North Kaladim|677, 115}}. Ask her '''Do you have Jark's dinner?''', then bring the plate back to him.
 
-Take the Mark of Atonement and Fiery Avenger to Irak in Plane of Fear. You will then receive the Fiery Defender.
+'''The sword'''
 
-Congratulations on your {{:Fiery Defender}}!
+The [[Keeper of the Tombs]] is in [[The Hole]] at {{Loc|The Hole|807, 569}}. He can take a long time to come back, so get this early.
 
-== Long Walkthrough with Dialogue ==
+To cleanse it you need a [[Bucket of Pure Water]]. The [[peasant woman]] is in [[Freeport|West Freeport]] at {{Loc|West Freeport|-190, -725}}. Tell her '''I will take this water to him''', then give the bucket to her brother [[Joshua]] at {{Loc|West Freeport|-246, -706}}.
 
-=== Irak Altil ===
+'''The shield'''
 
-Irak Altil is an indifferent skeleton who wanders the [[Plane of Fear]]. He has an emote he gives off occasionally.
+[[Kirak Vil]] is in [[Nektulos Forest]], near the entrance to [[Neriak]], at {{Loc|Nektulos Forest|2045, -791}}. Say '''I am a Paladin''' to make him attack. Bring solid tanks and healers, because spells rarely land on him.
 
-Irak Altil moans and continues to shamble across the barren landscape, oblivious to the monstrosities surrounding it. It mumbles to itself softly.
+[[Elia the Pure]] cleanses the shield herself. She is by the water in [[Felwithe|Northern Felwithe]], at {{Loc|Northern Felwithe|247, -713}}.
 
-You say, 'Hail, Irak Altil'
+'''Reklon Gnallen'''
 
-Irak Altil turns its head upon its dried, cracked spine to look at you with a rictus grin. After staring through you it continues to walk on.
+[[Reklon Gnallen]] is in the Temple of Quellious in [[Erudin]], at {{Loc|Erudin|-724, -89}}. You can do all three hand-ins in one visit:
+# [[Tainted Darksteel Breastplate]] and [[Pure Crystal]]
+# [[Tainted Darksteel Sword]] and [[Bucket of Pure Water]]
+# All three Gleaming Crested pieces, for the '''[[Mark of Atonement]]'''
 
-You say, 'What are you mumbling about?'
+=== Stage 3: Fiery Defender ===
 
-Irak Altil turns its rotted eyesockets towards you. 'Fallen light, upon this ground I fell. Left to rot, cast out. My holy arms stripped and my soul cast out of the halls. Twisted, failed, disgraced.'
+[[Irak Altil]] is a skeleton who wanders [[Plane of Fear]] between the hourglass, near {{Loc|Plane of Fear|366, -188}}, and the fallen bell, near {{Loc|Plane of Fear|423, -746}}. He won't attack, and nothing can attack him.
 
-You say, 'Why are you disgraced?'
+Give him the [[Mark of Atonement]] and the [[Fiery Avenger]] '''together''' and receive the '''[[Fiery Defender]]'''!
 
-Irak Altil says 'Disgrace upon my soul for failing in my duties. Disgrace of my brethren.'
+== Full Dialogue ==
 
-You say, 'What duties?'
+This is the dialogue for Stages 2 and 3. For Stage 1, see [[Zimel's Blades (SoulFire)]] and [[The Fiery Avenger]].
 
-Irak Altil breathes his words from his skeletal mouth as if wind through a valley. 'Sword, shield, breastplate. Twisted to Innoruuks foul will. Must be retrieved and cleansed else my soul is to wander for all time.'
+=== Stage 2 Dialogue: Mark of Atonement ===
 
-You say, 'What sword?'
+'''Irak Altil'''
 
-Irak Altil says 'Hands of a twisted brother no longer living.'
+'''You say, 'Hail, Irak Altil''''
 
-You say, 'What shield?'
+'''You say, 'What are you mumbling about?''''
 
-Irak Altil says 'Earthly children of the god of hate. Keeping stand over his dark brothers and sisters.'
+: Irak Altil turns its rotted eyesockets towards you. 'Fallen light, upon this ground I fell. Left to rot, cast out. My holy arms stripped and my soul cast out of the halls. Twisted, failed, disgraced.'
 
-You say, 'What breastplate?'
+'''You say, 'Why are you disgraced?''''
 
-Irak Altil lets loose an unearthly howl as it gleams with sickly light. 'Upon she who lured me from my post. In that place where hatred festers. Painful corruption.'
+: Irak Altil says 'Disgrace upon my soul for failing in my duties. Disgrace of my brethren.'
 
-You say, 'How can they be cleansed?'
+'''You say, 'What duties?''''
 
-Irak Altil says 'The sword must be dipped in water pure. Light of clean spirit to cleanse the shield. A gem of clarity unlike any other for the breastplate. All must be cleansed and returned to the temple for my soul to be freed. Only the temple can cleanse, only they can touch the artifacts. Take the sets of two to the temple. When they are all three cleansed separately take them to him who will grant me atonement.'
+: Irak Altil breathes his words from his skeletal mouth as if wind through a valley. 'Sword, shield, breastplate. Twisted to Innoruuks foul will. Must be retrieved and cleansed else my soul is to wander for all time.'
 
-=== Reklon Gnallen ===
+'''You say, 'What sword?''''
 
-Your clue is the key word "atonement." Find Reklon Gnallen in the Temple of Quellious in [[Erudin]].
+: Irak Altil says 'Hands of a twisted brother no longer living.'
 
-You say, 'Hail, Reklon Gnallen'
+'''You say, 'What shield?''''
 
-Reklon Gnallen says 'Hail to you friend. Seek you knowledge or atonement in this temple of peace?'
+: Irak Altil says 'Earthly children of the god of hate. Keeping stand over his dark brothers and sisters.'
 
-You say, 'I seek atonement'
+'''You say, 'What breastplate?''''
 
-Reklon Gnallen says 'Yes. Many are those who enter these halls seeking the forgiveness, the atonement of a god. By turning their spirit against whatever wrong they have committed they may be able to receive redemption in the eyes of their diety. Many seek such a thing, but few truly have the strength of spirit to attain it.'
+: Irak Altil lets loose an unearthly howl as it gleams with sickly light. 'Upon she who lured me from my post. In that place where hatred festers. Painful corruption.'
 
-You say, 'What temple of peace?'
+'''You say, 'How can they be cleansed?''''
 
-Reklon Gnallen says 'Dedicated to the god of peace, Quellious, is this temple. It is here that her clerics and paladins pray and receive inspiration.'
+: Irak Altil says 'The sword must be dipped in water pure. Light of clean spirit to cleanse the shield. A gem of clarity unlike any other for the breastplate. All must be cleansed and returned to the temple for my soul to be freed. Only the temple can cleanse, only they can touch the artifacts. Take the sets of two to the temple. When they are all three cleansed separately take them to him who will grant me atonement.'
 
-You say, 'What paladins?'
+'''Reklon Gnallen'''
 
-Reklon Gnallen says 'As the clerics are the warm hand of healing, the paladins are the stalwart shield of protection, and in times of grave need the sharp sword of justice. To our post must we always remain vigilant else dishonor might befall us.'
+'''You say, 'Hail, Reklon Gnallen''''
 
-You say, 'I wish to remain vigilant.'
+: Reklon Gnallen says 'Hail to you friend. Seek you knowledge or atonement in this temple of peace?'
 
-Reklon Gnallen says 'To a paladin the upholding of his duty, or honor to his temple is foremost. To fail in his duty to stand at his assigned post in time of need is a great disgrace. Few are the paladins who have done so, and their spirits have been outcast from the god of peace.'
+'''You say, 'I seek atonement''''
 
-You say, 'What outcast?'
+: Reklon Gnallen says 'Yes. Many are those who enter these halls seeking the forgiveness, the atonement of a god. By turning their spirit against whatever wrong they have committed they may be able to receive redemption in the eyes of their diety. Many seek such a thing, but few truly have the strength of spirit to attain it.'
 
-Reklon Gnallen says 'Harsh though it seems, a true paladin must always remain vigilant and dedicated to his cause. If he does not then he might find himself fallen from grace.'
+'''You say, 'What temple of peace?''''
 
-You say, 'Who has fallen from grace?'
+: Reklon Gnallen says 'Dedicated to the god of peace, Quellious, is this temple. It is here that her clerics and paladins pray and receive inspiration.'
 
-Reklon Gnallen says 'There are a few who have done so. Only a few that come to mind. Such stories are useful to remember as reminders of our beliefs.'
+'''You say, 'What paladins?''''
 
-You say, 'What stories?'
+: Reklon Gnallen says 'As the clerics are the warm hand of healing, the paladins are the stalwart shield of protection, and in times of grave need the sharp sword of justice. To our post must we always remain vigilant else dishonor might befall us.'
 
-Reklon Gnallen says 'One is the story of the paladin who fell due to his weakness in the duty of his guard post. He let himself be seduced by a peasant woman.'
+'''You say, 'I wish to remain vigilant.''''
 
-You say, 'what peasant woman?'
+: Reklon Gnallen says 'To a paladin the upholding of his duty, or honor to his temple is foremost. To fail in his duty to stand at his assigned post in time of need is a great disgrace. Few are the paladins who have done so, and their spirits have been outcast from the god of peace.'
 
-Reklon Gnallen says 'Many hundreds of years ago did this story begin. There was a paladin, whose name is lost to all but our oldest leaders, who was among the greatest examples of honor. It was his post to guard the chambers to our most important halls. His fall was a creature in the guise of a poor peasant woman.'
+'''You say, 'What outcast?''''
 
-No other prompts seemed to move this along.
+: Reklon Gnallen says 'Harsh though it seems, a true paladin must always remain vigilant and dedicated to his cause. If he does not then he might find himself fallen from grace.'
 
-=== Tainted and Gleaming Items ===
+'''You say, 'Who has fallen from grace?''''
 
-Remember, Irak Altil said, "Only the temple can cleanse, only they can touch the artifacts. Take the sets of two to the temple. When they are all three cleansed separately take them to he who will grant me atonement."
+: Reklon Gnallen says 'There are a few who have done so. Only a few that come to mind. Such stories are useful to remember as reminders of our beliefs.'
 
-Irak Altil failed his duty as a guard for the Paladins of Quellious and was cast out from his Temple. To release him from exile, you need to obtain, purify and return a tainted darksteel sword, shield and breastplate.
+'''You say, 'What stories?''''
 
-What Irak means is that only the Temple of Quellious in Erudin, to which he once belonged, can cleanse the artifacts. (Despite this, one of the artifacts is cleansed by Tunare's temple in Felwithe.) The sets of 2 that he speaks of are the set of the sword and pure water, and the set of the breastplate and pure crystal. The third "set" is the shield and the spirit of Elia the Pure.
+: Reklon Gnallen says 'One is the story of the paladin who fell due to his weakness in the duty of his guard post. He let himself be seduced by a peasant woman.'
 
-==== The Breastplate ====
+'''You say, 'what peasant woman?''''
 
-'''Tainted Darksteel Breastplate'''
+: Reklon Gnallen says 'Many hundreds of years ago did this story begin. There was a paladin, whose name is lost to all but our oldest leaders, who was among the greatest examples of honor. It was his post to guard the chambers to our most important halls. His fall was a creature in the guise of a poor peasant woman.'
 
-Remember, Irak Altil said, "Upon she who lured me from my post. In that place where hatred festers. Painful corruption.' ... 'A gem of clarity unlike any other for the breastplate.'"
+'''Jark and Nella'''
 
-The Tainted Darksteel Breastplate drops from the Thought Destroyer in the Plane of Hate. It identifies as "glowing sickly green."
+'''You say, 'Hail, Jark''''
 
-'''Pure Crystal'''
+: Jark strikes the wall with his pick. A dull clang sounds throughout the cave. 'Arrr. Nothin' here either.'
 
-The "gem of clarity" is called a Pure Crystal, and is obtained via a sub-quest in Kaladim. In the mines (take a right as you go in, across a bridge), find Jark:
+: Jark strikes the wall with his pick. A clacking sound echoes through the cave. 'Har har. There's something all right.'
 
-You say, 'Hail, Jark'
+'''You say, 'Did you find something?''''
 
-He doesn't respond to hails. He does have two emotes, however.
+: Jark says 'Huh? Oh, I struck me some silver. Ain't gonna make me rich but it'll sure pay for me minin' costs. Speakin of, that wife o' mine was supposed ta bring me food already. Hey, you, wanna go get me my dinner? I ain't got nothing ta pay ya with but I sure would appreciate it.'
 
-Jark strikes the wall with his pick. A dull clang sounds throughout the cave. 'Arrr. Nothin' here either.'
+'''You say, 'I will get your dinner''''
 
-...and...
+: Jark says 'Har, I know you were a good sort. Nella has it. She's out there somewhere in the lower areas. She likes to visit the temple, so maybe she's there. Just tell 'er Jark sent ya and she'll prolly have everythin' ready fer me.'
 
-Jark strikes the wall with his pick. A clacking sound echoes through the cave. 'Har har. There's something all right.'
+'''You say, 'Hail, Nella Stonebraids''''
 
-You say, 'Did you find something?'
+'''You say, 'Do you have Jark's dinner?''''
 
-Jark says 'Huh? Oh, I struck me some silver. Ain't gonna make me rich but it'll sure pay for me minin' costs. Speakin of, that wife o' mine was supposed ta bring me food already. Hey, you, wanna go get me my dinner? I ain't got nothing ta pay ya with but I sure would appreciate it.'
+: Nella Stonebraids says 'Ach! I forgot me husband's dinner. I'm so sorry. I was sendin' my wishes ta Brell for health and long life. I was just floatin' coins into the wishin' pool. Usually it's for children but things haven't been so good lately. Here, please take this to him and tell him where I was.'
 
-You say, 'I will get your dinner'
+''You receive a [[Cold Plate of Beef and Bread]] . Take this back to Jark.''
 
-Jark says 'Har, I know you were a good sort. Nella has it. She's out there somewhere in the lower areas. She likes to visit the temple, so maybe she's there. Just tell 'er Jark sent ya and she'll prolly have everythin' ready fer me.'
+: Jark says 'Har, har! No time fer eatin' now! While you were gone I struck me a rich vein. Lookie here! Ya ever seen a gem so pure? It's tiny but clear as glass. Ya take it, [Name]. Ya showed me some kindness, least I can do. Besides, still a share here for me.'
 
-[[Nella Stonebraids]] may be found in the temple area, by the small pool of water across from the door to the cleric guild, at +675, +115. She is spawned by talking to Jark.
+''You receive a [[Pure Crystal]], which identifies as "blessed by compassion."''
 
-You say, 'Hail, Nella Stonebraids'
+: Reklon Gnallen presses the gem of purity against the breastplate. Its dark gleam softens and then glows bright once again. 'Compassion is strong in you. Few so called heroes would sacrifice their time for such a menial task as you performed. Continue your work. Hold this ancient breastplate until you have completed your task.'
 
-She doesn't respond to hails.
+''You receive a [[Gleaming Crested Breastplate]], which identifies as "glowing with a bright light."''
 
-You say, 'Do you have Jark's dinner?'
+'''The peasant woman and Joshua'''
 
-:Nella Stonebraids says 'Ach! I forgot me husband's dinner. I'm so sorry. I was sendin' my wishes ta Brell for health and long life. I was just floatin' coins into the wishin' pool. Usually it's for children but things haven't been so good lately. Here, please take this to him and tell him where I was.'
+'''You say, 'What water?''''
 
-You receive a [[Cold Plate of Beef and Bread]] {{Item Lore|Jark's dinner}}. Take this back to Jark.
+: peasant woman says 'Aye, water, m'lord. For my brother. He is very sick. He's needin' drink. He's burnin' up. I am sick myself but still able to move, a little. I must take this water to him before he gets worse.'
 
-:Jark says 'Har, har! No time fer eatin' now! While you were gone I struck me a rich vein. Lookie here! Ya ever seen a gem so pure? It's tiny but clear as glass. Ya take it, ______. Ya showed me some kindness, least I can do. Besides, still a share here for me.'
+'''You say, 'I will take this water to him.''''
 
-You receive a Pure Crystal, which identifies as "blessed by compassion."
+: peasant woman looks at you. 'Surely you are a pure soul. If you would take this bucket of water to my brother, I would be forever grateful. I'm just so tired, I need to rest...' She slumps to the floor and begins to breathe shallowly, in short, harsh gasps.
 
-'''Gleaming Crested Breastplate'''
+: Joshua dips his emaciated hand into the bucket and brings the water to his mouth. As he does, you hear a soft thump from outside and notice that through the window his sister has collapsed. A glimmer enfolds her body, and you notice the water in Joshua's hand gleam a pure, bright light for a moment. 'Thank you, sir. I hope my sister returns soon. I feel better for some reason.'
 
-Go back to [[Reklon Gnallen]] and give him the Tainted Darksteel Breastplate and Pure Crystal.
+''You receive a [[Bucket of Pure Water]], which identifies as "blessed by sacrifice."''
 
-Reklon Gnallen presses the gem of purity against the breastplate. Its dark gleam softens and then glows bright once again. 'Compassion is strong in you. Few so called heroes would sacrifice their time for such a menial task as you performed. Continue your work. Hold this ancient breastplate until you have completed your task.'
+''Give the [[Tainted Darksteel Sword]] and the [[Bucket of Pure Water]] to [[Reklon Gnallen]].''
 
-You receive a Gleaming Crested Breastplate, which identifies as "glowing with a bright light."
+: Reklon Gnallen washes the sword's blade in the water of purity. Its dark surface begins to shine, as true as the day it was forged. 'Such a sacrifice is rare among the poor. Truly, the woman must have loved her brother. Remember the lesson you have learned from her. Keep the sword until your work is done.'
 
-==== The Sword ====
+''You receive a [[Gleaming Crested Sword]], which identifies as "glowing with a bright light."''
 
-Remember, Irak Altil said, "Hands of a twisted brother no longer living. The sword must be dipped in water pure."
+'''Elia the Pure'''
 
-'''Tainted Darksteel Sword'''
+'''You say, 'Hail, Elia the Pure''''
 
-The Tainted Darksteel Sword drops from the Keeper of the Tombs in the Ruins of Old Paineel, a.k.a. The Hole. It identifies as "glowing sickly green."
+: Elia the Pure says 'Hail to you, friend. If you require assistance, please ask, if not I must return to my tasks.'
 
-'''Bucket of Pure Water'''
+'''You say, 'What tasks?''''
 
-The "water pure" comes from doing a sub-quest of helping a peasant woman give some water to her sick brother. The peasant woman is located at -200, -730 in West Freeport. She doesn't respond to hails, but has an emote:
+: Elia the Pure says 'It is here that the light shines brightest in our fair city. Here I sit, transcribing scrolls of luminescence. Spells to light the dark, to blind the evil with purity, or to heal those in pain. I find it so much easier to work with such spells if I am in the light itself.'
 
-peasant woman grunts as she tries to fill two buckets of water. Her frail arms strain at her work and pain fills her eyes with tears.
+'''You say, 'What purity?''''
 
-You say, 'What water?'
+: Elia the Pure says 'Cleansing and such. Often our temple will cleanse evil. If you have need of such a thing, I can help. Merely let me examine the item.'
 
-peasant woman says 'Aye, water, m'lord. For my brother. He is very sick. He's needin' drink. He's burnin' up. I am sick myself but still able to move, a little. I must [take this water to him] before he gets worse.'
+''Give her the [[Tainted Darksteel Shield]].''
 
-You say, 'I will take this water to him.'
+: Elia the Pure squints and turns her head. 'By the gods, such a twisted aura this has! To see it hurts my eyes. I will help you if for no other reason than to remove such a twisted thing from existence.' She unrolls a scroll from her pack and softly chants over the dark metal shield. She hands it back to you with an exhausted smile on her face. 'Your heart seems pure. If I was able to help at all, I am honored. May the light shine warmly upon you.'
 
-peasant woman looks at you. 'Surely you are a pure soul. If you would take this bucket of water to my brother, I would be forever grateful. I'm just so tired, I need to rest...' She slumps to the floor and begins to breathe shallowly, in short, harsh gasps.
+''You receive the [[Gleaming Crested Shield]], which identifies as "glowing with a bright light."''
 
-You receive a Bucket of Water, which identifies as "bucket of aqueduct water." Post-revamp, her brother Joshua is located elsewhere in West Freeport near the entrance to the sewers at -250, -700. Give him the bucket.
+'''The Mark of Atonement'''
 
-Joshua dips his emaciated hand into the bucket and brings the water to his mouth. As he does, you hear a soft thump from outside and notice that through the window his sister has collapsed. A glimmer enfolds her body, and you notice the water in Joshua's hand gleam a pure, bright light for a moment. 'Thank you, sir. I hope my sister returns soon. I feel better for some reason.'
+''Return to [[Reklon Gnallen]]. Hand him the [[Gleaming Crested Breastplate]], [[Gleaming Crested Sword]], and [[Gleaming Crested Shield]].''
 
-You receive a Bucket of Pure Water, which identifies as "blessed by sacrifice."
+: Reklon Gnallen says 'I never thought our order would see these artifacts again. With the return of these relics we can now put at ease a scar upon the history of our order. This cleansing will atone for his failure. Your soul must be pure to have given so freely of yourself. Go now, take this crested token of our order. If you wish to free his soul you must undertake another sacrifice.'
 
-'''Gleaming Crested Sword'''
+''You receive a [[Mark of Atonement]], which identifies as "Mark of Peace."''
 
-Give the Tainted Darksteel Sword and the Bucket of Pure Water to Reklon Gnallen.
+'''You say, 'What sacrifice?''''
 
-Reklon Gnallen washes the sword's blade in the water of purity. Its dark surface begins to shine, as true as the day it was forged. 'Such a sacrifice is rare among the poor. Truly, the woman must have loved her brother. Remember the lesson you have learned from her. Keep the sword until your work is done.'
+: Reklon Gnallen says 'Only this crest and the sacrifice of something that symbolizes your strength and purity will release his spirit into the cleansing flames of our lady Quellious. Go now.'
 
-You receive a Gleaming Crested Sword, which identifies as "glowing with a bright light."
+=== Stage 3 Dialogue: Fiery Defender ===
 
-==== The Shield ====
+: Irak Altil screams so loudly it echoes across the valley as the mark and flames of your holy sword touch his rotted bones. As his body twists he quiets and then speaks. 'Your selflessness has made it possible to redeem my honor. With the cleansing of my corruption your own soul has been strengthened. Your power comes from your devotion to your god and with this you have been rewarded. Remember always your purity, devotion, and why you have sacrificed. I must go now to sacrifice myself upon the spear of pain.'
 
-Remember, Irak Altil said, "Earthly children of the god of hate. Keeping stand over his dark brothers and sisters. Light of clean spirit to cleanse the shield."
+''You receive your [[Fiery Defender]]!''
 
-'''Tainted Darksteel Shield'''
-
-The Tainted Darksteel Shield drops from Kirak Vil in [[Nektulos Forest]]. It identifies as "glowing sickly green."
-
-'''Light of Clean Spirit'''
-
-The "light of clean spirit" isn't an object, unlike the other two items. Rather, it's the literal "clean spirit" of Elia the Pure in Felwithe. She is by the water just before you enter the inner city zone.
-
-You say, 'Hail, Elia the Pure'
-
-Elia the Pure says 'Hail to you, friend. If you require assistance, please ask, if not I must return to my tasks.'
-
-You say, 'What tasks?'
-
-Elia the Pure says 'It is here that the light shines brightest in our fair city. Here I sit, transcribing scrolls of luminescence. Spells to light the dark, to blind the evil with purity, or to heal those in pain. I find it so much easier to work with such spells if I am in the light itself.'
-
-You say, 'What purity?'
-
-Elia the Pure says 'Cleansing and such. Often our temple will cleanse evil. If you have need of such a thing, I can help. Merely let me examine the item.'
-
-'''Gleaming Crested Shield'''
-
-Give her the Tainted Darksteel Shield.
-
-Elia the Pure squints and turns her head. 'By the gods, such a twisted aura this has! To see it hurts my eyes. I will help you if for no other reason than to remove such a twisted thing from existence.' She unrolls a scroll from her pack and softly chants over the dark metal shield. She hands it back to you with an exhausted smile on her face. 'Your heart seems pure. If I was able to help at all, I am honored. May the light shine warmly upon you.'
-
-You receive the Gleaming Crested Shield, which identifies as "glowing with a bright light."
-
-=== Final Steps ===
-
-'''Mark of Atonement'''
-
-Return to Reklon Gnallen. Hand him the Gleaming Crested Breastplate, Gleaming Crested Sword, and Gleaming Crested Shield.
-
-Reklon Gnallen says 'I never thought our order would see these artifacts again. With the return of these relics we can now put at ease a scar upon the history of our order. This cleansing will atone for his failure. Your soul must be pure to have given so freely of yourself. Go now, take this crested token of our order. If you wish to free his soul you must undertake another sacrifice.'
-
-You receive a Mark of Atonement, which identifies as "Mark of Peace."
-
-You say, 'What sacrifice?'
-
-Reklon Gnallen says 'Only this crest and the sacrifice of something that symbolizes your strength and purity will release his spirit into the cleansing flames of our lady Quellious. Go now.'
-
-'''Freeing Irak'''
-
-When Reklon mentions "something that symbolizes your strength and purity," he is in fact referring to the Fiery Avenger. The last step is to turn in the Mark of Atonement and the Fiery Avenger to Irak Altil in Fear. Turn in the two items together. Irak will then give you your new Fiery Defender.
-
-Irak Altil screams so loudly it echoes across the valley as the mark and flames of your holy sword touch his rotted bones. As his body twists he quiets and then speaks. 'Your selflessness has made it possible to redeem my honor. With the cleansing of my corruption your own soul has been strengthened. Your power comes from your devotion to your god and with this you have been rewarded. Remember always your purity, devotion, and why you have sacrificed. I must go now to sacrifice myself upon the spear of pain.'
-
-<span> You receive your {{:Fiery Defender}}!
-
-[[Category: Quests]]
+[[Category:Quests]]
+[[Category:Erudin]]
 [[Category:Plane of Fear]]
 [[Category:Paladin Quests]]

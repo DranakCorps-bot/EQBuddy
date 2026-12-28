@@ -1,7 +1,7 @@
 # Charm catalog report
 
-- 25 charm names (22 with a wiki cast time, 3 instant/unknown -> generic window)
-- 5 vetoed: named like a charm, proven otherwise by their effects
+- 26 charm names (23 with a wiki cast time, 3 instant/unknown -> generic window)
+- 6 vetoed: named like a charm, proven otherwise by their effects
 
 ## Arm windows (cast time + slack)
 
@@ -17,6 +17,7 @@
 - Dictate: 5s
 - Dominate Undead: 5s
 - Enslave Death: 5s
+- Ordinance: 5s
 - Cajoling Whispers: 5.5s
 - Allure: 6s
 - Beguile Animals: 6s
@@ -37,6 +38,7 @@
 ## Vetoed (notCharms)
 
 - Allure of Death: name fragment 'allure'; first effect is 'Decrease Hitpoints by 5 per tick'
+- Beguiling Visage: name fragment 'beguil'; first effect is 'Decrease Hate by 50'
 - Naki's Charm of Pernicity: name fragment 'charm'; first effect is 'Increase Spell Haste by 15%'
 - Summon: Muzzle of Mardu: CC catalog says Charm; first effect is 'Summon Item: [[Summoned: Muzzle of Mardu]]'
 - Tavee's Charm of Diuturnity: name fragment 'charm'; first effect is 'Increase Spell Duration by 15%'

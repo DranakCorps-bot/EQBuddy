@@ -1,0 +1,40 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Vengeance of Nature
+| spellicon = 55
+| description = Inflicts the vengeance of the wild on your target, causing between 170 and 298 damage every six seconds for 30 Sec.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Druid]] - Level 55
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase Curse Counter by 8 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Decrease Hitpoints by 280 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Conjuration | Conjuration]]
+
+| mana = 487
+| range = 200
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 6.00
+| duration = 30 Sec
+| target_type = Single
+| spell_type = Detrimental
+| resist = Fire (-30)
+
+| msg_cast_on_you = You are consumed by the flames of nature.
+| msg_cast_on_other =  has been consumed in the flames of nature.
+| msg_wears_off = The flames of nature fade away.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

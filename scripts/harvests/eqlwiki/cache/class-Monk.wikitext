@@ -63,7 +63,13 @@ Monks get little choice of religion. Iksars must choose Cazic-Thule.  Humans hav
 
 Your choice of religion will determine your starting city: agnostic Monks begin in Qeynos, while Monks who follow Quellious will start in Freeport.  Also Quellious worshippers can use a (''very limited'') extra set of equipment that agnostics can't: {{Class And Religion Gear Search|Monk|Quellious}}.  The two best such items are {{:Idol of Quellious}} and {{:Imbued Platinum Topaz Necklace}}, and neither is very good for Monks, so this gear is largely meaningless.
 
+
+== Resist Bonuses ==
+Monks have a Fire Resist bonus of up to +14, and Disease Resist and Poison Resist bonuses of up to +5 each.
+
 = Monk AAs =
+'''[[Alternate Advancement#Archetype AAs|Archetype AAs]]''' include: Acrobatics, Ambidexterity, Double Riposte, Finishing Blow, Intimidation, Point Blank Fire.
+
 All AAs are available at [[Alternate Advancement]], the class AAs listed here are updated automatically from there.
 {{#lsth:Alternate Advancement|Monk Class AAs}}
 
@@ -82,37 +88,37 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | 1
 | No
 | 270
-| 270
+| 285
 |-
 | [[Skill_2H_Blunt|2H Blunt]]
 | 1
 | No
 | 270
-| 270
+| 285
 |-
 | [[Skill_Defense|Defense]]
 | 1
 | No
 | 225
-| 252
+| 245
 |-
 | [[Skill_Hand_to_Hand|Hand to Hand]]
 | 1
 | No
 | 270
-| 270
+| 285
 |-
 | [[Skill_Offense|Offense]]
 | 1
 | No
 | 230
-| 252
+| 245
 |-
 | [[Skill_Dodge|Dodge]]
 | 1
 | No
 | 250
-| 250
+| 275
 |-
 | [[Skill_Dual_Wield|Dual Wield]]
 | 1
@@ -124,7 +130,7 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | 1
 | No
 | 255
-| 255
+| 280
 |-
 | [[Skill_Mend|Mend]]
 | 1
@@ -136,37 +142,37 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | 1
 | No
 | 250
-| 250
+| 265
 |-
 | [[Skill_Round_Kick|Round Kick]]
 | 5
 | No
 | 255
-| 255
+| 280
 |-
 | [[Skill_Intimidation|Intimidation]]
 | 6
 | No
 | 225
-| 225
+| 250
 |-
 | [[Skill_Disarm|Disarm]]
 | 10
 | No
 | 255
-| 255
+| 280
 |-
 | [[Skill_Tiger_Claw|Tiger Claw]]
 | 10
 | No
 | 255
-| 255
+| 280
 |-
 | [[Skill_Block|Block]] 
 | 10
 | No
 | 205
-| 225
+| 230
 |-
 | [[Skill_Double_Attack|Double Attack]]
 | 15
@@ -184,31 +190,31 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 | 20
 | No
 | 255
-| 255
+| 280
 |-
 | [[Skill_Riposte|Riposte]]
 | 20
 | No
 | 155
-| 225
+| 180
 |-
 | [[Skill_Dragon_Punch|Dragon Punch]] / [[Skill_Tail_Rake|Tail Rake]]
 | 25
 | No
 | 255
-| 255
+| 280
 |-
 | [[Skill_Flying_Kick|Flying Kick]]
 | 30
 | No
 | 255
-| 255
+| 280
 |-
 | [[Skill_Triple_Attack|Triple Attack]]
 | 46
 | No
 | 100
-| 100
+| 175
 |}
 
 == Miscellaneous Skills ==
@@ -218,61 +224,73 @@ All AAs are available at [[Alternate Advancement]], the class AAs listed here ar
 ! Level Obtained
 ! Trained
 ! Max
+! Cap Above 50
 |-
 | [[Athletics]]
 | 1
 | No
 | ?
+| 250
 |-
 | [[Strategy]]
 | 1
 | No
 | ?
+| 250
 |-
 | [[Skill_Alcohol_Tolerance|Alcohol Tolerance]]
 | 1
 | No
 | 275
+| 300
 |-
 | [[Skill_Begging|Begging]]
 | 1
 | No
 | 250
+| 275
 |-
 | [[Skill_Bind_Wound|Bind Wound]]
 | 1
 | No
 | 275
+| 300
 |-
 | [[Skill_Fishing|Fishing]]
 | 1
 | No
+| 200
 | 200
 |-
 | [[Skill_Forage|Forage]] (Iksar Only)
 | 1
 | No
 | 50
+| 50
 |-
 | [[Skill_Safe_Fall|Safe Fall]]
 | 1
 | No
 | 255
+| 280
 |-
 | [[Skill_Sense_Heading|Sense Heading]]
 | 1
 | No
+| 200
 | 200
 |-
 | [[Skill_Sneak|Sneak]]
 | 1
 | No
 | 113
+| 113
 |-
 | [[Skill_Swimming|Swimming]]
 | 1
 | No
 | 250
+| 275
 |}
 
 = Stances & Invocations =
@@ -527,6 +545,19 @@ Unsure if weight limits exist on Legends. They were as follows:
 | Level 60
 | 24.9
 |-
+|}
+
+= Reincarnation =
+Monk reincarnation has 3 ranks, gained through the [[Reincarnation System]]. Rank 3 grants both the passive and the activated ability. The activated ability has a 2 minute cooldown, shared with other reincarnation abilities.
+
+{| class="wikitable"
+! Rank !! Passive !! Activated ability
+|-
+| 1 || +2% dodge chance || None
+|-
+| 2 || +4% dodge chance || None
+|-
+| 3 || +6% dodge chance || '''Perfect Self''': Cures all detrimental effects and heals 50% of maximum hit points.
 |}
 
 = Monk-Specific Quests =

@@ -44,6 +44,10 @@
 | where_to_obtain = 
 
 * Kunark Level 50+ Mob Drop
+
+[[Chardok]]
+* [[A Security Advisor]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

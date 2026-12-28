@@ -17,6 +17,7 @@ This spell doesn't exist in EQL for classes to scribe.
 </li><li> {{:Rod of Identification}}
 </li><li> {{:Silvery Mask}}
 </li><li> {{:Star of Eyes}}
+</li><li> {{:Elbaite Focus}}
 </li></ul>
 
 | slots = 

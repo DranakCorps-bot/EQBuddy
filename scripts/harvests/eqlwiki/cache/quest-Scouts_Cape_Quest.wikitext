@@ -48,13 +48,13 @@ You say, 'I have contributed to the Scouts' cause'
 
 : Geeda says, 'So we have heard. Here, then. Take this coin. Venture into Crushbone and find our scout, Kelynn. He is posing as a slave to gain information. He tries to work very close to an opening in a cave near the moats. Find this point and wait for him to appear. Give him the coin and he shall give you the information you are to return to me.'
 
-'''You receive a [[Useless Token]] from [[Geeda]]. Find [[Kelynn]] within the slave mines of [[Crushbone]] at location 3, 388, -14. [[Kelynn]]'s placeholder is a random, unnamed slave or an [[orc slaver]].  Respawn time is 10 minutes.'''
+'''You receive a [[Geeda's Scout Coin|Useless Token]] from [[Geeda]]. Find [[Kelynn]] within the slave mines of [[Crushbone]] at location 3, 388, -14. [[Kelynn]]'s placeholder is a random, unnamed slave or an [[orc slaver]].  Respawn time is 10 minutes.'''
 
 You say, 'Hail, Kelynn'
 
 : Kelynn says, 'What are you doing here?!! Get out before you find yourself mining for these wretched beasts!'
 
-'''Hand [[Kelynn]] the [[Useless Token]].'''
+'''Hand [[Kelynn]] the [[Geeda's Scout Coin|Useless Token]].'''
 
 : Kelynn says, 'You were sent by Geeda!! Here. Take the information. Maybe next you shall earn your [Scout Blade] from Laren. Quickly!! Leave at once!!'
 

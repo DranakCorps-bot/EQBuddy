@@ -13,6 +13,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Robe of the Whistling Fists}}
+</li><li> {{:Whistling Fists}}
 </li></ul>
 
 | slots = 

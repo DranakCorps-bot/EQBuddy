@@ -9,11 +9,6 @@
 
 This spell is cast by NPCs only.
 
-| items_with_effect = 
-
-<ul><li> {{:Mutum's Ghostly Fleshstopper}}
-</li></ul>
-
 | slots = 
 
 {{SpellSlotRow | 2 | Decrease Attack Speed by 20% }}
@@ -36,7 +31,8 @@ This spell is cast by NPCs only.
 
 | items_with_effect = 
 
-<ul><li> {{:Wavecrasher}}
+<ul><li> {{:Mutum's Ghostly Fleshstopper}}
+</li><li> {{:Wavecrasher}}
 </li></ul>
 }}
 

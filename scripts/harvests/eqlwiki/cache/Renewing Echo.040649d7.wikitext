@@ -15,7 +15,7 @@
 
 | slots = 
 
-{{SpellSlotRowSmart | 1 | Increase Hitpoints by 187 (L24) to 265 (L50)| simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Increase Hitpoints by 187 (L24) to 280 (L55) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 {{SpellSlotRowSmart | 2 | Increase Hitpoints between 110 and 110 for two additional ticks.| simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 

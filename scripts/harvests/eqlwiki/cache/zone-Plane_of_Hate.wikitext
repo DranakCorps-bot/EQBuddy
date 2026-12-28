@@ -225,5 +225,6 @@ When creating the raid instance, players can choose between solo and multiplayer
 There is no difference between solo and multiplayer as far as trash mobs or mobs locations in Plane of Hate.
 
 [[Category:Zones]]
+[[Category:Raid Zones]]
 [[Category:Plane of Hate]]
 [[Category:Loc Mapped]]

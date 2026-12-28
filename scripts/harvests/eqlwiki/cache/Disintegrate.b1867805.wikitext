@@ -46,6 +46,10 @@
 
 
 * Kunark Level 60+ Mob Drop
+* [[Hoshkar]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
+
 | TableLocations = Level 60+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

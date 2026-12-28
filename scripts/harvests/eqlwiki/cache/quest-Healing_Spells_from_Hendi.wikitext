@@ -37,7 +37,7 @@ You say, 'need of healing'
 
 : Hendi Mrubble says, 'Hmmm.  I would love to help you with that, but you will have to make a donation to the temple.  The Guardians asked me to charge one of the Rivervale piranha teeth.'
 
-You can find [[a large piranha|large piranhas]] in the [[Rivervale]] lake. Kill one, loot the [[Piranha Tooth], and bring it to Hendi:
+You can find [[a large piranha|large piranhas]] in the [[Rivervale]] lake. Kill one, loot the [[Piranha Tooth]], and bring it to Hendi:
 
 : Hendi Mrubble says, 'May the swift and silent spirit of Fizzlethorpe Bristlebane smile upon your frail soul.'
 

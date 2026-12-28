@@ -54,6 +54,8 @@
 </li><li>{{:Qeynos Badge of Honor}}
 </li><li>{{:Ayill's Aged Stone Shield}}
 </li><li>{{:Faceguard of Bentos the Hero}}
+</li><li> {{:Pouch of Ghoul Ash}}
+</li><li> {{:Scaredy Cap}}
 </li></ul>
 
 | where_to_obtain = 

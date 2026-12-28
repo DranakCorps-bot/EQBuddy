@@ -43,7 +43,7 @@ You say, 'What better ore?'
 
 ---
 
-Upon handing Crusader Iktra (4) [[Metal Bits]] (made via [[Blacksmithing]] 2 [[Small Pieces of Ore]] & 1 [[Water Flask]] - both available from [[Klok Rento]] in the [[New Sebilis Expedition]]. If you have poor faction, use the [[Sneak]] skill to sneak behind the merchant, right click and purchase.
+Upon handing Crusader Iktra (4) [[Metal Bits]] (made via [[Blacksmithing]] 2 [[Small Piece of Ore|Small Pieces of Ore]] & 1 [[Water Flask]] - both available from [[Klok Rento]] in the [[New Sebilis Expedition]]. If you have poor faction, use the [[Sneak]] skill to sneak behind the merchant, right click and purchase.
 
 [[Crusader Iktra]] says 'Thank you, [Race]. This will go a ways towards rebuilding our ships.'
 

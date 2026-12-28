@@ -34,5 +34,8 @@
 * Kunark Level 50+ Mob Drop
 [[Old Sebilis]]
 * [[Trakanon]]
+* [[Froglok Reet Knight]]
+* [[Hierophant Prime Grekal]]
+* [[Sebilite Juggernaut]]
 
 }}

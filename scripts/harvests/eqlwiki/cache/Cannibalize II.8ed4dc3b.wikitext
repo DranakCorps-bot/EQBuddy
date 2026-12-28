@@ -9,6 +9,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Sacrifice (item)}}
+</li><li> {{:McMerin's Feast}}
 </li></ul>
 
 | slots = 

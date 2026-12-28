@@ -14,7 +14,7 @@
 {{SpellSlotRow | 3 | Increase STR by 25 (L1) to 45 (L50) }}
 {{SpellSlotRow | 4 | Increase Attack Speed by 37% (L1) to 60% (L50) }}
 {{SpellSlotRow | 5 | Increase ATK by 20 }}
-{{SpellSlotRow | 6 | Increase AC by 5 (L1) to 10 (L50 }}
+{{SpellSlotRow | 6 | Increase AC by 5 (L1) to 10 (L50) }}
 
 | skill = [[Skill Alteration | Alteration]]
 

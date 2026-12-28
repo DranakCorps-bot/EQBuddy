@@ -24,6 +24,7 @@
 
 == Walkthrough ==
 
+
 ''[[Tylfon]] is located at -515, -229, 161 in the Scouts of Tunare ([[Rogue]]) Guild Hall.''
 
 You say, 'Hail, Tylfon'

@@ -1810,3 +1810,4 @@ Every intelligence caster gets a bracer (with no haste).
 {{Special:DynamicZoneList/Plane of Sky}}
 
 [[Category:Zones]]
+<noinclude>[[Category:EoZ]]</noinclude>

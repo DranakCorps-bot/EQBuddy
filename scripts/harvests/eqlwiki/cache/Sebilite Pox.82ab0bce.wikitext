@@ -18,7 +18,7 @@ This spell is cast by NPCs only.
 | slots = 
 
 {{SpellSlotRow | 1 | Increase Disease Counter by 4 }}
-{{SpellSlotRow | 2 | Increase Hitpoints by 1 per tick (L1) to 22 per tick (L65) (effect decreases over time) }}
+{{SpellSlotRow | 2 | Decrease Hitpoints by 1 to 41 per tick }}
 {{SpellSlotRow | 3 | Decrease HP when cast by 110 }}
 
 | skill = 

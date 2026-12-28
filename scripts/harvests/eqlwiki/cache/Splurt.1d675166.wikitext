@@ -16,7 +16,7 @@
 
 | mana = 237
 | range = 200
-| casting_time = 4.00
+| casting_time = 3.00
 | fizzle_time = 2.50
 | recast_time = 2.25
 | duration = 1.7 minutes
@@ -31,6 +31,14 @@
 | where_to_obtain = 
 
 * Kunark Level 50+ Mob Drop
+
+[[Old Sebilis]]
+* [[Froglok Bok Knight]]
+* [[Froglok Dar Knight]]
+* [[Froglok Jin Shaman]]
+
+[[Plane of Sky]]
+* [[A greater sphinx]]
 
 ==Related Quests==
 

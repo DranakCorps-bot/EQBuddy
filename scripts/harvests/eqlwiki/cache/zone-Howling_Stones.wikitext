@@ -5,7 +5,7 @@ Also known as "Charasis", '''Howling Stones''' was built by the vain [[Venril Sa
 |valign="top"|
 {| class="zoneTopTable"
 ! ''' Level of Monsters: '''
-|50+
+|40+
 |-
 ! ''' Types of Monsters: '''
 |[[A Bile Golem]], [[A Mortiferous Golem]], [[A Pyre Golem]], [[A Crypt Golem]], [[A crypt guardian]], [[A Crypt Spectre]], [[the Crypt Wurm]], [[a helot skeleton]], [[a helot spectre]], [[a helot spirit]], [[A Bottomless Devourer]], [[A Bottomless Feaster]], [[A Pulsating Bile]], [[Swirling Goo]], [[a sepulcher skeleton]], [[a sepulcher spectre]], [[a skeletal watchman]], [[An undertaker skeleton]], [[Elementalbone skeleton]], [[Greater Plaguebone]], [[Greater War Boned Skeleton]], [[Hexbone Skeleton]] [[A Hamal Skeleton]]
@@ -14,13 +14,13 @@ Also known as "Charasis", '''Howling Stones''' was built by the vain [[Venril Sa
 |[[A Howling Spectre]], [[Sentient Bile]], [[The Crypt Excavator]], [[The Crypt Feaster]], [[The Crypt Keeper]], '''[[Drusella Sathir]]''', [[Embalming Fluid]], [[The Golem Master]], [[Reanimated Plaguebone]], [[Skeletal Procurator]], [[The Skeleton Sepulcher]], [[The Spectre Spiritualist]], [[The Undertaker Lord]]
 |-
 ! ''' Unique Items: '''
-|{{:Acid Etched War Sword}}, {{:Blood Point}}, {{:Dusty Rusted Shackles}}, {{:Dusty Rusted Vambraces}}, {{:Ebonwood Cudgel}}, {{:Enshrouded Veil}}, {{:Fayguard Parrying Dagger}}, {{:Fingerbone Hoop}}, {{:Gem Inlaid Band}}, {{:Glob of Gooey Goo}}, {{:Golden Bracer}}, {{:Gravebinder}}, {{:Hand of the Reaper}}, {{:Helot Skull Helm}}, {{:Jagged Long Sword}}, {{:Mask of Obtenebration}}, {{:Mask of Wurms}}, {{:Mucilaginous Girdle}}, {{:Necklace of Superiority}}, {{:Obtenebrate Short Sword}}, {{:Rapier of Oriin}}, {{:Rod of Faith}}, {{:Rod of Oblations}}, {{:Rotbone Bracelet}}, {{:Rotbone Sleeves}}, {{:Runed Morning Star}}, {{:Sacrificial Robe Clasp}}, {{:Sarnak Hide Girdle}}, {{:Sash of the Dragonborn}}, {{:Scorpikis Claw Impaler}}, {{:Sigil of the Calendar}}, {{:Siren Scale Robe}}, {{:Skull-engraved Coin}}, {{:Steel Hilted Flint Dagger}}, {{:Stein of Tears}}
+|{{:Acid Etched War Sword}}, {{:Blood Point}}, {{:Dusty Rusted Shackles}}, {{:Dusty Rusted Vambraces}}, {{:Ebonwood Cudgel}}, {{:Enshrouded Veil}}, {{:Fayguard Parrying Dagger}}, {{:Fingerbone Hoop}}, {{:Gem Inlaid Band}}, {{:Glob of Gooey Goo}}, {{:Golden Bracer}}, {{:Gravebinder}}, {{:Hand of the Reaper}}, {{:Helot Skull Helm}}, {{:Jagged Long Sword}}, {{:Mask of Obtenebration}}, {{:Mask of Wurms}}, {{:Mucilaginous Girdle}}, {{:Obtenebrate Short Sword}}, {{:Rapier of Oriin}}, {{:Rod of Faith}}, {{:Rod of Oblations}}, {{:Rotbone Bracelet}}, {{:Rotbone Sleeves}}, {{:Runed Morning Star}}, {{:Sacrificial Robe Clasp}}, {{:Sarnak Hide Girdle}}, {{:Sash of the Dragonborn}}, {{:Scorpikis Claw Impaler}}, {{:Sigil of the Calendar}}, {{:Siren Scale Robe}}, {{:Skull-engraved Coin}}, {{:Steel Hilted Flint Dagger}}, {{:Stein of Tears}}
 
 <ul><li>'''Kylong Armor:''' {{:Kylong Arm Guards}}, {{:Kylong Boots}}, {{:Kylong Chestplate}}, {{:Kylong Gauntlets}}, {{:Kylong Greaves}}, {{:Kylong War Helm}}, {{:Kylong Wrist Guards}}
 </li></ul>
 |-
 ! ''' Related Quests: '''
-|[[Crusader's Tests|Greenmist]], [[The Spirit of Garzicor]], [[Spirit Wracked Cord Quest]] (Chardok 2.0)
+|[[Key to Charasis Quest]], [[Crusader's Tests|Greenmist]], [[The Spirit of Garzicor]], [[Necromancer Skullcap Quests#Necromancer_9th_rank|Necromancer skullcap 9th rank]], [[Spirit Wracked Cord Quest]] (Chardok 2.0)
 |-
 ! ''' Adjacent Zones: '''
 |[[The Overthere]]
@@ -70,7 +70,7 @@ All keys are '''temporary''' (disappear if you log out), their locations are:
 
 Everywhere:
 
-* [[Tallow-marked Candle]] - any bottomless feaster or bottomless gnasher can drop. This is for access to the North wing.
+* [[Tallow-marked Candle]] - any bottomless feaster or [[a bottomless gnawer]] can drop. This is for access to the North wing.<br>NOTE: For Everquest Legends, you only need this key.  All other doors are unlocked. (The other keys still drop, but are not needed.)
 
 
 North:
@@ -132,7 +132,7 @@ South:
 
   <tr><td>East</td><td>[[the Undertaker Lord]]</td><td>{{:Kylong Gauntlets}}</td><td>{{:Thorny Blackjack}}</td><td></td></tr>
 
-  <tr><td>East</td><td>[[Drusella Sathir]]</td><td>{{:Rod of Oblations}}</td><td>{{:Runed Morning Star}}</td><td>{{:Necklace of Superiority}}</td></tr>
+  <tr><td>East</td><td>[[Drusella Sathir]]</td><td>{{:Rod of Oblations}}</td><td>{{:Runed Morning Star}}</td><td></td></tr>
 
   <tr><td>-</td><td>bile golem</td><td>{{:Glob of Gooey Goo}}</td><td></td><td></td></tr>
 
@@ -140,6 +140,11 @@ South:
 
   <tr><td>-</td><td>pyre golem</td><td></td><td>{{:Dusty Rusted Shackles}}</td><td>{{:Dusty Rusted Vambraces}}</td></tr>
 </table>
+
+'''Observed drops in a personal Howling Stones instance (drop rates unconfirmed):'''
+* [[The Crypt Wurm]]: [[Obtenebrate Short Sword]].
+* [[Sentient Bile]]: [[Kylong Wrist Guards]].
+
 
 Howling stones has a particular named scheme where every wing has a list of named, some unique to a wing and some shared. Every wing has a couple static named spot with a PH and any named assigned to that wing can spawn at those.
 Every wing has a unique "boss" that only spawns in the last room and only the "boss" can spawn there.

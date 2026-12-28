@@ -46,8 +46,8 @@ In '''Toxxulia Forest''' you will find 5 named poachers that drop [[Poacher's He
 * If you don't have Track, try near the Wizard spires, Middle of the zone a little ways from the water, and top of the zone near the left before the water.  There are other places and they wander a little while after spawning.
 * Poachers have a 10 seconds spawn timer including their placeholders.
 * Poachers share placeholders
-** Poacher Dell and Poacher Willa share a timer with [[a widow hatchling]].  Spawn Location: Southern third of the zone, right side of the river.
-** Poacher Hill, Poacher Topi and Poacher Shelli share a timer with [[a large skunk]] and [[a widow hatchling]].  Spawn Location: Upper left side of the zone, right side of the river.
+** Poacher Dell, Poacher Willa, and Poacher Unil share a timer with [[a widow hatchling]].  Spawn Location: Southern third of the zone, right side of the river.
+** Poacher Hill, Poacher Topi, and Poacher Shelli share a timer with [[a large skunk]] and [[a widow hatchling]].  Spawn Location: Upper left side of the zone, right side of the river.
 * If you don't see any poachers, go find the hatchlings and large skunks and kill them.  10 seconds after ones dies, you should have a new Poacher, hatchling or skunk on track.  If you don't, that wasn't one of the placeholders, go find a new placholder and try again.
 
 

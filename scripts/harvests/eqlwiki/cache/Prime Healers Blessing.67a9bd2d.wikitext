@@ -10,8 +10,6 @@ This spell is cast by NPCs only.
 
 | items_with_effect = 
 
-<ul><li> {{:The Prime Healer's Bulwark}}
-</li></ul>
 
 | slots = 
 

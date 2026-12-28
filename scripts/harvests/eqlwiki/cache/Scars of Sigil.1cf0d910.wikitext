@@ -16,9 +16,9 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 175
+| mana = 186
 | range = 300
-| casting_time = 2.00
+| casting_time = 3.00
 | fizzle_time = 2.50
 | recast_time = 2.25
 | duration = Instant
@@ -35,6 +35,17 @@
 * Kunark Level 50+ Mob Drop
 [[City of Mist]]
 * [[Gyrating goo]]
+
+[[Howling Stones]]
+* [[A sepulcher skeleton]]
+* [[Hexbone Skeleton]]
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Bok Shaman]]
+* [[Froglok Krup Knight]]
+* [[Krup Ghoul Knight]]
+* [[Skeletal duke]]
 
 ==Related Quests==
 

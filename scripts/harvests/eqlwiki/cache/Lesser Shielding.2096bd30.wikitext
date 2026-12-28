@@ -17,6 +17,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Cobalt Vambraces}}
+</li><li> {{:Gloves of Wrath}}
 </li></ul>
 
 | slots = 

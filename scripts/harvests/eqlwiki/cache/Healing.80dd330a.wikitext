@@ -25,6 +25,7 @@
 </li><li> {{:Amulet of the Fae}}
 </li><li> {{:Prayer Beads}}
 </li><li> {{:Squad Ring}}
+</li><li> {{:Baton of Faith}}
 </li></ul>
 
 | slots = 

@@ -66,7 +66,7 @@ You say, 'two things'
 
 : Dorian G`Wyn says, 'Second, my associate has ventured into Neriak under the shadow of night also seeking to link up with a contact. Ty'Klerr should have a report that I desperately require. Seek her out and tell her I sent you for the analysis. Be aware, Ty'Klerr is cowardly and probably wants to back out now that we have options! She may be laying low in Neriak in an attempt to dodge some imaginary trouble. Check the seedier parts of the city, and look close because she may be using magic to aid in her hiding. Your help will let me focus on saving the lake!'
 
-Travel to [[West Freeport]] and find [[Dusty Scroll Case]] on a table near location -119, 35, -6, up on the wall south of [{Boomba the Big]]
+Travel to [[West Freeport]] and find [[Dusty Scroll Case]] on a table near location -119, 35, -6, up on the wall south of [[Boomba the Big]]
 
 Travel to [[Neriak]] and say "Dorian sent me" to [[Ty`Klerr]] near location -392, -228, 3.
 

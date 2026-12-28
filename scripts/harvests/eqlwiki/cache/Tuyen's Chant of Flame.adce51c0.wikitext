@@ -14,6 +14,7 @@
 
 {{SpellSlotRowSmart | 1 | Decrease Hitpoints by 20 (L38) to 26 (L50) per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 4 | Decrease Fire Resist by 11 (L38) to 17 (L60) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 5 | 100% chance · Chant of Flame | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | Enhanced by instrument? | '''Yes''' | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Percussion | Percussion]]

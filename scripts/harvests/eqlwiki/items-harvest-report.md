@@ -1,8 +1,8 @@
 # items harvest report
 
-- Category:Items members: 11459
-- fetched this run: 11459
-- in dump after compaction: 11459
+- Category:Items members: 12000
+- fetched this run: 12000
+- in dump after compaction: 12000
 - pages with no readable revision: 0
 
 

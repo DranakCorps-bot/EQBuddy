@@ -19,8 +19,8 @@ No eligible class
 <li>{{:Lupine Claw Gauntlets}}</li>
 <li>{{:Mammoth Hide Cloak}}</li>
 <li>{{:Robe of the Oracle}}</li>
-<li>{{:Spiked Buckler}}</li>
-</ul>
+<li>{{:Spiked Buckler}}</li><li> {{:Earring of Crackling Energy}}
+</li></ul>
 
 | slots = 
 

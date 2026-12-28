@@ -7,7 +7,7 @@
 | classes = * [[Necromancer]] - Level 31
 | items_with_effect = 
 
-* None
+* {{:Heartstone Amulet}}
 
 | slots = 
 

@@ -10,7 +10,7 @@ This spell is cast by NPCs only.
 
 | items_with_effect = 
 
-<ul><li> {{:Trakanon's Tooth}}
+<ul><li>
 </li></ul>
 
 | slots = 

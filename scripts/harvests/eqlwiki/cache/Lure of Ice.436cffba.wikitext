@@ -16,7 +16,7 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 320
+| mana = 310
 | range = 200
 | casting_time = 4.50
 | fizzle_time = 2.50
@@ -36,6 +36,12 @@
 
 [[Veeshan's Peak]]
 * [[Druushk]]
+* [[A lava drake]]
+* [[Commander Grimsnarl]]
+* [[Guardian wurm]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
+
 | TableLocations = Level 60+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

@@ -19,8 +19,8 @@ No eligible class
 <li>{{:Chestplate of the Constant}}</li>
 <li>{{:Clawed Knuckle-Ring}}</li>
 <li>{{:Drakescale Belt}}</li>
-<li>{{:Totemic Breastplate}}</li>
-</ul>
+<li>{{:Totemic Breastplate}}</li><li> {{:Robe of the Foci}}
+</li></ul>
 
 | slots = 
 

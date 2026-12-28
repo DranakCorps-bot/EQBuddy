@@ -31,8 +31,8 @@
 | msg_wears_off = The Talisman fades.
 
 | where_to_obtain = 
-
-* Kunark Level 50+ Mob Drop
-* Obtained via the quests: [[Shaman Spells (Good)]] or [[Shaman Spells (Evil)]]
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

@@ -15,6 +15,7 @@
 <ul><li> {{:Refugee_Shroud}}
 </li></ul>
 <ul><li> {{:Cobalt Bracer}}
+</li><li> {{:Wild Lord's Sandals}}
 </li></ul>
 
 

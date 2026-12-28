@@ -1,431 +1,494 @@
 {{Epics Era}}
-
-[[File:Epic.jpg|200px|thumb|Roran]]
-__NOTOC__
+[[File:Enchanter Epic.jpg|200px|thumb|Roran]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Erudin]]
 |-
 ! ''' Quest Giver: '''
-| [[Stofo Olan]]
+| [[Stofo Olan]], [[a sarnak imitator|Jeb Lumsed]]
 |-
 ! ''' Recommended Level: '''
-| 46+
+| 50 (Stofo Olan won't start the quest before then)
 |-
 ! ''' Classes: '''
 | [[Enchanter]]
 |-
 ! ''' Related Zones: '''
-| Various
+| [[Erudin]], [[Qeynos Aqueducts]], [[Lower Guk]], [[Ak'Anon]], [[Western Plains of Karana]], [[Burning Woods]], [[The Overthere]], [[Cabilis]], [[Neriak|Neriak Third Gate]], [[Chardok]], [[Felwithe|Southern Felwithe]], [[Oggok]], [[Oasis of Marr]], [[Crypt of Dalnir]], [[Plane of Sky]], [[Tomar's Terrorfields]], [[Kaesora]], [[Skyfire Mountains]], [[City of Mist]], [[Plane of Fear]], [[The Hole]], [[Plane of Hate]], [[Field of Bone]]
 |-
 ! ''' Related NPCs: '''
-| Various
+| [[Stofo Olan]], [[a sarnak imitator|Jeb Lumsed]], [[Reania Jukle]], [[Rilgor Plegnog]], [[Chrislin Baker]], [[Modani Qu`Loni]], [[Clockwork VIIX|Mizzle Gepple]], [[Nadia Starfeast]], [[Polzin Mrid]], [[Bozlum Blossom]], [[Brokk Boxtripper]], [[Joren Nobleheart]]
 |}
 
-== Rewards ==
+== Reward ==
 
-<ul><li> {{:Chalice of Kings}}
-</li><li> {{:Staff of the Serpent}}
-</li></ul>
+* [[Staff of the Serpent]]
 
-== Checklist ==
-'''Note:''' It is possible to obtain [[Enchanters Sack]] from any of the four masters '''AND''' perform '''ANY''' of the combines. For example, a sack obtained from [[Nadia Starfeast]] '''CAN COMBINE''' the items requested by [[Polzin Mrid]]. Hand a master Jeb's Seal. They will return it. Then, say, "I need a sack"
-=== [[Jeb's Seal]] === 
+== Items You Can Get Any Time ==
+
+You don't need to be on a step of the quest to get these, so gather them whenever you like.
+
 {{CheckboxList}}
-*  Hail [[Stofo Olan]] in [[Erudin]] (Must be level 50)
-* [[Ink of the Dark]]
-:* Get [[Empty Ink Vial]] from [[Reania Jukle]] in [[Qeynos Catacombs]]
-:* Charm the [[a ghoul scribe]] in [[Lower Guk]]. Give him the [[Empty Ink Vial]] to get the [[Ink of the Dark]].
-* [[Mechanical Pen]]
-:* Kill [[the ghoul arch magus]] in [[Lower Guk]] and loot the [[Shining Metallic Robes]].
-:* Give the [[Shining Metallic Robes]] to [[Rilgor Plegnog]] in [[Ak'Anon]] to get the [[Mechanical Pen]].
-* [[White Paper]]
-:* Purchase a [[Quill]] and a [[Piece of Parchment]].
-:* Give the [[Quill]] and the [[Piece of Parchment]] to [[Chrislin Baker]] in [[Western Karana]] to spawn [[Thrackin Griften]]. Kill [[Thrackin Griften]] and loot a [[White Paper]].
-* Give the [[Ink of the Dark]], the [[Mechanical Pen]], and the [[White Paper]] to [[Stofo Olan]] in [[Erudin]] to get a [[Copy of Notes]].
-* Give the [[Copy of Notes]] to Jeb Lumsed ([[a sarnak imitator]]) in [[Burning Woods]] to get [[Jeb's Seal]].
-
-=== [[1st Piece of Staff]] -- Test of Illusion ===
-*  Kill [[Vessel Drozlin]] in [[Cabilis]] East and loot the [[Xolion Rod]].
-* Kill [[Verina Tomb]] in [[Neriak]] and loot [[Innoruuk's Word]].
-* Obtain the [[Chalice of Kings]].
-:* Kill [[Prince Selrach Di'zok]] in [[Chardok]] and loot the [[Head of a Prince]].
-:* Give the [[Head of a Prince]] to [[Joren Nobleheart]] in [[Felwithe]] to get the [[Chalice of Kings]].
-* Obtain [[Snow Blossoms]] in [[Oggok]].
-:* Pick up [[Large Muddy Sandals]].
-:* Give [[Large Muddy Sandals]] to [[Bozlum Blossom]] to get [[Scribbled Parchment]].
-:* Give [[Scribbled Parchment]] to [[Brokk Boxtripper]] to get a [[Gift to Bozlum]].
-:* Give the gift to [[Bozlum Blossom]] to get [[Snow Blossoms]].
-* Combine the [[Chalice of Kings]], [[Xolion Rod]], [[Snow Blossoms]] and [[Innoruuk's Word]] in an [[Enchanters Sack]].
-* Give the combined sack to [[Modani Qu`Loni]] in [[The Overthere]] to get the [[1st Piece of Staff]].
-
-=== [[2nd Piece of Staff]] -- Test of Enlightenment ===
-*  Kill [[Cazel]] in Oasis to get a [[Spoon]]
-* Pick up the [[The One Key]] in the [[Overthere]].
-* Pick up the [[Lost Scroll]] in [[Dalnir]].
-* Pick up the Book of [[Charm and Sacrifice]] in [[Plane of Sky]].
-* Combine the [[Spoon]], [[the One Key]], the [[Lost Scroll]] and the Book of [[Charm and Sacrifice]] in an [[Enchanters Sack]].
-* Give the combined sack to [[Mizzle Gepple]] ([[Clockwork VIIX]]) in [[Ak'Anon]] to get the [[2nd Piece of Staff]].
-
-=== [[3rd Piece of Staff]] -- Test of Charm ===
-* Obtain the four dull gems from [[Nadia Starfeast]] in [[Firiona Vie]].
-* Charm a [[Spectral librarian]] in [[Kaesora]]. Give him the [[Dull Diamond]] to get the [[Enchanted Diamond]].
-:* Upon turn in an aggro [[Enraged spectral librarian]] will spawn. It is strongly recommended not to kill this see page for details.
-* Charm [[Felia Goldenwing]] in [[Skyfire]]. Give her the [[Dull Sapphire]] to get the [[Enchanted Sapphire]].
-* Charm the [[Wraith of Jaxion]] in the [[City of Mist]]. Give him the [[Dull Ruby]] to get the [[Enchanted Ruby]].
-* Charm [[Impaler Tzilug]] in the [[Overthere]]. Give him the [[Dull Emerald]] to get the [[Enchanted Emerald]].
-* Combine the [[Enchanted Diamond]], [[Enchanted Sapphire]], [[Enchanted Ruby]] and [[Enchanted Emerald]] in an [[Enchanters Sack]].
-* Give the combined sack to [[Nadia Starfeast]] in [[Firiona Vie]] to get the [[3rd Piece of Staff]].
-
-=== [[4th Piece of Staff]] -- Test of the Phantasm ===
-* Kill the [[Wraith of a Shissir]] in the [[Plane of Fear]] and loot [[Head of the Serpent]].
-* Kill [[the Ghost of Kindle]] in [[The Hole]] and loot the [[Essence of a Ghost]].
-* Kill [[a forsaken revenant]] in the [[Plane of Hate]] and loot the [[Essence of a Vampire]].
-* Kill [[The Tangrin]] in the [[Field of Bone]] and loot the [[Sands of the Mystics]].
-* Combine the [[Head of the Serpent]], [[Essence of a Ghost]], [[Essence of a Vampire]] and [[Sands of the Mystics]] in an [[Enchanters Sack]].
-* Give the combined sack to [[Polzin Mrid]] in [[The Hole]] to get the [[4th Piece of Staff]].
-
- [[The Hole]]:  Any Elemental illusion + Collab will make you Dubious (I started apprehensive with this combo) with everything besides rats/undead if you haven't hunted there before.
-
-=== [[Staff of the Serpent]] ===
-* Combine the four pieces of staff in an [[Enchanters Sack]] to make a [[Bundle of Staves]].
-* Give the [[Bundle of Staves]] to Jeb Lumsed ([[a sarnak imitator]]) in [[Burning Woods]] to get the [[Staff of the Serpent]]!
+{| class="wikitable"
+! Item !! NPC !! Zone !! Stage
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-shining-metallic-robes">[[Shining Metallic Robes]]</li></ul>
+| [[the ghoul arch magi]], or bought from a player || [[Lower Guk]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-a-quill-and-a-piece-of-parchment">A [[Quill]] and a [[Piece of Parchment]]</li></ul>
+| Merchant || - || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-head-of-a-prince">[[Head of a Prince]]</li></ul>
+| [[Prince Selrach Di'zok]] || [[Chardok]] raid || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-xolion-rod">[[Xolion Rod]]</li></ul>
+| [[Vessel Drozlin]] || [[Cabilis]] || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-innoruuks-word">[[Innoruuk's Word]]</li></ul>
+| [[Verina Tomb]] || [[Neriak|Neriak Third Gate]] || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-snow-blossoms">[[Snow Blossoms]]</li></ul>
+| Hand-ins || [[Oggok]] || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-spoon">[[Spoon]]</li></ul>
+| [[Cazel]] || [[Oasis of Marr]] || 3
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-the-one-key">[[The One Key]]</li></ul>
+| On the ground || [[The Overthere]] || 3
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-lost-scroll">[[Lost Scroll]]</li></ul>
+| On the ground || [[Crypt of Dalnir]] || 3
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-charm-and-sacrifice">[[Charm and Sacrifice]]</li></ul>
+| On a table || [[Plane of Sky]] || 3
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-head-of-the-serpent">[[Head of the Serpent]]</li></ul>
+| [[Wraith of a Shissir]] || [[Plane of Fear]] || 5
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-essence-of-a-ghost">[[Essence of a Ghost]]</li></ul>
+| [[The Ghost of Kindle]] || [[The Hole]] || 5
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-essence-of-a-vampire">[[Essence of a Vampire]]</li></ul>
+| [[a forsaken revenant]] || [[Plane of Hate]] || 5
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-sands-of-the-mystics">[[Sands of the Mystics]]</li></ul>
+| [[The Tangrin]] || [[Field of Bone]] || 5
+|}
 {{End}}
 
-== Short Walkthrough ==
+== Before You Start ==
+
+'''Each of the four masters wants a sack of four items.''' You can do the four tests in any order. For each one:
+# Show the master [[Jeb's Seal]]. You get it back.
+# Say '''I need a sack''' for an [[Enchanters Sack]].
+# Combine the four items in the sack and hand it in for a piece of the staff.
+
+A sack from any of the four masters works for any of the four combines.
+
+'''Never hand [[Jeb's Seal]] back to Jeb.''' You need it for the masters.
+
+'''Ask for one more sack at the end.''' You need it to combine the four staff pieces.
+
+'''Five creatures have to be charmed or friendly''' before you hand them something: [[a ghoul scribe]], the [[spectral librarian]], [[Felia Goldenwing]], the [[Wraith of Jaxion]] and [[Impaler Tzilug]]. Illusions and [[Collaboration]] can raise your faction enough that you don't need to charm some of them.
+
+'''Look for [[Verina Tomb]] and [[Vessel Drozlin]] early.''' Both can take a long time to come back.
+
+'''Fights to plan for:'''
+
+{| class="wikitable"
+! Target !! Zone !! Level !! Hit points !! Good to know
+|-
+| [[Thrackin Griften]] || [[Western Plains of Karana]] || 55 || 15,750 || Summons. Almost immune to magic
+|-
+| [[Prince Selrach Di'zok]] || [[Chardok]] raid || 61 || 25,000 || First boss of the raid. Summons and enrages
+|-
+| [[Vessel Drozlin]] || [[Cabilis]] || 60 || 19,000 || Resists magic and slows. Can Harm Touch
+|-
+| [[Verina Tomb]] || [[Neriak|Neriak Third Gate]] || 60 || 19,000 || Can gate. The guards don't help her
+|-
+| [[Cazel]] || [[Oasis of Marr]] || 51 || 9,750 || Heals very fast. Can be snared, feared and slowed
+|-
+| [[Wraith of a Shissir]] || [[Plane of Fear]] || 55 || 13,750 || Easy once you reach it
+|-
+| [[The Ghost of Kindle]] || [[The Hole]] || 52 || 8,750 ~
+|-
+| [[The Tangrin]] || [[Field of Bone]] || 54 || 32,000 || Summons. Long stun
+|}
 
-'''Obtaining the Notes'''
+== Checklist ==
 
-The first thing you should do is find Stofo Olan. He is on the second floor of the Vasty Deep Inn near the [[Erudin]] City Library (Loc: -1100, -60). 
+These steps assume you already have the items from [[#Items You Can Get Any Time|Items You Can Get Any Time]].
 
-Hail him and the conversation is as follows:
+{{CheckboxList}}
+'''Stage 1: Jeb's Seal'''
+<ul>
+<li data-eql-persist="step-hail-stofo-olan-in-erudin">Hail [[Stofo Olan]] in [[Erudin]]</li>
+<li data-eql-persist="step-ask-reania-jukle-in-qeynos-aqueducts-to-find-your">Ask [[Reania Jukle]] in [[Qeynos Aqueducts]] to '''find your own supply''' and receive the [[Empty Ink Vial]]</li>
+<li data-eql-persist="step-charm-a-ghoul-scribe-in-lower-guk-give-it-the-empty">Charm [[a ghoul scribe]] in [[Lower Guk]], give it the [[Empty Ink Vial]] and receive the [[Ink of the Dark]]</li>
+<li data-eql-persist="step-give-the-shining-metallic-robes-to-rilgor-plegnog">Give the [[Shining Metallic Robes]] to [[Rilgor Plegnog]] in [[Ak'Anon]] and receive the [[Mechanical Pen]]</li>
+<li data-eql-persist="step-give-the-quill-and-piece-of-parchment-to-chrislin">Give the [[Quill]] and [[Piece of Parchment]] to [[Chrislin Baker]] in [[Western Plains of Karana]]</li>
+<li data-eql-persist="step-kill-thrackin-griften-and-loot-the-white-paper">Kill [[Thrackin Griften]] and loot the [[White Paper]]</li>
+<li data-eql-persist="step-give-the-ink-of-the-dark-mechanical-pen-and-white">Give the [[Ink of the Dark]], [[Mechanical Pen]] and [[White Paper]] to [[Stofo Olan]] and receive the [[Copy of Notes]]</li>
+<li data-eql-persist="step-give-the-copy-of-notes-to-jeb-lumsed-in-burning">Give the [[Copy of Notes]] to [[a sarnak imitator|Jeb Lumsed]] in [[Burning Woods]] and receive '''[[Jeb's Seal]]'''</li>
+</ul>
 
-: 'Good day, I have discovered something truly wonderful! If I only had the materials required so I can copy my notes and send them to my teacher'.
+'''Stage 2: Test of Illusion'''
+<ul>
+<li data-eql-persist="step-show-modani-quloni-in-the-overthere-jebs-seal-say-i">Show [[Modani Qu`Loni]] in [[The Overthere]] [[Jeb's Seal]], say '''I need a sack''' and receive an [[Enchanters Sack]]</li>
+<li data-eql-persist="step-give-the-head-of-a-prince-to-joren-nobleheart-in">Give the [[Head of a Prince]] to [[Joren Nobleheart]] in [[Felwithe|Southern Felwithe]] and receive the [[Chalice of Kings]]</li>
+<li data-eql-persist="step-combine-the-chalice-of-kings-xolion-rod-innoruuks">Combine the [[Chalice of Kings]], [[Xolion Rod]], [[Innoruuk's Word]] and [[Snow Blossoms]] in the sack</li>
+<li data-eql-persist="step-give-the-sack-to-modani-quloni-and-receive-the-1st">Give the sack to [[Modani Qu`Loni]] and receive the '''[[1st Piece of Staff]]'''</li>
+</ul>
 
-Ask him 'What materials' 
+'''Stage 3: Test of Enlightenment'''
+<ul>
+<li data-eql-persist="step-show-mizzle-gepple-in-akanon-jebs-seal-and-ask-for">Show [[Clockwork VIIX|Mizzle Gepple]] in [[Ak'Anon]] [[Jeb's Seal]] and ask for a sack</li>
+<li data-eql-persist="step-combine-the-spoon-the-one-key-lost-scroll-and-charm">Combine the [[Spoon]], [[The One Key]], [[Lost Scroll]] and [[Charm and Sacrifice]] in the sack</li>
+<li data-eql-persist="step-give-the-sack-to-mizzle-gepple-and-receive-the-2nd">Give the sack to [[Clockwork VIIX|Mizzle Gepple]] and receive the '''[[2nd Piece of Staff]]'''</li>
+</ul>
 
-: 'The materials I need are a mechanical pen, ink of the dark, and white paper. Bring me those and I will give you a copy of this information'.
+'''Stage 4: Test of Charm'''
+<ul>
+<li data-eql-persist="step-show-nadia-starfeast-in-tomars-terrorfields-jebs">Show [[Nadia Starfeast]] in [[Tomar's Terrorfields]] [[Jeb's Seal]] and ask for a sack</li>
+<li data-eql-persist="step-say-dull-diamond-dull-sapphire-dull-ruby-and-dull">Say '''Dull Diamond''', '''Dull Sapphire''', '''Dull Ruby''' and '''Dull Emerald''' to her and receive all four gems</li>
+<li data-eql-persist="step-give-the-dull-diamond-to-the-spectral-librarian-in">Give the [[Dull Diamond]] to the [[spectral librarian]] in [[Kaesora]] and receive the [[Enchanted Diamond]]</li>
+<li data-eql-persist="step-give-the-dull-sapphire-to-felia-goldenwing-in">Give the [[Dull Sapphire]] to [[Felia Goldenwing]] in [[Skyfire Mountains]] and receive the [[Enchanted Sapphire]]</li>
+<li data-eql-persist="step-give-the-dull-ruby-to-the-wraith-of-jaxion-in-city">Give the [[Dull Ruby]] to the [[Wraith of Jaxion]] in [[City of Mist]] and receive the [[Enchanted Ruby]]</li>
+<li data-eql-persist="step-give-the-dull-emerald-to-impaler-tzilug-in-the">Give the [[Dull Emerald]] to [[Impaler Tzilug]] in [[The Overthere]] and receive the [[Enchanted Emerald]]</li>
+<li data-eql-persist="step-combine-the-four-enchanted-gems-in-the-sack">Combine the four enchanted gems in the sack</li>
+<li data-eql-persist="step-give-the-sack-to-nadia-starfeast-and-receive-the">Give the sack to [[Nadia Starfeast]] and receive the '''[[3rd Piece of Staff]]'''</li>
+</ul>
 
-Ask him 'Who is your teacher' 
+'''Stage 5: Test of the Phantasm'''
+<ul>
+<li data-eql-persist="step-show-polzin-mrid-in-the-hole-jebs-seal-and-ask-for">Show [[Polzin Mrid]] in [[The Hole]] [[Jeb's Seal]] and ask for a sack</li>
+<li data-eql-persist="step-combine-the-head-of-the-serpent-essence-of-a-ghost">Combine the [[Head of the Serpent]], [[Essence of a Ghost]], [[Essence of a Vampire]] and [[Sands of the Mystics]] in the sack</li>
+<li data-eql-persist="step-give-the-sack-to-polzin-mrid-and-receive-the-4th">Give the sack to [[Polzin Mrid]] and receive the '''[[4th Piece of Staff]]'''. Ask for one more sack</li>
+</ul>
 
-: 'My teacher is Jeb Lumsed. He was last seen in the regions of the newly discovered lands. If you wish to find him that is where you must seek him out'
+'''Stage 6: Staff of the Serpent'''
+<ul>
+<li data-eql-persist="step-combine-all-four-pieces-in-the-last-enchanters-sack">Combine all four pieces in the last [[Enchanters Sack]] to make the [[Bundle of Staves]]</li>
+<li data-eql-persist="step-give-the-bundle-of-staves-to-jeb-lumsed-in-burning">Give the [[Bundle of Staves]] to [[a sarnak imitator|Jeb Lumsed]] in [[Burning Woods]] and receive the '''[[Staff of the Serpent]]'''</li>
+</ul>
+{{End}}
 
-You then need to gather the three items and bring them back to Stofo Olan: a Mechanical Pen, Ink of the Dark, and the White Paper.
+== Walkthrough ==
 
-The Mechanical Pen can be obtained in Ak'Anon. Rilgor Plegnog (in the Mines of Malfunction) in is the one to ask about the {{:Mechanical Pen}}. 
+=== Stage 1: Jeb's Seal ===
 
-Ask him 'What Mechanical Pen'
+'''Stofo Olan'''
 
-: 'Why do you want one of those contraptions. You will spend more time repairing it then you will writing with it. But if you insist on getting one, you are going to have to do a small favor.' 
+[[Stofo Olan]] is on the second floor of the Vasty Deep Inn in [[Erudin]], at {{Loc|Erudin|-1109, -70}}. He wants ink, a pen and paper.
 
-Rilgor Plegnog tugs at your robe and grins evilly. 
+'''Ink of the Dark'''
 
-: 'Mighty nice outfit you have there. Sure beats these drab robes us three are wearing. Hmm...my favorite color is purple, in fact a shiny metallic purple would do nicely. How bad did you want that pen?'. 
+[[Reania Jukle]] is in the evil area of [[Qeynos Aqueducts]], at {{Loc|Qeynos Aqueducts|393, -389}}. A dark elf illusion keeps you safer here. Ask her '''What is the ink of the dark?''', then to '''find your own supply''', for the [[Empty Ink Vial]].
 
-You guessed it, he wants a Shining Metallic Robe (SMR). These are obtained off the Arch Ghoul Magi in the Dead Side of Lower Guk. Rare Spawn and Rare Drop. Once you hand him the SMR he will give you the Mechanical Pen.
+[[a ghoul scribe|The ghoul scribe]] is in [[Lower Guk]] at {{Loc|Lower Guk|538, -711}}. It shares its spawn on a 28 minute timer. Charm it and give it the vial.
 
-To obtain the Ink of the Dark, head on over to Qeynos. Reania Jukle is in the Temple under Qeynos (Loc: 2030, -580). 
-Make sure to be in DE illusion or you'll probably get murdered by the mobs in this area. 
+'''Mechanical Pen'''
 
-Ask Reania 'What ink of the dark?'
+[[the ghoul arch magi|The ghoul arch magi]] is also in [[Lower Guk]], at {{Loc|Lower Guk|1184, -832}}. The robes have a very low drop rate in EQL. Take the [[Shining Metallic Robes]] to [[Rilgor Plegnog]] in [[Ak'Anon]], at {{Loc|Ak'Anon|2024, -579}}.
 
-Reania Jukle says, 'Ink of the Dark, you say? That isn't an everyday item, you know. In fact i can't remember the last time someone requested it. I have given up keeping any here with me. You are going to need to find your own supply now. Sorry.'
+'''White Paper'''
 
-Ask Reania 'Where can I find the Ink of the Dark?'
+[[Chrislin Baker]] is in [[Western Plains of Karana]] at {{Loc|Western Plains of Karana|1048, -1989}}. When she takes the [[Quill]] and [[Piece of Parchment]], [[Thrackin Griften]] appears far to the west at {{Loc|Western Plains of Karana|800, -11570}}. Bring a tank and a healer, because magic barely touches him.
 
-: 'The ink is the blood of a dark scribe. Tempt him and give him this vial. He should cooperate'. 
+'''Jeb Lumsed'''
 
-She will then give you an [[Empty Ink Vial]].
+Trade the ink, pen and paper to [[Stofo Olan]] for the [[Copy of Notes]]. Jeb is disguised as [[a sarnak imitator]] in [[Burning Woods]], at {{Loc|Burning Woods|-1216, -3947}}. Give him the notes for '''[[Jeb's Seal]]'''.
 
-From there head to [[Lower Guk]]. [[A ghoul scribe]] spawns in the Ghoul Sage room (near the Executioner room). Whilst a rare spawn, this shouldn't be too long a camp. Charm the Scribe and hand him the Empty Ink Vial. You will get the Ink of the Dark returned to you.
+=== Stage 2: Test of Illusion ===
 
-Then you need to get the White Paper. This part is completed in [[Western Karana]]. You will need to bring a paper and a quill and these can be obtained from almost all Enchanter guilds. You need to speak with Chrislin Baker (Loc: 1050, -1990). 
+'''Modani'''
 
-Hail her and then give her the paper and quill. 
+[[Modani Qu`Loni]] is disguised as a scorpion in [[The Overthere]], at {{Loc|The Overthere|536, -902}}. He is inside the temple with two entrances, in the east branch of the valley. Other scorpions nearby may attack.
 
-: Chrislin Baker gives you a hug. 'Thank you so much. I did some cleaning after you left and found this behind a barrel. It may have been left behind by the person who took my materials. You can have it'. 
+'''Chalice of Kings'''
 
-You will then get a Bandit Sash.
+[[Prince Selrach Di'zok]] is the first boss of the [[Chardok]] raid. Take his head to [[Joren Nobleheart]] in [[Felwithe|Southern Felwithe]], at {{Loc|Southern Felwithe|736, -658}}.
 
-A Human Monk named [[Thrackin Griften]] will then spawn at Loc 880, -11570. Kill him and you and loot the White Paper. This mob is almost totally magic immune and a tough battle. Take a group with some tanks and a cleric.
+'''Xolion Rod'''
 
-Head back to Erudin City and return to Stofo (Loc: -1100, -60). Give him the three items and he will say the following: 
+[[Vessel Drozlin]] is in the tunnels under the shaman guild in [[Cabilis]], at {{Loc|East Cabilis|591, -826}}. Swim through the large pool to reach the tunnels. He has guards, and he runs as the fight goes on.
 
-: 'Yes, that is what I wanted.'
+'''Innoruuk's Word'''
 
-: 'Here, take these notes.'
+[[Verina Tomb]] is in the south room of the cleric guild in [[Neriak|Neriak Third Gate]], at {{Loc|Neriak Third Gate|411, -812}}. She is alone, and killing her doesn't change your faction.
 
-: 'My teacher will be very interested if he knows what I have found'. 
+'''Snow Blossoms'''
 
-He will then give you a {{:Copy of Notes}}.
+Everything here is in [[Oggok]]:
+# Pick up the [[Large Muddy Sandals]] next to [[Brokk Boxtripper]], at {{Loc|Oggok|230, 400}}.
+# Give them to [[Bozlum Blossom]] at {{Loc|Oggok|540, 1166}} for a [[Scribbled Parchment]].
+# Give the parchment to [[Brokk Boxtripper]] for the [[Gift to Bozlum]].
+# Give the gift to [[Bozlum Blossom]] for the [[Snow Blossoms]].
 
-Now it is time to head over to the [[Burning Woods]] and speak with Jeb Lumsed (Loc: -1200, -4000). 
+Combine all four items and give the sack to Modani for the '''[[1st Piece of Staff]]'''.
 
-Give him the Copy of Notes and he will then talk to you:
+=== Stage 3: Test of Enlightenment ===
 
-: 'I see that you have what I was waiting for. Stofo does do excellent work. It seems that you are to start on a long journey. Take this seal and it will guide you on your next step. Seek out the masters of enchantment. In time we will craft the Serpent for you. When you have collected the four parts of the staff, you must combine them in a bundle for me. If you need a sack, just let me know'. 
+[[Clockwork VIIX|Mizzle Gepple]] is disguised as [[Clockwork VIIX]] in [[Ak'Anon]], at {{Loc|Ak'Anon|2027, -517}}.
 
-He will also give you the coin Jeb's Seal.
+* '''[[Spoon]]:''' [[Cazel]] is a sand giant who roams [[Oasis of Marr]]. He starts at {{Loc|Oasis of Marr|1553, 782}} or {{Loc|Oasis of Marr|-236, -667}}. He heals quickly, so you need steady damage.
+* '''[[The One Key]]:''' on top of a pillar in [[The Overthere]], at {{Loc|The Overthere|-190, -380}}. Use [[Levitate]] to reach it.
+* '''[[Lost Scroll]]:''' on the third floor of the [[Crypt of Dalnir]], at {{Loc|Crypt of Dalnir|-20, 50}}, between the bed and the wall.
+* '''[[Charm and Sacrifice]]:''' on a table in the quest room in [[Plane of Sky]], at {{Loc|Plane of Sky|1300, 560}}. Buy [[Key of Veeshan|Veeshan's Key]] from the [[Key Master]] on island 1 to get in.
 
-Tell him 'I need a sack'
+Combine all four and give the sack to Mizzle for the '''[[2nd Piece of Staff]]'''.
 
-: 'Take this sack and combine the items I requested in it. Then return it to me'. 
+=== Stage 4: Test of Charm ===
 
-He will then give you an Enchanter's Bag.
+[[Nadia Starfeast]] is in [[Tomar's Terrorfields]] at {{Loc|Tomar's Terrorfields|-3912, 2815}}. If the elves there attack you, raise your faction first by killing goblins in [[Warsliks Woods]]. She gives you the four dull gems. Each one goes to a different creature:
 
-Ask him 'Who are the four other masters'
+'''Diamond: the spectral librarian'''
 
-: 'The masters are enchanters who have reached the plateau of understanding. Their names are Modani Qu'Loni, Mizzle Gepple, Nadia Starfeast, and Polzin Mrid. All are master crafters in their own right'.
+The [[spectral librarian]] is a rare spawn in the small library in [[Kaesora]], at {{Loc|Kaesora|116, -415}}. Keep clearing the room until it appears. Undead invisibility helps, but [[a frenzied gnawer]] can see through it.
 
-Ask him 'Who is Modani'
+When you hand over the gem, the librarian turns into an [[Enraged spectral librarian|enraged one]]. '''Don't kill it.''' Stun or mesmerize it and leave. If it dies, it releases 2 to 6 [[A Freed Soul|freed souls]] that each hit everyone nearby for about 500.
 
-: 'Modani is a master of illusions. You should seek him out first. Keep a careful eye out for him - he is never in his true form. The last time I spoke to him, he seemed very excited about his voyage to the elven outpost. You may or may not find more clues about his location there'.
+'''Sapphire: Felia Goldenwing'''
 
-Ask him 'Who is Mizzle'
+[[Felia Goldenwing]] is a tiny dragon in [[Skyfire Mountains]], near the [[Burning Woods]] side. She is rare, at {{Loc|Skyfire Mountains|-3604, 957}} or {{Loc|Skyfire Mountains|-2380, 145}}. Keep her away from other creatures, because they kill her.
 
-: 'Mizzle is a gnome who has mastered the use of enlightened magic. Go to him once you have spoken to Modani. Mizzle is not one to travel, so you should not have to look far from his home to find him'.
+'''Ruby: the Wraith of Jaxion'''
 
-Ask him 'Who is Nadia'
+The [[Wraith of Jaxion]] is a rare spawn at the back of [[City of Mist]], at {{Loc|City of Mist|160, 226}}. Keep killing what is around that spot until it appears.
 
-: 'The mistress of charm, Nadia is very beautiful. She, too, traveled with her relatives to the new land. I just recently received a letter from her. She says more and more pilgrims and explorers are arriving every day, and that the outpost is well defended now'.
+'''Emerald: Impaler Tzilug'''
 
-Ask him 'Who is Polzin'
+[[Impaler Tzilug]] is a scorpion in the temple that leads to [[Howling Stones]] in [[The Overthere]], at {{Loc|The Overthere|-27, 1359}}. Go left and down to the bottom. Four guardians stand near him and one walks the ramp.
 
-: 'Master of the Phantasms - he is the last one you will seek out. Hmm...Polzin is native to Erudin, however, after the incident near Paineel, no one has heard from him. I hope that he is well'.
+Combine the four enchanted gems and give the sack to Nadia for the '''[[3rd Piece of Staff]]'''.
 
-Now the fun begins. You have to find the four masters and complete sub-quests for all of them.
+=== Stage 5: Test of the Phantasm ===
 
-=== Enchanter Master One ===
+[[Polzin Mrid]] is in [[The Hole]] at {{Loc|The Hole|216, -63}}. Any elemental illusion with [[Collaboration]] helps you move around the zone.
 
-'''First go and locate Modani Qu'Loni in [[The Overthere]] (Loc: +540 -940). Modani is in the form of a Scorpikis. Actually getting to Modani can be tricky sometimes as there are other Scorpikis nearby that can make it a challenge. Either kill them, or have someone lure them away so you can speak to Modani.'''
+* '''[[Essence of a Ghost]]:''' [[The Ghost of Kindle]] is also in [[The Hole]], at {{Loc|The Hole|-81, 175}}. She is not in the undead tower.
+* '''[[Head of the Serpent]]:''' the [[Wraith of a Shissir]] is at the top of the temple in [[Plane of Fear]], at {{Loc|Plane of Fear|804, 413}}. One player reports it did not spawn in a private instance, so check the public zone.
+* '''[[Essence of a Vampire]]:''' a rare drop from [[a forsaken revenant]] in [[Plane of Hate]].
+* '''[[Sands of the Mystics]]:''' [[The Tangrin]] is a giant gorilla on the island northwest of [[Field of Bone]], at {{Loc|Field of Bone|3454, 2920}}. It is a rare spawn.
 
-'Hail Modani Qu`Loni'
+Combine all four and give the sack to Polzin for the '''[[4th Piece of Staff]]'''.
 
-: 'The hidden self inside a myriad of magic is one that walks quite softly. Yes, that is what you must seek.'
+=== Stage 6: Staff of the Serpent ===
 
-Give Modani Jeb's Seal.
+Combine all four pieces in your last [[Enchanters Sack]] to make the [[Bundle of Staves]]. If you don't have a sack, show [[Jeb's Seal]] to any of the masters and ask for one.
 
-: 'Ah yes, Jeb's seal. The time to craft a Serpent must have come. I will need components collected to craft the first of the pieces. I will also provide you with a sack in which you must combine the items. Are you ready to collect them?'
+Give the bundle to [[a sarnak imitator|Jeb Lumsed]] in [[Burning Woods]] and receive the '''[[Staff of the Serpent]]'''!
 
-'I am ready to collect them.'
+== Full Dialogue ==
 
-: 'Scattered throughout the world are various items. To prove your worth, go collect these and return them to me. The Xolion Rod, Innoruuk's Word, Chalice of Kings, and snow blossoms.'
+=== Stage 1 Dialogue: Jeb's Seal ===
 
-'I need a sack.'
+'''Stofo Olan'''
 
-: 'Take this sack and combine the items I requested in it. Then return it to me. '
+: Stofo Olan says, 'Good day, I have discovered something truly wonderful! If I only had the materials required so I can copy my notes and send them to my teacher'.'
 
-'''You will receive an Enchanter's Bag'''
+'''You say, 'What materials''''
 
-'What is the Chalice of Kings?'
+: Stofo Olan says, 'The materials I need are a mechanical pen, ink of the dark, and white paper. Bring me those and I will give you a copy of this information'.'
 
-: 'The Chalice of Kings is the chalice of elven kings. Recently thought to be lost to the ages, it was recently discovered. I need its magical powers to create a magical liquid.'
+'''You say, 'Who is your teacher''''
 
-'What is the Xolion Rod?'
+: Stofo Olan says, 'My teacher is Jeb Lumsed. He was last seen in the regions of the newly discovered lands. If you wish to find him that is where you must seek him out'
 
-: 'This is the rod of an ancient civilization found on this continent. Nothing is known of it other than that the scaled ones discovered it years ago.'
+'''Rilgor Plegnog'''
 
-'What are Snow Blossoms?'
+'''You say, 'What Mechanical Pen''''
 
-: 'These are flowers that are also used in the creation process. They were once widespread, but now I am told they only grow in select places.'
+: Rilgor Plegnog says, 'Why do you want one of those contraptions. You will spend more time repairing it then you will writing with it. But if you insist on getting one, you are going to have to do a small favor.'
 
-'What is Innoruuks Word?' 
+: Rilgor Plegnog says, 'Mighty nice outfit you have there. Sure beats these drab robes us three are wearing. Hmm...my favorite color is purple, in fact a shiny metallic purple would do nicely. How bad did you want that pen?'.'
 
-: 'The strict doctrine of the priests of Innoruuk is used as a material component in the crafting. The power of their hate must not be underestimated.' 
+'''Reania Jukle'''
 
-'''Head to [[Oggok]] and look for Bozlum Blossom (Loc 540, 1150). Hail her and she will start talking: <Note: This seems to be broken. Just get the sandals and do the hand-in.>'''
+'''You say, 'What is the ink of the dark?''''
+
+: Reania Jukle says, 'Ink of the Dark, you say? That isn't an everyday item, you know. In fact i can't remember the last time someone requested it. I have given up keeping any here with me. You are going to need to find your own supply now. Sorry.'
+
+'''You say, 'find your own supply''''
+
+: Reania Jukle says, 'The ink is the blood of a dark scribe. Tempt him and give him this vial. He should cooperate'.'
+
+'''Chrislin Baker'''
+
+: Chrislin Baker gives you a hug. 'Thank you so much. I did some cleaning after you left and found this behind a barrel. It may have been left behind by the person who took my materials. You can have it'.
+
+'''Back to Stofo'''
+
+: Stofo Olan says, 'Yes, that is what I wanted.'
+
+: Stofo Olan says, 'Here, take these notes.'
+
+: Stofo Olan says, 'My teacher will be very interested if he knows what I have found'.'
+
+''Give him the [[Copy of Notes]]''
+
+'''Jeb Lumsed'''
+
+'''You say, 'I need a sack.''''
+
+: Jeb Lumsed says, 'Take this sack and combine the items I requested in it. Then return it to me'.'
+
+'''You say, 'Who are the four other masters''''
+
+: Jeb Lumsed says, 'The masters are enchanters who have reached the plateau of understanding. Their names are Modani Qu'Loni, Mizzle Gepple, Nadia Starfeast, and Polzin Mrid. All are master crafters in their own right'.'
+
+'''You say, 'Who is Modani''''
+
+: Jeb Lumsed says, 'Modani is a master of illusions. You should seek him out first. Keep a careful eye out for him - he is never in his true form. The last time I spoke to him, he seemed very excited about his voyage to the elven outpost. You may or may not find more clues about his location there'.'
+
+'''You say, 'Who is Mizzle''''
+
+: Jeb Lumsed says, 'Mizzle is a gnome who has mastered the use of enlightened magic. Go to him once you have spoken to Modani. Mizzle is not one to travel, so you should not have to look far from his home to find him'.'
+
+'''You say, 'Who is Nadia''''
+
+: Jeb Lumsed says, 'The mistress of charm, Nadia is very beautiful. She, too, traveled with her relatives to the new land. I just recently received a letter from her. She says more and more pilgrims and explorers are arriving every day, and that the outpost is well defended now'.'
+
+'''You say, 'Who is Polzin''''
+
+: Jeb Lumsed says, 'Master of the Phantasms - he is the last one you will seek out. Hmm...Polzin is native to Erudin, however, after the incident near Paineel, no one has heard from him. I hope that he is well'.'
+
+=== Stage 2 Dialogue: Test of Illusion ===
+
+'''Modani Qu`Loni'''
+
+'''You say, 'Hail Modani Qu`Loni''''
+
+: Modani Qu`Loni says, 'The hidden self inside a myriad of magic is one that walks quite softly. Yes, that is what you must seek.'
+
+''Give Modani [[Jeb's Seal]].''
+
+: Modani Qu`Loni says, 'Ah yes, Jeb's seal. The time to craft a Serpent must have come. I will need components collected to craft the first of the pieces. I will also provide you with a sack in which you must combine the items. Are you ready to collect them?'
+
+'''You say, 'I am ready to collect them.''''
+
+: Modani Qu`Loni says, 'Scattered throughout the world are various items. To prove your worth, go collect these and return them to me. The Xolion Rod, Innoruuk's Word, Chalice of Kings, and snow blossoms.'
+
+'''You say, 'I need a sack.''''
+
+: Modani Qu`Loni says, 'Take this sack and combine the items I requested in it. Then return it to me. '
+
+'''You say, 'What is the Chalice of Kings?''''
+
+: Modani Qu`Loni says, 'The Chalice of Kings is the chalice of elven kings. Recently thought to be lost to the ages, it was recently discovered. I need its magical powers to create a magical liquid.'
+
+'''You say, 'What is the Xolion Rod?''''
+
+: Modani Qu`Loni says, 'This is the rod of an ancient civilization found on this continent. Nothing is known of it other than that the scaled ones discovered it years ago.'
+
+'''You say, 'What are Snow Blossoms?''''
+
+: Modani Qu`Loni says, 'These are flowers that are also used in the creation process. They were once widespread, but now I am told they only grow in select places.'
+
+'''You say, 'What is Innoruuks Word?''''
+
+: Modani Qu`Loni says, 'The strict doctrine of the priests of Innoruuk is used as a material component in the crafting. The power of their hate must not be underestimated.'
 
 : Bozlum Blossom heaves a great sigh.
 
-Ask her 'What is wrong Bozlum?'
+'''Bozlum Blossom'''
 
-: 'Boz like to grow perty flowers in her garden. But garden no more.'
+'''You say, 'What is wrong Bozlum?''''
 
-'What happened to your flower garden?' 
+: Bozlum Blossom says, 'Boz like to grow perty flowers in her garden. But garden no more.'
 
-: 'Boz not know what happen. Only see der biggins footprints in it. Me perty sure my puppy not smash garden. He has tiny feets. Right, puppy?'
+'''You say, 'What happened to your flower garden?''''
+
+: Bozlum Blossom says, 'Boz not know what happen. Only see der biggins footprints in it. Me perty sure my puppy not smash garden. He has tiny feets. Right, puppy?'
 
 : Bozlum Blossom pet wags his tail.
 
-'''Go and find Brokk Boxtripper in a hut outside her caves (Loc: 230, 380). '''
+: Bozlum Blossom says, 'Oh, dat silly Brokk. He sent me too many of these perty flowers. Me not know where put them all. Here, you take some cause you help Bozlum. Me like you. Flowers make you smell perty, too'.'
 
-'''Once you find him, look for a pair of sandals right next to him. Get it and you will see they are called Large Muddy Sandals. Take the sandals back to Bozlum and give it to her. She will give you a Scribbled Parchment and ask that you take it to Brokk.'''
+'''Joren Nobleheart'''
 
-'''Go to Brokk and give him the Parchment. He will give you a Gift to Bozlum to make up for messing her garden. Give her the Gift.'''
+: Joren Nobleheart says, 'Vengeance has been fufilled! However, the King still has a heavy heart. Not until Firiona has been return can this sadness be lifted. But in appreciation of your efforts, I am honored to present to you the King's Chalice'.'
 
-: 'Oh, dat silly Brokk. He sent me too many of these perty flowers. Me not know where put them all. Here, you take some cause you help Bozlum. Me like you. Flowers make you smell perty, too'. 
+'''Back to Modani'''
 
-'''She will then give you the [[Snow Blossoms]].'''
+: Modani Qu`Loni says, 'Excellent, you have done well. Here is the first piece of the staff. Now you must go seek out the second master; he will clear the path for you'.'
 
-'''Then get a good group together and head over to [[Neriak]]. Inside the Cleric Guild in the Third Gate region you will find Verina Tomb. Verina has a long spawn window of 2-7 days after she dies, and often is not up (some other Enchanter has killed her normally). She is considered one of the few bottlenecks of this epic. You may have to just wait, or pop back now and then to check on her. She is a level 60 Dark Elf Cleric and you can kill her without aggroing the guards (provided you aren't Kill on Sight to the guards) as she is not on any faction and the guards won't assist her. 
+=== Stage 3 Dialogue: Test of Enlightenment ===
 
+''Give Mizzle [[Jeb's Seal]].''
 
-[''(NOTE: She is no longer soloable, there is no charmable NPC in the zone that is capable of killing her) She's soloable as a 60 enchanter. I've soloed her. You just have extra side quests to do to complete your epic. Like acquiring a reaper of the dead, soulfire (you will do this quest a bunch of times if you keep playing your enchanter in the end game), wand of allure, maybe some wort pots, maybe some pet gear and decent gear for yourself. It goes without saying, you need to know how to solo... These are things you will want to do anyway as a 60 enchanter. You may fail a couple times too (if you have reaper, soulfire, wand of allure or puppet strings and maybe some wort pots, you should wreck her face if you don't freak out and get too nervous'')...
+: Mizzle Gepple says, 'Oh excellent, you have done what is required. Here take this part, and seek the third master, you are well on your way'.'
 
-''As far as I remember, with 170mr you resist all of her spells except she has a 5% chance to land root no matter what and she doesn't social agroe any other NPC in the zone. You can pull her around whole zone with only a small risk of being rooted, which shouldn't be fatal if it happens. The cultural smithing merchant in the back of the zone is the most powerful pet available but with a soulfire instead of just a reaper, you can probably take her down with a guard np and that's probably a less risky approach''...]'''
+=== Stage 4 Dialogue: Test of Charm ===
 
+''Give Nadia [[Jeb's Seal]].''
 
-'''You will loot [[Innoruuk's Word]] off her once she is dead.'''
+'''You say, 'What gems?''''
 
-'''The Xolion Rod can be obtained by killing Vessel Drozlin in the [[Cabilis]] Shaman guild (Loc: 591, -826.) You will need to swim through the large pool and go through the tunnels. Becareful as this monster is also immune to most magic, and will run through a one way door as the fight progresses. He also has some guards. Take a good high level group (or more if worried). Vessel has an identical spawn window to Verina's and is therefore also somewhat of a bottleneck.'''
+: Nadia Starfeast says, 'I have prepared some gems that you will need to trap the essence. You will need to force a diamond, sapphire, ruby and emerald onto special creatures to obtain their essence.'
 
-'''Kill Drozlin and then loot the [[Xolion Rod]].'''
+'''You say, 'What diamond?''''
 
-'''Now its time to head over to [[Chardok]] and head deep inside the dungeon. You have to kill Prince Selrach Di'zok (Loc: -560 +1360). The Prince is a level 61 Warrior and to fight him and clear the path to his room you will need some heavy fighting power. Kill the Prince and loot his head. Then go to Felwithe and look for Joren Nobleheart in the Magician guild.'''
+: Nadia Starfeast says, 'Here is the diamond that I have prepared for you. Its only purpose is to trap the essence of a particular book worm. If you should fail in your first attempt. Do not worry, I will provide you with another.'
 
-Hail him and then give him the princes head.
+'''You say, 'What sapphire?''''
 
-: 'Vengeance has been fufilled! However, the King still has a heavy heart. Not until Firiona has been return can this sadness be lifted. But in appreciation of your efforts, I am honored to present to you the King's Chalice'. 
+: Nadia Starfeast says, 'Here is the sapphire that I have prepared for you. Take it and give it to the one referred to as the Golden Faerie.'
 
-'''He will then give you the [[Chalice of Kings]].'''
+'''You say, 'What ruby?''''
 
-'''Once you have the [[Xolion Rod]], [[Innoruuk's Word]], the [[Chalice of Kings]], and [[Snow Blossoms]], put all of them in the Enchanter's Bag Modani previously gave you and hit the combine button.'''
+: Nadia Starfeast says, 'Blood red is the ruby that I have given you. The city that you must travel to has no sun, but still a day and night. And at night, the mist could suffocate one. Tis the fate of poor Jaxion.'
 
-'''You will create a new item called a Sack for Modani.'''
-
-'''Go back to the Overthere and see Modani once again (Loc: +540 -940). Give him the Sack for Modani.'''
-
-: 'Excellent, you have done well. Here is the first piece of the staff. Now you must go seek out the second master; he will clear the path for you'. 
-
-'''You will get the [[1st Piece of Staff]].'''
-
-== Enchanter Master Two ==
-
-Next you need to find Mizzle Gepple in [[Ak'Anon]] (Loc: 2020, -520). Mizzle is hiding as a Clockwork Gnome. You will see him as Clockwork VIIX. Check by asking him if he is Mizzle and he should say he is. 
-
-Give Mizzle Jeb's Seal.
-
-Ask for a sack. Mizzle will then give you another Enchanter's Bag and ask you to collect four different items, a Spoon, the One Key, the Lost Scroll, and the book Charm and Sacrifice. This is a much easier quest than Modani's.
-
-The Spoon is on a named sand giant called Cazel, you can find him in the Oasis of Maar. Whilst he is only level 50 he has ridiculous regen and hits very hard. 2 groups are recommended to kill Cazel, or one very high level group. Kill him and grab the Spoon.
-
-Head on over to to the Overthere on the boat which leaves from the Oasis dock. On the top of a little ledge at Loc: -190, -380 you should find the key. The key spawns once every 24 hours. 
-
-The Lost Scroll is at the bottom of Dalnir's Crypt. Go to Loc -20, 50. You will see a bed next to a wall. The scroll will spawn between the bed and the wall every 24 hours. Note that casting collaboration will make all of the coerced mobs in this zone apprehensive, assuming you havent altered starting faction. Only the goos seem to have the capacity to see through invis.
-
-The Book of Charm and Sacrifice is in the Plane of Sky on a table in the quest room at Loc: 1300, 560. The book spawns once every 24 hours. Buy Veeshan's Key from the Key Master on island 1 to click down to the quest room.
-
-Put the Spoon, the One Key, the Lost Scroll, and the Book of Charm and Sacrifice in the Enchanter's Bag Mizzle previously gave you and combine them. You will get a Sack for Mizzle.
-
-Give this back to Mizzle Gepple in [[Ak'Anon]] (Loc: 2020, -520).
-
-: 'Oh excellent, you have done what is required. Here take this part, and seek the third master, you are well on your way'. 
-
-He will then give you the [[2nd Piece of Staff]].
-
-=== Enchanter Master Three ===
-
-[[Nadia Starfeast]] has your next sub-quest. Head over to [[Firiona Vie]] to Loc: -3870, 2525 (be careful of your faction here, you may need to raise it if you are kill on sight by killing goblins in Warslik Woods). 
-
-Give Nadia Jeb's Seal.
-
-Ask for a sack. She will give you another Enchanter's Bag and ask that you obtain the essence of four different stones: a Dull Diamond, a Dull Sapphire, a Dull Ruby, and a Dull Emerald.
-
-To obtain these you will need to transform them into enchanted versions of the gems. To do so, you will need to charm a few different creatures. 
-
-'What gems?'
-
-: 'I have prepared some gems that you will need to trap the essence. You will need to force a diamond, sapphire, ruby and emerald onto special creatures to obtain their essence.
-
-What diamond?'
-
-: 'Here is the diamond that I have prepared for you. Its only purpose is to trap the essence of a particular book worm. If you should fail in your first attempt. Do not worry, I will provide you with another.
-
-'What sapphire?'
-
-: 'Here is the sapphire that I have prepared for you. Take it and give it to the one referred to as the Golden Faerie.
-
-'What ruby?'
-
-: 'Blood red is the ruby that I have given you. The city that you must travel to has no sun, but still a day and night. And at night, the mist could suffocate one. Tis the fate of poor Jaxion.
-
-'What emerald?'
+'''You say, 'What emerald?''''
 
 : Nadia Starfeast jumps. 'Eeekk... a scorpian. I thought they rid this area of these critters. Those things give me the creepers. Take this emerald and be on your way.'
 
-To obtain the Enchanted Diamond go to [[Kaesora]]. You need to get to Loc: 85, -415. It is quite easy to get there. Once you enter Kaesora, cast levitate and invis, and go straight forwards and drop down the hole. Don't go all the way down - just keep heading straight ahead onto the ledge in front of you. Turn left at the first tunnel and enter the room with the two to three spiders and turn right and go through that door. Directly behind that door there is a secret wall which you go through then just before you hit the corner, cast invis vs. undead. Keep moving forward down the ramp and enter the building you see when you go round the corner.
+''Give Nadia back her new sack.''
 
-Here you will find either your mob the [[Spectral librarian]] (spectral librarian) or one of many placeholders, including undead, found inside the small library room. Also, be careful because [[a frenzied gnawer]] will see thru your IVU, which can be found inside the library - work your way inside carefully. Kill the placeholders until the [[Spectral librarian]] spawns. Then charm him and give him the Dull Diamond. He will then give you the Enchanted Diamond and turn into a [[Enraged spectral librarian]] (enraged spectral librarian). At this point you have bagged your Enchanted Diamond it is safe to stun or mezz and then gate. If you kill this spawn it will morph on death into two to six [[A Freed Soul]] mobs which cast some nasty area of affect spells (500 aoe dmg). They have almost no hitpoints, so take them out quick if you choose this route.  
+: Nadia Starfeast says, 'Excellent, you have done what is required. Here take this part, and seek the fourth master, to complete your quest'.'
 
-Then head to the [[City of Mist]] and look for the [[Wraith of Jaxion]]. It spawns right up the back in Neh'Ashiir's building near the Reaver. It is a rare spawn. If it is not there, keep killing everything near there until it does. Then charm it and hand the Dull Ruby. You will get the Enchanted Ruby.
+=== Stage 5 Dialogue: Test of the Phantasm ===
 
-Head to [[The Overthere]]. Look for a scorpikis called [[Impaler Tzilug]] at Loc: -27, 1359. He is inside the temple which leads to Charasis (Howling Stones) but go left instead and down to the bottom. He is in a room with 4 Defenders plus a roaming defender on the ramp. Charm the Impaler (like Modani this might mean killing some other NPC's first or getting someone to train them away) and give him the Dull Emerald. In return, he will give you the Enchanted Emerald.
+'''You say, 'Hail Polzin Mrid!''''
 
-Now head to [[Skyfire]] and look for the a tiny Chromodac called [[Felia Goldenwing]] near the Burning Woods zone. Felia is another rare spawn and you might have to kill a bunch of other placehoder spawns to trigger her. Once she does spawn, quickly charm her and avoid taking her anywhere near other Skyfire spawns. Other mobs will kill her on sight. After you charm Felia, hand her the Dull Sapphire and she will give you an Enchanted Sapphire.
+: Polzin Mrid says, 'Yes, young one?'
 
-Combine the Enchanted Diamond, Enchanted Sapphire, Enchanted Ruby, and Enchanted Emerald in the Enchanter's Bag Nadia gave you. You will create a new item called a Sack for Nadia.
+''Give [[Polzin Mrid]] [[Jeb's Seal]].''
 
-Give Nadia back her new sack.
+: Polzin Mrid says, 'Jeb has spoken with you already, excellent. Tell me are you ready for the test of the phantasm?'
 
-: 'Excellent, you have done what is required. Here take this part, and seek the fourth master, to complete your quest'. 
+''You receive [[Jeb's Seal]] back.''
 
-She will then give you the [[3rd Piece of Staff]].
+'''You say, 'I am ready for the test of the phantasm.''''
 
-=== Enchanter Master Four ===
+: Polzin Mrid says, 'It will be simple, go collect these items and return them to me. Head of a serpent, essence of a ghost, essence of a vampire, and sands of the mystics. Do so and you will receive the last of the pieces. Be sure to combine them in a sack first. Just ask and I will provide you with one.'
 
-Next head to [[The Hole]] and find [[Polzin Mrid]] (Loc: 210, -50). 
+'''You say, 'What is the head of a serpent?''''
 
-'Hail Polzin Mrid!'
+: Polzin Mrid says, 'Serpent is probably not an accurate term form what you must return to me. It is actually the remnants of a spirit. The spirit is one which was eradicated long long ago by the Iksar. I believe they were called the Shissar. You may need to travel to the Iksar city to learn more about these creatures.'
 
-: 'Yes, young one?
+'''You say, 'What is the essence of a ghost?''''
 
-Give Polzin Mrid Jeb's Seal.
+: Polzin Mrid says, 'You don't have to look for to find roaming spirits. One in particular though has more meaning then the other sorry souls trapped here. You see, Kindle was a dear friend of mine. I came in search of him when he stopped writing. Wel....look at me now. I fear that I have succumbed to the same fate as poor Kindle.'
 
-: 'Jeb has spoken with you already, excellent. Tell me are you ready for the test of the phantasm?
+'''You say, 'What is the essence of a vampire?''''
 
-You receive Jeb's Seal back.
+: Polzin Mrid says, 'The essence of a vampire is just that. Only the most powerful of these creatures will possess what you need.'
 
-: 'I am ready for the test of the phantasm'
+'''You say, 'What sands of the mystics?''''
 
-: 'It will be simple, go collect these items and return them to me. Head of a serpent, essence of a ghost, essence of a vampire, and sands of the mystics. Do so and you will receive the last of the pieces. Be sure to combine them in a sack first. Just ask and I will provide you with one.
+: Polzin Mrid says, 'They are sands that were imbued with the magical might of the mystics. Mystics use a ritual involving their own blood to create a powerful bond with the sand. One will need to search the shores.'
 
-'What is the head of a serpent?'
+''Give Polzin the sack.''
 
-: 'Serpent is probably not an accurate term form what you must return to me. It is actually the remnants of a spirit. The spirit is one which was eradicated long long ago by the Iksar. I believe they were called the Shissar. You may need to travel to the Iksar city to learn more about these creatures.
+: Polzin Mrid says, 'Excellent, you have done what is required. Here take this part, and return to Master Jeb Lumsed'.'
 
-'What is the essence of a ghost?'
+=== Stage 6 Dialogue: Staff of the Serpent ===
 
-: 'You don't have to look for to find roaming spirits. One in particular though has more meaning then the other sorry souls trapped here. You see, Kindle was a dear friend of mine. I came in search of him when he stopped writing. Wel....look at me now. I fear that I have succumbed to the same fate as poor Kindle.
+''Give the [[Bundle of Staves]] to Jeb Lumsed.''
 
-'What is the essence of a vampire?'
+: Jeb Lumsed says, 'The path you trod was long and hard. Now you are worthy to bear the Serpent. Use it well'.'
 
-: 'The essence of a vampire is just that. Only the most powerful of these creatures will possess what you need.
-
-'What sands of the mystics?'
-
-: 'They are sands that were imbued with the magical might of the mystics. Mystics use a ritual involving their own blood to create a powerful bond with the sand. One will need to search the shores.
-
-You should get the Essence of a Ghost first since it is found in The Hole as well. You must look for the Ghost of Kindle, a spawn in between the city and Master Yael's lair (take a couple of groups). Kill her get the Essence of a Ghost.
-
-The Head of a Serpent is found in the [[Plane of Fear]]. The Spirit of Shissar can be found in the Amygdalan Temple. It's on a 5-7 day timer. The Shissar itself is actually extremely easy, the hard part is breaking fear and getting to it. Kill it and loot the Head of the Serpent.
-
-The Essence of a Vampire is found in the [[Plane of Hate]]. They are a rare drop by Forsaken Revenants (mainly in the north east corner of the zone). 
-
-Then head to the [[Field of Bone]] and look for [[The Tangrin]] (Loc: 3300, 2530). A rare spawn Gorilla Warrior - this is a fun fight for a couple of high level groups. Kill The Tangrin and loot the Sands of the Mystics.
-
-Put the four items in the Enchanter's Bag Polzin gave you and when combined you will get a Sack for Polzin.
-
-Give Polzin the sack. 
-
-: 'Excellent, you have done what is required. Here take this part, and return to Master Jeb Lumsed'. 
-
-He will then give you the [[4th Piece of Staff]].
-
-=== Completing the Quest ===
-
-Return to [[Burning Woods]] and look for Jeb Lumsed (Loc: -1200, -4000). Find him and make sure you have an Enchanter's Bag. If you don't have it you will need to get another Seal and give it to a master again to get another bag. Now put all four Pieces of Staff in your Enchanter's Bag and hit the combine button. You will create a new item called Bundle of Staves.
-
-Give the Bundle of Staves to Jeb Lumsed.
-
-: 'The path you trod was long and hard. Now you are worthy to bear the Serpent. Use it well'. 
-
-'''Congratulations on your [[Staff of the Serpent]]!'''
-
-== Walkthrough with Dialogue ==
-
-...
-
-[[Category: Quests]]
-
+[[Category:Quests]]
 [[Category:Erudin]]
 [[Category:Enchanter Quests]]

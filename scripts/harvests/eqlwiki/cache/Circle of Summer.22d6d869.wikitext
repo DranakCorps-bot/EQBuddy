@@ -35,6 +35,11 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Jin Wizard]]
+* [[Krup Ghoul Knight]]
+
 ==Related Quests==
 
 * [[Druid Spells]]

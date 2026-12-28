@@ -16,8 +16,8 @@ No eligible class
 <ul>
 <li>{{:An Elven Charm Necklace}}</li>
 <li>{{:Drake-hide Sleeves}}</li>
-<li>{{:Glowing Bone Collar}}</li>
-</ul>
+<li>{{:Glowing Bone Collar}}</li><li> {{:Elven Charm Necklace}}
+</li></ul>
 
 | slots = 
 

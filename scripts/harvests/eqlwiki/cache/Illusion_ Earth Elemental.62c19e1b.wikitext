@@ -31,7 +31,9 @@
 
 | items_with_effect = 
 
-{{:Ball of Golem Clay}}
+<ul><li> {{:Ball of Golem Clay}}
+</li><li> {{:Essence of Earth}}
+</li></ul>
 
 | where_to_obtain = 
 

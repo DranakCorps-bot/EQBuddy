@@ -6,9 +6,9 @@ zone wikitext cache. **It fetches nothing.** Output:
 
 | | |
 |---|---|
-| zone pages read | 122 |
+| zone pages read | 123 |
 | zones with at least one admitted line | **50** |
-| zones whose map key names no merchant | 72 |
+| zones whose map key names no merchant | 73 |
 | admitted merchant lines | **359** |
 | distinct admitted lines | 353 |
 | lines mentioning a merchant that were REFUSED | 47 (in 32 zones) |
@@ -102,7 +102,7 @@ These shipped too, in `NoLines`. A zone in this list is one EQBuddy has READ and
 that says nothing about merchants; a zone in neither list is one it has never read,
 and those are different sentences to a player.
 
-`Befallen`, `Blackburrow`, `Burning Wood`, `Cazic Thule (Zone)`, `Chardok (Post-Revamp)`, `Chardok (Pre-Revamp)`, `City of Mist`, `Crushbone`, `Dagnor's Cauldron`, `Dalnir`, `Dragon Necropolis`, `Dreadlands`, `East Commonlands`, `Eastern Wastes`, `Emerald Jungle`, `Frontier Mountains`, `Gorge of King Xorbb`, `Great Divide`, `Greater Faydark`, `Highpass Hold`, `Howling Stones`, `Icewell Keep`, `Innothule Swamp`, `Kaesora`, `Karnor's Castle`, `Kedge Keep`, `Kerra Island`, `Kithicor Forest`, `Kurn's Tower`, `Lake Nerius`, `Lower Guk`, `Mines of Nurga`, `Mistmoore Castle`, `Nagafen's Lair`, `Najena`, `Nektropos Castle`, `Nektropos Undercrofts`, `Nektulos Forest`, `Oasis of Marr`, `Ocean of Tears`, `Old Sebilis`, `Permafrost`, `Plane of Fear`, `Plane of Growth`, `Plane of Hate`, `Plane of Hate cleanupproject`, `Plane of Mischief`, `Plane of Sky`, `Qeynos Hills`, `Siren's Grotto`, `Skyfire Mountains`, `Skyshrine`, `Sleeper's Tomb`, `Splitpaw Lair`, `Temple of Droga`, `Temple of Veeshan`, `The Arena`, `The Estate of Unrest`, `The Hole`, `The Nektropos Undercroft`, `The Northern Desert of Ro`, `The Temple of Solusek Ro`, `The Warrens`, `Tower of Frozen Shadow`, `Toxxulia Forest`, `Trakanon's Teeth`, `Tutorial Zone`, `Upper Guk`, `Veeshan's Peak`, `Velketor's Labyrinth`, `West Commonlands`, `Western Wastes`
+`Befallen`, `Blackburrow`, `Burning Wood`, `Cazic Thule (Zone)`, `Chardok`, `Chardok (Post-Revamp)`, `City of Mist`, `Crushbone`, `Dagnor's Cauldron`, `Dalnir`, `Dragon Necropolis`, `Dreadlands`, `East Commonlands`, `Eastern Wastes`, `Emerald Jungle`, `Frontier Mountains`, `Gorge of King Xorbb`, `Great Divide`, `Greater Faydark`, `Highpass Hold`, `Howling Stones`, `Icewell Keep`, `Innothule Swamp`, `Kaesora`, `Karnor's Castle`, `Kedge Keep`, `Kerra Island`, `Kithicor Forest`, `Kurn's Tower`, `Lake Nerius`, `Lower Guk`, `Mines of Nurga`, `Mistmoore Castle`, `Nagafen's Lair`, `Najena`, `Nektropos Castle`, `Nektropos Undercrofts`, `Nektulos Forest`, `Oasis of Marr`, `Ocean of Tears`, `Old Sebilis`, `Permafrost`, `Plane of Fear`, `Plane of Growth`, `Plane of Hate`, `Plane of Hate cleanupproject`, `Plane of Mischief`, `Plane of Sky`, `Qeynos Hills`, `Siren's Grotto`, `Skyfire Mountains`, `Skyshrine`, `Sleeper's Tomb`, `Splitpaw Lair`, `Temple of Droga`, `Temple of Veeshan`, `The Arena`, `The Estate of Unrest`, `The Hole`, `The Nektropos Undercroft`, `The Northern Desert of Ro`, `The Temple of Solusek Ro`, `The Warrens`, `Tomar's Terrorfields`, `Tower of Frozen Shadow`, `Toxxulia Forest`, `Trakanon's Teeth`, `Tutorial Zone`, `Upper Guk`, `Veeshan's Peak`, `Velketor's Labyrinth`, `West Commonlands`, `Western Wastes`
 
 ## Admitted lines, per zone
 

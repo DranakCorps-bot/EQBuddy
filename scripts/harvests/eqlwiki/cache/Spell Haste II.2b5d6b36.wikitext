@@ -19,7 +19,8 @@ No eligible class
 <li>{{:Mithril-Runed Tunic}}</li>
 <li>{{:Shining Metallic Robes}}</li>
 <li>{{:Shiny Robe of the Underfoot}}</li>
-</ul>
+<li>{{:Mask of Efficiency}}</li><li> {{:Robe of the Foci}}
+</li></ul>
 
 | slots = 
 {{SpellSlotRow | 1 | Increase Spell Haste by 15% }}

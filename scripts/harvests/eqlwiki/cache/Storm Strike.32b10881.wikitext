@@ -11,6 +11,7 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Maelstrom}}
+</li><li> {{:Eye of the Storm}}
 </li></ul>
 
 | slots = 

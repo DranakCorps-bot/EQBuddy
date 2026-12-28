@@ -14,6 +14,8 @@ This spell is cast by NPCs only.
 <ul><li> {{:10 Dose Potion of Lesser Power}}
 </li><li> {{:10 Dose Potion of Power}}
 </li><li> {{:Greater Potion of Power}}
+</li><li> {{:Potion of Lesser Power}}
+</li><li> {{:Potion of Power}}
 </li></ul>
 
 | slots = 

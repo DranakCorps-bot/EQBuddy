@@ -14,8 +14,10 @@ This spell is cast by NPCs only.
 <li> {{:Crazy Cleric Doll}}</li>
 <li> {{:Maleficent Necromancer Doll}}</li>
 <li> {{:Sly Summoner Doll}}</li>
-<li> {{:Shamanistic Shenannigan Doll}}</li>
-</ul>
+<li> {{:Shamanistic Shenannigan Doll}}</li><li> {{:A Mischievous Dazzler Doll}}
+</li><li> {{:A Wily Warlock Doll}}
+</li><li> {{:Twisted Druid Doll}}
+</li></ul>
 
 | slots = 
 

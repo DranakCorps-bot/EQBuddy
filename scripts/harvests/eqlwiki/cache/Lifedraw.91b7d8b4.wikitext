@@ -14,6 +14,7 @@
 
 <ul><li> {{:Deadwood Stave}}
 </li><li> {{:Blood Runed Scimitar}}
+</li><li> {{:Doll's Fang}}
 </li></ul>
 
 | slots = 

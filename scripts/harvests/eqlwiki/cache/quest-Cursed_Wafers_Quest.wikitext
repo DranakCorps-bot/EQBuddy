@@ -1,5 +1,5 @@
 {{Kunark Era}}
-[[File:npc_hierophant_oxyn.png|frame|Hierophant Oxyn]]
+[[File:npc_hierophant_oxyn.png|thumb|Hierophant Oxyn]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Cabilis|East Cabilis]]

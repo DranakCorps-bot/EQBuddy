@@ -21,10 +21,10 @@ No eligible class
 
 | slots = 
 
-{{SpellSlotRow | 1 | Need More Information }}
+{{SpellSlotRow | 1 | Decreases incoming healing by 20% }}
 
 | skill = n/a
-| duration = 0:00:24
+| duration = 0:01:00
 | mana = 60
 | casting_time = 2 seconds
 | recast_time = 1 second

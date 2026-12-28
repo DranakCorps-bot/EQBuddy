@@ -1,4 +1,4 @@
-{{Chardok Revamp Era}}{{Spellpage|
+{{Kunark Era}}{{Spellpage|
 
 | spellname = Shroud of Undeath
 | spellicon = G
@@ -14,6 +14,7 @@ Note that Skeletal form prevents slam, making it a bit less useful for Trolls & 
 
 {{SpellSlotRow | 1 | Add Proc: Shroud of Death Strike }}
 {{SpellSlotRow | 2 | Add effect: Icebone Skeletal Form }}
+{{SpellSlotRow | 3 | 100% chance · Icebone Skeletal Form }}
 
 | skill = [[Skill Alteration | Alteration]]
 

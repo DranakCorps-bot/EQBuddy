@@ -170,7 +170,7 @@ You have fashioned the items together to create something new: [[Star of Eyes]].
 ! Jaka
 | [[Unrest]]
 | {{loc|Unrest|+520, -285}}
-| width="500" style="text-align: left" | Underwater on the hidden cavern floor to the right of the manor. Near [[Serra]] and [[a gnomish spelunker]], but in a cubby between them and the gazebo.
+| width="500" style="text-align: left" | Underwater on the hidden cavern floor to the right of the manor. Near [[Serra]] and [[a gnomish spelunker]], but in a cubby between them and the gazebo. - The cubby can be hard to find, so poke around the south wall near the top of the water until you find it.
 | No
 |}
 

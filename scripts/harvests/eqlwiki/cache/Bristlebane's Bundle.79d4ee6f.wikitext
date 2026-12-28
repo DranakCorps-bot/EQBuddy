@@ -37,6 +37,11 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[Old Sebilis]]
+* [[Froglok Bok Knight]]
+* [[Froglok Dar Knight]]
+* [[Froglok Krup Knight]]
+
 ==Related Quests==
 
 * [[Magician Spells (Good)]]

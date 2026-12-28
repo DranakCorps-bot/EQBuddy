@@ -8,7 +8,7 @@
 | TableLevel = {{{TableLevel|}}}
 | classes = 
 
-* [[Druid]] - Level 57
+* [[Druid]] - Level 55
 
 | slots = 
 
@@ -16,11 +16,11 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 250
+| mana = 202
 | range = 200
 | casting_time = 6.00
 | fizzle_time = 2.50
-| recast_time = 2.50
+| recast_time = 1.50
 | duration = Instant
 | target_type = Single
 | spell_type = Detrimental

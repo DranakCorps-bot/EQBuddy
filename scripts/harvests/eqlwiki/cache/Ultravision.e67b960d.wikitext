@@ -9,6 +9,7 @@
 
 * [[Shaman]] - Level 26
 * [[Enchanter]] - Level 27
+* [[Beastlord]] - Level 51
 
 | items_with_effect = 
 
@@ -37,6 +38,11 @@
 </li><li> {{:Wolf Caller's Bracer}}
 </li><li> {{:Potion of Fleeting Languor}}
 </li><li> {{:Potion of Gnomish Boils}}
+</li><li> {{:Crown of Rile}}
+</li><li> {{:Crystal of Seeing}}
+</li><li> {{:Eye of Xygoz}}
+</li><li> {{:Hand of the Reaper}}
+</li><li> {{:Summoned: Shard of the Core}}
 </li><li> See also items with [[Chill Sight]]
 </li><li> See also items with [[Serpent Sight]]
 </li><li> See also items with [[Truesight]]

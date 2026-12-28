@@ -8,6 +8,7 @@
 | classes = 
 
 * [[Shaman]] - Level 40
+* [[Beastlord]] - Level 58
 
 | slots = 
 

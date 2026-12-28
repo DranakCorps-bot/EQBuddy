@@ -2,7 +2,7 @@
 [[File:npc_hiptal_frizzleboth.png|frame|Hiptal Frizzleboth]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
-| [[Firiona Vie]]
+| [[Cabilis]]
 |-
 ! ''' Quest Giver: '''
 | [[Hiptal Frizzleboth]]
@@ -29,7 +29,7 @@
 
 == Walkthrough ==
 
-Hiptal Frizzleboth may be found in Firiona Vie, in a building not far west of the bank.  He wants any of the following spell scrolls:
+In EQL, Hiptal Frizzleboth has been moved to Cabilis and may be found in a building on the southern edge of the zone not far from the zone line to [[Lake of Ill Omen]].  His coordinates are: -144, 332, 3.  He wants any of the following spell scrolls:
 
 * [[Bristlebane's Bundle]]
 * [[Gift of Xev]]

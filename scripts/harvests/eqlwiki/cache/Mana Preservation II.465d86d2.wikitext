@@ -15,8 +15,10 @@ No eligible class
 
 <ul>
 <li>{{:Black Alloy Medallion}}</li>
+<li>{{:Dustscryer's Crystal Ball}}</li>
 <li>{{:Mane Attraction}}</li>
 <li>{{:Nisch Mas Ilkvel}}</li>
+<li>{{:Mask of Efficiency}}</li>
 </ul>
 
 | slots = 

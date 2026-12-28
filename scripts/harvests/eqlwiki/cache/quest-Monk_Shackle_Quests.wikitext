@@ -30,6 +30,7 @@ __NOTOC__
 </li><li> {{:Shackle of Copper}} (#4)
 </li><li> {{:Shackle of Bronze}} (#5) 
 </li><li> {{:Shackle of Steel}} (#6)
+</li><li> {{:Shackle of Tynnonium}} ([[#Shackle Quest No. 7 (Tynnonium)|#7]])
 </li></ul>
 
 == Shackle Quest No. 0 (Dust)==
@@ -155,7 +156,7 @@ You receive your {{:Shackle of Stone}}.
 :* 
 *; Left Hand with {{Item Lore|Left Hand of Talon Southpaw}}
 :* Give [[The Great Oowomp]] 5 gold to spawn [[a dancing skeleton]]
-:* Talk to dancing skeleton to receive [[Hand With Only a Thumb]] (container)
+:* Talk to dancing skeleton (/say Who was Talon Southpaw?) to receive [[Hand With Only a Thumb]] (container)
 :* Kill [[Fingered skeleton]] to receive four fingers.
 ::*  A [[Withered 2.5 Inch Finger]]
 ::*  A [[Withered 3 Inch Finger]]
@@ -365,7 +366,7 @@ You say, 'what outlander'.
 
 : Klok Ephmir turns pale at the mention of the Outlander. The Outlander!! That is what the lizards in the Tink N' Babble have dubbed him!! He is tall and strong. Get close enough and he will kill you on sight!! I think he could even defeat the likes of Bruiser Noz!! I spotted him near the edge of the swamps. He was headed toward the fields of Firiona.
 
-[[Kwinn the Outlander]] Spawns in [[Firiona Vie]]. He is a rare spawn and is usually killed by Frogloks soon after he spawns.
+[[Kwinn the Outlander]] Spawns in [[Tomar's Terrorfields]]. He is a rare spawn and is usually killed by Frogloks soon after he spawns.
 
 Kill him and he drops [[An Outlander's Head]]. Return his head and shackles of rock and stone to Master Niska to receive the {{:Shackle of Copper}}.
 
@@ -426,17 +427,17 @@ You receive an [[Empty Tin Box (Bronze Shackle)|Empty Tin Box]] (identifies as "
 {{CheckboxList}}
 * Foraged pebbles
 :* [[Radiant Meteorite]] (foraged in [[Burning Woods]])
-:* [[Gold Nugget]] (foraged in [[Frontier Mountains]]). {{Item Lore|Frontier Fool's Gold}} The proper nugget is stackable, cannot be sold to a vendor. The other nugget ("Genuine Gold Nugget") doesn't stack and can be sold.
+:* [[Gold Nugget]] (foraged in [[Frontier Mountains]]).
 :* [[Rile's Sand Coin]] (foraged in [[Timorous Deep]])
 :* [[Plains Pebble]] (foraged in the Karana plains)
 * Looted pebbles
 :* [[Petrified Redwood]] dropped by succulents in [[The Overthere]] -or- foraged in [[Warsliks Woods]] 
-:* [[A Scarlet Stone]] dropped by [[a drolvarg scavenger]] in [[Firiona Vie]]. {{Item Lore|Sulfur Stone}}
+:* [[A Scarlet Stone]] dropped by [[a drolvarg scavenger]] in [[Tomar's Terrorfields]].
 :* [[Jade Magma]] dropped by [[a burynai miner]] in [[Frontier Mountains]]
 :* [[Heart of Ice]] dropped by an [[Icebone Skeleton]] in [[Swamp of No Hope]] or [[Lake of Ill Omen]]
 :* [[Unholy Coldstone]] dropped by [[a goblin priest]] in [[Permafrost]]
 * Quested pebbles
-:* [[Tektite (Item)|Tektite]] Fragment: [[Tektite]] is a gargoyle guard inside the [[The Overthere]] Outpost. He wants new "eyes". What he wants are 2 [[Carnelian]]s. These can be bought from a gem vendor (like [[Tin Merchant IV]]). If KOS, get an invis and sneak through the main tunnel.
+:* [[Tektite (Item)|Tektite Fragment]]: NPC [[Tektite]] is a gargoyle guard inside [[Cabilis]] (-184, 321). He wants new "eyes". What he wants are 2 [[Carnelian]]s. These can be bought from a gem vendor. 
 {{End}}
 
 Combine all pebbles to craft [[Pebble Filled Box]] (identifies as "property of Rinmark"). Hand this in.
@@ -454,18 +455,16 @@ Combine all pebbles to craft [[Pebble Filled Box]] (identifies as "property of R
 You receive the {{:Shackle of Bronze}}.
 
 == Shackle Quest No. 6 (Steel)==
-{{Velious Era Inline}}
 
 ===Checklist===
 {{CheckboxList}}
 * Obtain a Shackle of Copper
 * Obtain a Shackle of Bronze
 * Talk to [[an Iksar master]] "Rinmark" (to receive [[Part of a Large Key]])
-* Obtain a [[Nickel Key]] from [[a coerced penkeeper]] in Dalnir
-* Obtain a [[Copper Key]] from [[a goblin interrogator]] in [[Droga Jail area]]
-* Combine a Nickel and Copper key inside Large Key Part (to craft [[Coppernickel Key]])
-* OPTIONAL Obtain [[A Bronze Key]] from [[a goblin penkeeper]] to gain access to slave cell, Note if you walk into the cell doors near the hinge side of the door you can clip through even as an iksar 5/28/2020
-* Turn in Coppernickle Key, Copper Shackle, and Bronze Shackle to [[an iksar slave]] "Veltar" (to receive [[Shackle of Steel]])
+* Obtain a [[A Nickel Key]] from [[a coerced penkeeper]] in [[Crypt of Dalnir]]
+* Obtain a [[A Copper Key]] from [[a goblin interrogator]] or [[a goblin penkeeper]] in [[Temple of Droga]]
+* Combine [[A Nickel Key]] and [[A Copper Key]] inside [[Part of a Large Key]] (to craft [[Coppernickel Key]])
+* Turn in [[Coppernickel Key]], [[Shackle of Copper]], and [[Shackle of Bronze]] to [[an iksar slave]] "Veltar" in [[Temple of Droga]] (to receive [[Shackle of Steel]])
 {{End}}
 Receive {{:Shackle of Steel}}
 
@@ -484,7 +483,7 @@ You say, 'what legendary whistling fists?'
 : an Iksar master says,'The Whistling Fists are rumored to be magical instruments of destruction which can only be wielded by monks. The founder, Supreme Master Tynn, was the only lizard to ever gaze upon the weapon. He only spoke of it to his student Mathor. Marthor rarely spoke of it and when he did it was usually after a few flagons of Trog Brew. That is why many consider it to be babble.
 
 
-'''Then you need to find "Veltar". "Veltar" ([[an iksar slave]]) can be found in Frontier Mountains, in Goblin cave system -2196, 1664 '''. Veltar's placeholder is a KOS [[a crazed iksar slave]] (not on Cabilis faction). "an enslaved Iksar" is not the PH, and will reduce Cabilis faction.
+'''Then you need to find "Veltar". "Veltar" ([[an iksar slave]]) can be found in [[Temple of Droga]], in the Jail area '''. Veltar's placeholder is a KOS [[a crazed iksar slave]] (not on Cabilis faction). "an enslaved Iksar" is not the PH, and will reduce Cabilis faction.
 
 You say, 'Hail, an Iksar slave'
 
@@ -505,13 +504,12 @@ You say, 'Where is the coppernickel key?'
 '''You now need to collect and combine the three pieces of the coppernickel key.'''
 
 # You already have the base, which you received from Master Rinmark.
-# The second piece is a [[Copper Key]], dropped by the [[a goblin interrogator]] in the jail area of Temple of Droga. {{Item Lore|Coppernickel Key "I.."}}
-# The "lair of flying mouths" is a reference to [[Dalnir]]. A [[Nickel Key]] is dropped by [[a coerced penkeeper]] on the third level. 	{{Item Lore|Coppernickel Key "..I"}}
+# The second piece is a [[A Copper Key]], dropped by the [[a goblin interrogator]] in the jail area of [[Temple of Droga]]. {{Item Lore|Coppernickel Key "I.."}}
+# The "lair of flying mouths" is a reference to [[Dalnir]]. [[A Nickel Key]] is dropped by [[a coerced penkeeper]] on the third level. 	{{Item Lore|Coppernickel Key "..I"}}
 
 Combine the nickel and copper keys inside the base. This results in [[Coppernickel Key]] {{Item Lore|Coppernickel Key "..II.."}}
 
 Give Veltar the Coppernickel Key, and your Bronze and Copper Shackles.'''
-:'''Note: 'a iksar slave' and 'a crazed iksar slave' are different NPC's and the crazed one is KOS and will eat your items, de-pop and pop happens at 6am and 8pm game time. Make sure you hail the NPC first and get a reaction from him, there's also a slave with a shovel who doesn't respond and will eat your items. There is also a report of an unarmed an iksar slave (no faction hits on death) that is also unresponsive and will also eat your items (09/30/2019). Suggested action is to keep turning over spawns until you have a responsive 'an iksar slave'.'''
 
 : an Iksar slave says 'I made a pact to reward the shackle of steel to one who could deliver the coppernickel key and the shackles of copper and bronze.'
 : an Iksar slave says 'I made a pact to reward the shackle of steel to one who could deliver the coppernickel key and the shackles of copper and bronze.'
@@ -521,13 +519,61 @@ Give Veltar the Coppernickel Key, and your Bronze and Copper Shackles.'''
 
 You receive the {{:Shackle of Steel}}.
 
+== Shackle Quest No. 7 (Tynnonium) ==
+
+After earning the [[Shackle of Steel]], find '''Veltar''' on the roof of the ruins in the [[Dreadlands]] near (394, -4383, 43). Ask him about the ''Tynnonium shackle'' and the ''three virtues''. Each trial earns one mark. Bring all three marks back to Veltar for the [[Shackle of Tynnonium]].
+
+'''Keep your Shackle of Steel for the tome keeper in Kaesora.''' He keeps it when he gives you a tome.
+
+''The trial steps and tome solutions below follow earlier player accounts. The NPC locations have been reported on Legends. Individual tome assignments and ground spawns still need confirmation on Legends.''
+
+=== Trial of Patience ===
+# Find [[An Iksar Master|an Iksar master]] on the mountain just north of the chessboard in [[Timorous Deep]] (-5061, 2799, 290). Ask about the ''trial of patience''.
+# Wait through both name changes, first to '''Grandmaster Rinmark''' and then to '''Master Rinmark'''. Hold your attack during both stages. Takes about 1 minute per name change.
+# When the name changes to '''Rinmark''' alone (Level 40), attack promptly. Defeat him and loot the '''Mark of Patience'''. If he despawns, start the trial again with the Iksar master.
+
+=== Trial of Agility ===
+# At the Court of Pain in [[Cabilis|East Cabilis]], ask [[Grand Master Glox]] (426, -10, 9) about the ''trial of agility''. When ready to fight alone, say ''I am ready''.
+# He teleports you to a locked room. Hail '''Master Glox''' inside, then defeat him (Level 40).
+# Loot the '''Mark of Agility''' and the '''Potion of Escape''' before leaving. Use the potion to reach the [[Field of Bone]].
+
+=== Trial of Peace of Mind ===
+# Go to the upper floor of the [[Kaesora#Map Location Key|Kaesora library (map #5)]] at (136, -371, -72). If '''an iksar spectre''' is in the spot, clear it until '''a tome keeper''' appears.
+# Ask the keeper about the ''trial of peace of mind''. Wait for him to request the [[Shackle of Steel]]. '''This hand-in consumes the shackle.'''
+# Give him the shackle to receive one random tome. Find its name below. '''Only complete the entry for the tome you received.'''
+# Give '''both the tome and its matching item together''' to the listed NPC in [[Cabilis|East Cabilis]] to receive the '''Mark of Clarity'''.
+
+==== Tome solutions ====
+* '''Dark Black Tome''' — Bring '''Skyfire Pumice''' to [[Prime Hierophant Vek]]. Look on top of a pillar in the lava lake in [[Skyfire Mountains]] near (201, 659, -189).
+* '''Dark Grey Tome''' — Bring '''Sarnak Hide''' to [[War Baron Eator]]. Search the bedroom near the Kly on the third floor of [[Dalnir]] (-218, -197, -177).
+* '''Dim White Tome''' — Bring an '''Earthenware Bowl''' to [[Master Bain]]. Look in the water barrel in the froglok village in the [[Swamp of No Hope]] (-1262, -1411, 28).
+* '''Faded White Tome''' — Bring a [[Mechanical Iksar Tail]] to [[Master Raska]]. Complete [[Kwinn's Quest]] in [[Firiona Vie]] to obtain the tail.
+* '''Greyed Tome''' — Bring the [[Ring of the Construct]] to [[Master Niska]]. Look on the ground at the [[A cursed hand|cursed hand]] spawn in [[Karnor's Castle]] (-149, -302, 2).
+* '''Light Black Tome''' — Bring a [[Chokidai Scale]] to [[War Baron Eator]]. Check the left balcony of the fort between the entrance and exit in [[Chardok]] (166, 378, 74).
+* '''Light Grey Tome''' — Bring the '''Kromdul Bracelet''' to [[Master Niska]]. Search the giant mines in the [[Frontier Mountains]] (363, 221, -302).
+* '''Pale White Tome''' — Bring a '''Vine Woven Basket''' to [[Master Bain]]. Check the [[City of Mist#Map|City of Mist stables (map #6)]] near (-245, -620, 2).
+* '''Pure White Tome''' — Bring the '''Sealed Journal''' to [[Master Raska]]. In the [[Mines of Nurga]], face the waterfall from the entrance and look in the opening on the right (-1972, -1636, -46). Levitation can help you reach it.
+* '''Solid Black Tome''' — Bring the '''Frozen Soulstone''' to [[Prime Hierophant Vek]]. Search the yeti caves in the [[Dreadlands]].
+
+=== Return to Veltar ===
+Give Veltar the '''Mark of Patience''', '''Mark of Agility''' and '''Mark of Clarity''' together in the [[Dreadlands]] (394, -4383, 43) - Near Tomar's Terrorfields entrance.
+Use Levitate to reach him from the hill beside the ruins.
+
+You receive the {{:Shackle of Tynnonium}}.
+
+Keep the shackle for the [[Whistling Fists Quest]]. Marthor and Gandan Tailfist return it. The fallen monk in [[Old Sebilis]] keeps it.
+
 == Related Quests ==
 
 * [[The Penance]]
+* [[Whistling Fists Quest]]
 </onlyinclude>
 == Reference Links ==
 
-* [http://monklybusiness43508.yuku.com/forum/viewtopic/id/1690 In-Depth Guide to Whistling Fists and Shackle Quests (Monkly Business)]
+* [https://www.tapatalk.com/groups/monklybusiness43508/guide-to-whistling-fists-shackle-quests-major-spoi-t1690.html In-Depth Guide to Whistling Fists and Shackle Quests (Monkly Business)]
+* [https://norrathcodex.com/quests/shackle-of-tynnonium Shackle of Tynnonium] on Norrath Codex and [https://eqlibrary.com/wiki/quest/a249160f-shackle-of-tynnonium-veltar/ Veltar's hand-ins] on The Library document the original trials and tome matches.
+* Ruby's Legends sightings for [https://eqlegendsruby.org/zone/the-dreadlands/veltar.html Veltar], [https://eqlegendsruby.org/zone/timorous-deep/an-iksar-master.html the Iksar master], [https://eqlegendsruby.org/zone/cabilis/grand-master-glox.html Grand Master Glox] and [https://eqlegendsruby.org/zone/kaesora/a-tome-keeper.html the tome keeper].
+* Earlier ground spawn records for [https://www.eqarchives.com/zones/view/skyfire Skyfire], [https://eqarchives.com/zones/view/dalnir Dalnir], [https://www.eqarchives.com/zones/view/swampofnohope Swamp of No Hope], [https://www.eqarchives.com/zones/view/karnor Karnor's Castle], [https://projectmiragul.org/zones/view/chardok Chardok], [https://www.eqarchives.com/zones/view/frontiermtns Frontier Mountains], [https://www.eqarchives.com/zones/view/citymist City of Mist] and [https://www.eqarchives.com/zones/view/nurga Nurga].
 
 [[Category:Quests]]
 [[Category:East Cabilis]]

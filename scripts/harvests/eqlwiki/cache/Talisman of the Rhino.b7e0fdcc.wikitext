@@ -34,4 +34,7 @@ Provides less STR than the single target version, [[Maniacal Strength]]. Will be
 
 * Kunark Level 50+ Mob Drop
 
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
+
 }}

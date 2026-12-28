@@ -40,6 +40,14 @@
 </li><li> {{:Staff of the Waterwalker}}
 </li><li> {{:Summoned: Waterstone}}
 </li><li> {{:Potion of Vox's Vitality}}
+</li><li> {{:Hero's Khukri}}
+</li><li> {{:Kerran Fishing Spear}}
+</li><li> {{:Vial of Egg Whites}}
+</li><li> {{:Bowl of Watery Protection}}
+</li><li> {{:Fishgill Necksash}}
+</li><li> {{:Helm of the Deep Sea}}
+</li><li> {{:Orb of the Deep Sea}}
+</li><li> {{:Runed Sea Shell (Enduring Breath)}}
 </li></ul>
 
 | slots = 

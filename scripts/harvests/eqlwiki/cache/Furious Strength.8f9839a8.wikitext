@@ -8,10 +8,12 @@
 | classes = 
 
 * [[Shaman]] - Level 39
+* [[Beastlord]] - Level 54
 
 | items_with_effect = 
 
 <ul><li> {{:Jaundiced Bone Vambraces}}
+</li><li> {{:Wild Lord's Bracer}}
 </li></ul>
 
 | slots = 

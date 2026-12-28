@@ -37,6 +37,11 @@ This spell is cast by NPCs only.
 </li><li> {{:Velium Short Sword}}
 </li><li> {{:Velium Two Handed Sword}}
 </li><li> {{:Velium Warhammer}}
+</li><li> {{:Coldain Velium Rapier}}
+</li><li> {{:Coldain Velium Spear}}
+</li><li> {{:Coldain Velium Two Handed Sword}}
+</li><li> {{:Coldain Velium Warhammer}}
+</li><li> {{:Velium Spear}}
 </li></ul>
 
 | slots = 

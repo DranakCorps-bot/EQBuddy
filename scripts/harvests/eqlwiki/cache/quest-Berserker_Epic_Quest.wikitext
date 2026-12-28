@@ -1,0 +1,377 @@
+{{Epics Era}}
+{| class="questTopTable"
+! ''' Start Zone: '''
+| [[Lake of Ill Omen]]
+|-
+! ''' Quest Giver: '''
+| [[Keras McArik]]
+|-
+! ''' Recommended Level: '''
+| 46+
+|-
+! ''' Classes: '''
+| [[Berserker]]
+|-
+! ''' Related Zones: '''
+| [[Lake of Ill Omen]], [[Field of Bone]], [[Dagnor's Cauldron]], [[Plane of Fear]], [[Emerald Jungle]], [[Stonebrunt Mountains]], [[Toxxulia Forest]], [[Warsliks Woods]]
+|-
+! ''' Related NPCs: '''
+| [[Keras McArik]], [[Lingering Axefall]], [[Impervious Bloodbeast]], [[Mardic Crimsonsteel]], [[Berserker`s Image]], [[Treanik Ireblade]], [[Praklion of the Cauldron]], [[Enraged Imp]], [[Ireblind Imp]], [[Disease-Ridden Gorilla]], [[Gnashing Kobold]], [[Reeking Skunk]], [[Lurking Hopeful]], [[Raving Goblinmaster]]
+|}
+
+== Reward ==
+
+* [[Kerasian Axe of Ire]]
+
+== Items You Can Get Any Time ==
+
+You don't need to be on a step of the quest to get these, so gather them whenever you like.
+
+{{CheckboxList}}
+{| class="wikitable"
+! Item !! NPC !! Zone !! Stage
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-burning-essence-of-rage">[[Burning Essence of Rage]]</li></ul>
+| [[Ireblind Imp]] || [[Plane of Fear]] || 5
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-decaying-liver">[[Decaying Liver]]</li></ul>
+| [[Disease-Ridden Gorilla]] || [[Emerald Jungle]] || 6
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-gnashing-kobold-paw">[[Gnashing Kobold Paw]]</li></ul>
+| [[Gnashing Kobold]] || [[Stonebrunt Mountains]] || 6
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-scent-gland">[[Scent Gland]]</li></ul>
+| [[Reeking Skunk]] || [[Toxxulia Forest]] || 6
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-gate-potion">[[Gate Potion]]</li></ul>
+| Made with [[Skill Alchemy|Alchemy]], or bought from a player || - || 6
+|}
+{{End}}
+
+== Before You Start ==
+
+'''One fight is solo.''' You face [[Berserker`s Image]] alone in a sealed room in Stage 3, so bring bandages.
+
+'''Save 1,000 platinum''' for the [[Lurking Hopeful]] in Stage 7. She is only up from about 11 PM to 7 AM game time.
+
+'''Bring friends for the last trial.''' Each wave of goblins has to die within one minute. They resist magic well, so melee helps most.
+
+'''Each trial gives you a new medal.''' You hand it back to [[Keras McArik]] at the end of the next trial, so keep it with you.
+
+'''Fights to plan for:'''
+
+{| class="wikitable"
+! Target !! Zone !! Level !! Good to know
+|-
+| [[Impervious Bloodbeast]] || [[Lake of Ill Omen]] || 50 || Its shield breaks after 3 throws of the axes you are given
+|-
+| [[Berserker`s Image]] || Sealed room || Not known || You fight it alone. It pauses so you can heal
+|-
+| [[Praklion of the Cauldron]] || [[Dagnor's Cauldron]] || Not known || Underwater. Swims away and heals fully at 70% and 30%
+|-
+| [[Enraged Imp]], then [[Ireblind Imp]] || [[Plane of Fear]] || 50 / 50 || The second imp calls in 2 to 8 extra creatures, three times
+|-
+| [[Raving Goblinmaster]] || [[Warsliks Woods]] || Not known || Four timed waves come first
+|}
+
+== Checklist ==
+
+These steps assume you already have the items from [[#Items You Can Get Any Time|Items You Can Get Any Time]].
+
+{{CheckboxList}}
+'''Stage 1: A Great Stride'''
+<ul>
+<li data-eql-persist="step-hail-keras-mcarik-in-lake-of-ill-omen-then-say-i">Hail [[Keras McArik]] in [[Lake of Ill Omen]], then say '''I wish to master the fires''' and '''I wish to take this great stride'''</li>
+<li data-eql-persist="step-receive-the-throwing-axe-of-the-spirit-and-medal-of">Receive the [[Throwing Axe of the Spirit]] and [[Medal of Blood]]</li>
+</ul>
+
+'''Stage 2: Trial of Blood'''
+<ul>
+<li data-eql-persist="step-give-the-throwing-axe-of-the-spirit-to-lingering">Give the [[Throwing Axe of the Spirit]] to [[Lingering Axefall]] and receive the [[Bore Axes of the Spirit]]</li>
+<li data-eql-persist="step-say-what-were-you-sent-to-defeat-the-impervious">Say '''What were you sent to defeat?''' The [[Impervious Bloodbeast]] appears</li>
+<li data-eql-persist="step-kill-the-impervious-bloodbeast-and-loot-the">Kill the [[Impervious Bloodbeast]] and loot the [[Bloodbeast Tooth]]. Keep [[Lingering Axefall]] alive</li>
+<li data-eql-persist="step-give-the-bloodbeast-tooth-and-medal-of-blood-to">Give the [[Bloodbeast Tooth]] and [[Medal of Blood]] to [[Keras McArik]] and receive the [[McArik-Crafted Bandage]] and [[Medal of Mirages]]</li>
+</ul>
+
+'''Stage 3: Trial of Mirages'''
+<ul>
+<li data-eql-persist="step-say-i-am-ready-for-this-challenge-to-keras-mcarik">Say '''I am ready for this challenge''' to [[Keras McArik]] and receive the [[Sealed Note for Mardic]]</li>
+<li data-eql-persist="step-give-the-sealed-note-for-mardic-to-mardic">Give the [[Sealed Note for Mardic]] to [[Mardic Crimsonsteel]] in [[Field of Bone]]. He sends you to a sealed room</li>
+<li data-eql-persist="step-kill-berserkers-image-and-loot-the-axe-of-lost">Kill [[Berserker`s Image]] and loot the [[Axe of Lost Souls]]</li>
+<li data-eql-persist="step-say-return-to-leave-the-room-then-hail-mardic">Say '''return''' to leave the room, then hail [[Mardic Crimsonsteel]] and receive the [[Image Essence]]</li>
+<li data-eql-persist="step-give-the-image-essence-and-medal-of-mirages-to">Give the [[Image Essence]] and [[Medal of Mirages]] to [[Keras McArik]] and receive the [[Medal of Strategy]]</li>
+</ul>
+
+'''Stage 4: Trial of Strategy'''
+<ul>
+<li data-eql-persist="step-say-i-will-strategize-in-battle-to-keras-mcarik-and">Say '''I will strategize in battle''' to [[Keras McArik]] and receive the [[Note for Treanik]]</li>
+<li data-eql-persist="step-give-the-note-for-treanik-to-treanik-ireblade-in">Give the [[Note for Treanik]] to [[Treanik Ireblade]] in [[Dagnor's Cauldron]], then ask '''What sense of strategy?'''</li>
+<li data-eql-persist="step-kill-praklion-of-the-cauldron-and-loot-treaniks">Kill [[Praklion of the Cauldron]] and loot [[Treanik's Tarnished Axe]]</li>
+<li data-eql-persist="step-give-treaniks-tarnished-axe-to-treanik-ireblade-and">Give [[Treanik's Tarnished Axe]] to [[Treanik Ireblade]] and receive the [[Bone Trinket]]</li>
+<li data-eql-persist="step-give-the-bone-trinket-and-medal-of-strategy-to">Give the [[Bone Trinket]] and [[Medal of Strategy]] to [[Keras McArik]] and receive the [[Medal of Fervid Rage]]</li>
+</ul>
+
+'''Stage 5: Trial of Fervid Rage'''
+<ul>
+<li data-eql-persist="step-give-the-burning-essence-of-rage-and-medal-of">Give the [[Burning Essence of Rage]] and [[Medal of Fervid Rage]] to [[Keras McArik]] and receive the [[Medal of Hunting]]</li>
+</ul>
+
+'''Stage 6: Trial of Hunting'''
+<ul>
+<li data-eql-persist="step-ask-keras-mcarik-what-must-i-do-and-receive-the">Ask [[Keras McArik]] '''What must I do?''' and receive the [[McArik Reagent Satchel]]</li>
+<li data-eql-persist="step-combine-the-decaying-liver-gnashing-kobold-paw">Combine the [[Decaying Liver]], [[Gnashing Kobold Paw]], [[Scent Gland]] and [[Gate Potion]] in the bag to make the [[Bag of Image Essence Dust]]</li>
+<li data-eql-persist="step-give-the-bag-of-image-essence-dust-and-medal-of">Give the [[Bag of Image Essence Dust]] and [[Medal of Hunting]] to [[Keras McArik]] and receive the [[Medal of Mastery]]</li>
+</ul>
+
+'''Stage 7: Trial of Mastery'''
+<ul>
+<li data-eql-persist="step-ask-keras-mcarik-what-next-challenge-and-then-what">Ask [[Keras McArik]] '''What next challenge?''' and then '''What next test?'''</li>
+<li data-eql-persist="step-give-1-000-platinum-to-the-lurking-hopeful-in">Give 1,000 platinum to the [[Lurking Hopeful]] in [[Warsliks Woods]]. The [[Raving Goblinmaster]] appears to the north</li>
+<li data-eql-persist="step-target-the-raving-goblinmaster-and-say-i-am-a">Target the [[Raving Goblinmaster]] and say '''I am a berserker and I am ready'''</li>
+<li data-eql-persist="step-follow-him-north-and-kill-four-waves-of-goblins">Follow him north and kill four waves of goblins, with one minute for each wave</li>
+<li data-eql-persist="step-hail-the-raving-goblinmaster-kill-him-and-loot">Hail the [[Raving Goblinmaster]], kill him and loot [[Maniac's Garbled Tome]]</li>
+<li data-eql-persist="step-give-maniacs-garbled-tome-and-the-medal-of-mastery">Give [[Maniac's Garbled Tome]] and the [[Medal of Mastery]] to [[Keras McArik]] and receive the '''[[Kerasian Axe of Ire]]'''</li>
+</ul>
+{{End}}
+
+== Walkthrough ==
+
+=== Stage 1: A Great Stride ===
+
+[[Keras McArik]] is in [[Lake of Ill Omen]] at {{Loc|Lake of Ill Omen|-110, -3400}}. Hail him, say '''I wish to master the fires''', then '''I wish to take this great stride'''. He gives you the [[Throwing Axe of the Spirit]] and the [[Medal of Blood]].
+
+=== Stage 2: Trial of Blood ===
+
+[[Lingering Axefall]] is in the same zone at {{Loc|Lake of Ill Omen|65, 2490}}. He doesn't answer a hail. Give him the [[Throwing Axe of the Spirit]] and he hands you the [[Bore Axes of the Spirit]]. This is a temporary item.
+
+Ask him '''What were you sent to defeat?''' He starts to follow you, and the [[Impervious Bloodbeast]] appears near {{Loc|Lake of Ill Omen|635, 2455}}.
+
+* The [[Impervious Bloodbeast]] has a shield that absorbs 800 damage. Stay ranged, and equip the [[Bore Axes of the Spirit]] to throw and kill the beast.
+* If [[Lingering Axefall]] dies, wait for him to come back, then ask the question again.
+
+Loot the [[Bloodbeast Tooth]] and take it to Keras with the [[Medal of Blood]]. You get the [[McArik-Crafted Bandage]], which heals 3 times, and the [[Medal of Mirages]].
+
+=== Stage 3: Trial of Mirages ===
+
+Tell Keras '''I am ready for this challenge''' to get the [[Sealed Note for Mardic]]. [[Mardic Crimsonsteel]] is in [[Field of Bone]] at {{Loc|Field of Bone|2115, 3625}}.
+
+'''Heal up before you give him the note.''' He sends you to a sealed room, where you fight [[Berserker`s Image]] alone. It stops at certain points in the fight so you can bandage and heal.
+
+Loot the [[Axe of Lost Souls]], say '''return''', and you go back to Mardic. Hail him for the [[Image Essence]]. Take it to Keras with the [[Medal of Mirages]] for the [[Medal of Strategy]].
+
+=== Stage 4: Trial of Strategy ===
+
+Tell Keras '''I will strategize in battle''' for the [[Note for Treanik]]. [[Treanik Ireblade]] is in [[Dagnor's Cauldron]] at {{Loc|Dagnor's Cauldron|-1585, 210}}. Give her the note, then ask '''What sense of strategy?'''
+
+[[Praklion of the Cauldron]] is underwater in the same zone, near {{Loc|Dagnor's Cauldron|-525, -1400}}. He swims off and heals himself fully at 70% and again at 30%. Let him go, then follow him and carry on.
+
+Give [[Treanik's Tarnished Axe]] back to Treanik for the [[Bone Trinket]]. Take the trinket and the [[Medal of Strategy]] to Keras for the [[Medal of Fervid Rage]].
+
+=== Stage 5: Trial of Fervid Rage ===
+
+You can talk through this trial with Keras, but you don't have to. He wants the [[Burning Essence of Rage]] from [[Plane of Fear]].
+
+# Kill [[a scareling|scarelings]] until the [[Enraged Imp]] appears. It ignores you until you attack.
+# Kill the [[Enraged Imp]]. The [[Ireblind Imp]] appears.
+# Kill the [[Ireblind Imp]] and loot the [[Burning Essence of Rage]].
+
+The [[Ireblind Imp]] notices you from almost anywhere in the zone and can mesmerize your whole group. It calls in 2 to 8 [[Essence of Rage]] creatures at about 75%, 50% and 20% health. It heals fully if you drop the fight, for example with [[Feign Death]].
+
+Give the essence and the [[Medal of Fervid Rage]] to Keras for the [[Medal of Hunting]].
+
+=== Stage 6: Trial of Hunting ===
+
+Ask Keras '''What must I do?''' for the [[McArik Reagent Satchel]]. If you haven't already, gather these:
+
+* '''[[Decaying Liver]]:''' The [[Disease-Ridden Gorilla]] in [[Emerald Jungle]] shares its spawn with one [[a tottering ape|tottering ape]] near {{Loc|Emerald Jungle|-1530, -90}}, which then wanders. Other tottering apes in the zone don't count. It comes back in about 5 minutes.
+* '''[[Gnashing Kobold Paw]]:''' The [[Gnashing Kobold]] in [[Stonebrunt Mountains]] shares its spawn with a kobold at {{Loc|Stonebrunt Mountains|1885, 2340}}. It comes back in about 5 minutes.
+* '''[[Scent Gland]]:''' The [[Reeking Skunk]] roams [[Toxxulia Forest]]. Keras asks for a spider's poison sac, but this is the item he means.
+* '''[[Gate Potion]]:''' Made with [[Skill Alchemy|Alchemy]].
+
+The gorilla and the kobold can't be snared, rooted or slowed.
+
+Combine all four in the bag to make the [[Bag of Image Essence Dust]]. Give it to Keras with the [[Medal of Hunting]] for the [[Medal of Mastery]].
+
+=== Stage 7: Trial of Mastery ===
+
+'''The Lurking Hopeful'''
+
+She is a troll in [[Warsliks Woods]] at {{Loc|Warsliks Woods|175, 630}}, just north of where the river splits. She is up from about 11 PM to 7 AM game time. Give her 1,000 platinum and the [[Raving Goblinmaster]] appears.
+
+'''The goblin waves'''
+
+Go north along the river until it widens into a gorge. The [[Raving Goblinmaster]] stands on the shore and won't attack yet, so cast your buffs here. [[Levitate]] helps.
+
+Target him and say '''I am a berserker and I am ready'''. He runs along the shore, and the waves begin once he stops:
+
+* Waves 1 to 3 are five [[a frantic goblin|frantic goblins]] each.
+* Wave 4 is three [[Ferocious Goblin|Ferocious Goblins]].
+* You have one minute to clear each wave. Move farther along the shore to start the next one.
+
+'''The Raving Goblinmaster'''
+
+After the fourth wave, follow the left-hand wall until you reach him. He waits there, so rest first. Hail him to start the fight, and loot [[Maniac's Garbled Tome]].
+
+Give the tome and the [[Medal of Mastery]] to [[Keras McArik]] and receive the '''[[Kerasian Axe of Ire]]'''!
+
+== Full Dialogue ==
+
+=== Stage 1 Dialogue: A Great Stride ===
+
+'''You say, 'Hail, Keras McArik''''
+
+: Keras McArik says 'Aye, I see a familiar look in yer eye. Ye are much like me, friend. If ye truly wish to master the fires within ye and become a true berserker, ye must learn many lessons.'
+
+'''You say, 'I wish to master the fires.''''
+
+: Keras McArik says 'Much as ye are now, I was once saddled with unbridled rage, and now with age and experience, I have learned to master the power that comes with my anger. Once ye have mastered yer abilities, ye will be rewarded with a gift that only a true berserker can control. It is a gift that will harness yer rage and use it to yer advantage. This is why ye must walk the same path I did in me youth. Do ye wish to take this great stride?'
+
+'''You say, 'I wish to take this great stride.''''
+
+: Keras McArik says 'Ye do understand there is no turning back? I hope so. This is a journey -- and sometimes a long one -- depending on what ye've leared so far. Yer skills and wisdom in battle will be tested. Go talk to an old, fallen friend of mine, Lingering Axefall. We call him that because he reguses to let his spirit rest. He failed his task and remains bound here to lead others into the trial he lost. Be wary, though. He is elusive. The foe he stood against and lost to still wishes to extinguish his spirit. Take this axe and give it to him so he will know that ye are ready for the test and that I sent ye. Also, take this medal with you. It will help me keep track of your progress. Best of luck, friend.'
+
+=== Stage 2 Dialogue: Trial of Blood ===
+
+''Give [[Lingering Axefall]] the [[Throwing Axe of the Spirit]].''
+
+: Lingering Axefall says 'Ah, yes. The signature axe of my good friend, McArik. Here to test your control, hm? I hope you have better luck than I did. As you can see, I didn't fare so well against the enemy I was sent to defeat. Here, take these. I fashioned them for you from McArik's throwing axe. You will need them.'
+
+'''You say, 'What were you sent to defeat?''''
+
+: Lingering Axefall turns and begins to shiver. 'Argh, it has sensed my presence. It is near! You must protect me and save me from this beast. If you do, you will pass this test. You must yourself take a tooth from its mouth as evidence to show to McArik that you've passed this trial.'
+
+: Impervious Bloodbeast's corpse roars in pain as its fixed gaze on the spirit begins to dim.
+
+: Lingering Axefall says, 'You have indeed proven your worth, my friend. McArik will be very pleased. Now I can rest and set my spirit free. I am all too pleased to have played a part on your glorious path of becoming a true berserker.'
+
+''Give [[Keras McArik]] the [[Bloodbeast Tooth]] and [[Medal of Blood]].''
+
+: Keras McArik says 'Aye, ye have done well, [Name]. However, that was a simple task and I'm sure ye had much help with it. Now ye must go alone. Ye may want to take some bandages with ye and be sure yer skill with them is top-notch. Ye'll likely need 'em. Here, take some o'mine. Ye may find 'em to be most useful. Do ye believe ye're ready for this challenge?'
+
+=== Stage 3 Dialogue: Trial of Mirages ===
+
+'''You say, 'I am ready for this challenge.''''
+
+: Keras McArik says 'The challange is for ye, and ye alone. If you have anyone try to assist ye, ye will fail. Do not attempt to cheat yerself of yer own development. Ye must seek out Mardic Crimsonsteel and get his guidance. He will prepare ye to fight a mirage of a berserker that has been created through years of refined magic. I cannot tell ye the source of such magic, but ye must know that I used that mirage as me sparring partner, constantly improving me skills against it and advancing. Perhaps now it's yer turn to face it... alone. Take this sealed note to Mardic. It will give him instructions for yer test.'
+
+'''You say, 'Hail, Mardic Crimsonsteel''''
+
+: Mardic Crimsonsteel says 'Hail to you, feared one. I see the glint of rage in them eyes of yours there. One day you'll be able to recognize the same in others. I suppose now is the time to talk to you about the mirage around here. Tell you the truth, I wasn't able to beat it myself... that's why I'm out here and not establishing myself as a berserker. I wasn't meant for that path. I'm here to guide folk like yourself and help you gain control of the insane beast that lurks inside you. You must be prepared to fight one like yourself. All ye need are your wits, brawn, and skill, nought else. When you are ready give me the note McArik gave you and I'll send you to the training grounds.'
+
+''Give [[Mardic Crimsonsteel]] the note, then kill [[Berserker`s Image]].''
+
+: Berserker's Image's corpse nods and grins at you as you release its essence and falls. As its hands rest on the ground, one unfurls, revealing an essence vial. A notion enters your mind. It says, 'Speak return and you shall be back.'
+
+'''You say, 'Return.''''
+
+'''You say, 'Hail, Mardic Crimsonsteel''''
+
+: Mardic Crimsonsteel says 'Hail, [Name]. Run along and give McArik the items he requested.'
+
+'''You say, 'Hail, Keras McArik''''
+
+: Keras McArik says 'Don't just stand there! Ha! Give me the essence and medal if you have them!'
+
+''Give Keras the [[Image Essence]] and [[Medal of Mirages]].''
+
+: Keras McArik says 'Well, I am indeed hopeful and pleased about yer progress, [Name]. Ye should be proud that you have now attained the Medal of Strategy. Well done, indeed! It seems that ye can best yer equal now. The next test of yer masters of yer abilities is much more difficult, however, and may require ye to ask yer friends for some 'elp... but it must be the right kind of 'elp. This test will determine how well ye strategize in battle. Ye must gather trustworthy friends and they must be willing to work under yer command.'
+
+=== Stage 4 Dialogue: Trial of Strategy ===
+
+'''You say, 'I will strategize in battle.''''
+
+: Keras McArik says 'One of the best strategists I've ever met is ready and willing to help any who attempt to prove their skills in battle. Seek out Treanik Ireblade. She won't give ye any advantage, however. This is yer fight to win, not hers, though she'll be itchin' to get her blade bloodied. Take this note and give it to her.'
+
+''Give [[Treanik Ireblade]] the [[Note for Treanik]].''
+
+: Treanik Ireblade says 'Me hopes you can hold your breath, [Name]. Me make sure to stock up before makin' dat long swim. Pesky goblins all over. Treanik must tell dat dere is much more dan pests here to taunt da likes of us. Dere be a beast down dere dat me not killed yet. Me much younger dan you, but me learn how dat beast fights -- it smarter dan da average creature, you know. Don't be fooled.'
+
+'''You say, 'How what beast fights?''''
+
+: Treanik Ireblade says 'Da only way to learn is to fight. It called Praklion of the Cauldron or sometin. Me hear it live here very long time, but rarely come out. It feed at weird times. Course, dat when it most mad. McArik found it traveling through deep craggy lands. Dat is how he decided it was good beast to test his ability to beat a baddy dat had some sense of strategy. It even took him long time to defeat it.'
+
+'''You say, 'What sense of strategy?''''
+
+: Treanik Ireblade says 'It do have sense of stragegy. It a creature dat has got smartz wit da magic too. Da way it mixes its abilities is good stuffs. You gots to try to catch it when it eats. It usually comes out when it dark out. And when you kill it, can you get my axe back? Me lost it to dat beast. Plus me needs proof you killed it so me can give you sumtin to give to McArik.'
+
+''Give Treanik her axe.''
+
+: Treanik Ireblade says 'My axe! Me so happy! You are big force to be rekoned with, [Name]. Me wasn't sure... but now, look at you, like spiroc fluffing feathers. McArik be so pleased! Take dis amulet me made. I know not much, but me swore to McArik that anyone who passes dis test would get a trinket from me.'
+
+'''You say, 'Hail, Keras McArik''''
+
+: Keras McArik says 'Seems ye need to hand over some goods to me still. How about ye give me the Medal of Strategy and the trinket me friend gave ye?'
+
+''Give Keras the [[Bone Trinket]] and [[Medal of Strategy]].''
+
+: Keras McArik says 'Ye are well on the way, me friend. I knew the moment I saw ye that ye were going to get through this. I'm just not convinced that yer as powerful as even ye may think. So, are ye ready for the next trial ye must face?'
+
+=== Stage 5 Dialogue: Trial of Fervid Rage ===
+
+'''You say, 'I am ready.''''
+
+: Keras McArik says 'Eager one, aren't ye? Good to see, but do not underestimate how volatile our rage is. In me youth, it snuck up on me and in a blind rage, I had slain me sparring partner. It was then that I knew I was different and shouldn't keep close friends until I'ad my rage under control. There are some, though, that will never control the rage.'
+
+'''You say, 'Never control the rage?''''
+
+: Keras McArik says 'Well, you see, the fire that drives the rage through us and into our muscles and minds can burn out of control in come creatures. I have encountered several in my travels, aye. They are merciless and blind to the rage, which makes 'em poor at strategy, but deadly in combat. Ye will have to face one of 'em so that ye may learn how dangerous ye can truly become if ye do not complete these trials and master the rage. I do 'ope ye appreciate this lesson.'
+
+'''You say, 'Face one?''''
+
+: Keras McArik says 'This creature is unlike any you have seen wandering the lands. this beast is fearsome and ethereal. It strikes out with its rage without thought or care. Ye must learn to recognize this type of beast if ye are to learn how to master it and yer own abilities. It will try to disguise itself so ye don't recognize the fury it holds within it -- it has an enraged essence within it and I want ye to bring it to me. Remember, [Name], do not be fooled and always be aware.'
+
+'''You say, 'Enraged essence?''''
+
+: Keras McArik says 'I will give ye no more hints. Ye must seek this creature out alone. Look far and use your mind and brawn to beat it. Yer noggin will give ye an advantage o'er this un.'
+
+''Give Keras the [[Burning Essence of Rage]] and [[Medal of Fervid Rage]].''
+
+: Keras McArik says, 'I am indeed impressed by yer control and ability to best such a horrific beast, my friend. Ye are certainly well on yer way to mastering yer rage and taking advantage of the abilities ye were born with. Here is your Medal of Hunting. Ye are nearly there -- nearly complete with yer trials, but there are a few more things ye must do for me.'
+
+=== Stage 6 Dialogue: Trial of Hunting ===
+
+'''You say, 'What must I do?''''
+
+: Keras McArik says, 'For my mirage to remain part of my trials, I need some very specific reagents. There is a sickly gorilla that carries a rotting organ which I am in need of. Also, I need a paw of a very special and dangerous kobold. Lastly, bring me the poison sac of a dangerous spider. A potion that allows us to create a gate from one place to another is also required. If ye believe ye can do this for me, tell me so, and I will give ye a bag to hold them in. When ye have all of the ingredients, combine them in the bag I've given ye, and bring it back to me. Good luck in your hunt!'
+
+'''You say, 'Hail, Keras McArik''''
+
+: Keras McArik says 'Hello again, [Name]. If you needed yer memory refreshed, I'll tell ye what I need for ye to move on with your trials. Ye need to gather a decaying liver from a sickly gorilla, the paw of a fierce kobold, and a poison sac from a very rigid spider.'
+
+''Give Keras the [[Bag of Image Essence Dust]] and [[Medal of Hunting]].''
+
+: Keras McArik says, 'Wonderful. Ye have earned yer Medal of Mastery, but ye are not done yet. There is one final test ye must complete before I can recognize ye as a true berserker. Ye must prove that in the face of great adversity, ye can keep yer wits about ye. This final test, naturally, is the most difficult, but I would not present this next challenge to ye if I thought ye could not finish yer journey.'
+
+=== Stage 7 Dialogue: Trial of Mastery ===
+
+'''You say, 'What next challenge?''''
+
+: Keras McArik says 'For this encounter, ye must be prepared for the unexpected and, in the face of chaos, be able to focus on the task at hand. Yer stamina will also be tested. When I first encountered this wicked trap in me travels, even I had to attempt it a couple of times. However, I do have faith in ye. With my advance warning, ye shouldn't be caught off guard. This challenge will also prove how loyal and skilled yer own friends are. One thing is for certain, ye can't complete this next test alone.'
+
+'''You say, 'What next test?''''
+
+: Keras McArik says, 'Make your way to the woods in Kunark. Use the hunting skills ye have gained to find a most unusual and war-hungry creature. It has a very unique magic in its battle repertoire that will definitely test yer mettle. Off with ye, then. I do hope I see ye again...I've become quite fond of ye. I recently sent another like ye to do this trial and I haven't heard from him...'
+
+'''You say, 'Hail, Lurking Hopeful''''
+
+: Lurking Hopeful says 'Ah, me also got one of dose medal tings. Me guess you here for da same reason me is -- to finish da final berserker trial. Me been waiting for someone to come by here. Me need to figure out how to do dis challenge. Me tried once and didn't have a chance. Me ran. Dat goblin is mad. Hey, if you give me 1000 platinum, me save you some time and show you where da crazy goblin is. Me hate to ask for money, but me needs to hire help for dis.'
+
+''Give the [[Lurking Hopeful]] 1,000 platinum.''
+
+: Lurking Hopeful says 'Good timing. Me can hear him giggling. Go down to da stream's end where it opens into a big river between da cliffs. Crazy goblin is usually in dat area stirring up troubles. Go tell him dat you are a berserker and be ready. He go nuts. Good lucks. Me go find help.'
+
+: Raving Goblinmaster shouts, 'Yes, I see you, you wander in the trees. If you cross me, I will bring you to your knees.'
+
+'''You say, 'I am a berserker and I am ready.''''
+
+: Raving Goblinmaster says 'Why you come here is a mystery to me. If you are brave, chase me as I flee. Watch to the front and behind. To your right and left do not be blind!'
+
+: Raving Goblinmaster says 'Yes, indeed. This has been a surprise. You are better than most and more wise. However, you are not yet complete. Be prepared to try to knock me off my feet!'
+
+''Give Keras [[Maniac's Garbled Tome]] and the [[Medal of Mastery]].''
+
+: Keras McArik bows and holds your hand in his own. 'I am so impressed and proud of ye, [Name]. This had been a long journey, hasn't it? That said, this will be the most important adventure of yer life, for now you are a true berserker and a master of all of yer skills. As I promised, the completion of these trials would not only bring ye the honor of being recognized as a true berserker, but also a weapon only a true berserker can wield -- one that I fashioned myself. Use this weapon in yer travels and may it serve ye well in battle. Be well, [Name] -- [Name] the Berserker.'
+
+[[Category:Quests]]
+[[Category:Lake of Ill Omen]]
+[[Category:Berserker Quests]]

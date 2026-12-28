@@ -10,6 +10,7 @@
 | items_with_effect = 
 
 <ul><li> {{:Robe of Invocation}}
+</li><li> {{:Solist's Robe of Abrogation}}
 </li></ul>
 
 | slots = 

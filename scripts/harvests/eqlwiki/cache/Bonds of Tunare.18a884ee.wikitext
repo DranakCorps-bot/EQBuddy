@@ -13,6 +13,7 @@
 | slots = 
 
 {{SpellSlotRowSmart | 2 | Decrease Movement Speed by 65% | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Hits up to 30 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Alteration | Alteration]]
 
@@ -33,6 +34,9 @@
 | where_to_obtain = 
 
 * Kunark Level 50+ Mob Drop
+
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
 
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

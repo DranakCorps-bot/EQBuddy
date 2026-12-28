@@ -1,0 +1,37 @@
+{{Kunark Era}}
+{{Spellpage|
+
+| spellname = Fire Elemental Bolt I
+| spellicon = 51
+| description = Deals 436 fire damage to your target.
+
+| classes = 
+
+This spell is cast by NPCs only.
+
+| slots = 
+
+{{SpellSlotRow | 1 | Decrease Hitpoints by 436}}
+
+| other = 
+
+* [[Magician|Magician's]] [[Vocarate: Fire]] Elemental Ability
+
+| skill = 
+| mana = 0
+| range = 50
+| casting_time = 0.00
+| fizzle_time = 0.00
+| recast_time = 5.00
+| duration = Instant
+| target_type = Single
+| spell_type = Direct Damage
+| resist = Fire (0)
+
+| msg_cast_on_you = Your skin ignites.
+| msg_cast_on_other = Someone's skin ignites.       
+| msg_wears_off =                
+
+}}
+
+[[Category:NPC Only Spells]]

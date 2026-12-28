@@ -28,7 +28,9 @@
 | msg_cast_on_other = Someone  looks dead.
 | msg_wears_off = You return to life.
 
-| where_to_obtain = 
+| where_to_obtain =
+[[Chardok]]
+* [[Arch Inspector Nibi`zi]] 
 
 <ul>
 <li>[[Necromancer#Spell Vendors|Necromancer Spell Vendors]]</li>

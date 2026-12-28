@@ -23,6 +23,7 @@
 </li><li> {{:Illusionist's Slippers}}
 </li><li> {{:Dazzling Slippers}}
 </li><li> {{:Cobalt Greaves}}
+</li><li> {{:Potion of Invisibility}}
 </li></ul>
 
 | slots = 

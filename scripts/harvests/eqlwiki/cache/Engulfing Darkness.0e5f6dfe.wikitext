@@ -17,6 +17,7 @@
 </li><li> {{:Kunzar Ku'juch}}
 </li><li> {{:Obtenebrate Claymore}}
 </li><li> {{:Serrated Bone Dirk}}
+</li><li> {{:Talisman of Rising Darkness}}
 </li></ul>
 
 | slots = 

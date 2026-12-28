@@ -41,6 +41,11 @@
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Veeshan's Peak]]
+* [[Hoshkar]]
+* [[Nexona]]
+
 | TableLocations = Level 60+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

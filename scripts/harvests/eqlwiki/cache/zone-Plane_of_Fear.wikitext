@@ -199,4 +199,5 @@ There is no difference between solo and multiplayer as far as trash mobs or mobs
 |}
 
 [[Category: Zones]]
+[[Category:Raid Zones]]
 [[Category:Loc Mapped]]

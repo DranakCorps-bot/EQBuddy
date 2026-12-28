@@ -6,6 +6,11 @@
 | description = Covers your target in a shimmer of runes that absorb damage. Consumes a cat's eye agate when cast.
 
 | classes = * [[Enchanter]] - Level 13
+| items_with_effect = 
+
+<ul><li> {{:Etched Chitin Shield}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 1 | UNKNOWN CALC 111 base 27 max 55 attrib Absorb Damage }}

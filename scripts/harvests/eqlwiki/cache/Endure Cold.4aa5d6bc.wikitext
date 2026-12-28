@@ -19,8 +19,10 @@
 
 | items_with_effect = 
 
-<ul><li> Potion of Heat
+<ul><li> {{:Swamp Leather Belt}}
+</li><li>{{:Potion of Heat}}
 </li><li> {{:Potion of Frosty Insurgency}}
+</li><li> {{:Sleeves of Wrath}}
 </li></ul>
 
 | slots = 

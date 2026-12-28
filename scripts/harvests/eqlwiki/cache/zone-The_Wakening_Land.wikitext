@@ -14,7 +14,7 @@
 | '''[[Wuoshi]]''', [[A Storm Giant Foreman]], [[A storm giant surveyor]], [[Corrupted Faun]], [[Corrupted Panther]], [[Countess Silveana]], [[Eysa Florawhisper]], [[Frostgiant Overseer]], [[Grand Vizier Poolakacha`tei]], [[Korzak Stonehammer]], [[Lady Gelistial]], [[Lieutenant Krofer]], [[Lord Gossimerwind]], [[Lord Prismwing]], [[Phenocryst]], [[Priest Bjek]], [[Priest Delar]], [[Priest Grenk]], [[Rolandal]], [[Shamus Aghllsews]], [[a corrupted unicorn]], [[a storm giant architect]]
 |-
 ! ''' Unique Items: '''
-| [[Holgresh Mojo Sticks]], [[Sentient Armor]], {{:Crescent Blades of Luclin}}, {{:Faun Flute}}, {{:Gloves of Kromzek Might}}, {{:Holgresh Grand Vizier Beads}}, {{:Holgresh Spirit Beads}}, {{:Kromzek Foreman Helm}}, {{:Kromzek Surveyor Scope}}, {{:Scimitar of the Emerald Dawn}}, {{:Skydarkener}}, {{:Tanglewood Shield}}, {{:Tar goo strands}}
+| Holgresh Mojo Sticks ([[Holgresh Mojo Stick (Air)|Air]], [[Holgresh Mojo Stick (Earth)|Earth]], [[Holgresh Mojo Stick (Fire)|Fire]], [[Holgresh Mojo Stick (Water)|Water]]), [[Sentient Armor]], {{:Crescent Blades of Luclin}}, {{:Faun Flute}}, {{:Gloves of Kromzek Might}}, {{:Holgresh Grand Vizier Beads}}, {{:Holgresh Spirit Beads}}, {{:Kromzek Foreman Helm}}, {{:Kromzek Surveyor Scope}}, {{:Scimitar of the Emerald Dawn}}, {{:Skydarkener}}, {{:Tanglewood Shield}}, {{:Tar goo strands}}
 |-
 ! ''' Related Quests: '''
 | [[Faerie Dragon Wings]], [[Friend of the Tunarean Court]], [[Living Granite]], [[Natures Defender Quest]], [[The Velium Focus]], [[Tunarean Tasks]]

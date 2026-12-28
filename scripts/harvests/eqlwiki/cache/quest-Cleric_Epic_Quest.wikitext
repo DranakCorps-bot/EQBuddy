@@ -1,5 +1,4 @@
 {{Epics Era}}
-__NOTOC__
 [[File:ClericEpic.jpg|200px|thumb|Water Sprinkler of Nem`Ankh]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
@@ -9,136 +8,217 @@ __NOTOC__
 | [[Shmendrik Lavawalker]]
 |-
 ! ''' Recommended Level: '''
-| 46+
+| 46+ to equip the reward, 50 to use its click effect
 |-
 ! ''' Classes: '''
 | [[Cleric]]
 |-
 ! ''' Related Zones: '''
-| Various
+| [[Lake Rathetear]], [[Timorous Deep]], [[Temple of Solusek Ro]], [[Solusek's Eye]], [[Burning Woods]], [[Chardok]], [[Nagafen's Lair]], [[Skyfire Mountains]]
 |-
 ! ''' Related NPCs: '''
-| Various
+| [[Shmendrik Lavawalker]], [[Natasha Whitewater]], [[Omat Vastsea]], [[a seeker]], [[Naxot Deepwater]], [[Zordak Ragefire]], [[Warder Cecilia]], [[Jhassad Oceanson]], [[Avatar of Water]]
 |}
-
-Ragefire
-
-Zone: Nagafen’s Lair
-
-Translocate Allotment:
-
-Run Speed Consideration(s):
-
-Location of Engagement:
-
-Additional Rule Consideration:
-
-Additional Notes: Whoever turns in "Shimmering Pearl" to Zordak Ragefire has 20 minutes to engage Zordakalicus Ragefire, after 20 minutes has elapsed, it goes FFA.
 
 == Reward ==
 
-<ul><li> {{:Water Sprinkler of Nem Ankh}}
-</li></ul>
+* [[Water Sprinkler of Nem Ankh]]
 
-== Checklist ==
+Along the way you also receive [[Oil of Fennin Ro]], which is not needed for the quest.
+
+== Items You Can Get Any Time ==
+
+You don't need to be on a step of the quest to loot these, so gather them whenever you like. They are all No Trade, so you have to loot them yourself.
+
 {{CheckboxList}}
-'''Orb of Frozen Water'''
-* Loot [[Lord Bergurgle's Crown]] from [[Lord Bergurgle]] in [[Lake Rathetear]]
-:* Give [[Lord Bergurgle's Crown]] to [[Shmendrik Lavawalker]] in [[Lake Rathetear]] to spawn [[Natasha Whitewater]] nearby - receive [[Oil of Fennin Ro]] ('''Natasha Whitewater will despawn 5 minutes after spawning in Lake Rathetear unless engaged in combat and after turning in the Damaged Goblin Crown.''')
-* Kill [[Shmendrik Lavawalker]] to spawn [[A Spirit of Flame]]
-:* Loot [[Damaged Goblin Crown]] from [[A Spirit of Flame]] ('''Do not let Natasha Whitewater get the last hit or the corpse will disappear''')
-:* Give [[Damaged Goblin Crown]] to [[Natasha Whitewater]] -- receive [[Ornate Sea Shell]] ('''Natasha Whitewater will despawn 5 minutes after spawning in Lake Rathetear unless engaged in combat and after turning in the Damaged Goblin Crown.''') 
-:* Give [[Ornate Sea Shell]] to [[Omat Vastsea]] in [[Timorous Deep]] -- receive [[Coral Statue of Tarew]]
-:* Give the [[Coral Statue of Tarew]] to a [[A Seeker|Seeker]] in [[The Temple of Solusek Ro]] causing them to become [[A Plasmatic Priest]]
-:* Kill [[A Plasmatic Priest]] in [[The Temple of Solusek Ro]] and loot [[Blood Soaked Plasmatic Priest Robe]]
-:* Give the [[Blood Soaked Plasmatic Priest Robe]] to [[Omat Vastsea]] –- receive [[Orb of Frozen Water]] (This spawns Natasha inside the hut, It is suggested you wait to turn in until you have [[Lord Gimblox's Signet Ring]])
-
-'''Orb of Clear Water'''
-
-* Loot [[Lord Gimblox's Signet Ring]] from [[Lord Gimblox]] in [[Solusek's Eye]]
-:* Give [[Lord Gimblox's Signet Ring]] to [[Natasha Whitewater]] in [[Timorous Deep]] –- receive [[Ornate Sea Shell]](v2) (This despawns Natasha)
-:* Give [[Ornate Sea Shell]](v2) to [[Naxot Deepwater]] in [[Burning Woods]] - receive [[Message to Natasha]] (This spawns Ixiblat Fer)
-::* Loot [[Sceptre of Ixiblat Fer]] from [[Ixiblat Fer]] in [[Burning Woods]]
-* Loot [[Singed Scroll]] from [[Overking Bathezid]] in [[Chardok]]
-:* Give [[Sceptre of Ixiblat Fer]] and [[Singed Scroll]] to [[Omat Vastsea]] -– receive [[Orb of Clear Water]] (This spawns Natasha inside the hut)
-
-'''Orb of Vapor (Classic)'''
-
-* Give [[Message to Natasha]] (Received when spawning Ixiblat Fer) to [[Natasha Whitewater]] in [[Timorous Deep]] –- receive [[Shimmering Pearl*]] (This does not despawn Natasha)
-:* Give [[Shimmering Pearl*|Shimmering Pearl]] to [[Zordak Ragefire]] in [[Nagafen's Lair]] -- causes him to repop as [[Zordakalicus Ragefire]] and attack you - kill and loot [[Heart of Zordak Ragefire]]
-:* Give [[Heart of Zordak Ragefire]] to [[Omat Vastsea]] – receive Orb of Vapor (Do NOT do this until ready to turn all orbs into Jhassad, as this step spawns Jhassad for the final turn in)
-
-'''Water Sprinkler of Nem Ankh'''
-
-* Give all three orbs (Frozen Water / Clear Water / Vapor) to [[Jhassad Oceanson]] in [[Timorous Deep]] -- receive Orb of Triumvirate (This spawns the [[Avatar of Water]] in the lake)
-:* Give Orb of Triumvirate to [[Avatar of Water]] –- receive [[Water Sprinkler of Nem Ankh]]
+{| class="wikitable"
+! Item !! NPC !! Zone !! Stage
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-lord-bergurgles-crown">[[Lord Bergurgle's Crown]]</li></ul>
+| [[Lord Bergurgle]] || [[Lake Rathetear]] || 1
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-lord-gimbloxs-signet-ring">[[Lord Gimblox's Signet Ring]]</li></ul>
+| [[Lord Gimblox]] || [[Solusek's Eye]] || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-singed-scroll">[[Singed Scroll]]</li></ul>
+| [[Overking Bathezid]] || [[Chardok]] raid || 2
+|-
+| <ul style="margin-top:0; margin-bottom:0;"><li data-eql-persist="anytime-4-pearlescent-fragments">4 [[Pearlescent Fragment|Pearlescent Fragments]]</li></ul>
+| Drakes, wurms, wyverns and other creatures || [[Skyfire Mountains]] || 3
+|}
 {{End}}
 
-== Short Walkthrough ==
+== Before You Start ==
 
-'''[[Orb of Frozen Water]]'''
+'''Order matters.''' [[Natasha Whitewater]] is always in [[Timorous Deep]], but she refuses each item until you have finished the step before it:
+* She takes [[Lord Gimblox's Signet Ring]] only after [[Omat Vastsea]] has the [[Blood Soaked Plasmatic Priest Robe]].
+* She takes the [[Message to Natasha]] only after Omat has the [[Sceptre of Ixiblat Fer]] and the [[Singed Scroll]].
 
-The quest begins in [[Lake Rathetear]] where you must kill a named water goblin, [[Lord Bergurgle]]. He spawns in the underwater goblin cave, in the tower at (2800, 150). He is around level 40 and casts Complete Heal on himself. He is a rare spawn on a 29 minute spawn timer with a placeholder. The Deepwater Goblins spawn around him so have some companions come along with you, and remember to have [[Enduring Breath]] active. He drops [[Lord Bergurgle's Crown]]. 
+'''Save yourself a trip.''' Get [[Lord Gimblox's Signet Ring]] before you hand in the robe, so you can give it to Natasha right away.
 
-Take the crown to [[Shmendrik Lavawalker]] (3600, 0) who spawns once every 3 hours. Stay at his spawn spot because he is level 30 so someone might kill him if you're not there. When you trade him the crown he will give you {{:Oil of Fennin Ro}} (a potion that's unrelated to the quest) and [[Natasha Whitewater]] will spawn. Natasha will kill Shmendrik, causing [[a spirit of flame]] to immediately spawn on his corpse. Kill this level 40 spirit of flame who has approximately 3300 hitpoints.  Natasha may despawn approximately 5 minutes after she first appears.
+'''Bring''' a way to breathe underwater, such as [[Enduring Breath]], for [[Lord Bergurgle]] and for the underwater passages to [[Omat Vastsea]].
 
-Natasha will also try to kill Spirit of Flame so just root, enstill, mesmerize, or do something that will keep her out of the fight (but don't killer her!) because if she gets the killing blow it may cause the corpse to disappear. Loot the [[Damaged Goblin Crown]] from him. Next, give Natasha the Damaged Goblin Crown. Make sure you clear your aggro if you rooted, mezzed, or otherwise took any aggressive action before you attempt to do the trade in. After giving Natasha the Damaged Goblin Crown, she will give you an [[Ornate Sea Shell]]. 
+'''Two NPCs keep game-time hours:'''
+* [[a seeker|The seeker]] in the [[Temple of Solusek Ro]] is up from 9 AM to 9 PM.
+* [[Naxot Deepwater]] in [[Burning Woods]] is up from 6 PM to 6 AM.
 
-(An alternate way to do the turn in (but more time consuming) is to first just kill Shmendrik without giving him the Lord Bergurgle's Crown, then kill spirit of the flame and loot the Damaged Goblin Crown. Then wait for Shmendrik to spawn again, give him Lord Bergurgle's Crown, kill the spirit of flame and give Natasha the Damaged Goblin Crown you already have. After giving Natasha the Damaged Goblin Crown, she will give you an Ornate Sea Shell.)
+'''Fights to plan for:'''
 
-Take the Ornate Sea Shell to [[Omat Vastsea]] in [[Timorous Deep]] (-11567, -2227). To reach him, take the cave entrance at (-11530, -3728), and then the entrance at (-11336, -1307). He will give you a [[Coral Statue of Tarew]]. Take the statue to [[a seeker]] in the [[Temple of Solusek Ro]]. He is on the upper level at (326,38,29) and will spawn at 9 A.M. and despawn at 9 P.M. game time.
+{| class="wikitable"
+! Target !! Zone !! Level !! Hit points !! Good to know
+|-
+| [[Lord Bergurgle]] || [[Lake Rathetear]] || 40 || 3,250 || Underwater. Casts [[Complete Heal]]
+|-
+| [[A Spirit of Flame]] || [[Lake Rathetear]] || 40 || 3,300 || Do not let Natasha land the killing blow
+|-
+| [[Lord Gimblox]] || [[Solusek's Eye]] || 30 || 1,200 || Uncommon spawn
+|-
+| [[A Plasmatic Priest]] || [[Temple of Solusek Ro]] || 55 || About 13,000 || Summons. Casts [[Complete Heal]]
+|-
+| [[Ixiblat Fer]] || [[Burning Woods]] || 62 || 32,000 || Area fire damage. Enrages and summons
+|-
+| [[Overking Bathezid]] || [[Chardok]] raid || 65 || 32,000 || Heals, gates and casts [[Gravity Flux]]
+|-
+| [[Zordak Ragefire]], then [[Zordakalicus Ragefire]] || [[Skyfire Mountains]] || 60 / 54 || 19,000 / 33,000 || Two fights back to back
+|}
 
-When you give a seeker the Coral Statue, he will take it and change into [[a plasmatic priest]] and start attacking you. He hits in the high hundreds and has ~13k hit points. He is level 55 and casts Complete Heal, Tremor, Annul Magic, Reckoning. You should always bring him to the zone before attacking him because his Area Effect Tremor makes the keepers around him attack him, and if they get the kill you will lose the corpse and have to start over. Once you have killed him, loot his [[Blood Soaked Plasmatic Priest Robe]].
+== Checklist ==
 
-Now head to [[Solusek's Eye]] (Solusek A) and kill [[Lord Gimblox]]. He is a rare spawn on a 18 minute spawn timer with a placeholder. He is only level 30 and shouldn't be hard to kill. Loot his [[Lord Gimblox's Signet Ring]]. Now, take the Blood Soaked Plasmatic Priest Robe to Omat Vastsea back in Timorous Deep, who will give you the [[Orb of Frozen Water]] in return and cause Natasha Whitewater to spawn nearby.
+These steps assume you already have the items from [[#Items You Can Get Any Time|Items You Can Get Any Time]].
 
-'''Orb of Clear Water'''
+{{CheckboxList}}
+'''Stage 1: Orb of Frozen Water'''
+<ul>
+<li data-eql-persist="step-give-lord-bergurgles-crown-to-shmendrik-lavawalker">Give [[Lord Bergurgle's Crown]] to [[Shmendrik Lavawalker]] in [[Lake Rathetear]]. [[Natasha Whitewater]] appears nearby</li>
+<li data-eql-persist="step-kill-shmendrik-lavawalker-then-kill-a-spirit-of">Kill [[Shmendrik Lavawalker]], then kill [[A Spirit of Flame]] and loot the [[Damaged Goblin Crown]]</li>
+<li data-eql-persist="step-give-the-damaged-goblin-crown-to-natasha-whitewater">Give the [[Damaged Goblin Crown]] to [[Natasha Whitewater]] and receive [[Ornate Sea Shell]] (I)</li>
+<li data-eql-persist="step-give-ornate-sea-shell-i-to-omat-vastsea-in-timorous">Give [[Ornate Sea Shell]] (I) to [[Omat Vastsea]] in [[Timorous Deep]] and receive the [[Coral Statue of Tarew]]</li>
+<li data-eql-persist="step-give-the-coral-statue-of-tarew-to-a-seeker-in-the">Give the [[Coral Statue of Tarew]] to [[a seeker]] in the [[Temple of Solusek Ro]]</li>
+<li data-eql-persist="step-kill-a-plasmatic-priest-and-loot-the-blood-soaked">Kill [[A Plasmatic Priest]] and loot the [[Blood Soaked Plasmatic Priest Robe]]</li>
+<li data-eql-persist="step-give-the-blood-soaked-plasmatic-priest-robe-to-omat">Give the [[Blood Soaked Plasmatic Priest Robe]] to [[Omat Vastsea]] and receive the '''[[Orb of Frozen Water]]'''</li>
+</ul>
 
-Immediately after giving Omat Vastsea the Blood Soaked Plasmatic Priest Robe, run to Natasha Whitewater in a house close to Omat. Give her Lord Gimblox's Signet Ring and she will give you a second Ornate Sea Shell. (She despawns after being handed Lord Gimblox's Signet Ring per the December 1st 2014 patch notes.
+'''Stage 2: Orb of Clear Water'''
+<ul>
+<li data-eql-persist="step-give-lord-gimbloxs-signet-ring-to-natasha">Give [[Lord Gimblox's Signet Ring]] to [[Natasha Whitewater]] in [[Timorous Deep]] and receive [[Ornate Sea Shell]] (II)</li>
+<li data-eql-persist="step-give-ornate-sea-shell-ii-to-naxot-deepwater-in">Give [[Ornate Sea Shell]] (II) to [[Naxot Deepwater]] in [[Burning Woods]] and receive the [[Message to Natasha]]</li>
+<li data-eql-persist="step-kill-ixiblat-fer-in-burning-woods-and-loot-the">Kill [[Ixiblat Fer]] in [[Burning Woods]] and loot the [[Sceptre of Ixiblat Fer]]</li>
+<li data-eql-persist="step-give-the-sceptre-of-ixiblat-fer-and-singed-scroll">Give the [[Sceptre of Ixiblat Fer]] and [[Singed Scroll]] to [[Omat Vastsea]] and receive the '''[[Orb of Clear Water]]'''</li>
+</ul>
 
-Take this Sea Shell to [[Naxot Deepwater]] in [[Burning Woods]]. Her location is (3400, -2150). He spawns there at 6 P.M. game time and despawns at 6 A.M. He will give you a [[Message to Natasha]]. Upon handing Naxot Deepwater the Ornate Sea Shell, [[Ixiblat Fer]] will spawn.
+'''Stage 3: Orb of Vapor'''
+<ul>
+<li data-eql-persist="step-give-the-message-to-natasha-to-natasha-whitewater">Give the [[Message to Natasha]] to [[Natasha Whitewater]] and receive the [[Shimmering Pearl*|Shimmering Pearl]]</li>
+<li data-eql-persist="step-give-the-shimmering-pearl-to-zordak-ragefire-in">Give the [[Shimmering Pearl*|Shimmering Pearl]] to [[Zordak Ragefire]] in [[Nagafen's Lair]] and receive the [[Swirling Pearl]] and [[Zordak's Box of Bindings]]</li>
+<li data-eql-persist="step-combine-the-4-pearlescent-fragments-in-zordaks-box">Combine the 4 [[Pearlescent Fragment|Pearlescent Fragments]] in [[Zordak's Box of Bindings]] to make the [[Assembled Pearlescent Shard]]</li>
+<li data-eql-persist="step-give-the-assembled-pearlescent-shard-to-warder">Give the [[Assembled Pearlescent Shard]] to [[Warder Cecilia]] in [[Skyfire Mountains]] and receive the [[Pearlescent Seal]]</li>
+<li data-eql-persist="step-kill-zordak-ragefire-then-zordakalicus-ragefire-and">Kill [[Zordak Ragefire]], then [[Zordakalicus Ragefire]], and loot the [[Impure Heart of Zordak Ragefire]]</li>
+<li data-eql-persist="step-combine-the-swirling-pearl-and-pearlescent-seal-in">Combine the [[Swirling Pearl]] and [[Pearlescent Seal]] in the [[Impure Heart of Zordak Ragefire]] to make the [[Zordak Ragefire's Heart]]</li>
+<li data-eql-persist="step-give-the-heart-of-zordak-ragefire-to-omat-vastsea">Give the [[Zordak Ragefire's Heart]] to [[Omat Vastsea]] and receive the '''[[Orb of Vapor]]'''</li>
+</ul>
 
-Now you must kill Ixiblat Fer. He is an immense level 62 Fire Elemental. Hit hits for up to 575 damage and has over 32000 hit points. He spawns in the Burning Woods at (-2000, 1500). He casts a 300 damage Area Effect fire based spell. His magic resistance is average to below average for his level. He is not completely immune to fire-based spells but it is recommended that you use cold-based and magic. (Ixiblat <em>is</em> considered Summoned which means that the Ward Summoned line of spells will hit for full damage.) Once he's at low health he will try to run. Try and keep him still because he has a fast regeneration rate. Loot off of him the [[Sceptre of Ixiblat Fer]]. This drops every time.
+'''Stage 4: Water Sprinkler of Nem Ankh'''
+<ul>
+<li data-eql-persist="step-give-all-three-orbs-to-jhassad-oceanson-in-timorous">Give all three orbs to [[Jhassad Oceanson]] in [[Timorous Deep]] and receive the [[Orb of the Triumvirate]]</li>
+<li data-eql-persist="step-give-the-orb-of-the-triumvirate-to-the-avatar-of">Give the [[Orb of the Triumvirate]] to the [[Avatar of Water]] and receive the '''[[Water Sprinkler of Nem Ankh]]'''</li>
+</ul>
+{{End}}
 
-Now you have to kill the [[Overking Bathezid]]. This level 63 sarnak spawns in [[Chardok]] and takes many people to kill. He casts a 500 damage Area Effect spell, Complete Heal, Gravity Flux, and Gate. You have to be careful when killing him. If you fight him at his spawning location you must take caution that you don't aggro the Queen and you also have to be careful that he doesn't cast Gravity Flux, which will aggro more mobs in the upstairs rooms such as the Herbalist. You can also fight him in the hallway but then you must be careful he doesn't Gate, because then he will start summoning people and they will die. Loot a [[Singed Scroll]] off him which drops every time.
+== Walkthrough ==
 
-Take the Singed Scroll and Sceptre of Ixiblat Fer to Omat Vastsea in Timorous Deep. He will give you the [[Orb of Clear Water]] and Natasha Whitewater will spawn again.
+=== Stage 1: Orb of Frozen Water ===
 
-'''Orb of Vapor'''
+'''Lord Bergurgle's Crown'''
 
-Run straight to Natasha Whitewater after doing the previous step. Give her the Message to Natasha and you will receive a shimmering pearl. Now comes what most players agree to be the most tedious part of the quest, killing [[Zordak Ragefire]] (or rather, waiting for him to spawn in order to kill him).
+[[Lord Bergurgle]] lives in the underwater goblin tower in [[Lake Rathetear]] at {{Loc|Lake Rathetear|2777, 159}}. The tunnel that leads to it starts at {{Loc|Lake Rathetear|2587, 1551}}. He shares his spawn with the middle [[a Deepwater Goblin|Deepwater Goblin]] on a 29 minute timer, so keep clearing it until he appears. The goblins around him can drop [[Lord Bergurgle's Crown]] too.
 
-Once inside [[Nagafen's Lair|Solusek B]], head to the back to Nagafen's Lair. Hand him your shimmering pearl. After being given the shimmering pearl, Zordak Ragefire will attack you. When he is killed, his true (dragon) form, [[Zordakalicus Ragefire]], will spawn on the spot where he dies. Zordakilicus Ragefire is a clone of Lord Nagafen, but will not banish level +53 characters. Normal Nagafen tactics apply. 
+'''Shmendrik and the Spirit of Flame'''
 
-You will end up with the [[Heart of Zordak Ragefire]]. Take this to Omat Vastsea in Timorous Deep.
+Take the crown to [[Shmendrik Lavawalker]] at {{Loc|Lake Rathetear|3614, 0}}. He gives you [[Oil of Fennin Ro]], and [[Natasha Whitewater]] appears in the cabin nearby and attacks him. Once Shmendrik dies, whether you or Natasha kills him, [[A Spirit of Flame]] appears on the spot.
 
-Omat Vastsea says 'I see now that Zordak Ragefire and the exiled elder dragon Zordakalicus were the same being. That explains how he resisted our attempts to divine his affairs and past. Each of these orbs I have granted you represents one of the Triumvirate. Jhassad Oceanson awaits on the shore below to perform the ritual that will merge the orbs into a single Orb of the Triumvirate and summon an avatar from the Plane of Water. Present the Orb of the Triumvirate to the Avatar of Water when it arrives and allow your destiny to be unraveled.'
+Kill the spirit quickly and loot the [[Damaged Goblin Crown]]. If Natasha lands the killing blow, the corpse can disappear and take the crown with it. Rooting or mesmerizing the spirit away from her helps.
 
-Receive 'Orb of Vapor'.
+Then give the [[Damaged Goblin Crown]] to Natasha for the first [[Ornate Sea Shell]]. She leaves about 5 minutes after she appears, so don't wait. If you used any hostile spells near her, clear your aggro first.
 
-'''Water Sprinkler of Nem Ankh'''
+'''Omat Vastsea'''
 
-After the last step, [[Jhassad Oceanson]] will spawn close to the shore. Give Jhassad the three orbs: Orb of Frozen Water, Orb of Water, and Orb of Vapor. He will return to you the Orb of Triumvirate, and the Avatar of Water will spawn near Jhassad by the shore. The avatar will then roam around the shore and finally come stand next to Jhassad. It is recommended you wait for the Avatar of Water to stand next to Jhassad because then you will receive experience when you turn in the last Orb, a rather substantial amount due to this being an epic quest. If you give it to him while he is on his roam path, you will not receive experience. Turn in the Orb of Triumvirate to the Avatar of Water. He will give you the [[Water Sprinkler of Nem Ankh]].
+Take the shell to [[Omat Vastsea]] at {{Loc|Timorous Deep|-11567, -2227}}. He is in the hut inside the Hidden Oasis, at the far south end of [[Timorous Deep]]. To get in, swim through the passage at {{Loc|Timorous Deep|-11530, -3728}}, then the second one at {{Loc|Timorous Deep|-11336, -1307}}. He gives you the [[Coral Statue of Tarew]].
 
-The effect is right click-based and is a level 56 cleric spell summoning someone to his/her corpse with a 96% experience regain. Note: you can equip the epic at level 46 but must be level 50 to use the click effect.
+'''Lord Gimblox's Signet Ring'''
 
-== Walkthrough with Dialogue ==
+[[Lord Gimblox]] is in the throne room in [[Solusek's Eye]] at {{Loc|Solusek's Eye|-796, -367}}. He is an uncommon spawn, so you may need to clear the goblins there a few times. He is an easy fight and always drops [[Lord Gimblox's Signet Ring]].
 
-'''Step One: Obtain the Orb of Frozen Water'''
+'''The Plasmatic Priest'''
 
-Shmendrik Lavawalker can be found at loc (+3600, 0) in Lake Rathetear. He has a spawn timer of three hours.
+Several seekers live in the [[Temple of Solusek Ro]], but only one works. You want the human male on the second floor at {{Loc|The Temple of Solusek Ro|326, 38}}, in a small throne room. He is there from 9 AM to 9 PM game time.
 
-You say, 'Hail, Shmendrik Lavawalker.'
+Give him the [[Coral Statue of Tarew]] and he turns into [[A Plasmatic Priest]] and attacks. Fight him in the hallway or at the zone line. His area spells can pull in the keepers around him, and if they kill him you lose the robe. Loot the [[Blood Soaked Plasmatic Priest Robe]].
+
+Give the robe to [[Omat Vastsea]] for the '''[[Orb of Frozen Water]]'''.
+
+=== Stage 2: Orb of Clear Water ===
+
+'''Naxot and Ixiblat Fer'''
+
+Natasha is in the house next to Omat, at {{Loc|Timorous Deep|-11600, -2190}}. Give her [[Lord Gimblox's Signet Ring]] for the second [[Ornate Sea Shell]].
+
+'''Gather your group before the next hand-in.''' Take the shell to [[Naxot Deepwater]] at {{Loc|Burning Woods|3400, -2150}}, who is up from 6 PM to 6 AM game time. She gives you the [[Message to Natasha]], and [[Ixiblat Fer]] appears near {{Loc|Burning Woods|-1800, 1940}}.
+
+[[Ixiblat Fer]] is a level 62 fire elemental with 32,000 hit points. He hits for up to 575 and has an area fire spell for about 300. Cold and magic spells work better than fire, and spells that hit summoned creatures do full damage. He can be slowed. He regenerates fast, so keep the damage steady at the end. He always drops the [[Sceptre of Ixiblat Fer]].
+
+'''Overking Bathezid'''
+
+[[Overking Bathezid]] is in the [[Chardok]] raid. He heals himself with [[Complete Heal]], casts [[Gravity Flux]], and can [[Gate]] away.
+* In his room, take care not to pull the [[Queen Velazul Di`zok|Queen]]. [[Gravity Flux]] can also toss people into the creatures upstairs.
+* In the hallway, be ready for him to gate and start summoning players.
+
+He always drops the [[Singed Scroll]].
+
+Give the [[Sceptre of Ixiblat Fer]] and the [[Singed Scroll]] to [[Omat Vastsea]] for the '''[[Orb of Clear Water]]'''.
+
+=== Stage 3: Orb of Vapor ===
+
+'''The two pearls'''
+
+Give the [[Message to Natasha]] to [[Natasha Whitewater]] for the [[Shimmering Pearl*|Shimmering Pearl]].
+
+Take the pearl to [[Zordak Ragefire]] in [[Nagafen's Lair]] at {{Loc|Nagafen's Lair|-1370, -331}}. Go just past the [[Voidling]], to the right of [[King Tranix]]'s room. He takes the pearl, gives you the [[Swirling Pearl]] and [[Zordak's Box of Bindings]], and leaves. You don't fight him here.
+
+'''The Pearlescent Shard'''
+
+Kill drakes, wurms, wyverns and other creatures in [[Skyfire Mountains]] until you have 4 [[Pearlescent Fragment|Pearlescent Fragments]]. The [[Pearlescent Fragment]] page lists everything that drops them. Combine all 4 in [[Zordak's Box of Bindings]] to make the [[Assembled Pearlescent Shard]].
+
+'''Zordak and Zordakalicus Ragefire'''
+
+'''Gather your group before this hand-in.''' [[Warder Cecilia]] stands by the large dragon statue in the northeast corner of [[Skyfire Mountains]], at {{Loc|Skyfire Mountains|3011, -3226}}. Give her the [[Assembled Pearlescent Shard]]. She gives you the [[Pearlescent Seal]] and disappears, and [[Zordak Ragefire]] appears in her place.
+
+Kill him, and his dragon form, [[Zordakalicus Ragefire]], appears right away. He fights like [[Lord Nagafen]], with [[Lava Breath]] and [[Dragon Roar]]. Loot the [[Impure Heart of Zordak Ragefire]], which is a container.
+
+Put the [[Swirling Pearl]] and the [[Pearlescent Seal]] inside the Impure Heart and combine them to make the [[Zordak Ragefire's Heart]].
+
+'''Wait until you are ready to finish the quest before you hand in the heart''', because it also makes [[Jhassad Oceanson]] appear. Give it to [[Omat Vastsea]] for the '''[[Orb of Vapor]]'''.
+
+=== Stage 4: Water Sprinkler of Nem Ankh ===
+
+[[Jhassad Oceanson]] appears near the shore at {{Loc|Timorous Deep|-11903, -1768}}. Give him the [[Orb of Frozen Water]], [[Orb of Clear Water]] and [[Orb of Vapor]]. He gives you the [[Orb of the Triumvirate]], and the [[Avatar of Water]] appears.
+
+The Avatar walks along the shore, then comes to stand next to Jhassad. '''Wait for him to stop there before you hand him the orb.''' Players report getting no experience when they hand it in while he is still walking.
+
+Give him the [[Orb of the Triumvirate]] and receive the '''[[Water Sprinkler of Nem Ankh]]'''!
+
+== Full Dialogue ==
+
+=== Stage 1 Dialogue: Orb of Frozen Water ===
+
+'''You say, 'Hail, Shmendrik Lavawalker.''''
 
 : Shmendrik Lavawalker says 'Hail, good [your name here] !! Be wary near the waters of Lake Rathe! The Riptide goblin king, Lord Bergurgle has been commanding his minions to murder and rob all who come near it! I am here seeking his death but I am afraid I am no match for all of his subjects. I shall reward you greatly for the death of Lord Bergurgle. I simply ask that you bring me his crown as proof.'
 
-Seek out Lord Bergurgle (loc 2800, 150 in underwater cave). He is a Cleric, and a rare spawn on a 29 minute PH spawn timer. Kill him and loot Lord Bergurgle's Crown.
-
-Take the crown to Shmendrik Lavawalker.
+''Give [[Lord Bergurgle's Crown]] to [[Shmendrik Lavawalker]].''
 
 : Shmendrik Lavawalker shoves the crown into a scorch marked leather satchel and cackles uncontrollably as madness twists his features and flames dance in his eyes. You have reduced the Riptides into chaos! Without a king to keep them in control they will ravage the settlements surrounding this lake! After the slaughter I shall return and easily burn the remainder of the villages and fishing shanties to the ground! None shall escape the fires of the Tyrant!!'
 
-You'll receive Oil of Fennin Ro in exchange for the crown, and will have Natasha Whitewater spawn in a hut nearby.
+''[[Natasha Whitewater]] appears nearby.''
 
 : Natasha Whitewater shouts, 'The Triumvirate of Water has decreed your fate, Shmendrik Lavawalker!! I am here to deliver said fate!!'
 
@@ -148,119 +228,87 @@ You'll receive Oil of Fennin Ro in exchange for the crown, and will have Natasha
 
 : Natasha Whitewater says, 'This conflict has been destined by the waters of the Triumvirate!'
 
-A Spirit of Flame spawns. It is a Warrior, and 40th level. It has no special attacks and must be killed. Loot the Damaged Goblin Crown from him.
+''Kill [[A Spirit of Flame]] and loot the [[Damaged Goblin Crown]].''
 
-You say, 'Hail, Natasha Whitewater.'
+'''You say, 'Hail, Natasha Whitewater.''''
 
 : Natasha Whitewater says 'The Riptide goblins must have their crown returned to them. If you would be so kind as to give me the crown I will make sure that it reaches them. Hopefully they are capable enough to repair the damage that has been done to it.'
 
-Give her the Damaged Goblin Crown.
+''Give [[Natasha Whitewater]] the [[Damaged Goblin Crown]].''
 
 : Natasha Whitewater says 'I will have this crown returned to the Riptide Goblins immediately! Should you ever come across an Erudite named Omat Vastsea, give him this sea shell. The waters of Norrath shimmer with awareness of your deeds here today!'
 
-Receive an Ornate Sea Shell (Item Lore: Ornate Sea Shell I).
+''Go to [[Omat Vastsea]] in [[Timorous Deep]].''
 
-Head to the paradise area of Timorous Deep and find Omat Vastsea (loc -11565, -2235; cave entrance loc -11530, -3728).
-
-You say, 'Hail, Omat Vastsea.'
+'''You say, 'Hail, Omat Vastsea.''''
 
 : Omat Vastsea bows deeply. 'I have been expecting you. The waters have foretold your arrival. I am High Priest Omat Vastsea of the Triumvirate missionaries. Please feel free to enjoy the quiet solitude of this inn.'
 
-You say, 'Who are the Triumvirate?'
+'''You say, 'Who are the Triumvirate?''''
 
 : Omat Vastsea says 'The Triumvirate of Water are: E'ci, the mistress of ice; Tarew Marr, the lord of water; and Povar, the formless master of vapor and mist. We Triumvirate missionaries are granted great divinatory powers and wisdom through our devotion to the Triumvirate and must defend the waters of Norrath from the ravages of the Tyrant of Fire, Fennin Ro.'
 
-You say, 'Who is Fennin Ro?'
+'''You say, 'Who is Fennin Ro?''''
 
 : Omat Vastsea says 'The Tyrant of Fire, Fennin Ro, is the merciless lord of fire in all its forms. The rivalry between the tyrant and the Triumvirate is as old as the gods themselves and is an eternal battle. We witness the struggle every moment of our lives as the Oasis of Marr succumbs to the heat of the surrounding desert and is replenished by the swelling of the Lifire River. That fragile balance between the elements must be maintained but the Plasmatic Priesthood threatens that balance.'
 
-You say, 'Who are the Plasmatic Priesthood?'
+'''You say, 'Who are the Plasmatic Priesthood?''''
 
 : Omat Vastsea says 'The Plasmatic Priesthood are worshipers of the Tyrant of Fire, but they have been driven mad by their fanaticism and have forgotten the importance of the balance. In their madness they would set the whole world aflame, leaving nothing but lifeless ash.'
 
-Hand him the Ornate Sea Shell.
+''Give [[Omat Vastsea]] the [[Ornate Sea Shell]] (I).''
 
 : Omat Vastsea says 'So, you are a friend of Natasha's? That is good to see. She is a very wise and gifted woman. The Riptide goblins have adopted a new king but are still in a vulnerable state until his subjects accept his rule. The Plasmatic Priesthood is aware of the weakened state of the Riptides and has convinced the Fire Peak goblins to strike against them. Although I do not agree with the mannerisms or actions of any goblin clan, such a war would be detrimental to all who are caught in its path. Lord Gimblox of the Fire Peak clan has been meeting with a member of the Plasmatic Priesthood in the Temple of Solusek Ro. Locate the Plasmatic Priest, hand him this statue to hinder his powers, then eliminate him and bring me his robe.'
 
-Receive Coral Statue of Tarew Marr.
-
-You must now head to the Temple of Solusek Ro, and take the Coral Statue to a seeker. He can be found at loc (+326, +38, +29). He spawns at 9 A.M. and despawns at 9 P.M. game time.
-
-Upon giving him the statue, he will attack.
+''Give the [[Coral Statue of Tarew]] to [[a seeker]] in the [[Temple of Solusek Ro]].''
 
 : A seeker shakes violently as his hand closes on the coral statue and flames dance in the depths of his eyes! The statue begins to emit a reddish glow then shatters in a burst of fire and smoke! The flames in the plasmatic priest's eyes vanish with the explosion and only madness remains! 'The Triumvirate thinks that destroying my spirit of flame will stop me?!! I will kill you all now, the goblins will continue to war, and when my spirit is restored I will ensure that Ixiblat Fer consumes all of Norrath in his flames!!'
 
-A Seeker will now change into a Plasmatic Priest and start attacking you. He is a 55th level Cleric with about 12000 hitpoints. It is recommended you bring him to the zone so that any AE spells he casts do not aggro other NPCs. Kill him and loot the Blood Soaked Plasmatic Robe.
-
-Now head to Solusek's Eye and kill Lord Gimblox, loc (-796, -366). He is 30th level and a rare spawn on a 19 minute timer with PH. Kill him and loot Lord Gimblox's Signet Ring.
-
-Head back to Timorous Deep and see Omat Vastsea. Give him the Blood Soaked Plasmatic Robe.
+''Give [[Omat Vastsea]] the [[Blood Soaked Plasmatic Priest Robe]].''
 
 : Omat Vastsea says, 'You have proven yourself to be one who is willing to take responsibility for his own actions. Such a trait is desired by all deities to be present in their faithful. I pray that you had the wisdom to slay Lord Gimblox as well as the Plasmatic Priest in order to prevent further advancement in the incursion against the Riptides. Priestess Natasha awaits inside the inn for Lord Gimblox's ring, make haste for she is a busy women and will depart soon.'
 
-Receive Orb of Frozen Water.
+=== Stage 2 Dialogue: Orb of Clear Water ===
 
-'''Step Two: Obtain the Orb of Clear Water'''
-
-After giving Omat Vastea the Plasmatic Robe, Natasha Whitewater will have spawned nearby. Give her Lord Gimblox's Ring.
+''Give [[Natasha Whitewater]] [[Lord Gimblox's Signet Ring]].''
 
 : Natasha Whitewater says, 'Thank you for your services thus far. The Triumvirate missionaries are, so far, impressed. However, there is yet another threat rising from the Plasmatic Priesthood that may have dire effects on all of Norrath if it is not stopped. An Iksar member of the Triumvirate missionaries has discovered that the Plasmatic Priesthood has somehow convinced the sarnak summoners of Chardok to assit them in summoning Ixilblat Fer to Norrath. Take this shell to Naxton Deepwater in the Burning Woods so that she knows I have sent you. We ask that you return with the Sceptre of Ixiblat Fer as well as evidence to show that the Plasmatic Priesthood is dealing with sarnaks. High Priest Omat will await your return. I Must depart now. I pray for your success.'
 
-Receive Ornate Sea Shell (Item Lore: Ornate Sea Shell II).
+''Give [[Naxot Deepwater]] the [[Ornate Sea Shell]] (II).''
 
-You must take this Sea Shell to Naxot Deepwater in the Burning Woods, loc (+3400, -2150). She spawns at 6 P.M. and despawns at 6 A.M gametime.
-
-You say, 'Hail, Naxot Deepwater.'
+'''You say, 'Hail, Naxot Deepwater.''''
 
 : Naxot Deepwater says, 'Beware these woods! The sarnak claim this land as their own and wicked creatures walk beneath the burning foliage.'
 
 : Naxot Deepwater says, 'Praise the Triumvirate! Natasha sent you just in time! Those twisted sarnak summoners are summoning Ixiblat Fer as we speak! We must stop Ixiblat Fer while he is still weak or all of Norrath may be set aflame! Please do me one more favor, should I perish to this beast of fire. Give this note to Natasha when you next see her, and if you should perish and I survive, I will make sure the waters never forget your reflections of your deeds this day.'
 
-Receive Message to Natasha. Ixiblat Fir spawns at loc (-2000, +1500). He is a 62nd level gigantic Fire Elemental, and hits for 575 damage with about 32000 hit points in total. He also casts an AE fire spell for 300. Kill him and loot the Sceptre of Ixiblat Fir. Other loot he drops is not relevant to the quest.
+''Loot the [[Singed Scroll]] from [[Overking Bathezid]]. It reads:''
 
-You're now due in Chardok and need to kill Overking Bathezid. He is located deep in Chardok in the royals area. He is 63rd level and takes about two good groups to kill. He casts an AE spell for 500 and gates. Loot a Singed Scroll off his corpse. It reads:
+:''Greetings Overking Bathezid. The time has come for you to return the boon owed to me from so long ago.''
 
- Greetings Overking Bathezid. The time has come for you to return the boon owed to me from so long ago.
- I have need of your most powerful summoners to bring Ixiblat Fer into the mortal realm and rain fire upon my enemies.
- Your old friend, Zordak Ragefire.
+:''I have need of your most powerful summoners to bring Ixiblat Fer into the mortal realm and rain fire upon my enemies.''
 
-Take the Singed Scroll and Sceptre of Ixiblat Fir to Omat Vastsea.
+:''Your old friend, Zordak Ragefire.''
+
+''Give [[Omat Vastsea]] the [[Sceptre of Ixiblat Fer]] and the [[Singed Scroll]].''
 
 : Omat Vastsea says, 'I commend you on your success over the fire elemental lord, Ixiblat Fer. The fact that the Plasmatic Priesthood has mustered up the power to summon such a being means drastic actions must be taken to stop the fanatic cult of Fennin Ro. I wonder what kind of favor Zordak Ragefire performed for the sarnak summoners to convince them to assist in the ritual that brought forth Ixiblat Fer. The dragon Iksar hybrid abominations are not beings who ally with others easily. All I have seen in my divinations of the High Plasmatic Priest are riddles, and signs that the one who slays him may be awarded an Orb of the Triumvirate. If you are the one whom my visions foretell, then seek Zordak Ragefire and bring me his heart.'
 
-Receive the Orb of Clear Water.
+=== Stage 3 Dialogue: Orb of Vapor ===
 
-'''Step Three: Obtain the Orb of Vapor'''
-
-After giving Omat Vastsea the Scroll and Sceptre, Natasha Whitewater will spawn nearby. Give her the Message to Natasha.
+''Give [[Natasha Whitewater]] the [[Message to Natasha]].''
 
 : Natasha Whitewater lowers her head in mourning and whispers a prayer. It is a shame that fate has decided one so young and from such a background should perish, but we must not attempt to change what was destined to be. Priestess Naxot sacrificed herself selflessly so that others may be spared the horrors Ixiblat would have brought to Norrath. May the waters of Norrath forever remember her reflection. I thank you for delivering Naxot's message to me and give you this pearl imbued with the power of the Triumvirate. Should you find Zordak Ragefire, speak with him before all else then hold this pearl before him. When the pearl begins to swirl its enchantment will have taken effect.'
 
-{{YouGainExperience}}
-
-Receive a Shimmering Pearl.
-
-Head to Nagafen's Lair and go to the back of the dragon's lair and find [[Zordak Ragefire]].
-
-Give him the Shimmering Pearl, this spawns the dragon human version [[Zordakalicus Ragefire]]. He'll attack and needs to be killed. Kill him and loot the [[Heart of Zordak Ragefire]].
-
-Head back to the Timorous Deep and give the heart to Omat Vastsea.
+''Give [[Omat Vastsea]] the [[Zordak Ragefire's Heart]].''
 
 : Omat Vastsea says, 'I see now that Zordak Ragefire and the exiled elder dragon Zordakalicus were the same being. That explains how he resisted our attempts to divine his affairs and past. Each of these orbs I have granted you represents one of the Triumvirate. Jhassad Oceanson awaits on the shore below to perform the ritual that will merge the orbs into a single Orb of the Triumvirate and summon an avatar from the Plane of Water. Present the Orb of the Triumvirate to the Avatar of Water when it arrives and allow your destiny to be unraveled.'
 
-Receive the Orb of Vapor.
+=== Stage 4 Dialogue: Water Sprinkler of Nem Ankh ===
 
-'''Step Four: Obtain the Orb of the Triumvirate'''
-
-After turning in Zordak Ragefire's Heart, Jhassad Oceanson spawns nearby. Give him the Orb of Frozen Water, Orb of Clear Water, and Orb of Vapor.
+''Give [[Jhassad Oceanson]] all three orbs.''
 
 : Jhassad Oceanson kneels in the sand and places the three orbs into a large abalone shell bowl. A blue glow surrounds his hands as he waves them over the orbs resting in the bowl. The orbs crack and fall apart, releasing their contents, then reform into a single glowing orb. Jhassad Oceanson gently removes the Orb of the Triumvirate and places it in your hands. 'The Avatar of Water approaches. You must hand him the Orb of the Triumvirate and it will be decided if it is your destiny to wield the Nem Ankh Sprinkler.'
-
-Receive Orb of the Triumvirate.
-
-'''Step Five: Obtain the Water Sprinkler of Nem Ankh'''
-
-Upon turning the three orbs into Jhassad Oceanson, the Avatar of Water will spawn. It does not respond to hails, so you may have to chase it down. Hand in the Orb of the Triumvirate and receive the [[Water Sprinkler of Nem Ankh]].
 
 [[Category:Quests]]
 [[Category:Lake Rathetear]]

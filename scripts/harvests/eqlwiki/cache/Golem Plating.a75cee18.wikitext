@@ -1,0 +1,38 @@
+{{Kunark Era}}
+
+{{Spellpage|
+
+| spellname = Golem Plating
+| spellicon = K
+| description = Increases the target's armor class by 12.
+
+| classes = 
+
+No eligible class.
+
+Cast as level 51.
+
+| items_with_effect = 
+
+<ul><li> {{:Salvaged Golem Plating (Exaltation)}}
+</li></ul>
+
+| slots = 
+
+{{SpellSlotRow | 1 | Increase AC by 12 }}
+
+| skill = 
+| mana = 70
+| range = 100
+| casting_time = 7.00
+| fizzle_time = 1.50
+| recast_time = 1.00
+| duration = 1 hour 30 minutes
+| target_type = Single Friendly (or Self)
+| spell_type = Beneficial
+| resist = 
+
+| msg_cast_on_you = 
+| msg_cast_on_other = 
+| msg_wears_off = 
+}}

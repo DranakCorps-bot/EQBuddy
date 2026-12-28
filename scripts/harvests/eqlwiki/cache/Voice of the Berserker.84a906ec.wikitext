@@ -2,7 +2,7 @@
 
 | spellname = Voice of the Berserker
 | spellicon = R
-| description = Fills you with a berserk fury, increasing your strength, dexterity, and armor class for 18.7 mins @L59 to 20.5 mins @L65.
+| description = Fills you with a berserk fury, increasing your strength, dexterity, and armor class.
 
 <br> Unlike [[Fury]], [[Frenzy]], and [[Rage]], three earlier self only shaman spells, this one does NOT drain mana rapidly, making this an actual viable spell that might get cast now and then. It does however prevent casting spells for 30 seconds.
 <br> Prevents the three previous mentioned spells and [[Fleeting Fury]] from sticking.
@@ -27,8 +27,8 @@ Casting this spell will cause your spell gems to grey out for 30 seconds but a s
 | range =  
 | casting_time = 1.00
 | fizzle_time = 30.00
-| recast_time = 2.25
-| duration = 18.7 minutes @L59 to 20.5 minutes @L65
+| recast_time = 30.00
+| duration = Permanent
 | target_type = Self
 | spell_type = Beneficial
 | resist = Unresistable
@@ -42,5 +42,11 @@ Casting this spell will cause your spell gems to grey out for 30 seconds but a s
 
 [[Western Wastes]]
 * [[Harla Dar]]
+
+[[Veeshan's Peak]]
+* [[Guardian wurm]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
 
 }}

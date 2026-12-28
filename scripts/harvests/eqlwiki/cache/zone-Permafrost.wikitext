@@ -141,4 +141,5 @@ When creating the raid instance, players can choose between solo and multiplayer
 Solo has fewer trash mobs than multiplayer, specifically in Lady Vox's room.  In solo, Lady Vox is accompanied by a single Priest of Nagafen.  In multiplayer, she is accompanied by four additional giants and an icy terror.
 
 [[Category: Zones]]
+[[Category:Raid Zones]]
 [[Category: Loc Mapped]]

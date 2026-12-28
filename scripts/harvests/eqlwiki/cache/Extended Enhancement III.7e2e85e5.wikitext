@@ -16,6 +16,7 @@ No eligible class
 
 <ul>
 <li>{{:Rokyls Channelling Crystal}}</li>
+<li>{{:Necklace of Refuge}}</li>
 </ul>
 
 | slots = 

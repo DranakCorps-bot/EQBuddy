@@ -9,6 +9,11 @@
 
 * [[Necromancer]] - Level 11
 
+| items_with_effect = 
+
+<ul><li> {{:Deathcaller's Ring}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 1 | Increase Attack Speed by 15% }}
@@ -35,6 +40,7 @@
 
 <ul>
 <li>[[Necromancer#Spell Vendors|Necromancer Spell Vendors]]</li>
+<li>{{:Deathcaller's Ring}}</li>
 </ul>
 
 }}

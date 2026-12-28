@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Scryer's Trespass
+| spellicon = 40
+| description = Draws the energy from your target's mind, draining their mana and giving it to you.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Enchanter]] - Level 52
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Mana by 50 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Conjuration | Conjuration]]
+
+| mana = 5
+| range = 125
+| casting_time = 4.50
+| fizzle_time =
+| recast_time = 200.00
+| duration = 1 Min
+| target_type = Single
+| spell_type = Detrimental
+| resist = Magic (-500)
+
+| msg_cast_on_you = You hear voices in your head.
+| msg_cast_on_other =  looks around wildly.
+| msg_wears_off = The voices in your head grow quiet.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

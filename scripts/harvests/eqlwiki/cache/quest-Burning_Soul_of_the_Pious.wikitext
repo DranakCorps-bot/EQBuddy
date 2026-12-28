@@ -1,3 +1,4 @@
+{{Classic Era}}
 
 <onlyinclude>{{Itempage
 |notes       = {{Item Lore | Once the soul of a cleric who brought benevolence to gnolls.. }}
@@ -26,3 +27,5 @@ As you stare into the fading embers within your palm, you are haunted by the vis
 [[Category:Quests]]
 [[Category:Paladin Quests]]
 [[Category:Shadow Knight Quests]]
+[[Category:Quest Items]]
+[[Category:Splitpaw Lair]]

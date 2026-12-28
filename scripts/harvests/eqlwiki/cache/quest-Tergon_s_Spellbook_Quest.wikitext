@@ -40,11 +40,11 @@ Obtain:
 Returning the spellbook gives the following faction adjustments:
 
 <div class='facblock'>
-* Your faction standing with [[Eldritch Collective]] has gotten better.
-* Your faction standing with [[Dark Reflection]] has gotten worse.
-* Your faction standing with [[The Dead]] has gotten worse.
-* Your faction standing with [[Gem Choppers]] has gotten better.
-* Your faction standing with [[King AkAnon]] has gotten better.
+* Your faction standing with [[Eldritch Collective]] has been adjusted by 10.
+* Your faction standing with [[Dark Reflection]] has been adjusted by -1.
+* Your faction standing with [[The Dead]] has been adjusted by -1.
+* Your faction standing with [[Gem Choppers]] has been adjusted by 5.
+* Your faction standing with [[King AkAnon]] has been adjusted by 5.
 </div>
 
 You also get experience and an item, usually a scroll.
@@ -122,8 +122,8 @@ Tergon Brenclog says 'You have done well. I did not expect you for weeks. It is 
 Your faction standing with Eldritch Collective has been adjusted by 10.
 Your faction standing with Dark Reflection has been adjusted by -1.
 Your faction standing with The Dead has been adjusted by -1.
-Your faction standing with Gem Choppers has been adjusted by 1.
-Your faction standing with King Ak`Anon has been adjusted by 1.
+Your faction standing with Gem Choppers has been adjusted by 5.
+Your faction standing with King Ak`Anon has been adjusted by 5.
 You gain experience!!
 </div>
 

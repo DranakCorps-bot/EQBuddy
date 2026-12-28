@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Ervaj's Lost Composition
+| spellicon = 24
+| description = A once forgotten song that tears at the mind of your target, draining their mana.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Bard]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Mana by 220 | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Brass | Brass]]
+
+| mana = 0
+| range = 200
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 13.00
+| duration = Instant
+| target_type = Single
+| spell_type = Detrimental
+| resist = Magic (-1000)
+
+| msg_cast_on_you = Chords of chaos fill your mind.
+| msg_cast_on_other =  covers their ears in pain.
+| msg_wears_off = 
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

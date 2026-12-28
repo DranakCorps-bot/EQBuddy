@@ -16,8 +16,8 @@ No eligible class
 <ul>
 <li>{{:Emissary Mask}}</li>
 <li>{{:Turtleshell Helm}}</li>
-<li>{{:Zaharn's Coronet}}</li>
-</ul>
+<li>{{:Zaharn's Coronet}}</li><li> {{:Ancient Spurned Waistcoat}}
+</li></ul>
 
 | slots = 
 

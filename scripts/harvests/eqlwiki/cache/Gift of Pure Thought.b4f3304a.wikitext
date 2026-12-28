@@ -10,7 +10,7 @@ Extra Cool Move: By Default, F7 targets the nearest player. When casting a GROUP
 
 | classes = 
 
-* [[Enchanter]] - Level 59
+* [[Enchanter]] - Level 56
 
 | slots = 
 
@@ -35,5 +35,20 @@ Extra Cool Move: By Default, F7 targets the nearest player. When casting a GROUP
 | where_to_obtain = 
 
 * Kunark Level 50+ Mob Drop
+
+[[Lake of Ill Omen]]
+* [[Faydedar]]
+
+[[Old Sebilis]]
+* [[Emperor Chottal]]
+* [[Sebilite Juggernaut]]
+* [[Tolapumj]]
+
+[[Veeshan's Peak]]
+* [[Guardian wurm]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 
 }}

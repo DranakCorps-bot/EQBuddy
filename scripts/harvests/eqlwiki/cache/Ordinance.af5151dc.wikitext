@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Ordinance
+| spellicon = 26
+| description = Dominates your target's mind, allowing you to control them for a short time.  This spell works on creatures up to level 52.  This spell is unresistable.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Enchanter]] - Level 52
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Charm (up to L52) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 350
+| range = 200
+| casting_time = 5.00
+| fizzle_time =
+| recast_time = 300.00
+| duration = 48 Sec
+| target_type = Single
+| spell_type = Detrimental
+| resist = Magic (-1000)
+
+| msg_cast_on_you = You have been charmed.
+| msg_cast_on_other =  has been charmed.
+| msg_wears_off = You are no longer charmed.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

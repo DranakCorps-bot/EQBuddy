@@ -1,4 +1,4 @@
-{{Chardok Revamp Era}}{{Spellpage|
+{{Kunark Era}}{{Spellpage|
 
 | spellname = Flesh Rot II
 | spellicon = E
@@ -11,6 +11,7 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Fester}}
+</li><li> {{:Leprous Pus}}
 </li></ul>
 
 | slots = 

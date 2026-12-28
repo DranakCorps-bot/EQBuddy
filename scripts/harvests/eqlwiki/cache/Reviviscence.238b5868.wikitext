@@ -19,9 +19,9 @@
 
 | skill = [[Skill Alteration | Alteration]]
 
-| mana = 600
+| mana = 775
 | range = 200
-| casting_time = 7.00
+| casting_time = 3.00
 | fizzle_time = 2.25
 | recast_time = 15.00
 | duration = Instant

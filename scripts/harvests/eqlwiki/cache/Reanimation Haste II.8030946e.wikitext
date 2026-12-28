@@ -14,8 +14,8 @@ No eligible class
 | items_with_effect = 
 
 <ul>
-<li>{{:Robe of Enshroudment}}</li>
-</ul>
+<li>{{:Robe of Enshroudment}}</li><li> {{:Ishva Mas Leggings}}
+</li></ul>
 
 | slots = 
 

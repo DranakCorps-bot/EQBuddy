@@ -13,6 +13,7 @@
 | slots = 
 
 {{SpellSlotRow | 1 | Decrease STR by 11 (L12) to 15 (L20) }}
+{{SpellSlotRow | 2 | Hits up to 8 targets }}
 
 | skill = [[Skill Alteration | Alteration]]
 

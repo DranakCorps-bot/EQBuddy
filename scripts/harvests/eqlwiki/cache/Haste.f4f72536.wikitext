@@ -35,6 +35,8 @@ This spell can be either a worn effect or a tiggered or proc'd buff from an item
 </li><li> {{:Sphinxian Circlet}}
 </li><li> {{:Earthen Blade}}
 </li><li> {{:Executioner's Axe}}
+</li><li> {{:Initiate Symbol of Tunare}}
+</li><li> {{:Skycleaver}}
 </li></ul> 
 | where_to_obtain = 
 

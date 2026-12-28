@@ -44,6 +44,17 @@ Outdoor zones only. Buff persists indoors but must be applied outdoors.
 [[Skyfire Mountains]]
 * [[Talendor]]
 
+[[Old Sebilis]]
+* [[Emperor Chottal]]
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Commander Grimsnarl]]
+* [[Guardian wurm]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Venril`s Left Hand]]
+
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

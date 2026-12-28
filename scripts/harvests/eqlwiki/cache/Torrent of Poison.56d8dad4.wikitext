@@ -29,12 +29,8 @@
 | msg_wears_off =  
 
 | where_to_obtain = 
-
-* Kunark Level 50+ Mob Drop
-
-==Related Quests==
-
-* [[Shaman Spells (Good)]]
-* [[Shaman Spells (Evil)]]
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

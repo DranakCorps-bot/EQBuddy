@@ -19,7 +19,6 @@
 | items_with_effect = 
 
 <ul><li>  {{:Mrylokar's Greaves}}
-</li><li> {{:Singing Steel Vambraces}}
 </li><li> {{:Spiroc Wingblade}}
 </li><li> {{:Frozen Efreeti Boots}}
 </li><li> {{:Camii`s Bracer of Vigor}}

@@ -15,6 +15,7 @@
 <ul><li> {{:Shiny Brass Idol}}
 </li><li> {{:Earring of the Frozen Skull}}
 </li><li> {{:Protection of the Dain}}
+</li><li> {{:Pendant of Salvation}}
 </li></ul>
 
 | slots = 

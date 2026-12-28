@@ -1,0 +1,124 @@
+{{Kunark Era}}
+[[Whistling Fists]] is a hand-to-hand weapon for [[Monk]]s. Start by [[Monk Shackle Quests#Shackle Quest No. 7 (Tynnonium)|earning the Shackle of Tynnonium]]. The final hand-in is to [[Cazic-Thule (God)|Cazic-Thule]] in the [[Plane of Fear]].
+
+{| class="questTopTable"
+! Starts in
+| [[Cabilis#Map|West Cabilis]], in the sewers
+|-
+! Quest giver
+| Marthor
+|-
+! Bring
+| [[Shackle of Tynnonium]] and four [[Trog Brew]]
+|-
+! Reward class
+| [[Monk]]
+|}
+
+= Reward =
+<ul><li>{{:Whistling Fists}}</li></ul>
+
+For the chest item, see [[The Lost Circle|the Robe of the Whistling Fists quest]].
+
+= Checklist =
+'''Keep the shackle until you have the satchel.''' Marthor and Gandan Tailfist both return it. The fallen monk in Old Sebilis keeps it.
+
+{{CheckboxList}}
+* [[#Marthor and Gandan Tailfist|Show the shackle to Marthor and Gandan Tailfist]]. Collect the first Flayed Skin Tome and the Satchel of Flayed Skin.
+* [[#The second tome|Get the second Flayed Skin Tome]] from Cazic-Thule. Keep both tomes.
+* [[#Resonant Bone Chips|Resonant Bone Chips]] from Annaelia Wylassi in The Feerrott
+* [[#Ancient Thin Flute|Ancient Thin Flute]] from Brother Balatin in the Dreadlands
+* [[#Faintly Glowing Fist|Faintly Glowing Fist]] from a fallen iksar master in Old Sebilis
+* [[#Thule Touched Bones|Buy the Crusader's Coffin]] and [[#Make the Stupendous Tome|make the Stupendous Tome]].
+* [[#Spawn Zhaoku|Thule Touched Bones]] from Zhaoku in Trakanon's Teeth
+* [[#Return to Cazic-Thule|Combine the four relics]] and give Cazic-Thule the resulting satchel and both tomes.
+{{End}}
+
+= Walkthrough =
+
+== Marthor and Gandan Tailfist ==
+# '''*OPTIONAL*''' Buy four [[Trog Brew]] from [[Klok Poklon]] on the second floor of the Tink n' Babble in [[Cabilis#Map|East Cabilis]] (913, -85).
+# '''*OPTIONAL*''' Find '''Marthor''' in the sewers under West Cabilis. Give him the four brews, then hand him the [[Shackle of Tynnonium]]. He returns the shackle and directs you to Gandan Tailfist. *** Marthor is inaccessible right now but you can skip this step.
+# In [[Howling Stones]] (Charasis), hail '''Gandan Tailfist''' at (300, -25, -176) to receive a '''Flayed Skin Tome'''.
+# Give Gandan Tailfist the [[Shackle of Tynnonium]]. He returns it along with a '''Satchel of Flayed Skin'''.
+
+'''Finding Marthor.''' The Legends walkthrough gives (-348, 116). The older Monkly Business guide gives (-348, -116), past the forbidden scribe. Use <code>/tar Marthor</code> to check for him. One player pulled Marthor with a pet, then used mez and memory blur before handing in the brews.
+
+== The second tome ==
+In the [[Plane of Fear]], tell [[Cazic-Thule (God)|Cazic-Thule]] ''“Gandan has failed in his task.”'' He gives you a second '''Flayed Skin Tome'''. Keep both tomes separate from the four relics you will combine in the satchel.
+
+'''Reported approach.''' A Cleric/Monk/Ranger used [[Skill Feign Death|Feign Death]] behind Cazic-Thule, activated [[Skill Sneak|Sneak]], then stood up to speak to him. The same player used a raid instance for both visits and approached from behind for the final hand-in. Whether this step requires a Monk or a raid instance is unconfirmed.
+
+== Resonant Bone Chips ==
+Find [[Annaelia Wylassi]] in [[The Feerrott]] at (-2419, 2797), near the portal to the Plane of Fear. Give her all four items together to receive the '''Resonant Bone Chips'''.
+
+* [[Human Blood]]
+* [[Jade Inlaid Coffin]] from a vendor (Key Master in Sky sells it)
+* [[Vial of Clear Mana]], made with the Enchanter spell [[Clarify Mana]]
+* [[Essence Emerald]], obtained with the Necromancer spell [[Sacrifice]]
+
+== Ancient Thin Flute ==
+# Kill [[An Iksar Bandit|iksar bandits]] in the [[Field of Bone]] until you have '''First Half of Torn Note''' and '''Second Half of Torn Note'''.
+# Find [[Master Raska]] in East Cabilis. Ask ''“Who is Gandan Tailfist?”'' and hand in both halves of the note to receive a '''Thin Flute'''.
+# Find [[Brother Balatin]] in the [[Dreadlands]] near (975, 9055). His placeholder is a [[plaguebone skeleton]].
+# Give him the Thin Flute, then kill him and loot the '''[[Ancient Thin Flute]]'''. This is the flute that goes in the satchel.
+
+== Faintly Glowing Fist ==
+'''This hand-in consumes the [[Shackle of Tynnonium]].''' Check that you have the '''Satchel of Flayed Skin''' from Gandan before proceeding.
+
+# In the crypt in [[Old Sebilis]], find [[a fallen monk]] in the small room near the [[Crypt Caretaker]] spawn. He should con indifferent.
+# Give him the [[Shackle of Tynnonium]]. He turns into [[a fallen iksar master]].
+# Kill the master and loot the '''Faintly Glowing Fist'''.
+
+== Thule Touched Bones ==
+Buy a '''[[Crusader's Coffin]]''' from [[A mortician|a mortician]] upstairs near the Necromancer guild in West Cabilis (160, 665). Keep it for Crusader Vragor.
+
+=== Collect six Illegible Scrolls ===
+Check the Lore tab on each [[Illegible Scroll]]. You need one copy of each ''Vok Na Zov'' scroll, I through VI. Scrolls with the lore ''Oracle Scroll'' do not count.
+
+'''[[Kaesora#Map Location Key|Kaesora]]''' — Kill the [[failed crypt raider]] in the library (map #5). Clear the placeholders if the raider is absent.{{CheckboxList}}
+* Vok Na Zov I
+{{End}}
+
+'''[[City of Mist#Map|City of Mist]]''' — Kill the [[spectral courier]] in the stables (map #6) until you have all three scrolls.{{CheckboxList}}
+* Vok Na Zov II
+* Vok Na Zov III
+* Vok Na Zov IV
+{{End}}
+
+'''[[Mistmoore Castle]]''' — Kill [[A Dark Librarian|a dark librarian]] in the library.{{CheckboxList}}
+* Vok Na Zov V
+{{End}}
+
+'''Mistmoore Castle''' — Kill [[A dark ass`t librarian|a dark ass't librarian]] in the guest room opposite the library.{{CheckboxList}}
+* Vok Na Zov VI
+{{End}}
+
+=== Make the Stupendous Tome ===
+# In the prison area of the [[Temple of Droga]], loot [[A Stone Key|a stone key]] from [[A goblin penkeeper|a goblin penkeeper]]. Loot [[A Bone Key|a bone key]] and [[A Bone Necklace|a bone necklace]] from [[A goblin penmaster|a goblin penmaster]].
+# Give all three items to [[An enslaved iksar|an enslaved iksar]] wearing yellow armor to receive a '''[[Coarse Iron Needle]]'''. Look in the Droga jail cell at (-200, 1300, -252). The slave caves in the [[Frontier Mountains]] at (-2167, 1632) are another reported location.
+# In the cell across from the enslaved iksar in Droga, use the '''Stupendous Contraption''', the pottery wheel at (-197, 1114, -249). Combine the needle and all six scrolls to make the '''[[Stupendous Tome]]'''.
+
+=== Spawn Zhaoku ===
+# In [[Trakanon's Teeth]], hail '''Crusader Vragor''' at (-2800, 2785, -337). Answer ''“no”'', then ''“yes”''.
+# Give him the Stupendous Tome and the Crusader's Coffin to spawn '''Zhaoku''', a level 59 creature resembling a large raptor, at (2230, -1925, -350).
+# Kill Zhaoku and loot the '''Thule Touched Bones'''.
+
+'''Player experience.''' A level 55 Cleric/Enchanter/Magician defeated Zhaoku in an instance to avoid competition for the spawn. An instance requirement has not been confirmed. Spawned in public D0 on Rivervale 12/27/2026
+
+== Return to Cazic-Thule ==
+# Place the '''Resonant Bone Chips''', '''Ancient Thin Flute''', '''Faintly Glowing Fist''' and '''Thule Touched Bones''' in the '''Satchel of Flayed Skin'''. Click '''Combine''' to receive the '''Satchel of Cazic-Thule'''.
+# Return to [[Cazic-Thule (God)|Cazic-Thule]] in the [[Plane of Fear]]. Give him the '''Satchel of Cazic-Thule''' and '''both Flayed Skin Tomes''' together to receive '''[[Whistling Fists]]'''.
+
+= Related quests =
+* [[Monk Shackle Quests#Shackle Quest No. 7 (Tynnonium)|Shackle of Tynnonium]] covers Veltar’s three trials and the ten possible tomes.
+* [[Crusader's Tests#Crusader's Test of the Lord (#7)|Crusader's Test of the Lord]] uses the same Stupendous Tome recipe.
+
+= Sources =
+* Gares, ''Whistling Fists'', an EverQuest Legends walkthrough based on a completed run, EQLWiki, Allakhazam and the Monkly Business guide.
+* [https://www.tapatalk.com/groups/monklybusiness43508/guide-to-whistling-fists-shackle-quests-major-spoi-t1690.html Guide to Whistling Fists & Shackle Quests] on Monkly Business, an earlier account of the quest.
+
+[[Category:Quests]]
+[[Category:Monk Quests]]
+[[Category:West Cabilis]]
+[[Category:Guides]]

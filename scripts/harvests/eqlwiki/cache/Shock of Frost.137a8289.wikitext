@@ -15,6 +15,7 @@
 <ul><li> {{:Wand of Frost Bolts}}
 </li><li> {{:Ice Crystal Staff}}
 </li><li> {{:Axe of the Frost}}
+</li><li> {{:Chilled Scythe}}
 </li></ul>
 
 | slots = 

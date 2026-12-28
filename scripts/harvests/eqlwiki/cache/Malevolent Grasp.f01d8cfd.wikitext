@@ -10,8 +10,6 @@ This spell is cast by NPCs only.
 
 | items_with_effect = 
 
-<ul><li> {{:Malevolence}}
-</li></ul>
 
 | slots = 
 

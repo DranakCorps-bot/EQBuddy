@@ -11,8 +11,7 @@ This spell is cast by NPCs only.
 
 | items_with_effect = 
 
-<ul><li> {{:Guide Scope}}
-</li><li> {{:Kromzek Surveyor Scope}}
+<ul><li> {{:Kromzek Surveyor Scope}}
 </li><li> {{:Telescopic Eyepatch}}
 </li><li> {{:Spyglass}}
 </li></ul>

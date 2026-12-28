@@ -16,7 +16,7 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 380
+| mana = 338
 | range = 150
 | casting_time = 5.00
 | fizzle_time = 2.50
@@ -33,6 +33,10 @@
 | where_to_obtain = 
 
 * Drops from Level 50+ Kunark Mobs
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Krup Ghoul Knight]]
 
 
 ==Related Quests==

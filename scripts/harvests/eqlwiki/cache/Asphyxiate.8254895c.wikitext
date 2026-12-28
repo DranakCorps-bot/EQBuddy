@@ -39,6 +39,8 @@
 
 [[Old Sebilis]]
 * [[Sebilite Juggernaut]]
+* [[Emperor Chottal]]
+* [[Trakanon]]
 
 [[The Overthere]]
 * [[a cliff golem]]
@@ -48,4 +50,11 @@
 
 [[Burning Woods]]
 * [[Ixiblat Fer]]
+
+[[Veeshan's Peak]]
+* [[A lava drake]]
+* [[Hoshkar]]
+* [[Nexona]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
 }}

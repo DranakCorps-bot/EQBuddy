@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Epitaph of Life
+| spellicon = 153
+| description = Strikes your target with holy light, causing between 128 and 242 damage to undead every 6 seconds for 30 Sec.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Cleric]] - Level 52
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 232 (L52) to 238 (L55) per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Evocation | Evocation]]
+
+| mana = 202
+| range = 100
+| casting_time = 3.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = 30 Sec
+| target_type = Undead
+| spell_type = Detrimental
+| resist = Magic (-100)
+
+| msg_cast_on_you = You stagger as the light of divine words enter your mind.
+| msg_cast_on_other =  staggers under the weight of divine words.
+| msg_wears_off = The words soften.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

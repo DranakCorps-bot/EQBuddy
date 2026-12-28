@@ -18,9 +18,9 @@ Abilities: [[Kick]], [[Bash]], [[FireElementalAura]], [[FireElementalAttack2]]
 
 | mana = 350
 | range =  
-| casting_time = 8.00
+| casting_time = 3.00
 | fizzle_time = 2.25
-| recast_time = 24.00
+| recast_time = 60.00
 | duration = Instant
 | target_type = Self
 | spell_type = Beneficial
@@ -38,5 +38,9 @@ Abilities: [[Kick]], [[Bash]], [[FireElementalAura]], [[FireElementalAttack2]]
 
 * Kunark Level 50+ Mob Drop
 * Note: the item is called Spell: Dyzi`l's Deafening Decoy using the backtick instead of single quote or apostrophe ( ` vs ') but scribes using the apostrophe.
+
+[[Old Sebilis]]
+* [[Crypt Caretaker]]
+* [[Froglok Reet Knight]]
 
 }}

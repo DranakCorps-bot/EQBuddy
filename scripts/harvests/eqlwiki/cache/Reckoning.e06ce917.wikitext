@@ -14,11 +14,11 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 250
+| mana = 206
 | range = 200
-| casting_time = 7.00
+| casting_time = 4.50
 | fizzle_time = 2.50
-| recast_time = 7.50
+| recast_time = 1.50
 | duration = Instant
 | target_type = Single
 | spell_type = Detrimental
@@ -28,13 +28,19 @@
 | msg_cast_on_other = Someone  has been struck by the judgement of the gods.
 | msg_wears_off =  
 
-| where_to_obtain = 
+| where_to_obtain =
+[[Chardok]]
+* [[Di`zok royal guard]]
+* [[Judicator of Di`zok]]
 
-* Kunark Level 50+ Mob Drop
+[[City of Mist]]
+* [[A black reaver]]
 
-==Related Quests==
-
-* [[Cleric Spells (Good)]]
-* [[Cleric Spells (Evil)]]
-
+[[Old Sebilis]]
+* [[Froglok Krup Knight]]
+* [[Skeletal champion]]
+* [[Skeletal duke]] 
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 }}

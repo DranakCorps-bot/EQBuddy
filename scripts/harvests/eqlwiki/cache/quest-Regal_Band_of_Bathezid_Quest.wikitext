@@ -1,4 +1,4 @@
-{{Chardok Revamp Era}}[[File:Npc warlord skargus.png|frame|[[Warlord Skargus]]]]
+{{Kunark Era}}{{revamped}}[[File:Npc warlord skargus.png|frame|[[Warlord Skargus]]]]
 {| class="questTopTable"
 ! ''' Start Zone: '''
 | [[Chardok]]

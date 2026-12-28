@@ -19,6 +19,7 @@
 </li><li> {{:Fright Forged Helm}}
 </li><li> {{:Harvester}}
 </li><li> {{:Icicle Tunic}}
+</li><li> {{:Deadeye Shortbow}}
 </li></ul>
 
 | slots = 

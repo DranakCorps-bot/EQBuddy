@@ -19,6 +19,8 @@
 | items_with_effect = 
 
 <ul><li> {{:Stein of Moggok}}
+</li><li> {{:Potion of Light Healing}}
+</li><li> {{:Strathbone Silk}}
 </li></ul>
 
 | slots = 

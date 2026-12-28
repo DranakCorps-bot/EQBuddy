@@ -9,6 +9,11 @@
 
 * [[Shaman]] - Level 25
 
+| items_with_effect = 
+
+<ul><li> {{:Pugius}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 1 | Increase DEX by 30 }}

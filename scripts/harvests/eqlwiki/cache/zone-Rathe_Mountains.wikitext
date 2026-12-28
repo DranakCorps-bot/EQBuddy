@@ -34,6 +34,9 @@ The Mountains of Rathe is a vast and dangerous mid level zone. It lies along the
 |-
 ! [[Recommended Levels and ZEM List | ZEM]] ''' Value:'''
 |<s>75</s> '''100''' (133%)
+|-
+! Common Loot
+| {{:Lightstone}}
 |}
 |}
 
@@ -117,3 +120,4 @@ On the western edge in the northern part, tucked away in a corner, lies the entr
 
 [[Category: Zones]]
 [[Category: Loc Mapped]]
+<noinclude>[[Category:EoZ]]</noinclude>

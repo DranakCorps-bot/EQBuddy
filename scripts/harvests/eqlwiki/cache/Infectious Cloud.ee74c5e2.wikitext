@@ -20,6 +20,7 @@
 {{SpellSlotRow | 1 | Increase Disease Counter by 1 }}
 {{SpellSlotRow | 2 | Decrease Hitpoints by 5 per tick }}
 {{SpellSlotRow | 3 | Decrease HP when cast by 20 }}
+{{SpellSlotRow | 4 | Hits up to 4 targets }}
 
 | skill = [[Skill Conjuration | Conjuration]]
 

@@ -13,6 +13,7 @@ This spell is cast by NPCs only.
 
 <ul><li> {{:Potion of Adroitness}}
 </li><li> {{:Greater Potion of Adroitness}}
+</li><li> {{:Potion of Lesser Adroitness}}
 </li></ul>
 
 | slots = 

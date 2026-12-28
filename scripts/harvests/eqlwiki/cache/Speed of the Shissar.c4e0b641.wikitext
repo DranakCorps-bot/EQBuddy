@@ -2,7 +2,7 @@
 {{Spellpage|
 
 | spellname = Speed of the Shissar
-| spellicon = R
+| spellicon = 134
 | description = Fills your target with the power of the Shissar, increasing attack speed, agility, endurance regeneration, and armor class for 30 minutes.
 
 There doesn't seem to be a level requirement to receive the buff.
@@ -20,10 +20,9 @@ This spell is cast by NPCs only.
 
 | slots = 
 
-{{SpellSlotRow | 1 | Increase Attack Speed by 66% }}
+{{SpellSlotRow | 1 | Increase Attack Speed by 75% (L55) }}
 {{SpellSlotRow | 2 | Increase AGI by 40 }}
-{{SpellSlotRow | 5 | Decrease Stamina Loss by 3 }}
-{{SpellSlotRow | 6 | Increase AC by 12 }}
+{{SpellSlotRow | 6 | Increase AC by 10 }}
 
 | skill = 
 | mana = 0

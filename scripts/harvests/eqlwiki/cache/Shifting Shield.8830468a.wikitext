@@ -8,10 +8,13 @@
 | classes = 
 
 * [[Shaman]] - Level 31
+* [[Beastlord]] - Level 56
 
 | items_with_effect = 
 
 <ul><li> Potion of Spirit Shield ([[Skill Alchemy|Alchemy]])
+</li><li> {{:10 Dose Potion of Spirit Shield}}
+</li><li> {{:Potion of Spirit Shield}}
 </li></ul>
 
 | slots = 

@@ -32,6 +32,15 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[City of Mist]]
+* [[A greater war boned skeleton]]
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Dar Knight]]
+* [[Froglok Jin Wizard]]
+* [[Skeletal champion]]
+
 ==Related Quests==
 
 * [[Necromancer Spells|Necromancer Spells (The Overthere)]]

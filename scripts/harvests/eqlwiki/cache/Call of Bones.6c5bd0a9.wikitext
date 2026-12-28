@@ -17,6 +17,7 @@
 {{SpellSlotRow | 2 | Increase Mana by 8 per tick }}
 {{SpellSlotRow | 4 | Ultravision(1) }}
 {{SpellSlotRow | 7 | Decrease Hitpoints by 10 per tick }}
+{{SpellSlotRow | 8 | 100% chance · Icebone Skeletal Form }}
 
 | skill = [[Skill Alteration | Alteration]]
 

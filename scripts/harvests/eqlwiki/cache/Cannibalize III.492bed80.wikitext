@@ -33,6 +33,15 @@
 
 * Drops off mobs.
 
+[[Old Sebilis]]
+* [[A Pox Scarab]]
+* [[Froglok Jin Shaman]]
+* [[Froglok Jin Wizard]]
+
+[[Plane of Sky]]
+* [[A heartsbane drake]]
+* [[An Essence Tamer]]
+
 ==Related Quests==
 
 * [[Shaman Spells (Good)]]

@@ -40,6 +40,20 @@ Stacks with [[Suffocate]].
 
 * Kunark Level 50+ Mob Drop
 
+[[City of Mist]]
+* [[Gyrating goo]]
+
+[[Old Sebilis]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Jin Shaman]]
+* [[Froglok Krup Shaman]]
+* [[Krup Ghoul Knight]]
+* [[Skeletal champion]]
+* [[Spectral Duke]]
+
+[[Plane of Sky]]
+* [[Bzzazzt]]
+
 ==Related Quests==
 
 * [[Enchanter Spells (Good)]]

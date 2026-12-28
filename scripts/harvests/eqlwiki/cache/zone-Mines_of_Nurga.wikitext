@@ -1,9 +1,6 @@
-{{expand}}
 {{Kunark Era}}
 
-The Mines of NURGA are part of the large underground home of the goblins. Long ago the Mines were a vast network of busy tunnels, now all that remains are the ruins of the functioning mine and slaves busy doing the work by hand. 
-
-''Note: The Mines of Nurga underwent a revamp on live sometime around LoY-era, adding level 45+ mobs. In classic, other than [[Trunt]], mobs in the mines should max out around level 37.''
+The Mines of Nurga are part of the large underground home of the goblins. Long ago the Mines were a vast network of busy tunnels, now all that remains are the ruins of the functioning mine and slaves busy doing the work by hand. 
 
 {|
 |rowspan="6" valign="top"| <div style='float:left;'>__TOC__</div>
@@ -49,7 +46,7 @@ The Mines of NURGA are part of the large underground home of the goblins. Long a
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 
 [[File:map_nurga1.jpg|frame|Map of the Mines of Nurga - Main Entrance (Goblin Caverns)]]
 ''' Main Entrance (Goblin Caverns) '''
@@ -63,7 +60,7 @@ The Mines of NURGA are part of the large underground home of the goblins. Long a
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_nurga2.jpg|frame|Map of the Mines of Nurga - Western Half (Burynai Caves)]]
 
 ''' Western Half (Burynai Caves) '''

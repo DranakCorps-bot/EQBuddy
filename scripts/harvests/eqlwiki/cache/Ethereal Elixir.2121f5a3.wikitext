@@ -1,0 +1,39 @@
+<noinclude>{{Kunark Era}}</noinclude>{{Spellpagesmart|
+
+| spellname = Ethereal Elixir
+| spellicon = 118
+| description = Fills your group with ethereal power, healing between 10 and 300 hit points every 6 seconds for 24 Sec.
+| Table = {{{Table|0}}}
+| TableLevel = {{{TableLevel|}}}
+
+| classes =
+
+* [[Cleric]] - Level 60
+
+| items_with_effect =
+
+| slots =
+
+{{SpellSlotRowSmart | 1 | Increase Hitpoints by 285 per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+
+| skill = [[Skill Alteration | Alteration]]
+
+| mana = 975
+| range = 150
+| casting_time = 5.00
+| fizzle_time =
+| recast_time = 1.50
+| duration = 24 Sec
+| target_type = Group
+| spell_type = Beneficial
+| resist = Unresistable
+
+| msg_cast_on_you = Ethereal Elixir pumps through your body.
+| msg_cast_on_other = 's body is covered with a bright glow.
+| msg_wears_off = The Ethereal Elixir fades.
+
+| where_to_obtain =
+
+| TableLocations =
+| TableEra = Kunark
+}}

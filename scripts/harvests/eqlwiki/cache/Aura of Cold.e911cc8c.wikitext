@@ -12,6 +12,11 @@ This spell is cast by NPCs only.
 
 <ul><li> {{:10 Dose Greater Potion of Cold}}
 </li><li> {{:10 Dose Minor Potion of Cold}}
+</li><li> {{:10 Dose Potion of Cold}}
+</li><li> {{:5 Dose Potion of Cold}}
+</li><li> {{:Greater Potion of Cold}}
+</li><li> {{:Minor Potion of Cold}}
+</li><li> {{:Potion of Cold}}
 </li></ul>
 
 | slots = 

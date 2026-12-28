@@ -10,6 +10,11 @@
 * [[Shaman]] - Level 28
 * [[Beastlord]] - Level 41
 
+| items_with_effect = 
+
+<ul><li> {{:Shroud of the Sky}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRow | 1 | Increase STR by 23 (L29) to 26 (L34) }}

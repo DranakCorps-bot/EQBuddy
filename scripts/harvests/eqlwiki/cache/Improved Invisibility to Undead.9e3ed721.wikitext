@@ -10,8 +10,6 @@
 
 * [[Cleric]] - Level 48
 * [[Necromancer]] - Level 50
-* [[Shadow Knight]] - Level 61
-* [[Paladin]] - Level 63
 
 | items_with_effect =
 

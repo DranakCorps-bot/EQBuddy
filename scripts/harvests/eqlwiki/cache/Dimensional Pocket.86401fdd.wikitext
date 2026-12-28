@@ -9,7 +9,7 @@
 | TableLevel = {{{TableLevel|}}}
 | classes = 
 
-* [[Magician]] - Level 8
+* [[Magician]] - Level 6
 
 | slots = 
 

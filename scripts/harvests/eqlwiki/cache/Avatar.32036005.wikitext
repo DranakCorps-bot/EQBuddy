@@ -56,9 +56,15 @@ This spell stacks with all other buffs except [[Primal Essence]] and [[Aura of B
 
 [[Veeshan's Peak]]
 * [[Silverwing]]
+* [[Guardian wurm]]
+* [[Nexona]]
+* [[Phara Dar]]
 
 [[Western Wastes]]
 * [[Harla Dar]]
 * [[Klandicar]]
+
+[[Old Sebilis]]
+* [[Emperor Chottal]]
 
 }}

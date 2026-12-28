@@ -32,9 +32,8 @@
 | msg_wears_off = The flames die down.
 
 | where_to_obtain = 
-
-* This spell is obtained via the quests: [[Magician Spells (Good)]] or [[Magician Spells (Evil)]].
-| TableLocations = [[Magician Spells (Evil)]] or [[Magician Spells (Good)]]
-| TableEra = {{{TableEra|Kunark}}}
+<ul>
+<li>[[Kunark Spells Quests]]</li>
+</ul>
 
 }}

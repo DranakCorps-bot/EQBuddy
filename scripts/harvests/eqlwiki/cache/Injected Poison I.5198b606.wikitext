@@ -13,6 +13,7 @@ This spell is cast by NPCs only.
 
 <ul><li> {{:Rabid Chokidai Fang}}
 </li><li> {{:Snake Venom}}
+</li><li> {{:Putrid Bane}}
 </li></ul>
 
 | slots = 

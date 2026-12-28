@@ -19,6 +19,7 @@ Also drains 750 mana from group members. Decreased mana of entire group, includi
 | items_with_effect = 
 
 <ul><li> {{:Di`zok Escape Staff}}
+</li><li> {{:Di'Zok Escape Staff}}
 </li></ul>
 
 | slots = 
@@ -28,7 +29,7 @@ Also drains 750 mana from group members. Decreased mana of entire group, includi
 
 | skill = [[Skill Alteration | Alteration]]
 
-| mana = 300
+| mana = 100
 | range = 0
 | casting_time = 9.00
 | fizzle_time = 2.25
@@ -46,11 +47,17 @@ Also drains 750 mana from group members. Decreased mana of entire group, includi
 
 * Drops from Level 50+ Kunark Mobs
 
+[[Chardok]]
+* [[An off duty Researcher]]
+
 [[Dreadlands]]
 * [[Gorenaire]]
 
 [[Skyfire Mountains]]
 * [[an ancient wyvern]]
+
+[[Old Sebilis]]
+* [[A Necrosis Scarab]]
 
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}

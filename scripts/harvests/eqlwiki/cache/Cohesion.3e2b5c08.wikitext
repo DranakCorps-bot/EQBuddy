@@ -13,6 +13,9 @@ This spell is cast by NPCs only.
 
 <ul><li> {{:Greater Potion of Cohesion}}
 </li><li> {{:Potion of Cohesion}}
+</li><li> {{:10 Dose Potion of Cohesion}}
+</li><li> {{:5 Dose Potion of Cohesion}}
+</li><li> {{:Potion of Lesser Cohesion}}
 </li></ul>
 
 | slots = 

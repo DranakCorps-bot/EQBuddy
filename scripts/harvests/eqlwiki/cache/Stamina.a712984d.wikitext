@@ -7,6 +7,7 @@
 | description = Fills your target with pure endurance, increasing their stamina for 63 min.
 
 | classes = * [[Shaman]] - Level 43
+* [[Beastlord]] - Level 57
 | slots = 
 
 {{SpellSlotRow | 1 | Increase STA by 37 (L44) to 40 (L50) }}

@@ -11,6 +11,11 @@
 
 * [[Wizard]] - Level 55
 
+| items_with_effect = 
+
+<ul><li> {{:Summoned: Orb of Exploration}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRowSmart | 1 | See Invisible(2) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}

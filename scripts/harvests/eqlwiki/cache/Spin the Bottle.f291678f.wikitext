@@ -12,6 +12,7 @@ This spell is cast by NPCs only.
 | items_with_effect = 
 
 <ul><li> {{:Spinning Orb of Confusion}}
+</li><li> {{:Summoned: Spinning Bottle}}
 </li></ul>
 
 | slots = 

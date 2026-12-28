@@ -13,7 +13,7 @@
 |[[Decayed Kylong Iksar]], [[Decayed prisoner]], [[Decayed Soldier]], [[A Drolvarg Bodyguard]], Guardians, Ragers, Sentries, [[Skeletal Guardian]], [[Spectral caller]], Curates, Knights, and Protectors
 |-
 ! ''' Notable NPCs: '''
-|[[Caller of Sathir]], [[A construct]], [[Construct of Sathir]], [[a cursed hand]], [[a drolvarg captain]], [[A Drolvarg Pawbuster]], [[a Drolvarg warlord]], [[Hangnail]], [[a human skeleton]], [[Knight of Sathir]], [[Sentry of Sathir]], [[Skeletal Berserker]], [[Skeletal Captain]], [[Skeletal Caretaker]], [[Skeletal Scryer]], [[skeletal warlord]], [[Spectral Turnkey]], [[Undead Jailor]], '''[[Venril Sathir]]''', {{VeliousGray|[[Venril Sathir Remains]]}}, [[Verix Kyloxs Remains]]
+|[[Caller of Sathir]], [[A construct]], [[Construct of Sathir]], [[a cursed hand]], [[a drolvarg captain]], [[A Drolvarg Pawbuster]], [[a Drolvarg warlord]], [[Hangnail]], [[a human skeleton]], [[Knight of Sathir]], [[Sentry of Sathir]], [[Skeletal Berserker]], [[Skeletal Captain]], [[Skeletal Caretaker]], [[Skeletal Scryer]], [[skeletal warlord]], [[Spectral Turnkey]], [[Undead Jailor]], {{VeliousGray|[[Venril Sathir Remains]]}}, [[Verix Kyloxs Remains]]
 |-
 ! ''' Unique Items: '''
 |{{:Band of Eternal Flame}}, {{:Baton of Faith}}, {{:Blackjack}},  {{:Blood Fork}}, {{:Bone Amulet of Blade Turning}}, {{:Book of Obulus}}, {{:Brokenskull Club}}, {{:Deathbringer's Rod}}, {{:Drolvarg Mantle}}, {{:Dwarven Sap}}, {{:Fang Amulet of Calling}}, {{:Fist of Zek}}, {{:Harmonic Dagger}}, {{:Helm of Rile}}, {{:Howling Harpoon}}, {{:Jade Mace}}, {{:Jarsath Trident}}, {{:Kunzar Cloak}}, {{:Locustlure}}, {{:Lupine Dagger}}, {{:Mrylokar's Gift}}, {{:Nature's Wrath}}, {{:Noctivagant Blade}}, {{:Oggok Cleaver}}, {{:Polished Obsidian Great Axe}}, {{:Polyphenomenal Axe}}, {{:Ringed Mace of the Ykesha}}, {{:Runed Blade}}, {{:Sarnak-Hide Mask}}, {{:Sathir's Wand}}, {{:Sionachie's Partisan}}, {{:Soul Binder}}, {{:Springwood Club}}, {{:Springwood Stave}}, {{:Supple Scale Armband}}, {{:Swarmcaller}}, {{:Sword Breaker}}, {{:Tranquil Staff}}
@@ -46,7 +46,7 @@
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray;"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_karnor1.jpg|600px|right|border]]
 '''Upper Level'''
 <ul><li>  1. "Left Corner"
@@ -76,7 +76,6 @@
 </li><li> 11. "Jail Cell" where [[skeletal warlord]] (for drops see area 9 above), [[A human skeleton]] (second door on the right), and [[Undead Jailer]] who drops {{:Jarsath Scale Leggings}} (Common), {{:Mrylokar's Boots}} (Rare), and {{:Baton of Faith}} (Very Rare) spawn
 </li><li> 12. "Box Room"
 </li><li> 13. "Prep Room" Multi-levelled room with multiple passages taking off here, colored numbers correspond to what level they take off on, also Venril Sathir Remains spawn
-</li><li> 14. Venril Sathir's Room where '''[[Venril Sathir]]''' spawns (see raid encounter page for drops)
 </li></ul>
 
 Note that Red #s above correspond to the level of area 13 that the hallway takes off from
@@ -88,7 +87,7 @@ C leads to area C on the Catacombs map
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; margin-top:1em;"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[Image:map_karnor2.jpg|frame|border]]
 '''Catacombs'''
 <ul><li>  1. Rooms with [[Skeletal Caretaker]] who drops {{:Jarsath Scale Vambraces}} (Common), {{:Mrylokar's Gift}} (Uncommon) and {{:Tolan's Darkwood Boots}} (Rare), easternmost area is also area of Verix Kylox's Remains who drops Kylong Medallion
@@ -116,8 +115,6 @@ Monsters also seem to have a long aggro range, and will generally attack you fro
 
 For evil races, care must be taken if you wish to hunt in this zone. The faction hit that you take is Venril Sathir, which is the same as the faction in the outpost in [[The Overthere]]. If you hunt here long enough, you will no longer be welcome in your only outpost on Kunark.
 
-[[Venril Sathir]] also has made Karnor's Castle his home. He is considered one of the most powerful creatures in all of Norrath, for he is resistant to most damage spells and procs a massive lifetap spell every time he hits a creature, healing himself in the process. Destroying him takes the coordinated effort of several groups, and there are only a few strategies known to work against him. Proceed at your own risk...
-
 == Benefits ==
 
 Karnor's Castle is where many of the class-specific armor from Kunark comes from. Many of the lesser items drop from random monsters, and there are many separate monsters where the more powerful items drop. Many groups are here to acquire this equipment. There are also some incredible weaponry and other equipment here as well.
@@ -138,5 +135,56 @@ When Entering or Exiting Karnor's Castle it's common practice to enter on the ri
 
 {{Special:DynamicZoneList/Karnor's Castle}}
 
+= Raid Instance =
+'''Karnor's Castle (Raid)''' is a Raid Encounter in EverQuest Legends that includes the Raid Boss, [[Drusella Sathir]].  Entrance to the raid is by hailing a [[voidling]] in the [[Karnor's Castle]] zone.
+
+{|
+|rowspan="6" valign="top" width="15%"| <div style='float:left;'>__TOC__</div>
+|valign="top"|
+{| class="zoneTopTable"
+! ''' Level of Monsters: '''
+|56-59 (Needs verified)
+|-
+! ''' Types of Monsters: '''
+|<ul><li>'''Solo and Multiplayer: ''' [[A Drolvarg Guardian]], [[A Drolvarg Sentry]], [[Skeletal Guardian]]
+</li><li>'''Multiplayer: ''' [[A cursed hand]], a drolvarg lieutenant, [[Decayed prisoner]], [[Decayed Soldier]], [[Skeletal lookout]], [[Skeletal Protector]], [[Spectral caller]], [[Spectral Curate]], [[Spectral Knight]], [[Spectral Turnkey]], [[Undead Jailer]]
+</li></ul>
+|-
+! ''' Raid Boss NPCs: '''
+|[[Watch Captain Troveg]], [[Enraged Pawbuster]], [[Plague Caller of Sathir]], The Protectors (one encounter): [[Mortiferous Protector (Raid)|Mortiferous Protector]], [[Praesidium Protector]] and [[Atrox Protector]], '''[[Drusella Sathir]]'''
+|-
+! ''' Mini Boss Drops: '''
+|<ul><li>'''Watch Captain Troveg: ''' {{:Cape of the Battle Captain}}, {{:Cruel Chain Whip}}, {{:Drolvarg Warbow}}, {{:Drolvarg Warcaller}}, {{:Head of Troveg}}, {{:Troveg's Flurryblade}}, {{:Waistguard of Withering}}
+</li><li>'''Enraged Pawbuster: ''' {{:Bracer of the Feeble}}, {{:Bracer of the Witless}}, {{:Pawbuster Bandana}}, {{:Pawbusting Gloves}}, {{:Sturdy Heater}}, {{:Thick Bladed Naginata}}
+</li><li>'''Plague Caller of Sathir: ''' {{:Cap of the Arcanist}}, {{:Deathcaller's Ring}}, {{:Mantle of Inoculation}}, {{:Necklace of Refuge}}, {{:Pawbuster Sabatons}}, {{:Staff of the Plaguecaller}}
+</li><li>'''The Protectors (from the Chest after the encounter): ''' {{:Chausses of War}}, {{:Curio of Rage}}, {{:Juggernaut's Trinket}}, {{:Mask of Efficiency}}, {{:Runic Golem Core}}, {{:Thurible of Efficacy}}, {{:War-Hardened Legplates}}
+</li></ul>
+|-
+| ''' Drusella Sathir Drops '''
+|{{:Blackened Crystal Heart}}, {{:Blackened Iksar Bones}}, {{:Diamond Encrusted Staff}}, {{:Donal's Leggings of Mourning}}, {{:Elder Spiritist's Greaves}}, {{:Gnarled Staff}}, {{:Mirror of Self-loathing}}, {{:Mrylokar's Greaves}}, {{:Nightshade Scented Staff}}, {{:Pulsing Green Stone}}, {{:Shissar Guardian Staff}}, {{:Singing Steel Greaves}}, {{:Tolan's Darkwood Greaves}}, {{:Wild Lord's Trousers}}
+|}
+|}
+
+== Raid Map ==
+
+{|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
+|-
+|style="padding:10px;"|
+'''Karnor's Castle'''
+<ul><li> 1. [[Watch Captain Troveg]] in the gatehouse. Pulling him also pulls the rest of the gatehouse, so clear the trash first
+</li><li> 2. [[Enraged Pawbuster]] at (16.75, -90.46)
+</li><li> 3. [[Plague Caller of Sathir]] at (-135, -304)
+</li><li> 4. The Protectors: [[Mortiferous Protector (Raid)|Mortiferous Protector]], [[Praesidium Protector]] and [[Atrox Protector]], at (-45, -499). All three are fought together, and a Chest with the loot appears once all three are defeated
+</li><li> 5. [[Drusella Sathir]]
+</li></ul>
+|}
+
+== Solo vs. Multiplayer ==
+
+When creating the raid instance, players can choose between solo and multiplayer instances.  These instances share lockouts, so players cannot do both in the same week and receive full loot.
+
+The two versions are currently very different. Solo has far fewer trash mobs, mostly drolvarg sentries and guardians. Multiplayer currently loads the entire set of monsters from the normal instance, with the named monsters replaced by the raid bosses. Most of the doors are locked, but the monsters behind them can still be aggroed through walls and floors.
+
 [[Category:Zones]]
+[[Category:Raid Zones]]
 [[Category: Loc Mapped]]

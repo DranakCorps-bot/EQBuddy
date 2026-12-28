@@ -38,6 +38,14 @@
 
 [[Veeshan's Peak]]
 * [[Nexona]]
+* [[Commander Grimsnarl]]
+* [[Phara Dar]]
+* [[Venril`s Left Hand]]
+
+[[Old Sebilis]]
+* [[Emperor Chottal]]
+* [[Tolapumj]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

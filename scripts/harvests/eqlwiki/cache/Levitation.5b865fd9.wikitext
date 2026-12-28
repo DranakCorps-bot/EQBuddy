@@ -17,8 +17,9 @@
 <li> {{:Summoned: Ring of Levitation}}
 </li>
 <li> {{:Ravener Tail Whip}}
-</li>
-</ul>
+</li><li> {{:10 Dose Potion of Antiweight}}
+</li><li> {{:Potion of Antiweight}}
+</li></ul>
 
 | slots = 
 

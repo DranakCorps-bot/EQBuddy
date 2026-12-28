@@ -42,7 +42,7 @@ The Frontier Mountains are the highest and roughest set of mountians located on 
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1060px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_frontiermtns.jpg|right|border]]
 '''Frontier Mountains
 

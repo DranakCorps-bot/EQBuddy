@@ -43,7 +43,7 @@ The history of Kurn's Tower is a convoluted one. The tower is named after Kurn M
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|[[File:map_kurnsupper.jpg|frame|Map of Kurn's Tower - Upper Levels]]
+|style="padding:10px;"|[[File:map_kurnsupper.jpg|frame|Map of Kurn's Tower - Upper Levels]]
 ''' Upper Levels '''
 
 * 1. "The Barracks"
@@ -53,7 +53,7 @@ The history of Kurn's Tower is a convoluted one. The tower is named after Kurn M
 |}
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 
 [[File:map_kurnslower.jpg|frame|Map of Kurn's Tower - Lower Levels]]
 ''' Lower Levels '''

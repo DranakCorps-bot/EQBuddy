@@ -13,6 +13,7 @@ This spell is cast by NPCs only.
 
 <ul><li> {{:Potion of Accuracy}}
 </li><li> {{:Potion of Lesser Accuracy}}
+</li><li> {{:Greater Potion of Accuracy}}
 </li></ul>
 
 | slots = 

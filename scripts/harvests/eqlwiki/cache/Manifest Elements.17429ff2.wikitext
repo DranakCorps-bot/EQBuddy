@@ -3,25 +3,21 @@
 
 | spellname = Manifest Elements
 | spellicon = 161
-| description = Forms the primal elements into a powerful servant.
+| description = Forms the primal elements into a [[Manifest Elements Summon|powerful servant]].
 
 | classes = 
+* [[Magician]] - Level 50
 
-This spell is cast by NPCs only.
-
-| items_with_effect = 
-
-<ul><li> {{:Orb of Mastery}}
-</li></ul>
+| items_with_effect =
 
 | slots = 
 
 {{SpellSlotRow | 1 | Summon Pet: SumMageMultiElement }}
 
 | skill = [[Skill Conjuration | Conjuration]]
-| mana = 0
+| mana = 500
 | range =  
-| casting_time = 0.00
+| casting_time = 8.00
 | fizzle_time = 0.00
 | recast_time = 0.00
 | duration = Instant
@@ -29,10 +25,13 @@ This spell is cast by NPCs only.
 | spell_type = Pet
 | resist = Unresistable
 
-| other = 
-| msg_cast_on_you =  
+| other = begins to shape the elements.
+| msg_cast_on_you = By your will the elements begin to take shape.
 | msg_cast_on_other =  
 | msg_wears_off =  
-}}
+| where_to_obtain = 
 
-[[Category:NPC Only Spells]]
+<ul>
+<li>[[Magician Epic Quest]]</li>
+</ul>
+}}

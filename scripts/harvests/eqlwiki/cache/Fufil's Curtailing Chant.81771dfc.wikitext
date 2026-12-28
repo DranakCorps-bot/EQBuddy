@@ -14,6 +14,7 @@
 
 {{SpellSlotRowSmart | 1 | Decrease Hitpoints by 11 (L30) to 17 (L48) per tick | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 2 | Decrease Magic Resist by 9 (L30) to 16 (L60) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | 100% chance · Chant of Magic | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | Enhanced by instrument? | '''Yes''' | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Percussion | Percussion]]

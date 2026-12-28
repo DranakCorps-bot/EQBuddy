@@ -18,7 +18,7 @@ The Skyfire Mountains are named for the reddish glow that lights the skies at ni
 |Devourers, Dragon, Drakes, Fay Drakes, Gnome, Wurms, Wyverns
 |-
 ! ''' Notable NPCs: '''
-|[[Black Scar]], [[Eldrig the Old]], [[Faerie of Dismay]], [[Felia Goldenwing]], [[Guardian of Felia]], [[Jennus Lyklobar]], [[a lava walker]], [[a shadow drake]], [[a soul devourer]], '''[[Talendor]]''', [[a wandering wurm]], [[a wurm spirit]]
+|[[Black Scar]], [[Eldrig the Old]], [[Faerie of Dismay]], [[Felia Goldenwing]], [[Guardian of Felia]], [[Jennus Lyklobar]], [[a lava walker]], [[a shadow drake]], [[a soul devourer]], [[a wandering wurm]], [[a wurm spirit]]
 |-
 ! ''' Unique Items: '''
 |{{:Chromodrac Gut}}, {{:Halcyon Broadsword}}, {{:Immortals}}
@@ -41,7 +41,7 @@ The Skyfire Mountains are named for the reddish glow that lights the skies at ni
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 [[File:map_skyfiremtns.jpg|right|border]]
 '''Skyfire Mountains
 
@@ -54,7 +54,7 @@ The Skyfire Mountains are named for the reddish glow that lights the skies at ni
 
 == Dangers ==
 
-This zone is filled with high-level dragon-like creatures, all of whom are aggressive - also, most seem to social aggro with each other. Most do not see invisible creatures, but the great dragon Talendor certainly does. Certain monsters have unique abilities as well. The chromodracs are notorious for their area-effect dispel attack. The higher level drakes and wyverns can summon you as well. Hunting here is also bad for faction with the outdoor dragons in Kunark, especially Gorenaire in the Dreadlands, which can make travel through that zone more dangerous.
+This zone is filled with high-level dragon-like creatures, all of whom are aggressive - also, most seem to social aggro with each other. Most do not see invisible creatures. Certain monsters have unique abilities as well. The chromodracs are notorious for their area-effect dispel attack. The higher level drakes and wyverns can summon you as well. Hunting here is also bad for faction with the outdoor dragons in Kunark, especially Gorenaire in the Dreadlands, which can make travel through that zone more dangerous.
 
 Also, the terrain is kind of rough. This barely limits visibility, but travelling quickly can sometimes result in you landing in a lava river or, worse yet, in a lake of lava. This can quickly add up to a lot of damage, especially if you don't know how to swim.
 
@@ -84,5 +84,30 @@ The Druid spell Wind of the North teleports the group to location -3185, 2730. T
 
 {{Special:DynamicZoneList/Skyfire Mountains}}
 
+= Raid Instance =
+'''Skyfire Mountains (Raid)''' is a Raid Encounter in EverQuest Legends that includes the Raid Bosses, [[Severilous]], [[Talendor]] and [[Gorenaire]].  Entrance to the raid is by hailing a [[voidling]] at the [[Veeshan's Peak]] entrance.  The instance contains only the three dragons, with no trash.  All loot drops from a Chest after all three are defeated, and the drops are shared between them.
+
+{|
+|rowspan="6" valign="top" width="15%"| <div style='float:left;'>__TOC__</div>
+|valign="top"|
+{| class="zoneTopTable"
+! ''' Level of Monsters: '''
+|60
+|-
+! ''' Raid Boss NPCs: '''
+|[[Severilous]], [[Talendor]], [[Gorenaire]]
+|-
+| ''' Shared Chest Drops '''
+|{{:Blight, Hammer of the Scourge}}, {{:Cloak of Flames}}, {{:Dragon Bone Bracelet}}, {{:Dragon Hero Bracer}}, {{:Dragon Meat}}, {{:Gauntlets of Fiery Might}}, {{:Gold Plated Koshigatana}}, {{:Green Dragon Scales}}, {{:Hierophant`s Crook}}, {{:Kavruul`s Mystic Pouch}}, {{:McVaxius` Horn of War}}, {{:Orb of Tishan}}, {{:Prayers of Life}}, {{:Red Dragon Scales}}, {{:Runed Bolster Belt}}, {{:Selo`s Drums of the March}}, {{:Shield of the Green Dragon}}, {{:Shield of the Red Dragon}}, {{:Shield of the White Dragon}}, {{:Tobrin's Mystical Eyepatch}}, {{:Torn, Frost covered book}}, {{:Torn, burnt book}}, {{:Treasure Hunter`s Satchel}}, {{:Warhammer of Divine Grace}}, {{:White Dragon Hide}}, {{:White Dragon Scales}}, [[Aegis of Ro|Spell: Aegis of Ro]], [[Asphyxiate|Spell: Asphyxiate]], [[Banishment|Spell: Banishment]], [[Banishment of Shadows|Spell: Banishment of Shadows]], [[Breath of Karana|Spell: Breath of Karana]], [[Call of the Hero|Spell: Call of the Hero]], [[Conjure Corpse|Spell: Conjure Corpse]], [[Demi Lich|Spell: Demi Lich]], [[Divine Intervention|Spell: Divine Intervention]], [[Emissary of Thule|Spell: Emissary of Thule]], [[Enforced Reverence|Spell: Enforced Reverence]], [[Flaming Sword of Xuzl|Spell: Flaming Sword of Xuzl]], [[Form of the Hunter|Spell: Form of the Hunter]], [[Gift of Pure Thought|Spell: Gift of Pure Thought]], [[Greater Vocaration: Water|Spell: Greater Vocaration: Water]], [[Mala|Spell: Mala]], [[Manastorm|Spell: Manastorm]], [[Markar's Discord|Spell: Markar's Discord]], [[Mask of the Hunter|Spell: Mask of the Hunter]], [[Regrowth of the Grove|Spell: Regrowth of the Grove]], [[Savagery|Spell: Savagery]], [[Sha's Advantage|Spell: Sha's Advantage]], [[Sha's Ferocity|Spell: Sha's Ferocity]], [[Spirit of Oak|Spell: Spirit of Oak]], [[Spiritual Strength|Spell: Spiritual Strength]], [[Summon: Muzzle of Mardu|Spell: Summon: Muzzle of Mardu]], [[Talisman of the Raptor|Spell: Talisman of the Raptor]], [[Torpor|Spell: Torpor]], [[Vengeance of Al'Kabor|Spell: Vengeance of Al'Kabor]], [[Visions of Grandeur|Spell: Visions of Grandeur]], [[Wind of Tashanian|Spell: Wind of Tashanian]]
+|}
+|}
+
+== Solo vs. Multiplayer ==
+
+When creating the raid instance, players can choose between solo and multiplayer instances.  These instances share lockouts, so players cannot do both in the same week and receive full loot.
+
+There are currently no known differences between the solo and multiplayer versions.
+
 [[Category: Zones]]
+[[Category:Raid Zones]]
 [[Category: Loc Mapped]]

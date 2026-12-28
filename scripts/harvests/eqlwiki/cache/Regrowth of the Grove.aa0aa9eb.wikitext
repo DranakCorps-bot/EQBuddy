@@ -41,6 +41,8 @@
 
 | where_to_obtain = 
 
+
+* Plane of Sky Level 50+ Mob Drop
 * Kunark Level 50+ Mob Drop
 [[Emerald Jungle]]
 * [[Severilous]]
@@ -48,9 +50,16 @@
 [[Old Sebilis]]
 * [[Sebilite protector]]
 * [[Trakanon]]
+* [[Sebilite Juggernaut]]
 
 [[The Overthere]]
 * [[a cliff golem]]
+
+[[Plane of Sky]]
+* [[A windrider drake]]
+* [[An avenging gazer]]
+* [[Keeper of Souls]]
+
 | TableLocations = 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

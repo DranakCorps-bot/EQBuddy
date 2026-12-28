@@ -32,6 +32,21 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[Chardok]]
+* [[A Reanimated Berserker]]
+* [[A Reanimated Partisan]]
+* [[A Sarnak Whipcracker]]
+* [[Di`zok royal guard]]
+
+[[Howling Stones]]
+* [[An undertaker skeleton]]
+
+[[Old Sebilis]]
+* [[Baron Yosig]]
+* [[Dar Ghoul Knight]]
+* [[Froglok Bok Shaman]]
+* [[Froglok Dar Knight]]
+
 ==Related Quests==
 
 * [[Necromancer Spells|Necromancer Spells (The Overthere)]]

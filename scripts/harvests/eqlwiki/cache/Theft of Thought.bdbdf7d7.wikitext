@@ -29,6 +29,14 @@
 
 * Kunark Level 50+ Mob Drop
 
+[[City of Mist]]
+* [[A mist golem]]
+
+[[Old Sebilis]]
+* [[A Leprous Scarab]]
+* [[Krup Ghoul Knight]]
+* [[Skeletal champion]]
+
 ==Related Quests==
 
 * [[Enchanter Spells (Good)]]

@@ -17,7 +17,7 @@
 
 {{SpellSlotRowSmart | 1 | Summon Item: {{:Summoned: Phantom Satchel}} | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 2 | Summon Into Bag: {{:Summoned: Phantom Plate Helm}} | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
-{{SpellSlotRowSmart | 3 | Summon Into Bag: {{:Summoned: Phantom Breastplate}} | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 3 | Summon Into Bag: {{:Summoned: Phantom Plate Breastplate}} | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 4 | Summon Into Bag: {{:Summoned: Phantom Plate Vambraces}} | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 5 | Summon Into Bag: {{:Summoned: Phantom Plate Bracers}} | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 6 | Summon Into Bag: {{:Summoned: Phantom Plate Bracers}} | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}

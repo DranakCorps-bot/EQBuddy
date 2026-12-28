@@ -33,10 +33,16 @@ Mana efficiency is 2.5 DPM.
 | msg_wears_off = You are no longer stunned.
 
 | where_to_obtain = 
+
+* Plane of Sky Level 50+ Mob Drop
 * Drops from Level 50+ Kunark Mobs
 
 [[Emerald Jungle]]
 * [[Severilous]]
+
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
+
 | TableLocations = Level 50+ Mobs
 | TableEra = {{{TableEra|Kunark}}}
 

@@ -15,9 +15,9 @@
 
 | skill = [[Skill Evocation | Evocation]]
 
-| mana = 250
+| mana = 210
 | range = 200
-| casting_time = 5.00
+| casting_time = 4.50
 | fizzle_time = 2.50
 | recast_time = 2.25
 | duration = Instant
@@ -35,5 +35,8 @@
 {{SpellWhereRowB | [[Firiona Vie]] | [[Clarissa Heartweaver]] | Outpost | (-3864,2974) }}
 {{SpellWhereRow  | [[The Overthere]] | [[Lissa T'Born]] | Outpost | (2737,2396) }}
 }}
+
+[[Old Sebilis]]
+* [[Sebilite Juggernaut]]
 
 }}

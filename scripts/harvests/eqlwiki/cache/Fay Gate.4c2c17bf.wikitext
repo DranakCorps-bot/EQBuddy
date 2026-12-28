@@ -10,6 +10,11 @@
 
 * [[Wizard]] - Level 20
 
+| items_with_effect = 
+
+<ul><li> {{:Emerald Cloak of the Faydark}}
+</li></ul>
+
 | slots = 
 
 {{SpellSlotRowSmart | 1 | Teleport to -2023,-441,4 in gfaydark | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}

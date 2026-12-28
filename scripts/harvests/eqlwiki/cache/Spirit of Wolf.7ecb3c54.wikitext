@@ -24,6 +24,9 @@
 </li><li> {{:Woven Grass Boots}}
 </li><li> {{:Watchman Boots}}
 </li><li> {{:Sandals of Harmony}}
+</li><li> {{:5 Dose Blood of the Wolf}}
+</li><li> {{:Blood of the Wolf}}
+</li><li> {{:Orchid Bloom Katana}}
 </li></ul>
 
 | slots = 

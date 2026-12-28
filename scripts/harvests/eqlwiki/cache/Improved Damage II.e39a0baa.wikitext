@@ -15,8 +15,8 @@ No eligible class
 | items_with_effect = 
 
 <ul>
-<li>{{:Polished Mithril Mask}}</li>
-</ul>
+<li>{{:Polished Mithril Mask}}</li><li> {{:Wurm Scale Coat}}
+</li></ul>
 
 | slots = 
 

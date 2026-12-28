@@ -9,15 +9,15 @@
 |48-60
 |-
 ! ''' Types of Monsters: '''
-|Froglok Bok Knight, Bok Shaman, Bok Wizards, Dar Knight, Ilis Knight, Ilis Shaman, Ilis Wizard, Jin Shaman, Jin Wizard, Kor Shaman, Krup Knight, Krup Shaman, Krup Wizard, Krup Ghoul Knight, Reet Knight, Reet Shaman, Reet Wizard, Zol Knight, Myconid Adepts, Priests, Reavers, and Warriors, Sebilite Golems, Guardians, and [[Sebilite Juggernaut | Juggernauts]], Imperial Crypt Guardian, Pox Scarab, Leprous Scarab, Sepsis Scarab, Iksar Necromancer, Skeletal Baron, Champion, Crusader, Duke, Harbinger, and Hierophant
+|Froglok Bok Knight, Bok Shaman, Bok Wizards, Dar Knight, Ilis Knight, Ilis Shaman, Ilis Wizard, Jin Shaman, Jin Wizard, Kor Shaman, Krup Knight, Krup Shaman, Krup Wizard, Krup Ghoul Knight, Zol Knight, Myconid Adepts, Priests, Reavers, and Warriors, Sebilite Golems, Guardians, and [[Sebilite Juggernaut | Juggernauts]], Imperial Crypt Guardian, Pox Scarab, Leprous Scarab, Sepsis Scarab, Iksar Necromancer, Skeletal Baron, Champion, Crusader, Duke, Harbinger, and Hierophant
 |-
 ! ''' Notable NPCs: '''
-|[[Arch Duke Iatol]], [[Baron Yosig]], [[blood of chottal]], [[Brogg]], [[crypt caretaker]], [[Emperor Chottal]], [[frenzied pox scarab]], [[Froggy]], [[froglok armorer]], [[froglok armsman]], [[froglok chef]], [[froglok commander]], [[froglok ostiary]], [[froglok pickler]], [[froglok repairer]], [[Gangrenous scarab]], [[Gruplinort]], [[Harbinger Freglor]], [[Hierophant Prime Grekal]], [[myconid spore king]], [[a necrosis scarab]], [[sebilite protector]], [[Tolapumj]], '''[[Trakanon]]'''
+|[[Arch Duke Iatol]], [[Baron Yosig]], [[blood of chottal]], [[Brogg]], [[crypt caretaker]], [[Emperor Chottal]], [[frenzied pox scarab]], [[Froggy]], [[froglok armorer]], [[froglok armsman]], [[froglok chef]], [[froglok commander]], [[froglok ostiary]], [[froglok pickler]], [[froglok repairer]], [[Gangrenous scarab]], [[Gruplinort]], [[Harbinger Freglor]], [[Hierophant Prime Grekal]], [[myconid spore king]], [[a necrosis scarab]]
 |-
 ! ''' Unique Items: '''
-|{{:Bone Mask of the Jarsath}}, {{:Book of Obulus}}, {{:Box of Nil Space}}, {{:Cap of the Insubstantial}}, {{:Clarifying Spores}}, {{:Cone of the Mystics}}, {{:Dark Scale Greaves}}, {{:Froglok Bonecaster's Robe}}, {{:Froglok Scale Chestplate}}, {{:Gangrenous Beetle Mask}}, {{:Hardened Clay Bracelet}}, {{:Hierophant's Cloak}}, {{:Iksar Hide Boots}}, {{:Larrikan's Mask}}, {{:Obulus Death Shroud}}, {{:Obulus Mantle}}, {{:Peacebringer}}, {{:Penicillin Spores}}, {{:Robe of Living Fungus}}, {{:Runebranded Girdle}}, [[Sebilite Scale Armor]], {{:Siblisian Berserker Cloak}}, {{:Sludged Girdle}}, {{:Tolapumj's Robe}}, {{:Worn Cloth Mantle}}
+|{{:Bone Mask of the Jarsath}}, {{:Book of Obulus}}, {{:Box of Nil Space}}, {{:Clarifying Spores}}, {{:Cone of the Mystics}}, {{:Dark Scale Greaves}}, {{:Froglok Bonecaster's Robe}}, {{:Froglok Scale Chestplate}}, {{:Gangrenous Beetle Mask}}, {{:Hierophant's Cloak}}, {{:Iksar Hide Boots}}, {{:Larrikan's Mask}}, {{:Obulus Death Shroud}}, {{:Obulus Mantle}}, {{:Penicillin Spores}}, {{:Robe of Living Fungus}}, {{:Runebranded Girdle}}, [[Sebilite Scale Armor]], {{:Siblisian Berserker Cloak}}, {{:Sludged Girdle}}, {{:Worn Cloth Mantle}}
 
-<ul><li>Weapons: {{:Adamantite Bo Stick}}, {{:Arbitor's Combine Greatsword}}, {{:Beetle Stinger}}, {{:Blade of the Black Dragon Eye}}, {{:Breath of Harmony}}, {{:Brell's Keg Popper}}, {{:Cane of Harmony}}, {{:Cane of the Tranquil}}, {{:Crystalline Short Sword}}, {{:Dragon Horn Ykesha}}, {{:Ebon Mace}}, {{:Fayguard Bladecatcher}}, {{:Felhammer}}, {{:Granite Face Grinder}}, {{:Green Jade Axe}}, {{:Green Jade Halberd}}, {{:Jarsath Battle Sword}}, {{:Journeyman's Walking Stick}}, {{:Knuckle Dusters}}, {{:Lamentation}}, {{:Luminescent Staff}}, {{:Nathsar Greatsword}}, {{:Poison Wind Censer}}, {{:Rod of Lamentation}}, {{:Rod of Mourning}}, {{:Runed Fighters Staff}}, {{:Sarnak Warhammer}}, {{:Sebilite Croaking Dirk}}, {{:Shieldstorm}}, {{:Silken Whip of Ensnaring}}, {{:Silver Etched Warhammer}}, {{:Slime Coated Harpoon}}, {{:Staff of Battle}}, {{:Staff of the Waterwalker}}, {{:Stormwood Battle Staff}}, {{:Sword of the Morning}}, {{:Sword of Skyfire}}, {{:Truncheon of Doom}}, {{:Wind Saber}}, {{:Ykeshan War Club}}, {{:Zealot's Incarnadine Sword}}</li></ul>
+<ul><li>Weapons: {{:Adamantite Bo Stick}}, {{:Arbitor's Combine Greatsword}}, {{:Beetle Stinger}}, {{:Blade of the Black Dragon Eye}}, {{:Breath of Harmony}}, {{:Brell's Keg Popper}}, {{:Cane of Harmony}}, {{:Cane of the Tranquil}}, {{:Crystalline Short Sword}}, {{:Dragon Horn Ykesha}}, {{:Ebon Mace}}, {{:Fayguard Bladecatcher}}, {{:Felhammer}}, {{:Granite Face Grinder}}, {{:Green Jade Axe}}, {{:Green Jade Halberd}}, {{:Jarsath Battle Sword}}, {{:Journeyman's Walking Stick}}, {{:Knuckle Dusters}}, {{:Lamentation}}, {{:Luminescent Staff}}, {{:Nathsar Greatsword}}, {{:Rod of Annihilation}}, {{:Rod of Lamentation}}, {{:Rod of Mourning}}, {{:Runed Fighters Staff}}, {{:Sarnak Warhammer}}, {{:Sebilite Croaking Dirk}}, {{:Shieldstorm}}, {{:Silken Whip of Ensnaring}}, {{:Silver Etched Warhammer}}, {{:Slime Coated Harpoon}}, {{:Staff of the Waterwalker}}, {{:Stormwood Battle Staff}}, {{:Sword of the Morning}}, {{:Sword of Skyfire}}, {{:Truncheon of Doom}}, {{:Wind Saber}}, {{:Ykeshan War Club}}, {{:Zealot's Incarnadine Sword}}</li></ul>
 
 <ul><li>Class Armor: {{:Blood Ember Bracer}}, {{:Blood Ember Helm}}, {{:Blood Ember Vambraces}}, {{:Cobalt Bracer}}, {{:Cobalt Helm}}, {{:Cobalt Vambraces}}, {{:Deepwater Bracer}}, {{:Deepwater Helm}}, {{:Deepwater Vambraces}}, {{:Donal's Bracer of Mourning}}, {{:Donal's Helm of Mourning}}, {{:Donal's Vambraces of Mourning}}, {{:Elder Spiritist's Bracer}}, {{:Elder Spiritist's Helm}}, {{:Jaundiced Bone Bracer}}, {{:Jaundiced Bone Helm}}, {{:Jaundiced Bone Vambraces}}, {{:Mrylokar's Bracer}}, {{:Mrylokar's Helm}}, {{:Mrylokar's Vambraces}}, {{:Singing Steel Bracer}}, {{:Singing Steel Helm}}, {{:Singing Steel Vambraces}}, {{:Tolan's Darkwood Bracer}}, {{:Tolan's Darkwood Helm}}, {{:Tolan's Darkwood Vambraces}}</li></ul>
 |-
@@ -36,8 +36,6 @@
 ! [[Recommended Levels and ZEM List | ZEM]] ''' Value:'''
 |<s>85</s> '''94''' (125%)
 |-
-! ''' [[Player-Defined Camps]]: '''
-|Crypt/Emp (CE; can be one, two, or four camps: Disco, King, NG, Juggs)
 |}
 |}
 
@@ -45,7 +43,7 @@
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray;"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 
 [[Image:map_sebilis1.jpg|right|border]]
 '''First Level
@@ -58,7 +56,7 @@
 </li><li> 6. Bar with [[froglok bartender]] who drops {{:Dark Scale Greaves}}, {{:Mrylokar's Vambraces}}, {{:Sebilite Scale Cape}}, {{:Sebilite Scale Gloves}}
 </li><li> 7. [[Froggy]] who drops {{:Sebilite Scale Cap}}, {{:Singing Steel Helm}}
 </li><li> 8. [[froglok armsman]] who drops {{:Mrylokar's Helm}}, {{:Sebilite Scale Bracelet}}, {{:Sebilite Scale Leggings}}, {{:Truncheon of Doom}}
-</li><li> 9. "Pyramid" with [[sebilite guardian]]s who drop {{:Lamentation}}, {{:Larrikan's Mask}}, {{:Wind Saber}}, and Locked Door inside
+</li><li> 9. "Pyramid" with [[sebilite guardian]]s who drop {{:Lamentation}}, {{:Larrikan's Mask}}, and {{:Wind Saber}}
 </li><li> 10. [[frenzied pox scarab]] who drops {{:Beetle Stinger}}, {{:Deepwater Bracer}}, {{:Imbued Fighters Staff}}
 </li><li> 11. "Disco One" with:
 </li>
@@ -70,7 +68,7 @@
 </li><li> 14. Laboratory with [[Brogg]] who drops {{:Clay Guardian Shield}}, {{:Ebon Mace}}, {{:Tolan's Darkwood Bracer}}
 </li><li> 15. "Disco Two" with [[froglok commander]] who drops {{:Donal's Helm of Mourning}}, {{:Granite Face Grinder}} (?), {{:Green Jade Halberd}}, {{:Sebilite Scale Boots}}, {{:Sebilite Scale Mask}}
 </li><li> 16. [[froglok pickler]] who drops {{:Donal's Bracer of Mourning}}, {{:Sebilite Scale Belt}}, {{:Sebilite Scale Coat}}, {{:Zealot's Incarnadine Sword}}
-</li><li> 17. "The Crypt" with [[crypt caretaker]] who drops {{:Deepwater Helm}}, {{:Obulus Mantle}}, and Imperial Crypt Guards
+</li><li> 17. "The Crypt" with Imperial Crypt Guards and [[crypt caretaker]], who drops {{:Deepwater Helm}}, {{:Obulus Mantle}}, and {{:Rod of Annihilation}}. The [[skeletal duke]] in the Crypt can drop [[Spirit of the Howler|Spell: Spirit of the Howler]].
 </li>
  <ul><li> 17a. [[Arch Duke Iatol]] who drops {{:Jaundiced Bone Bracer}}, {{:Silken Whip of Ensnaring}}, {{:Ykeshan War Club}}
  </li><li> 17b. [[Harbinger Freglor]] who drops {{:Box of Nil Space}}, {{:Cane of Harmony}}, {{:Knuckle Dusters}}
@@ -78,7 +76,7 @@
  </li><li> 17d. [[Baron Yosig]] who drops {{:Journeyman's Walking Stick}}, {{:Luminescent Staff}}, {{:Tolan's Darkwood Helm}}
  </li></ul>
 <li> 18. [[blood of chottal]] who drops {{:Breath of Harmony}}, {{:Cone of the Mystics}}, {{:Tolan's Darkwood Vambraces}}
-</li><li> 19. [[Emperor Chottal]] who drops {{:Deepwater Vambraces}}, {{:Nathsar Greatsword}}, {{:Rod of Lamentation}}, {{:Rod of Mourning}}, and [[Spectral Harbinger]] (PH for Emperor) who drops {{:Granite Face Grinder}}
+</li><li> 19. [[Emperor Chottal]] who drops {{:Deepwater Vambraces}}, {{:Nathsar Greatsword}}, {{:Rod of Lamentation}}, {{:Rod of Mourning}}, and [[Spectral Harbinger]] (PH for Emperor) who drops {{:Granite Face Grinder}}. The [[spectral revenant]] in this room can drop [[Spirit of the Howler|Spell: Spirit of the Howler]].
 </li></ul>
 
 A is underwater tunnel to point A on map of Second Level
@@ -87,21 +85,15 @@ A is underwater tunnel to point A on map of Second Level
 
 {|cellspacing="0" cellpadding="0" style="border: 1px solid gray; margin-top:1em;"
 |-
-|style="background:#f0f0ff;padding:10px;"|
+|style="padding:10px;"|
 
 [[Image:map_sebilis2.jpg|right|border]]
 '''Second Level'''
 
 <ul><li> 1. Exit Teleporter
 </li><li> 2. [[myconid spore king]] who drops {{:Fungi Covered Great Staff}}, {{:Fungus Covered Scale Tunic}}, and {{:Robe of Living Fungus}}
-</li><li> 3. Entry Hall with Locked Door at entrance and Secret Door at rear. Front door can't be opened from the other side but can be opened from front with turning fire pot.
-</li><li> 4. Open Cavern with:
-</li>
- <ul><li>   [[sebilite protector]] who drops {{:Hardened Clay Bracelet}}, {{:Staff of Battle}}, and {{:Poison Wind Censer}}
- </li><li> [[Tolapumj]] who drops {{:Cap of the Insubstantial}}, {{:Peacebringer}}, and {{:Tolapumj's Robe}}
- </li><li> [[Trakanon]] (see raid encounter page for drops)
- </li></ul>
-</ul>
+</li><li> 3. Entry Hall with Secret Door at rear.
+</li></ul>
 
 A is underwater tunnel to point A on First Floor Map
 
@@ -128,10 +120,6 @@ This is one of the dungeons where the entrance is not the same as the exit. Upon
 
 Every single one of the monsters in this zone is close to 50th level, and most are more powerful, and anyone fighting here has to be aware that this is what they are facing. Most of the monsters also come in at least pairs, and often in larger groups, so it is essential to have some sort crowd control when fighting here, as well as a good group. Few groups here are less than 50th level, even though it is possible to fight in the entry corridor at a lower level.
 
-One of the other problems is that there are several doors in this dungeon that are locked and require a Rogue with a substantial Lockpicking skill in order to open. These areas that are cut off by a locked door include the Crypt Area and the area with [[Trakanon]] in it, so if you want to go to those, be sure to bring a Rogue along with you. The door leading to Trakanon can actually be opened without a Rogue, so it isn't as difficult as it first seems.
-
-Trakanon resides deep within the dungeon in an open-aired cavern. He is waited on by his assistant [[Tolapumj]], and they are both exceedingly powerful monsters to try and take down, although they also drop some of the best equipment in the game. The other problem with fighting them is that the area around where they are is very tricky to navigate because of the water nearby, so fighting here is more of a hassle.
-
 == Benefits ==
 
 This zone has some of the best loot in the game outside of [[Veeshan's Peak]], and is generally filled with level 50+ characters. In fact, this is as close as most of the even high-level characters can expect to get to Veeshan's Peak in terms of loot and experience. Expect to get very used to fighting in this zone once you break level 50.
@@ -146,5 +134,50 @@ Sebilis can be reached through [[Trakanon's Teeth]], through a portal buried und
 
 {{Special:DynamicZoneList/Old Sebilis}}
 
+= Raid Instance =
+'''Old Sebilis (Raid)''' is a Raid Encounter in EverQuest Legends that includes the Raid Boss, [[Trakanon]].  Entrance to the raid is by hailing a [[voidling]] in the [[Old Sebilis]] zone.
+
+{|
+|rowspan="6" valign="top" width="15%"| <div style='float:left;'>__TOC__</div>
+|valign="top"|
+{| class="zoneTopTable"
+! ''' Level of Monsters: '''
+|55-65 (Needs verified)
+|-
+! ''' Types of Monsters: '''
+|[[Sebilite Juggernaut]], [[Froglok Reet Knight]], [[Froglok Reet Shaman]], [[Froglok Reet Wizard]]
+|-
+! ''' Raid Boss NPCs: '''
+|[[Tolapumj]], [[Sebilite protector|Sebilite Protector]], '''[[Trakanon]]'''
+|-
+! ''' Mini Boss Drops: '''
+|<ul><li>'''Tolapumj: ''' {{:Cap of the Insubstantial}}, {{:Mistletoe Powder}}, {{:Peacebringer}}, {{:Tolapumj's Robe}}, [[Aegis of Ro|Spell: Aegis of Ro]], [[Demi Lich|Spell: Demi Lich]], [[Divine Intervention|Spell: Divine Intervention]], [[Greater Vocaration: Water|Spell: Greater Vocaration: Water]], [[Mala|Spell: Mala]], [[Spirit of Khati Sha|Spell: Spirit of Khati Sha]], [[Torpor|Spell: Torpor]], [[Vengeance of Al'Kabor|Spell: Vengeance of Al`Kabor]]
+</li><li>'''Sebilite Protector: ''' {{:Hardened Clay Bracelet}}, {{:Poison Wind Censer}}, {{:Staff of Battle}}, [[Aegis of Ro|Spell: Aegis of Ro]], [[Bane of Nife|Spell: Bane of Nife]], [[Emissary of Thule|Spell: Emissary of Thule]], [[Greater Vocaration: Air|Spell: Greater Vocaration: Air]], [[Legacy of Thorn|Spell: Legacy of Thorn]], [[Mala|Spell: Mala]], [[Malo|Spell: Malo]], [[Sha's Advantage|Spell: Sha's Advantage]], [[Sunstrike|Spell: Sunstrike]], [[Torpor|Spell: Torpor]], [[Trucidation|Spell: Trucidation]], [[Visions of Grandeur|Spell: Visions of Grandeur]]
+</li></ul>
+|-
+| ''' Trakanon Drops '''
+|{{:Blood Ember Breastplate}}, {{:Cloak of Piety}}, {{:Cobalt Breastplate}}, {{:Deepwater Breastplate}}, {{:Donal's Chestplate of Mourning}}, {{:Elder Spiritist's Breastplate}}, {{:Jaundiced Bone Breastplate}}, {{:Mana Robe}}, {{:Mrylokar's Breastplate}}, {{:Poisoned Mantle}}, {{:Singing Steel Breastplate}}, {{:Tolan's Darkwood Breastplate}}, {{:Trakanon's Tooth}}, {{:Tunic of Wrath}}, {{:Undead Dragon Sinew}}, {{:Undead Dragongut Strings}}, [[Acumen|Spell: Acumen]], [[Aegis of Ro|Spell: Aegis of Ro]], [[Enforced Reverence|Spell: Enforced Reverence]], [[Enlightenment|Spell: Enlightenment]], [[Flaming Sword of Xuzl|Spell: Flaming Sword of Xuzl]], [[Mala|Spell: Mala]], [[Pox of Bertoxxulous|Spell: Pox of Bertoxxulous]], [[Regrowth of the Grove|Spell: Regrowth of the Grove]], [[Spirit of Oak|Spell: Spirit of Oak]], [[Tigir's Insects|Spell: Tigir's Insects]], [[Tunare's Request|Spell: Tunare's Request]], [[Wind of Tishanian|Spell: Wind of Tishanian]]
+|}
+|}
+
+== Raid Map ==
+
+{|cellspacing="0" cellpadding="0" style="border: 1px solid gray; max-width: 1000px;" width="100%"
+|-
+|style="padding:10px;"|
+'''Old Sebilis'''
+<ul><li> 1. [[Tolapumj]] at (-2185, -444)
+</li><li> 2. [[Sebilite protector|Sebilite Protector]] at (-2085, -624)
+</li><li> 3. [[Trakanon]] at (-2133, -679)
+</li></ul>
+|}
+
+== Solo vs. Multiplayer ==
+
+When creating the raid instance, players can choose between solo and multiplayer instances.  These instances share lockouts, so players cannot do both in the same week and receive full loot.
+
+There are currently no known differences between the solo and multiplayer versions.
+
 [[Category: Zones]]
+[[Category:Raid Zones]]
 [[Category: Loc Mapped]]

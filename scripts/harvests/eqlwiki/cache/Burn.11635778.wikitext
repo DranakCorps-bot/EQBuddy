@@ -15,6 +15,7 @@
 
 <ul><li> {{:Dark Ember}}
 </li><li> {{:Smoldering Brand}}
+</li><li> {{:Burnt Sheer Blade}}
 </li></ul>
 
 | slots = 
