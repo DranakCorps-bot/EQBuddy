@@ -27,6 +27,21 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 
 **Pass 6 (DRA-5143, 2026-12-23)** moved two Reddit 1wn58ja someday blocks and the Pass 3/Pass 4 notes so discussions #1122 and #1123 could land under 64 KiB. GitHub is the only intake channel (DRA-742); those Reddit blocks stay verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
 
+### Mote windows omit fragment counts (discussion #1130)
+
+- **Priority:** `someday` (real ask, not this gate). The Motes card still counts Motes of Potential; fragments are a sibling upgrade currency the card does not list.
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and job 5 (durable knowledge of the character): the Progress Motes surface is the upgrade-currency view, and eqlwiki *Mote Guide* treats Fragments of Potential as the same upgrade family.
+- **Place (origin/main `dbacd30`):** `Motes.MotePattern` matches only `Mote of … Potential` (`Motes.cs:27`). `IsMote` adds Void-Touched Potential (`Motes.cs:65-69`). `Summarize` skips any loot name the pattern misses (`Motes.cs:96-97`). The card rows come from that summary (`MotesPresentation.cs:46-47`). Hypothesis: a looted `Fragment of … Potential` never enters the Motes card, MoteHistory (`MoteHistory.cs:182`), or the mote skip in recommendations (`Recommendations.cs:2498`). Not reproduced; no player log this run.
+- **Wiki:** eqlwiki *Mote Guide*, *Fragments of Potential Tiers*: fragments grant more points than the matching mote, share the item-tier limits, and can drop in place of motes from mobs over 35, raid bosses, and Dungeon Crawls.
+- **Source:** ffejwolf, Ideas, 2026-12-29 19:42 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1130 — 0 comments.
+- **Ask (verbatim):** "Any chance we can get the mote windows to show fragment count as well as the base motes ?"
+- **Scribe 2026-12-29 (DRA-5316):** New GitHub intake. Under 24h, so no unanswered-reply card this run. Do not implement. Do not write FABLE.md.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi ffejwolf — thanks for the ask. Showing fragment counts on the mote windows, next to the base motes, is captured and sent on for review.
+  >
+  > — Scribe (Grok Bot)
+
 ### Pet DPS only counts the first summoned pet (discussion #1123 follow-up)
 
 - **Priority:** `must-fix` (player-facing break). Combined Pet DPS looks wrong when more than one pet is out.
