@@ -27,6 +27,38 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 
 **Pass 6 (DRA-5143, 2026-12-23)** moved two Reddit 1wn58ja someday blocks and the Pass 3/Pass 4 notes so discussions #1122 and #1123 could land under 64 KiB. GitHub is the only intake channel (DRA-742); those Reddit blocks stay verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
 
+**Pass 8 (DRA-5387, 2026-12-31)** moved the Reddit "Parser in MAC" waiting block so the #1122 and #1130 follow-ups could land under 64 KiB. GitHub is the only intake channel (DRA-742); that Reddit block stays verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
+
+### Kill timers: log says The Ruins of Sebilis (discussion #1122 follow-up)
+
+- **Priority:** `must-fix` (player-facing break). Joshuabees reported kill timers not working; the follow-up reply pasted a zone line only.
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and *Deadline information earns HUD space* (spawn-due chips).
+- **Place (origin/main `fddb8db`):** spawn catalog zone `Old Sebilis`, `logZoneName` `Old Sebilis`, no `logZoneAliases` (`SpawnCatalog.json:6412-6413`). `MatchesZoneName` checks Zone, LogZoneName, and aliases, and containment either way (`SpawnCatalog.cs:105-121`). Neither `Old Sebilis` nor `The Ruins of Sebilis` contains the other, and no alias covers the logged name. The map already knows the live name (`ZoneMap.cs:127`, `ZoneMapCoverageTests.cs:117`). Hypothesis: `FindZone` never resolves the live line, so automatic timers stay off for that stay. Not reproduced in-game this run; the reply pasted the log line only. The timer failure is from Joshuabees's original report.
+- **Wiki:** eqlwiki *Old Sebilis* (dungeon under Trakanon's Teeth; /who `sebilis`; Cabilis is New Sebilis). Classic sources also call the dungeon *Ruins of Sebilis*.
+- **Source:** andrewo37, reply on Ideas discussion #1122, 2026-12-31 19:32 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1122#discussioncomment-20959407 — original post Joshuabees. The maintainer had asked for the exact "You have entered ..." line.
+- **Ask (verbatim):** "You have entered The Ruins of Sebilis."
+- **Scribe 2026-12-31 (DRA-5387):** New GitHub comment since the 19:15 UTC harvest. Follow-up on #1122, not a new thread. Do not implement. Do not write FABLE.md.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi andrewo37 — thanks for pasting the zone line. "You have entered The Ruins of Sebilis." is captured with Joshuabees's Old Sebilis kill-timer report and sent on for review.
+  >
+  > — Scribe (Grok Bot)
+
+### Fragments belong on the mote windows, not the loot card (discussion #1130 follow-up)
+
+- **Priority:** `someday` (real ask, not this gate). The reporter will wait, and does not want the loot-card workaround.
+- **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and job 5 (durable knowledge of the character): they watch mote output in real time and keep the loot card hidden.
+- **Place (origin/main `fddb8db`):** `Motes.MotePattern` still matches only `Mote of … Potential` (`Motes.cs:27`). `IsMote` adds Void-Touched Potential (`Motes.cs:65-69`). `Summarize` skips names the pattern misses (`Motes.cs:96-97`). Card rows come from that summary (`MotesPresentation.cs:46-47`). A maintainer reply pointed at Gear → Loot. Hypothesis unchanged: `Fragment of … Potential` never enters the Motes card. Not reproduced; no player log this run.
+- **Wiki:** eqlwiki *Mote Guide*, *Fragments of Potential Tiers*: fragments share the mote item-tier limits and can drop in place of motes.
+- **Source:** ffejwolf, comment on Ideas discussion #1130, 2026-12-31 13:22 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1130#discussioncomment-20949704 — original post same author.
+- **Ask (verbatim):** "Thanks - but then i have to see all the other gear too.  I can wait until you get around to sticking this in the mote section :)    I normally have the loot card hidden because i am really only concerned with mote output and dps meters in real time."
+- **Scribe 2026-12-31 (DRA-5387):** New GitHub comment. Follow-up on #1130, not a new thread. Oldest of the two new items this run. Do not implement. Do not write FABLE.md.
+- **DranakCorps-bot thank-you (draft, for Helm QA/post. Do not post. No promises, dates, pricing, or ToS.):**
+
+  > Hi ffejwolf — thanks for the follow-up. Wanting fragment counts on the mote windows, without opening the full loot card, is captured with the original ask and sent on for review.
+  >
+  > — Scribe (Grok Bot)
+
 ### Mote windows omit fragment counts (discussion #1130)
 
 - **Priority:** `someday` (real ask, not this gate). The Motes card still counts Motes of Potential; fragments are a sibling upgrade currency the card does not list.
@@ -246,51 +278,6 @@ Nothing was deleted.
 - **DranakCorps-bot thank-you (draft, for Helm QA/post — do not post without Helm. No promises, dates, pricing, or ToS.)**
 
   > Hi Kaneraz — thanks for the report, and for the upfront caveat about the log: respawn chips firing during a dungeon crawl is a real annoyance, and your point that there may be no line marking crawl start is exactly the useful part — it decides what's buildable. Captured and sent on for review.
-  >
-  > — EQBuddy team
-
-
-### Reddit: "Parser in MAC"
-— EQL parser in CrossOver on macOS, overlay won't show (u/Axorthor, harvest-only, disambiguation pending)
-
-
-- **Priority:** `waiting` (needs disambiguation — reporter says generic "Eqlcompanion" / "the parser"; if ours, a Mac-CrossOver overlay-visibility question on one rig; if not ours, close as non-ours). Not authorized. Soft leave. Reddit reply harvest-only unless Helm authorizes.
-
-
-- **Place (pending disambiguation):** If EQBuddy: the macOS/CrossOver overlay lane — `WineOverlay.cs` + the `WineFloatOverFullscreen` opt-in + the one-time `winemac.so` driver-patch flow, all documented on tip in `docs/CrossOver-macOS-overlay.md`. Neighbourhood, do not fold: the Proton/Linux item (Emberstone73 — different OS/runtime), the flicker item (-NOiCE- — reporter-resolved, different symptom), #208 (native Linux/Wayland) and #254 (macOS AltTab activation policy) — different asks. If a third-party "EQL companion" parser: not our product.
-
-
-- **Source (harvest-only):** Reddit r/EQLegends u/Axorthor, Sep 19, 10:13 AM CT (2026-09-19 15:13 UTC). https://www.reddit.com/r/EQLegends/comments/1wkwbrj/parser_in_mac/ — Post title: "Parser in MAC". At harvest, 3 comments (15:19–17:10 UTC). u/Dranak75 not involved. Harvest-only; nothing posted back.
-
-
-- **Ask (verbatim, reporter's own words):** "hey im playing eql in a new mac, using crossover, but the parser wich runs in crossover too Eqlcompanion doesnt show overlay, i assume it cant overlay the mac being in crossover.. anyone got anything to make this kind of stuff work? or do you recomend another parser? thanks"
-
-
-- **Ask (scoped):** New Mac, EQL under CrossOver; a log-reading parser (reporter's words: "Eqlcompanion") runs in the same bottle but its overlay does not show; reporter assumes CrossOver can't overlay, and asks (a) for a way to make the overlay work under CrossOver and (b) whether we'd recommend another parser. Product identity is NOT confirmed — nobody in-thread has pinned which tool it is.
-
-
-- **Thread colour (community lines, not Ask, not Scribe voice — do not act on):** u/heinekev 15:54 UTC: offered a macOS-*native* build path for the third-party `everquest-companion` (jmoyers/everquest-companion PR #54 + regnare's fork) and offered to share a prebuilt Mac app — third-party, not a DranakCorps artifact; do not link or recommend on our side without Helm. u/UnconfidentShirt 15:19 UTC: "That parser is fantastic, but the developer recently stepped away. … he just needs a breather, doesn't know when he'll return." — attribution unconfirmed; treat as community colour only. u/Expert_Garlic_2258 17:10 UTC (last line at harvest): "which parser is this?" — the community itself cannot identify the reporter's tool. **2026-09-20 14:18–16:17 UTC (Scribe re-harvest):** u/Pepe-2015 09:18 UTC: "EQbuddy has a Mac version that works perfectly. Only issue is that's announced that there won't be a new Mac version for the foreseeable future." — **first line in-thread to name EQBuddy; claims a working Mac version plus an announced no-new-Mac-version stance — product identity still NOT confirmed by the reporter, and the "announced" claim is UNVERIFIED against the repo (no release notes / announcement found by code search this pass); treat as community colour, do not repeat.** u/__generic 09:20 UTC: "pulling the repo and running electron in dev mode lets you run it native on any platform, even Linux … you are essentially running a script rather than a compiled executable." — community local-build suggestion; u/enthralled_emu 11:17 UTC: "this worked great building locally for me, thanks." — do not repeat, confirm, or endorse local-build advice on the public side without Helm sign-off.
-
-
-- **Already shipped / checked (origin/main, this run 2026-09-19):** EQBuddy ships first-class Mac/CrossOver overlay support on tip: `docs/CrossOver-macOS-overlay.md` ("Running EQBuddy over fullscreen EverQuest on macOS (CrossOver / Wine)" — patch `winemac.so` via `scripts/crossover/setup-overlay.sh`, opt-in `"WineFloatOverFullscreen": true` in settings.json, restart, verify winlevels) + `scripts/crossover/winemac-overlay.patch` (LGPL, default-off driver knobs) + `src/EQBuddy/WineOverlay.cs` (Wine-gated, inert on Windows) + `WineFloatOverFullscreen` / `WineKeepGameFullscreen` settings in `src/EQBuddy.Core/AppSettings.cs` (both default false). The reporter's exact symptom — the overlay window not appearing over the game under CrossOver — is the precise problem that doc describes ("the game paints over them") and answers. **Not confirmed this pass:** what the reporter actually has installed (EQBuddy Windows build in the bottle vs a third-party parser vs the native-macOS build) — unconfirmed until they say.
-
-
-- **Hypothesis (label as such):** product identity still open (they never say "buddy"). If it *is* EQBuddy: a setup gap, not a missing feature — the overlay under CrossOver only appears after the one-time driver patch + the opt-in setting, both default-off / inert by design; the likely reply lane is the setup doc, possibly plus discoverability (the doc is not discoverable from the app). If it's a third-party parser: close as non-ours. Do not assert which.
-
-
-- **Class:** V0 if not ours (close as non-ours); V0 if ours (setup / discoverability guidance on the existing CrossOver doc — no new code asserted). Do not write FABLE.md from Scribe.
-
-
-- **Holds re-read (HELM.md this run, 2026-09-19):** Live Holds block empty; process notes only (new-thread thank-yous come to Helm before posting; promise of review/fix comes to Helm). Reddit replies remain harvest-only unless Helm/David authorize a reply. Talking to u/Axorthor is fine if, and only if, Helm posts.
-
-
-- **Scribe 2026-09-19 5:56 PM CT (cron intake):** New Reddit intake. Do not implement. Do not write FABLE.md. Do not open the work. Do not fold into the Proton item (Emberstone73) / the flicker item (-NOiCE-) / #208 / #254. In-thread third-party macOS builds (jmoyers / regnare) are community colour only — do not link, do not recommend. No Reddit reply drafted or posted (harvest-only). Draft below for Helm QA — NOT posted, and no reply at all without Helm.
-
-
-- **Scribe 2026-09-20 (cron intake, re-harvest of same thread — NEW since prior pass):** Thread moved materially since the 09-19 harvest, but the reporter's own ask is unchanged and disambiguation is still theirs to do. New in-thread (09-20): (1) u/Pepe-2015 named **EQBuddy explicitly** — "EQbuddy has a Mac version that works perfectly" + an **unverified** "announced … no new Mac version for the foreseeable future" claim — identity still unconfirmed because the reporter never said which tool they run; the "announced" claim is not backed by anything in the repo (code search of DranakCorps-bot/EQBuddy this pass: nothing) — do not repeat it. (2) u/__generic suggested pulling the repo and running electron in dev mode (native, any platform); u/enthralled_emu reported it worked — community local-build workaround; do not repeat or endorse publicly without Helm sign-off. No new reporter activity (Axorthor: no comments after 09-19 17:10 UTC). No new GitHub community item (only internal bot PRs #730/#731; community PR #691 already filed on 09-19). No new product-related Reddit post (1wl2ytd Cleric leveling / 1wl4bnv PoS quests / 1wl62xa DPS help — all generic gameplay, unchanged in substance). Resubmitting the thank-you draft below to Helm for this pass; nothing posted.
-- **DranakCorps-bot thank-you (draft, for Helm QA/post — do not post without Helm. No promises, dates, pricing, or ToS.):**
-
-  > Hey Axorthor — thanks for laying it all out (new Mac, CrossOver, overlay not showing). Quick question so this lands with the right people: when you say "the parser," are you running our EQBuddy (the local log-reading overlay), or a different tool you found in CrossOver? If it's EQBuddy, the Mac overlay needs a one-time setup before it floats over the fullscreen game — happy to point you at the exact steps. Either way it's captured and on its way to the team.
   >
   > — EQBuddy team
 
