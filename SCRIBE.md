@@ -27,13 +27,13 @@ Retired items are rotated verbatim into [`docs/ops/claude-archive/channels/2026-
 
 **Pass 6 (DRA-5143, 2026-12-23)** moved two Reddit 1wn58ja someday blocks and the Pass 3/Pass 4 notes so discussions #1122 and #1123 could land under 64 KiB. GitHub is the only intake channel (DRA-742); those Reddit blocks stay verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
 
-**Pass 7 (DRA-5387, 2026-12-31)** moved the Reddit "Parser in MAC" waiting block so the #1122 and #1130 follow-ups could land under 64 KiB. GitHub is the only intake channel (DRA-742); that Reddit block stays verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
+**Pass 8 (DRA-5387, 2026-12-31)** moved the Reddit "Parser in MAC" waiting block so the #1122 and #1130 follow-ups could land under 64 KiB. GitHub is the only intake channel (DRA-742); that Reddit block stays verbatim in the archive. GitHub open asks and holds stayed. Nothing was deleted.
 
 ### Kill timers: log says The Ruins of Sebilis (discussion #1122 follow-up)
 
-- **Priority:** `must-fix` (player-facing break). Kill timers still fail to start; the pasted zone line does not match the catalog name.
+- **Priority:** `must-fix` (player-facing break). Joshuabees reported kill timers not working; the follow-up reply pasted a zone line only.
 - **Alignment:** ALIGNMENT: aligned: PRODUCT.md job 1 (accurate core) and *Deadline information earns HUD space* (spawn-due chips).
-- **Place (origin/main `fddb8db`):** spawn catalog zone `Old Sebilis`, `logZoneName` `Old Sebilis`, no `logZoneAliases` (`SpawnCatalog.json:6412-6413`). `MatchesZoneName` checks Zone, LogZoneName, and aliases (`SpawnCatalog.cs:105-116`); containment needs the catalog string inside the log name (`SpawnCatalog.cs:120-121`). `The Ruins of Sebilis` does not contain `Old Sebilis`. The map already knows the live name (`ZoneMap.cs:127`, `ZoneMapCoverageTests.cs:117`). Hypothesis: `FindZone` never resolves the live line, so automatic timers stay off for that stay. Not reproduced in-game this run; the reply pasted the log line.
+- **Place (origin/main `fddb8db`):** spawn catalog zone `Old Sebilis`, `logZoneName` `Old Sebilis`, no `logZoneAliases` (`SpawnCatalog.json:6412-6413`). `MatchesZoneName` checks Zone, LogZoneName, and aliases, and containment either way (`SpawnCatalog.cs:105-121`). Neither `Old Sebilis` nor `The Ruins of Sebilis` contains the other, and no alias covers the logged name. The map already knows the live name (`ZoneMap.cs:127`, `ZoneMapCoverageTests.cs:117`). Hypothesis: `FindZone` never resolves the live line, so automatic timers stay off for that stay. Not reproduced in-game this run; the reply pasted the log line only. The timer failure is from Joshuabees's original report.
 - **Wiki:** eqlwiki *Old Sebilis* (dungeon under Trakanon's Teeth; /who `sebilis`; Cabilis is New Sebilis). Classic sources also call the dungeon *Ruins of Sebilis*.
 - **Source:** andrewo37, reply on Ideas discussion #1122, 2026-12-31 19:32 UTC. https://github.com/DranakCorps-bot/EQBuddy/discussions/1122#discussioncomment-20959407 — original post Joshuabees. The maintainer had asked for the exact "You have entered ..." line.
 - **Ask (verbatim):** "You have entered The Ruins of Sebilis."
